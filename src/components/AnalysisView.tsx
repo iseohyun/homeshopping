@@ -363,17 +363,18 @@ export function AnalysisView({
     }
   };
 
+  const currentYear = new Date().getFullYear();
+
   const availableYears = useMemo(() => {
-    const years = new Set<number>();
+    const years = new Set<number>([currentYear]);
     for (const r of scopedRecords) {
       const y = Number(r.date.slice(0, 4));
       if (Number.isFinite(y) && y > 2000) years.add(y);
     }
-    const sorted = [...years].sort((a, b) => b - a);
-    return sorted.length > 0 ? sorted : [new Date().getFullYear()];
-  }, [scopedRecords]);
+    return [...years].sort((a, b) => b - a);
+  }, [scopedRecords, currentYear]);
 
-  const targetYear = pickedYear ?? availableYears[0];
+  const targetYear = pickedYear ?? currentYear;
 
   const { weeks, monthStarts } = useMemo(() => buildYearGrid(targetYear), [targetYear]);
 

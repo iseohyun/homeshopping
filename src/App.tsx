@@ -167,8 +167,8 @@ function loadFilterFromUrl(): FilterState {
 }
 
 export function App() {
-  const [activePage, setActivePage] = useState<ActivePage>('db');
-  const [analysisTab, setAnalysisTab] = useState<AnalysisTab>('collection');
+  const [activePage, setActivePage] = useState<ActivePage>('analysis');
+  const [analysisTab, setAnalysisTab] = useState<AnalysisTab>('grass');
   const [collectionSubView, setCollectionSubView] = useState<CollectionSubView>('dashboard');
   const [activeChannelCode, setActiveChannelCode] = useState<string>(CHANNELS[0].code);
   const [panelOpen, setPanelOpen] = useState<boolean>(() =>

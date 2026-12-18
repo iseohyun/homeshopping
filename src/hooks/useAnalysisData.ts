@@ -60,12 +60,14 @@ export function useAnalysisData({
   const [channelFilter, setChannelFilter] = useState<string>('ALL');
   const [graphs, setGraphs] = useState<GrassGraphState[]>([
     { id: 'graph-1', label: '잔디그래프 1', keywords: [], selectedDay: null },
+    { id: 'graph-2', label: '잔디그래프 2', keywords: [], selectedDay: null },
   ]);
   const [activeGraphId, setActiveGraphId] = useState<string>('graph-1');
 
   const cacheRef = useRef<Map<string, RawFlatRecord[]>>(new Map());
   const prebuiltLoadedRef = useRef<string | null>(null);
-  const nextGraphNumRef = useRef<number>(2);
+  const nextGraphNumRef = useRef<number>(3);
+  const defaultKeywordsSeededRef = useRef<boolean>(false);
 
   // 누적된 모든 채널×날짜 JSON 로드 (00:30 사전 빌드 캐시 우선 -> 미포함 신규 날짜만 증분 보충)
   useEffect(() => {
@@ -272,10 +274,32 @@ export function useAnalysisData({
     [graphs, activeGraphId]
   );
 
+  // 최초 데이터 로드 시 기본 2개 그래프에 상품 1위 / 브랜드 1위 자동 적용
+  useEffect(() => {
+    if (defaultKeywordsSeededRef.current) return;
+    const topProduct = rankingsByCategory.product[0]?.word;
+    const topBrand = rankingsByCategory.brand[0]?.word;
+    if (!topProduct && !topBrand) return;
+
+    defaultKeywordsSeededRef.current = true;
+    setGraphs((prev) =>
+      prev.map((g) => {
+        if (g.id === 'graph-1' && g.keywords.length === 0 && topProduct) {
+          return { ...g, keywords: [topProduct] };
+        }
+        if (g.id === 'graph-2' && g.keywords.length === 0 && topBrand) {
+          return { ...g, keywords: [topBrand] };
+        }
+        return g;
+      })
+    );
+  }, [rankingsByCategory]);
+
   const handleKeywordClick = useCallback(
     (word: string, isMultiSelect: boolean) => {
       const trimmed = word.trim();
       if (!trimmed) return;
+      defaultKeywordsSeededRef.current = true;
       setGraphs((prev) =>
         prev.map((g) => {
           if (g.id !== activeGraphId) return g;
