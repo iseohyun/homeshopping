@@ -1,0 +1,750 @@
+{
+  "channel_code": "HNS",
+  "channel_name": "홈앤쇼핑",
+  "broadcast_date": "2026-12-31",
+  "source_url": "https://www.hnsmall.com/display/tvschedule-list?categoryCode=60000059&areaCode=8005369&broadDay=20261231",
+  "total_broadcasts": 4,
+  "items": [
+    {
+      "broadcast_id": "HNS_20261231_0815_0_0",
+      "start_time": "08:15",
+      "end_time": "09:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85925544",
+      "product_name": "[백화점 입점 동일/무료체험] 루치펠로 미백치약 (치약8+무료체험 치약1+치실1)+상품평시 칫솔4개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 79000,
+      "sale_price": 79000,
+      "benefit_price": 79000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/544/85925544_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85925544",
+      "raw": {
+        "startTime": "08:15",
+        "endTime": "09:25",
+        "slotLabel": "루치펠로미백치약",
+        "goodsCode": "85925544",
+        "title": "[백화점 입점 동일/무료체험] 루치펠로 미백치약 (치약8+무료체험 치약1+치실1)+상품평시 칫솔4개",
+        "salePrice": 79000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/544/85925544_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261231_1025_1_0",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86286143",
+      "product_name": "(최신상)(K+K 대형세탁망 증정) 드모아 프랑스산 양모100% 이불 총2장",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 179000,
+      "sale_price": 179000,
+      "benefit_price": 179000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/143/86286143_wide.gif",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86286143",
+      "raw": {
+        "startTime": "10:25",
+        "endTime": "11:35",
+        "slotLabel": "드모아양모이불",
+        "goodsCode": "86286143",
+        "title": "(최신상)(K+K 대형세탁망 증정) 드모아 프랑스산 양모100% 이불 총2장",
+        "salePrice": 179000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/143/86286143_wide.gif"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261231_1025_1_1",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86286205",
+      "product_name": "(최신상)(Q+Q 대형세탁망 증정) 드모아 프랑스산 양모100% 이불 총2장",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 169000,
+      "sale_price": 169000,
+      "benefit_price": 169000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/205/86286205_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86286205",
+      "raw": {
+        "startTime": "10:25",
+        "endTime": "11:35",
+        "slotLabel": "드모아양모이불",
+        "goodsCode": "86286205",
+        "title": "(최신상)(Q+Q 대형세탁망 증정) 드모아 프랑스산 양모100% 이불 총2장",
+        "salePrice": 169000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/205/86286205_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261231_1025_1_2",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86286218",
+      "product_name": "(최신상)(SS+SS 대형세탁망 증정) 드모아 프랑스 양모100% 이불 총 2장",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 159000,
+      "sale_price": 159000,
+      "benefit_price": 159000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/218/86286218_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86286218",
+      "raw": {
+        "startTime": "10:25",
+        "endTime": "11:35",
+        "slotLabel": "드모아양모이불",
+        "goodsCode": "86286218",
+        "title": "(최신상)(SS+SS 대형세탁망 증정) 드모아 프랑스 양모100% 이불 총 2장",
+        "salePrice": 159000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/218/86286218_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261231_1025_1_3",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86565178",
+      "product_name": "[K] (대형세탁망 증정) 드모아 프랑스산 양모100% 이불 1장",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 149000,
+      "sale_price": 149000,
+      "benefit_price": 149000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/178/86565178_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86565178",
+      "raw": {
+        "startTime": "10:25",
+        "endTime": "11:35",
+        "slotLabel": "드모아양모이불",
+        "goodsCode": "86565178",
+        "title": "[K] (대형세탁망 증정) 드모아 프랑스산 양모100% 이불 1장",
+        "salePrice": 149000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/178/86565178_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261231_1025_1_4",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86565197",
+      "product_name": "[Q] (대형세탁망 증정) 드모아 프랑스산 양모100% 이불 1장",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 139000,
+      "sale_price": 139000,
+      "benefit_price": 139000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/197/86565197_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86565197",
+      "raw": {
+        "startTime": "10:25",
+        "endTime": "11:35",
+        "slotLabel": "드모아양모이불",
+        "goodsCode": "86565197",
+        "title": "[Q] (대형세탁망 증정) 드모아 프랑스산 양모100% 이불 1장",
+        "salePrice": 139000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/197/86565197_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261231_1025_1_5",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86565314",
+      "product_name": "[SS] (대형세탁망 증정) 드모아 프랑스산 양모100% 이불 1장",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 129000,
+      "sale_price": 129000,
+      "benefit_price": 129000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/314/86565314_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86565314",
+      "raw": {
+        "startTime": "10:25",
+        "endTime": "11:35",
+        "slotLabel": "드모아양모이불",
+        "goodsCode": "86565314",
+        "title": "[SS] (대형세탁망 증정) 드모아 프랑스산 양모100% 이불 1장",
+        "salePrice": 129000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/314/86565314_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261231_1025_1_6",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86322033",
+      "product_name": "[드모아] 7 에어웹 토퍼 매트리스 Q(퀸)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 398000,
+      "sale_price": 398000,
+      "benefit_price": 398000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/033/86322033_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86322033",
+      "raw": {
+        "startTime": "10:25",
+        "endTime": "11:35",
+        "slotLabel": "드모아양모이불",
+        "goodsCode": "86322033",
+        "title": "[드모아] 7 에어웹 토퍼 매트리스 Q(퀸)",
+        "salePrice": 398000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/033/86322033_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261231_1025_1_7",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86322034",
+      "product_name": "[드모아] 7 에어웹 토퍼 매트리스 SS(슈퍼싱글)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 358000,
+      "sale_price": 358000,
+      "benefit_price": 358000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/034/86322034_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86322034",
+      "raw": {
+        "startTime": "10:25",
+        "endTime": "11:35",
+        "slotLabel": "드모아양모이불",
+        "goodsCode": "86322034",
+        "title": "[드모아] 7 에어웹 토퍼 매트리스 SS(슈퍼싱글)",
+        "salePrice": 358000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/034/86322034_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261231_1025_1_8",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86321974",
+      "product_name": "(최신상) [드모아] 에어웹 W 필로우 베개 3세트",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 169000,
+      "sale_price": 169000,
+      "benefit_price": 169000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/974/86321974_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86321974",
+      "raw": {
+        "startTime": "10:25",
+        "endTime": "11:35",
+        "slotLabel": "드모아양모이불",
+        "goodsCode": "86321974",
+        "title": "(최신상) [드모아] 에어웹 W 필로우 베개 3세트",
+        "salePrice": 169000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/974/86321974_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261231_1025_1_9",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86318015",
+      "product_name": "(SS) 드모아 뉴질랜드산 양모100% 이불 1장/1채",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 129000,
+      "sale_price": 129000,
+      "benefit_price": 129000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/015/86318015_g.gif",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86318015",
+      "raw": {
+        "startTime": "10:25",
+        "endTime": "11:35",
+        "slotLabel": "드모아양모이불",
+        "goodsCode": "86318015",
+        "title": "(SS) 드모아 뉴질랜드산 양모100% 이불 1장/1채",
+        "salePrice": 129000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/015/86318015_g.gif"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261231_1025_1_10",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86318011",
+      "product_name": "(Q) 드모아 뉴질랜드산 양모100% 이불 1장/1채",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 139000,
+      "sale_price": 139000,
+      "benefit_price": 139000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/011/86318011_g.gif",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86318011",
+      "raw": {
+        "startTime": "10:25",
+        "endTime": "11:35",
+        "slotLabel": "드모아양모이불",
+        "goodsCode": "86318011",
+        "title": "(Q) 드모아 뉴질랜드산 양모100% 이불 1장/1채",
+        "salePrice": 139000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/011/86318011_g.gif"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261231_1025_1_11",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86317808",
+      "product_name": "(K) 드모아 뉴질랜드산 양모100% 이불 1장/1채",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 149000,
+      "sale_price": 149000,
+      "benefit_price": 149000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/808/86317808_g.gif",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86317808",
+      "raw": {
+        "startTime": "10:25",
+        "endTime": "11:35",
+        "slotLabel": "드모아양모이불",
+        "goodsCode": "86317808",
+        "title": "(K) 드모아 뉴질랜드산 양모100% 이불 1장/1채",
+        "salePrice": 149000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/808/86317808_g.gif"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261231_1025_1_12",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86314692",
+      "product_name": "[SS] 드모아 프랑스산 양모100% 이불 1장",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 129000,
+      "sale_price": 129000,
+      "benefit_price": 129000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/692/86314692_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86314692",
+      "raw": {
+        "startTime": "10:25",
+        "endTime": "11:35",
+        "slotLabel": "드모아양모이불",
+        "goodsCode": "86314692",
+        "title": "[SS] 드모아 프랑스산 양모100% 이불 1장",
+        "salePrice": 129000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/692/86314692_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261231_1025_1_13",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86314657",
+      "product_name": "[Q] 드모아 프랑스산 양모100% 이불 1장",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 139000,
+      "sale_price": 139000,
+      "benefit_price": 139000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/657/86314657_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86314657",
+      "raw": {
+        "startTime": "10:25",
+        "endTime": "11:35",
+        "slotLabel": "드모아양모이불",
+        "goodsCode": "86314657",
+        "title": "[Q] 드모아 프랑스산 양모100% 이불 1장",
+        "salePrice": 139000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/657/86314657_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261231_1025_1_14",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86314557",
+      "product_name": "[K] 드모아 프랑스산 양모100% 이불 1장",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 149000,
+      "sale_price": 149000,
+      "benefit_price": 149000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/557/86314557_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86314557",
+      "raw": {
+        "startTime": "10:25",
+        "endTime": "11:35",
+        "slotLabel": "드모아양모이불",
+        "goodsCode": "86314557",
+        "title": "[K] 드모아 프랑스산 양모100% 이불 1장",
+        "salePrice": 149000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/557/86314557_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261231_1510_2_0",
+      "start_time": "15:10",
+      "end_time": "16:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "81986051",
+      "product_name": "[방송에서만이가격][6팩/10%적립] [런드림] 캡슐세제 (25개입 x 6팩)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/051/81986051_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=81986051",
+      "raw": {
+        "startTime": "15:10",
+        "endTime": "16:00",
+        "slotLabel": "런드림세탁세제",
+        "goodsCode": "81986051",
+        "title": "[방송에서만이가격][6팩/10%적립] [런드림] 캡슐세제 (25개입 x 6팩)",
+        "salePrice": 49900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/051/81986051_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261231_1510_2_1",
+      "start_time": "15:10",
+      "end_time": "16:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "81983406",
+      "product_name": "[3팩][런드림] 캡슐세제 (25개입 x 3팩)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 39900,
+      "sale_price": 39900,
+      "benefit_price": 39900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/406/81983406_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=81983406",
+      "raw": {
+        "startTime": "15:10",
+        "endTime": "16:00",
+        "slotLabel": "런드림세탁세제",
+        "goodsCode": "81983406",
+        "title": "[3팩][런드림] 캡슐세제 (25개입 x 3팩)",
+        "salePrice": 39900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/406/81983406_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261231_1510_2_2",
+      "start_time": "15:10",
+      "end_time": "16:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "77502650",
+      "product_name": "[런드림] 캡슐세제 (25개입 x 1팩)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 15000,
+      "sale_price": 15000,
+      "benefit_price": 15000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/650/77502650_g.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=77502650",
+      "raw": {
+        "startTime": "15:10",
+        "endTime": "16:00",
+        "slotLabel": "런드림세탁세제",
+        "goodsCode": "77502650",
+        "title": "[런드림] 캡슐세제 (25개입 x 1팩)",
+        "salePrice": 15000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/650/77502650_g.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261231_1510_2_3",
+      "start_time": "15:10",
+      "end_time": "16:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "80632345",
+      "product_name": "[6팩/10%적립] [런드림] 캡슐세제 (25개입 x 6팩)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 59900,
+      "sale_price": 59900,
+      "benefit_price": 59900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/345/80632345_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=80632345",
+      "raw": {
+        "startTime": "15:10",
+        "endTime": "16:00",
+        "slotLabel": "런드림세탁세제",
+        "goodsCode": "80632345",
+        "title": "[6팩/10%적립] [런드림] 캡슐세제 (25개입 x 6팩)",
+        "salePrice": 59900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/345/80632345_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261231_1840_3_0",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "87413122",
+      "product_name": "(뽑화 9팩더)(연말결산특집) 헬로키티 골드라벨 4겹 24롤2팩+팝업티슈6팩+ 키친타올6팩+뽑아쓰는화장지9팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/122/87413122_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87413122",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "헬로키티화장지",
+        "goodsCode": "87413122",
+        "title": "(뽑화 9팩더)(연말결산특집) 헬로키티 골드라벨 4겹 24롤2팩+팝업티슈6팩+ 키친타올6팩+뽑아쓰는화장지9팩",
+        "salePrice": 49900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/122/87413122_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261231_1840_3_1",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "35360383",
+      "product_name": "C[헬로키티 골드라벨] 더블데코 4겹 프리미엄 화장지 24롤 3팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/383/35360383_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=35360383",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "헬로키티화장지",
+        "goodsCode": "35360383",
+        "title": "C[헬로키티 골드라벨] 더블데코 4겹 프리미엄 화장지 24롤 3팩",
+        "salePrice": 49900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/383/35360383_g.jpg"
+      }
+    }
+  ],
+  "adapter_version": "1.1.0",
+  "crawled_at": "2026-12-19T06:22:16.606+09:00",
+  "total_items": 22
+}

@@ -1,0 +1,2531 @@
+{
+  "channel_code": "LOTTE",
+  "channel_name": "롯데홈쇼핑",
+  "broadcast_date": "2026-12-28",
+  "source_url": "https://www.lotteimall.com/main/scheduleLive.lotte?bdDate=20261228&date=2026-12-28",
+  "total_broadcasts": 5,
+  "items": [
+    {
+      "broadcast_id": "LOTTE_20261228_355809_0",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5001678163101",
+      "product_name": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스",
+      "brand_name": "에스더포뮬러",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/63/81/67/5001678163_13.jpg/dims/resizemc/640x360/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5001678163101",
+      "raw": {
+        "gaStrRefresh": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_새로고침",
+            "eventCategory": "편성표",
+            "ga_prName": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_새로고침",
+            "eventLabel": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_5_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_1"
+          }
+        },
+        "gaStrSend": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_보내기",
+            "eventCategory": "편성표",
+            "ga_prName": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_보내기",
+            "eventLabel": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_5_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_2"
+          }
+        },
+        "talkViewYn": "N",
+        "vodUrl": "",
+        "benefit5": "무료배송",
+        "hae_flag": "N",
+        "gaStrAlarm": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_방송알림",
+            "eventCategory": "편성표",
+            "ga_prName": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_방송알림",
+            "eventLabel": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_2_5"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_5"
+          }
+        },
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로구매",
+            "eventCategory": "편성표",
+            "ga_prName": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로구매",
+            "eventLabel": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_2_6"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_6"
+          }
+        },
+        "mmsg": "방송 중 구매가능",
+        "soldOutLabel": "Y",
+        "discount": 0,
+        "price_disc": "89,000",
+        "stime": "07:15",
+        "gaStrTimeLine": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_타임테이블",
+            "eventCategory": "편성표",
+            "ga_prName": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_타임테이블",
+            "eventLabel": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_1_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_1_1"
+          }
+        },
+        "isInfoBd": false,
+        "gaStrDetail": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_더보기",
+            "eventCategory": "편성표",
+            "ga_prName": "더보기",
+            "eventType": "event",
+            "eventAction": "라이브TV_더보기",
+            "eventLabel": "더보기",
+            "ga_prPs": "SC_2_4_0"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_0"
+          }
+        },
+        "orderBtnStr": "바로구매",
+        "related": [
+          {
+            "goodsNo": 5000395973101,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5000395973101",
+            "mmsg": "방송 중 구매가능",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[국민영양] 여에스더 PS 포스파티딜세린 5개월분+라벨디어스 유기농 컬리케일 1박스 ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께 방송하는 상품",
+                "eventLabel": "[국민영양] 여에스더 PS 포스파티딜세린 5개월분+라벨디어스 유기농 컬리케일 1박스 ",
+                "ga_prPs": "SC_2_3_2",
+                "ga_prPr": "89,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_3_2"
+              }
+            },
+            "ignoreFlag": "Y",
+            "price_disc": "89,000",
+            "tempSwagStr": "",
+            "soldOut": "Y",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매",
+            "price_orig": "0",
+            "mmsgTxt": "일시품절",
+            "img_url": "https://image2.lotteimall.com/goods/73/59/39/5000395973_1.jpg/dims/resizemc/280x280/optimize",
+            "byrAgeLmtCd": "0",
+            "name": "[국민영양] 여에스더 PS 포스파티딜세린 5개월분+라벨디어스 유기농 컬리케일 1박스 "
+          },
+          {
+            "goodsNo": 5000396325101,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5000396325101",
+            "mmsg": "방송 중 구매가능",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[국민영양] 여에스더 초임계 알티지 오메가3 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께 방송하는 상품",
+                "eventLabel": "[국민영양] 여에스더 초임계 알티지 오메가3 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+                "ga_prPs": "SC_2_3_3",
+                "ga_prPr": "89,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_3_3"
+              }
+            },
+            "ignoreFlag": "Y",
+            "price_disc": "89,000",
+            "tempSwagStr": "",
+            "soldOut": "Y",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매",
+            "price_orig": "0",
+            "mmsgTxt": "일시품절",
+            "img_url": "https://image2.lotteimall.com/goods/25/63/39/5000396325_1.jpg/dims/resizemc/280x280/optimize",
+            "byrAgeLmtCd": "0",
+            "name": "[국민영양] 여에스더 초임계 알티지 오메가3 10개월분+라벨디어스 유기농 컬리케일 1박스 "
+          },
+          {
+            "goodsNo": 5000396254101,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5000396254101",
+            "mmsg": "방송 중 구매가능",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[국민영양] 여에스더 콘드로이친 뮤코다당단백 10박스+라벨디어스 유기농 컬리케일 1박스 ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께 방송하는 상품",
+                "eventLabel": "[국민영양] 여에스더 콘드로이친 뮤코다당단백 10박스+라벨디어스 유기농 컬리케일 1박스 ",
+                "ga_prPs": "SC_2_3_4",
+                "ga_prPr": "89,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_3_4"
+              }
+            },
+            "ignoreFlag": "Y",
+            "price_disc": "89,000",
+            "tempSwagStr": "",
+            "soldOut": "Y",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매",
+            "price_orig": "0",
+            "mmsgTxt": "일시품절",
+            "img_url": "https://image2.lotteimall.com/goods/54/62/39/5000396254_1.jpg/dims/resizemc/280x280/optimize",
+            "byrAgeLmtCd": "0",
+            "name": "[국민영양] 여에스더 콘드로이친 뮤코다당단백 10박스+라벨디어스 유기농 컬리케일 1박스 "
+          },
+          {
+            "goodsNo": 5000397007101,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5000397007101",
+            "mmsg": "방송 중 구매가능",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[국민영양] 여에스더 다이어트 유산균 PRO 12주분+라벨디어스 유기농 컬리케일 1박스 ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께 방송하는 상품",
+                "eventLabel": "[국민영양] 여에스더 다이어트 유산균 PRO 12주분+라벨디어스 유기농 컬리케일 1박스 ",
+                "ga_prPs": "SC_2_3_5",
+                "ga_prPr": "89,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_3_5"
+              }
+            },
+            "ignoreFlag": "Y",
+            "price_disc": "89,000",
+            "tempSwagStr": "",
+            "soldOut": "Y",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매",
+            "price_orig": "0",
+            "mmsgTxt": "일시품절",
+            "img_url": "https://image2.lotteimall.com/goods/07/70/39/5000397007_1.jpg/dims/resizemc/280x280/optimize",
+            "byrAgeLmtCd": "0",
+            "name": "[국민영양] 여에스더 다이어트 유산균 PRO 12주분+라벨디어스 유기농 컬리케일 1박스 "
+          },
+          {
+            "goodsNo": 5002261624101,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5002261624101",
+            "mmsg": "방송 중 구매가능",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[국민영양] 여에스더 코엔자임Q10 코큐텐 컴플렉스 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께 방송하는 상품",
+                "eventLabel": "[국민영양] 여에스더 코엔자임Q10 코큐텐 컴플렉스 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+                "ga_prPs": "SC_2_3_6",
+                "ga_prPr": "89,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_3_6"
+              }
+            },
+            "ignoreFlag": "Y",
+            "price_disc": "89,000",
+            "tempSwagStr": "",
+            "soldOut": "Y",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매",
+            "price_orig": "0",
+            "mmsgTxt": "일시품절",
+            "img_url": "https://image2.lotteimall.com/goods/24/16/26/5002261624_1.jpg/dims/resizemc/280x280/optimize",
+            "byrAgeLmtCd": "0",
+            "name": "[국민영양] 여에스더 코엔자임Q10 코큐텐 컴플렉스 10개월분+라벨디어스 유기농 컬리케일 1박스 "
+          },
+          {
+            "goodsNo": 5000396967101,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5000396967101",
+            "mmsg": "방송 중 구매가능",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[국민영양] 여에스더 리포좀 비타민C 플러스 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께 방송하는 상품",
+                "eventLabel": "[국민영양] 여에스더 리포좀 비타민C 플러스 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+                "ga_prPs": "SC_2_3_7",
+                "ga_prPr": "89,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_3_7"
+              }
+            },
+            "ignoreFlag": "Y",
+            "price_disc": "89,000",
+            "tempSwagStr": "",
+            "soldOut": "Y",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매",
+            "price_orig": "0",
+            "mmsgTxt": "일시품절",
+            "img_url": "https://image2.lotteimall.com/goods/67/69/39/5000396967_1.jpg/dims/resizemc/280x280/optimize",
+            "byrAgeLmtCd": "0",
+            "name": "[국민영양] 여에스더 리포좀 비타민C 플러스 10개월분+라벨디어스 유기농 컬리케일 1박스 "
+          },
+          {
+            "goodsNo": 5000397170101,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5000397170101",
+            "mmsg": "방송 중 구매가능",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[국민영양] 여에스더 어린콜라겐 레티놀A 20주분+라벨디어스 유기농 컬리케일 1박스 ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께 방송하는 상품",
+                "eventLabel": "[국민영양] 여에스더 어린콜라겐 레티놀A 20주분+라벨디어스 유기농 컬리케일 1박스 ",
+                "ga_prPs": "SC_2_3_8",
+                "ga_prPr": "89,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_3_8"
+              }
+            },
+            "ignoreFlag": "Y",
+            "price_disc": "89,000",
+            "tempSwagStr": "",
+            "soldOut": "Y",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매",
+            "price_orig": "0",
+            "mmsgTxt": "일시품절",
+            "img_url": "https://image2.lotteimall.com/goods/70/71/39/5000397170_1.jpg/dims/resizemc/280x280/optimize",
+            "byrAgeLmtCd": "0",
+            "name": "[국민영양] 여에스더 어린콜라겐 레티놀A 20주분+라벨디어스 유기농 컬리케일 1박스 "
+          },
+          {
+            "goodsNo": 5001678842101,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5001678842101",
+            "mmsg": "방송 중 구매가능",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[국민영양] 여에스더 루테인&지아잔틴 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께 방송하는 상품",
+                "eventLabel": "[국민영양] 여에스더 루테인&지아잔틴 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+                "ga_prPs": "SC_2_3_9",
+                "ga_prPr": "89,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_3_9"
+              }
+            },
+            "ignoreFlag": "Y",
+            "price_disc": "89,000",
+            "tempSwagStr": "",
+            "soldOut": "Y",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매",
+            "price_orig": "0",
+            "mmsgTxt": "일시품절",
+            "img_url": "https://image2.lotteimall.com/goods/42/88/67/5001678842_1.jpg/dims/resizemc/280x280/optimize",
+            "byrAgeLmtCd": "0",
+            "name": "[국민영양] 여에스더 루테인&지아잔틴 10개월분+라벨디어스 유기농 컬리케일 1박스 "
+          }
+        ],
+        "gaStrPlay": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_영상재생",
+            "eventCategory": "편성표",
+            "ga_prName": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_영상재생",
+            "eventLabel": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_2_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_2"
+          }
+        },
+        "soo_flag": "N",
+        "bdPrgmId": "355809",
+        "brand": "에스더포뮬러",
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5001678163101",
+        "goodsNo": 5001678163101,
+        "sdate": "2026-12-28",
+        "gaStrTalk": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡",
+            "eventCategory": "편성표",
+            "ga_prName": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡",
+            "eventLabel": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_2_4"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_4"
+          }
+        },
+        "time_img_url": "https://image2.lotteimall.com/goods/63/81/67/5001678163_1.jpg/dims/resizemc/280x280/optimize",
+        "orderCount": 1460,
+        "gaStrList": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_편성상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_편성상품",
+            "eventLabel": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_2_3",
+            "ga_prPr": "89,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_3"
+          }
+        },
+        "relatedAdd": [
+          {
+            "price_orig": "0",
+            "goodsNo": 5001774071301,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5001774071301",
+            "img_url": "https://image2.lotteimall.com/goods/71/40/77/5001774071_2.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품10",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[라벨디어스] 미국 스피나카 농장에서 온 유기농 그린 컬리 케일 1박스 ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품10",
+                "eventLabel": "[라벨디어스] 미국 스피나카 농장에서 온 유기농 그린 컬리 케일 1박스 ",
+                "ga_prPs": "SC_2_4_10",
+                "ga_prPr": "29,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_10"
+              }
+            },
+            "name": "[라벨디어스] 미국 스피나카 농장에서 온 유기농 그린 컬리 케일 1박스 ",
+            "price_disc": "29,000",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매"
+          }
+        ],
+        "alarmLinkAttr": "L_03_5001678163101",
+        "edate": "2026-12-28",
+        "soldOut": "Y",
+        "tempSwagStr": "",
+        "goodsType": "01",
+        "price_orig": "0",
+        "ja_flag": "Y",
+        "img_url": "https://image2.lotteimall.com/goods/63/81/67/5001678163_13.jpg/dims/resizemc/640x360/optimize",
+        "byrAgeLmtCd": "0",
+        "etime": "08:15",
+        "name": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+        "idx": 0,
+        "benefit7": "무이자",
+        "rglrSbscTxt": ""
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355809_R1",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5000395973101",
+      "product_name": "[국민영양] 여에스더 PS 포스파티딜세린 5개월분+라벨디어스 유기농 컬리케일 1박스",
+      "brand_name": "에스더포뮬러",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/73/59/39/5000395973_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5000395973101",
+      "raw": {
+        "goodsNo": 5000395973101,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5000395973101",
+        "mmsg": "방송 중 구매가능",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[국민영양] 여에스더 PS 포스파티딜세린 5개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[국민영양] 여에스더 PS 포스파티딜세린 5개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_3_2",
+            "ga_prPr": "89,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_2"
+          }
+        },
+        "ignoreFlag": "Y",
+        "price_disc": "89,000",
+        "tempSwagStr": "",
+        "soldOut": "Y",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "mmsgTxt": "일시품절",
+        "img_url": "https://image2.lotteimall.com/goods/73/59/39/5000395973_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[국민영양] 여에스더 PS 포스파티딜세린 5개월분+라벨디어스 유기농 컬리케일 1박스 "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355809_R2",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5000396325101",
+      "product_name": "[국민영양] 여에스더 초임계 알티지 오메가3 10개월분+라벨디어스 유기농 컬리케일 1박스",
+      "brand_name": "에스더포뮬러",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/25/63/39/5000396325_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5000396325101",
+      "raw": {
+        "goodsNo": 5000396325101,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5000396325101",
+        "mmsg": "방송 중 구매가능",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[국민영양] 여에스더 초임계 알티지 오메가3 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[국민영양] 여에스더 초임계 알티지 오메가3 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_3_3",
+            "ga_prPr": "89,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_3"
+          }
+        },
+        "ignoreFlag": "Y",
+        "price_disc": "89,000",
+        "tempSwagStr": "",
+        "soldOut": "Y",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "mmsgTxt": "일시품절",
+        "img_url": "https://image2.lotteimall.com/goods/25/63/39/5000396325_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[국민영양] 여에스더 초임계 알티지 오메가3 10개월분+라벨디어스 유기농 컬리케일 1박스 "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355809_R3",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5000396254101",
+      "product_name": "[국민영양] 여에스더 콘드로이친 뮤코다당단백 10박스+라벨디어스 유기농 컬리케일 1박스",
+      "brand_name": "에스더포뮬러",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/54/62/39/5000396254_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5000396254101",
+      "raw": {
+        "goodsNo": 5000396254101,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5000396254101",
+        "mmsg": "방송 중 구매가능",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[국민영양] 여에스더 콘드로이친 뮤코다당단백 10박스+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[국민영양] 여에스더 콘드로이친 뮤코다당단백 10박스+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_3_4",
+            "ga_prPr": "89,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_4"
+          }
+        },
+        "ignoreFlag": "Y",
+        "price_disc": "89,000",
+        "tempSwagStr": "",
+        "soldOut": "Y",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "mmsgTxt": "일시품절",
+        "img_url": "https://image2.lotteimall.com/goods/54/62/39/5000396254_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[국민영양] 여에스더 콘드로이친 뮤코다당단백 10박스+라벨디어스 유기농 컬리케일 1박스 "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355809_R4",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5000397007101",
+      "product_name": "[국민영양] 여에스더 다이어트 유산균 PRO 12주분+라벨디어스 유기농 컬리케일 1박스",
+      "brand_name": "에스더포뮬러",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/07/70/39/5000397007_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5000397007101",
+      "raw": {
+        "goodsNo": 5000397007101,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5000397007101",
+        "mmsg": "방송 중 구매가능",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[국민영양] 여에스더 다이어트 유산균 PRO 12주분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[국민영양] 여에스더 다이어트 유산균 PRO 12주분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_3_5",
+            "ga_prPr": "89,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_5"
+          }
+        },
+        "ignoreFlag": "Y",
+        "price_disc": "89,000",
+        "tempSwagStr": "",
+        "soldOut": "Y",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "mmsgTxt": "일시품절",
+        "img_url": "https://image2.lotteimall.com/goods/07/70/39/5000397007_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[국민영양] 여에스더 다이어트 유산균 PRO 12주분+라벨디어스 유기농 컬리케일 1박스 "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355809_R5",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5002261624101",
+      "product_name": "[국민영양] 여에스더 코엔자임Q10 코큐텐 컴플렉스 10개월분+라벨디어스 유기농 컬리케일 1박스",
+      "brand_name": "에스더포뮬러",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/24/16/26/5002261624_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5002261624101",
+      "raw": {
+        "goodsNo": 5002261624101,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5002261624101",
+        "mmsg": "방송 중 구매가능",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[국민영양] 여에스더 코엔자임Q10 코큐텐 컴플렉스 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[국민영양] 여에스더 코엔자임Q10 코큐텐 컴플렉스 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_3_6",
+            "ga_prPr": "89,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_6"
+          }
+        },
+        "ignoreFlag": "Y",
+        "price_disc": "89,000",
+        "tempSwagStr": "",
+        "soldOut": "Y",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "mmsgTxt": "일시품절",
+        "img_url": "https://image2.lotteimall.com/goods/24/16/26/5002261624_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[국민영양] 여에스더 코엔자임Q10 코큐텐 컴플렉스 10개월분+라벨디어스 유기농 컬리케일 1박스 "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355809_R6",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5000396967101",
+      "product_name": "[국민영양] 여에스더 리포좀 비타민C 플러스 10개월분+라벨디어스 유기농 컬리케일 1박스",
+      "brand_name": "에스더포뮬러",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/67/69/39/5000396967_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5000396967101",
+      "raw": {
+        "goodsNo": 5000396967101,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5000396967101",
+        "mmsg": "방송 중 구매가능",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[국민영양] 여에스더 리포좀 비타민C 플러스 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[국민영양] 여에스더 리포좀 비타민C 플러스 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_3_7",
+            "ga_prPr": "89,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_7"
+          }
+        },
+        "ignoreFlag": "Y",
+        "price_disc": "89,000",
+        "tempSwagStr": "",
+        "soldOut": "Y",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "mmsgTxt": "일시품절",
+        "img_url": "https://image2.lotteimall.com/goods/67/69/39/5000396967_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[국민영양] 여에스더 리포좀 비타민C 플러스 10개월분+라벨디어스 유기농 컬리케일 1박스 "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355809_R7",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5000397170101",
+      "product_name": "[국민영양] 여에스더 어린콜라겐 레티놀A 20주분+라벨디어스 유기농 컬리케일 1박스",
+      "brand_name": "에스더포뮬러",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/70/71/39/5000397170_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5000397170101",
+      "raw": {
+        "goodsNo": 5000397170101,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5000397170101",
+        "mmsg": "방송 중 구매가능",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[국민영양] 여에스더 어린콜라겐 레티놀A 20주분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[국민영양] 여에스더 어린콜라겐 레티놀A 20주분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_3_8",
+            "ga_prPr": "89,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_8"
+          }
+        },
+        "ignoreFlag": "Y",
+        "price_disc": "89,000",
+        "tempSwagStr": "",
+        "soldOut": "Y",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "mmsgTxt": "일시품절",
+        "img_url": "https://image2.lotteimall.com/goods/70/71/39/5000397170_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[국민영양] 여에스더 어린콜라겐 레티놀A 20주분+라벨디어스 유기농 컬리케일 1박스 "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355809_R8",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5001678842101",
+      "product_name": "[국민영양] 여에스더 루테인&지아잔틴 10개월분+라벨디어스 유기농 컬리케일 1박스",
+      "brand_name": "에스더포뮬러",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/42/88/67/5001678842_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5001678842101",
+      "raw": {
+        "goodsNo": 5001678842101,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5001678842101",
+        "mmsg": "방송 중 구매가능",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[국민영양] 여에스더 루테인&지아잔틴 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[국민영양] 여에스더 루테인&지아잔틴 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_3_9",
+            "ga_prPr": "89,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_9"
+          }
+        },
+        "ignoreFlag": "Y",
+        "price_disc": "89,000",
+        "tempSwagStr": "",
+        "soldOut": "Y",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "mmsgTxt": "일시품절",
+        "img_url": "https://image2.lotteimall.com/goods/42/88/67/5001678842_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[국민영양] 여에스더 루테인&지아잔틴 10개월분+라벨디어스 유기농 컬리케일 1박스 "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355809_R9",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5001774071301",
+      "product_name": "[라벨디어스] 미국 스피나카 농장에서 온 유기농 그린 컬리 케일 1박스",
+      "brand_name": "에스더포뮬러",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 29000,
+      "sale_price": 29000,
+      "benefit_price": 29000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/71/40/77/5001774071_2.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5001774071301",
+      "raw": {
+        "price_orig": "0",
+        "goodsNo": 5001774071301,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5001774071301",
+        "img_url": "https://image2.lotteimall.com/goods/71/40/77/5001774071_2.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품10",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[라벨디어스] 미국 스피나카 농장에서 온 유기농 그린 컬리 케일 1박스 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품10",
+            "eventLabel": "[라벨디어스] 미국 스피나카 농장에서 온 유기농 그린 컬리 케일 1박스 ",
+            "ga_prPs": "SC_2_4_10",
+            "ga_prPr": "29,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_10"
+          }
+        },
+        "name": "[라벨디어스] 미국 스피나카 농장에서 온 유기농 그린 컬리 케일 1박스 ",
+        "price_disc": "29,000",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355810_0",
+      "start_time": "08:15",
+      "end_time": "09:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12919096",
+      "product_name": "[엘르] 시그니처 스트레치 앵클부츠",
+      "brand_name": "엘르",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/96/90/91/12919096_13.jpg/dims/resizemc/640x360/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12919096",
+      "raw": {
+        "gaStrRefresh": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_새로고침",
+            "eventCategory": "편성표",
+            "ga_prName": "[엘르] 시그니처 스트레치 앵클부츠 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_새로고침",
+            "eventLabel": "[엘르] 시그니처 스트레치 앵클부츠 ",
+            "ga_prPs": "SC_2_5_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_1"
+          }
+        },
+        "gaStrSend": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_보내기",
+            "eventCategory": "편성표",
+            "ga_prName": "[엘르] 시그니처 스트레치 앵클부츠 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_보내기",
+            "eventLabel": "[엘르] 시그니처 스트레치 앵클부츠 ",
+            "ga_prPs": "SC_2_5_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_2"
+          }
+        },
+        "talkViewYn": "N",
+        "vodUrl": "",
+        "benefit5": "무료배송",
+        "hae_flag": "N",
+        "gaStrAlarm": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_방송알림",
+            "eventCategory": "편성표",
+            "ga_prName": "[엘르] 시그니처 스트레치 앵클부츠 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_방송알림",
+            "eventLabel": "[엘르] 시그니처 스트레치 앵클부츠 ",
+            "ga_prPs": "SC_2_2_5"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_5"
+          }
+        },
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로구매",
+            "eventCategory": "편성표",
+            "ga_prName": "[엘르] 시그니처 스트레치 앵클부츠 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로구매",
+            "eventLabel": "[엘르] 시그니처 스트레치 앵클부츠 ",
+            "ga_prPs": "SC_2_2_6"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_6"
+          }
+        },
+        "mmsg": "",
+        "discount": 0,
+        "price_disc": "89,000",
+        "stime": "08:15",
+        "gaStrTimeLine": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_타임테이블",
+            "eventCategory": "편성표",
+            "ga_prName": "[엘르] 시그니처 스트레치 앵클부츠 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_타임테이블",
+            "eventLabel": "[엘르] 시그니처 스트레치 앵클부츠 ",
+            "ga_prPs": "SC_2_1_11"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_1_11"
+          }
+        },
+        "isInfoBd": false,
+        "gaStrDetail": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_더보기",
+            "eventCategory": "편성표",
+            "ga_prName": "더보기",
+            "eventType": "event",
+            "eventAction": "라이브TV_더보기",
+            "eventLabel": "더보기",
+            "ga_prPs": "SC_2_3_0"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_0"
+          }
+        },
+        "orderBtnStr": "바로구매",
+        "related": [
+          {
+            "goodsNo": 12919112,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12919112",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[엘르] 시그니처 스트레치  롱부츠 ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께 방송하는 상품",
+                "eventLabel": "[엘르] 시그니처 스트레치  롱부츠 ",
+                "ga_prPs": "SC_2_3_12",
+                "ga_prPr": "99,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_3_12"
+              }
+            },
+            "price_disc": "99,000",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매",
+            "price_orig": "0",
+            "img_url": "https://image2.lotteimall.com/goods/12/91/91/12919112_1.jpg/dims/resizemc/280x280/optimize",
+            "byrAgeLmtCd": "0",
+            "name": "[엘르] 시그니처 스트레치  롱부츠 "
+          }
+        ],
+        "gaStrPlay": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_영상재생",
+            "eventCategory": "편성표",
+            "ga_prName": "[엘르] 시그니처 스트레치 앵클부츠 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_영상재생",
+            "eventLabel": "[엘르] 시그니처 스트레치 앵클부츠 ",
+            "ga_prPs": "SC_2_2_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_2"
+          }
+        },
+        "soo_flag": "N",
+        "bdPrgmId": "355810",
+        "brand": "엘르",
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12919096",
+        "goodsNo": 12919096,
+        "sdate": "2026-12-28",
+        "gaStrTalk": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡",
+            "eventCategory": "편성표",
+            "ga_prName": "[엘르] 시그니처 스트레치 앵클부츠 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡",
+            "eventLabel": "[엘르] 시그니처 스트레치 앵클부츠 ",
+            "ga_prPs": "SC_2_2_4"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_4"
+          }
+        },
+        "time_img_url": "https://image2.lotteimall.com/goods/96/90/91/12919096_1.jpg/dims/resizemc/280x280/optimize",
+        "orderCount": 12604,
+        "gaStrList": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_편성상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[엘르] 시그니처 스트레치 앵클부츠 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_편성상품",
+            "eventLabel": "[엘르] 시그니처 스트레치 앵클부츠 ",
+            "ga_prPs": "SC_2_2_3",
+            "ga_prPr": "89,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_3"
+          }
+        },
+        "relatedAdd": [],
+        "alarmLinkAttr": "L_03_12919096",
+        "edate": "2026-12-28",
+        "soldOut": "N",
+        "tempSwagStr": "",
+        "goodsType": "01",
+        "price_orig": "0",
+        "ja_flag": "Y",
+        "img_url": "https://image2.lotteimall.com/goods/96/90/91/12919096_13.jpg/dims/resizemc/640x360/optimize",
+        "byrAgeLmtCd": "0",
+        "etime": "09:25",
+        "name": "[엘르] 시그니처 스트레치 앵클부츠 ",
+        "idx": 10,
+        "benefit7": "무이자",
+        "rglrSbscTxt": ""
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355810_R1",
+      "start_time": "08:15",
+      "end_time": "09:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12919112",
+      "product_name": "[엘르] 시그니처 스트레치 롱부츠",
+      "brand_name": "엘르",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 99000,
+      "sale_price": 99000,
+      "benefit_price": 99000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/12/91/91/12919112_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12919112",
+      "raw": {
+        "goodsNo": 12919112,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12919112",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[엘르] 시그니처 스트레치  롱부츠 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[엘르] 시그니처 스트레치  롱부츠 ",
+            "ga_prPs": "SC_2_3_12",
+            "ga_prPr": "99,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_12"
+          }
+        },
+        "price_disc": "99,000",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "img_url": "https://image2.lotteimall.com/goods/12/91/91/12919112_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[엘르] 시그니처 스트레치  롱부츠 "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355813_0",
+      "start_time": "11:35",
+      "end_time": "12:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5004043053101",
+      "product_name": "[종근당건강] □[전고객 6개월분 더!] 종근당건강 락토핏 맥스19 12개월+6개월 (총 18개월분)",
+      "brand_name": "종근당건강",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 129000,
+      "sale_price": 129000,
+      "benefit_price": 129000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/53/30/04/5004043053_13.jpg/dims/resizemc/640x360/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5004043053101",
+      "raw": {
+        "gaStrRefresh": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_새로고침",
+            "eventCategory": "편성표",
+            "ga_prName": "[종근당건강] □[전고객 6개월분 더!] 종근당건강 락토핏 맥스19 12개월+6개월 (총 18개월분) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_새로고침",
+            "eventLabel": "[종근당건강] □[전고객 6개월분 더!] 종근당건강 락토핏 맥스19 12개월+6개월 (총 18개월분) ",
+            "ga_prPs": "SC_2_5_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_1"
+          }
+        },
+        "gaStrSend": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_보내기",
+            "eventCategory": "편성표",
+            "ga_prName": "[종근당건강] □[전고객 6개월분 더!] 종근당건강 락토핏 맥스19 12개월+6개월 (총 18개월분) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_보내기",
+            "eventLabel": "[종근당건강] □[전고객 6개월분 더!] 종근당건강 락토핏 맥스19 12개월+6개월 (총 18개월분) ",
+            "ga_prPs": "SC_2_5_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_2"
+          }
+        },
+        "talkViewYn": "N",
+        "vodUrl": "",
+        "benefit5": "무료배송",
+        "hae_flag": "N",
+        "gaStrAlarm": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_방송알림",
+            "eventCategory": "편성표",
+            "ga_prName": "[종근당건강] □[전고객 6개월분 더!] 종근당건강 락토핏 맥스19 12개월+6개월 (총 18개월분) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_방송알림",
+            "eventLabel": "[종근당건강] □[전고객 6개월분 더!] 종근당건강 락토핏 맥스19 12개월+6개월 (총 18개월분) ",
+            "ga_prPs": "SC_2_2_5"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_5"
+          }
+        },
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로구매",
+            "eventCategory": "편성표",
+            "ga_prName": "[종근당건강] □[전고객 6개월분 더!] 종근당건강 락토핏 맥스19 12개월+6개월 (총 18개월분) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로구매",
+            "eventLabel": "[종근당건강] □[전고객 6개월분 더!] 종근당건강 락토핏 맥스19 12개월+6개월 (총 18개월분) ",
+            "ga_prPs": "SC_2_2_6"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_6"
+          }
+        },
+        "mmsg": "",
+        "discount": 0,
+        "price_disc": "129,000",
+        "stime": "11:35",
+        "gaStrTimeLine": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_타임테이블",
+            "eventCategory": "편성표",
+            "ga_prName": "[종근당건강] □[전고객 6개월분 더!] 종근당건강 락토핏 맥스19 12개월+6개월 (총 18개월분) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_타임테이블",
+            "eventLabel": "[종근당건강] □[전고객 6개월분 더!] 종근당건강 락토핏 맥스19 12개월+6개월 (총 18개월분) ",
+            "ga_prPs": "SC_2_1_13"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_1_13"
+          }
+        },
+        "isInfoBd": false,
+        "gaStrDetail": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_더보기",
+            "eventCategory": "편성표",
+            "ga_prName": "더보기",
+            "eventType": "event",
+            "eventAction": "라이브TV_더보기",
+            "eventLabel": "더보기",
+            "ga_prPs": "SC_2_4_0"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_0"
+          }
+        },
+        "orderBtnStr": "바로구매",
+        "related": [
+          {
+            "goodsNo": 5004043791101,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5004043791101",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[종근당건강] □[단품] 종근당건강 락토핏 맥스19 1통 (총 2개월분) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께 방송하는 상품",
+                "eventLabel": "[종근당건강] □[단품] 종근당건강 락토핏 맥스19 1통 (총 2개월분) ",
+                "ga_prPs": "SC_2_3_14",
+                "ga_prPr": "35,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_3_14"
+              }
+            },
+            "price_disc": "35,000",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매",
+            "price_orig": "0",
+            "img_url": "https://image2.lotteimall.com/goods/91/37/04/5004043791_1.jpg/dims/resizemc/280x280/optimize",
+            "byrAgeLmtCd": "0",
+            "name": "[종근당건강] □[단품] 종근당건강 락토핏 맥스19 1통 (총 2개월분) "
+          }
+        ],
+        "gaStrPlay": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_영상재생",
+            "eventCategory": "편성표",
+            "ga_prName": "[종근당건강] □[전고객 6개월분 더!] 종근당건강 락토핏 맥스19 12개월+6개월 (총 18개월분) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_영상재생",
+            "eventLabel": "[종근당건강] □[전고객 6개월분 더!] 종근당건강 락토핏 맥스19 12개월+6개월 (총 18개월분) ",
+            "ga_prPs": "SC_2_2_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_2"
+          }
+        },
+        "soo_flag": "N",
+        "bdPrgmId": "355813",
+        "brand": "종근당건강",
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5004043053101",
+        "goodsNo": 5004043053101,
+        "sdate": "2026-12-28",
+        "gaStrTalk": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡",
+            "eventCategory": "편성표",
+            "ga_prName": "[종근당건강] □[전고객 6개월분 더!] 종근당건강 락토핏 맥스19 12개월+6개월 (총 18개월분) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡",
+            "eventLabel": "[종근당건강] □[전고객 6개월분 더!] 종근당건강 락토핏 맥스19 12개월+6개월 (총 18개월분) ",
+            "ga_prPs": "SC_2_2_4"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_4"
+          }
+        },
+        "time_img_url": "https://image2.lotteimall.com/goods/53/30/04/5004043053_1.jpg/dims/resizemc/280x280/optimize",
+        "orderCount": 0,
+        "gaStrList": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_편성상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[종근당건강] □[전고객 6개월분 더!] 종근당건강 락토핏 맥스19 12개월+6개월 (총 18개월분) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_편성상품",
+            "eventLabel": "[종근당건강] □[전고객 6개월분 더!] 종근당건강 락토핏 맥스19 12개월+6개월 (총 18개월분) ",
+            "ga_prPs": "SC_2_2_3",
+            "ga_prPr": "129,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_3"
+          }
+        },
+        "relatedAdd": [
+          {
+            "price_orig": "0",
+            "goodsNo": 12874514,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12874514",
+            "img_url": "https://image2.lotteimall.com/goods/14/45/87/12874514_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품15",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[1통] 종근당건강 코어맥스 1통 ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품15",
+                "eventLabel": "[1통] 종근당건강 코어맥스 1통 ",
+                "ga_prPs": "SC_2_4_15",
+                "ga_prPr": "30,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_15"
+              }
+            },
+            "name": "[1통] 종근당건강 코어맥스 1통 ",
+            "price_disc": "30,000",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매"
+          },
+          {
+            "price_orig": "0",
+            "goodsNo": 12913870,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12913870",
+            "img_url": "https://image2.lotteimall.com/goods/70/38/91/12913870_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품16",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[단품] 종근당건강 락토핏 맥스19 1통 (총 2개월분) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품16",
+                "eventLabel": "[단품] 종근당건강 락토핏 맥스19 1통 (총 2개월분) ",
+                "ga_prPs": "SC_2_4_16",
+                "ga_prPr": "35,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_16"
+              }
+            },
+            "name": "[단품] 종근당건강 락토핏 맥스19 1통 (총 2개월분) ",
+            "price_disc": "35,000",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매"
+          },
+          {
+            "price_orig": "0",
+            "goodsNo": 12893828,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12893828",
+            "img_url": "https://image2.lotteimall.com/goods/28/38/89/12893828_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품17",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[비밀특가] 종근당건강 코어맥스 6통 ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품17",
+                "eventLabel": "[비밀특가] 종근당건강 코어맥스 6통 ",
+                "ga_prPs": "SC_2_4_17",
+                "ga_prPr": "129,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_17"
+              }
+            },
+            "name": "[비밀특가] 종근당건강 코어맥스 6통 ",
+            "price_disc": "129,000",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매"
+          },
+          {
+            "price_orig": "0",
+            "goodsNo": 12893823,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12893823",
+            "img_url": "https://image2.lotteimall.com/goods/23/38/89/12893823_2.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품18",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[6통] 락토핏 당케어프로 (2g x 30포 x 6통) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품18",
+                "eventLabel": "[6통] 락토핏 당케어프로 (2g x 30포 x 6통) ",
+                "ga_prPs": "SC_2_4_18",
+                "ga_prPr": "109,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_18"
+              }
+            },
+            "name": "[6통] 락토핏 당케어프로 (2g x 30포 x 6통) ",
+            "price_disc": "109,000",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매"
+          },
+          {
+            "price_orig": "0",
+            "goodsNo": 12893821,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12893821",
+            "img_url": "https://image2.lotteimall.com/goods/21/38/89/12893821_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품19",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[3개월] 종근당건강 프로메가 알티지 오메가3 비타민D (430mg x 60캡슐 x 3박스) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품19",
+                "eventLabel": "[3개월] 종근당건강 프로메가 알티지 오메가3 비타민D (430mg x 60캡슐 x 3박스) ",
+                "ga_prPs": "SC_2_4_19",
+                "ga_prPr": "59,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_19"
+              }
+            },
+            "name": "[3개월] 종근당건강 프로메가 알티지 오메가3 비타민D (430mg x 60캡슐 x 3박스) ",
+            "price_disc": "59,000",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매"
+          },
+          {
+            "price_orig": "0",
+            "goodsNo": 12893819,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12893819",
+            "img_url": "https://image2.lotteimall.com/goods/19/38/89/12893819_2.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품20",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[6개월] 종근당건강 프로메가 알티지 오메가3 비타민D (430mg x 60캡슐 x 6박스) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품20",
+                "eventLabel": "[6개월] 종근당건강 프로메가 알티지 오메가3 비타민D (430mg x 60캡슐 x 6박스) ",
+                "ga_prPs": "SC_2_4_20",
+                "ga_prPr": "89,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_20"
+              }
+            },
+            "name": "[6개월] 종근당건강 프로메가 알티지 오메가3 비타민D (430mg x 60캡슐 x 6박스) ",
+            "price_disc": "89,000",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매"
+          },
+          {
+            "price_orig": "0",
+            "goodsNo": 12893833,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12893833",
+            "img_url": "https://image2.lotteimall.com/goods/33/38/89/12893833_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품21",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[3통] 락토핏 인지력 케어 (2g*30포*3통) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품21",
+                "eventLabel": "[3통] 락토핏 인지력 케어 (2g*30포*3통) ",
+                "ga_prPs": "SC_2_4_21",
+                "ga_prPr": "198,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_21"
+              }
+            },
+            "name": "[3통] 락토핏 인지력 케어 (2g*30포*3통) ",
+            "price_disc": "198,000",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매"
+          }
+        ],
+        "alarmLinkAttr": "L_03_5004043053101",
+        "edate": "2026-12-28",
+        "soldOut": "N",
+        "tempSwagStr": "",
+        "goodsType": "01",
+        "price_orig": "0",
+        "ja_flag": "Y",
+        "img_url": "https://image2.lotteimall.com/goods/53/30/04/5004043053_13.jpg/dims/resizemc/640x360/optimize",
+        "byrAgeLmtCd": "0",
+        "etime": "12:35",
+        "name": "[종근당건강] □[전고객 6개월분 더!] 종근당건강 락토핏 맥스19 12개월+6개월 (총 18개월분) ",
+        "idx": 12,
+        "benefit7": "무이자",
+        "rglrSbscTxt": ""
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355813_R1",
+      "start_time": "11:35",
+      "end_time": "12:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5004043791101",
+      "product_name": "[종근당건강] □[단품] 종근당건강 락토핏 맥스19 1통 (총 2개월분)",
+      "brand_name": "종근당건강",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 35000,
+      "sale_price": 35000,
+      "benefit_price": 35000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/91/37/04/5004043791_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5004043791101",
+      "raw": {
+        "goodsNo": 5004043791101,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5004043791101",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[종근당건강] □[단품] 종근당건강 락토핏 맥스19 1통 (총 2개월분) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[종근당건강] □[단품] 종근당건강 락토핏 맥스19 1통 (총 2개월분) ",
+            "ga_prPs": "SC_2_3_14",
+            "ga_prPr": "35,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_14"
+          }
+        },
+        "price_disc": "35,000",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "img_url": "https://image2.lotteimall.com/goods/91/37/04/5004043791_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[종근당건강] □[단품] 종근당건강 락토핏 맥스19 1통 (총 2개월분) "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355813_R2",
+      "start_time": "11:35",
+      "end_time": "12:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12874514",
+      "product_name": "[1통] 종근당건강 코어맥스 1통",
+      "brand_name": "종근당건강",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 30000,
+      "sale_price": 30000,
+      "benefit_price": 30000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/14/45/87/12874514_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12874514",
+      "raw": {
+        "price_orig": "0",
+        "goodsNo": 12874514,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12874514",
+        "img_url": "https://image2.lotteimall.com/goods/14/45/87/12874514_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품15",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[1통] 종근당건강 코어맥스 1통 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품15",
+            "eventLabel": "[1통] 종근당건강 코어맥스 1통 ",
+            "ga_prPs": "SC_2_4_15",
+            "ga_prPr": "30,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_15"
+          }
+        },
+        "name": "[1통] 종근당건강 코어맥스 1통 ",
+        "price_disc": "30,000",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355813_R3",
+      "start_time": "11:35",
+      "end_time": "12:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12913870",
+      "product_name": "[단품] 종근당건강 락토핏 맥스19 1통 (총 2개월분)",
+      "brand_name": "종근당건강",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 35000,
+      "sale_price": 35000,
+      "benefit_price": 35000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/70/38/91/12913870_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12913870",
+      "raw": {
+        "price_orig": "0",
+        "goodsNo": 12913870,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12913870",
+        "img_url": "https://image2.lotteimall.com/goods/70/38/91/12913870_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품16",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[단품] 종근당건강 락토핏 맥스19 1통 (총 2개월분) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품16",
+            "eventLabel": "[단품] 종근당건강 락토핏 맥스19 1통 (총 2개월분) ",
+            "ga_prPs": "SC_2_4_16",
+            "ga_prPr": "35,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_16"
+          }
+        },
+        "name": "[단품] 종근당건강 락토핏 맥스19 1통 (총 2개월분) ",
+        "price_disc": "35,000",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355813_R4",
+      "start_time": "11:35",
+      "end_time": "12:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12893828",
+      "product_name": "[비밀특가] 종근당건강 코어맥스 6통",
+      "brand_name": "종근당건강",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 129000,
+      "sale_price": 129000,
+      "benefit_price": 129000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/28/38/89/12893828_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12893828",
+      "raw": {
+        "price_orig": "0",
+        "goodsNo": 12893828,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12893828",
+        "img_url": "https://image2.lotteimall.com/goods/28/38/89/12893828_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품17",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[비밀특가] 종근당건강 코어맥스 6통 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품17",
+            "eventLabel": "[비밀특가] 종근당건강 코어맥스 6통 ",
+            "ga_prPs": "SC_2_4_17",
+            "ga_prPr": "129,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_17"
+          }
+        },
+        "name": "[비밀특가] 종근당건강 코어맥스 6통 ",
+        "price_disc": "129,000",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355813_R5",
+      "start_time": "11:35",
+      "end_time": "12:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12893823",
+      "product_name": "[6통] 락토핏 당케어프로 (2g x 30포 x 6통)",
+      "brand_name": "종근당건강",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 109000,
+      "sale_price": 109000,
+      "benefit_price": 109000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/23/38/89/12893823_2.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12893823",
+      "raw": {
+        "price_orig": "0",
+        "goodsNo": 12893823,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12893823",
+        "img_url": "https://image2.lotteimall.com/goods/23/38/89/12893823_2.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품18",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[6통] 락토핏 당케어프로 (2g x 30포 x 6통) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품18",
+            "eventLabel": "[6통] 락토핏 당케어프로 (2g x 30포 x 6통) ",
+            "ga_prPs": "SC_2_4_18",
+            "ga_prPr": "109,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_18"
+          }
+        },
+        "name": "[6통] 락토핏 당케어프로 (2g x 30포 x 6통) ",
+        "price_disc": "109,000",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355813_R6",
+      "start_time": "11:35",
+      "end_time": "12:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12893821",
+      "product_name": "[3개월] 종근당건강 프로메가 알티지 오메가3 비타민D (430mg x 60캡슐 x 3박스)",
+      "brand_name": "종근당건강",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 59000,
+      "sale_price": 59000,
+      "benefit_price": 59000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/21/38/89/12893821_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12893821",
+      "raw": {
+        "price_orig": "0",
+        "goodsNo": 12893821,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12893821",
+        "img_url": "https://image2.lotteimall.com/goods/21/38/89/12893821_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품19",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[3개월] 종근당건강 프로메가 알티지 오메가3 비타민D (430mg x 60캡슐 x 3박스) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품19",
+            "eventLabel": "[3개월] 종근당건강 프로메가 알티지 오메가3 비타민D (430mg x 60캡슐 x 3박스) ",
+            "ga_prPs": "SC_2_4_19",
+            "ga_prPr": "59,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_19"
+          }
+        },
+        "name": "[3개월] 종근당건강 프로메가 알티지 오메가3 비타민D (430mg x 60캡슐 x 3박스) ",
+        "price_disc": "59,000",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355813_R7",
+      "start_time": "11:35",
+      "end_time": "12:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12893819",
+      "product_name": "[6개월] 종근당건강 프로메가 알티지 오메가3 비타민D (430mg x 60캡슐 x 6박스)",
+      "brand_name": "종근당건강",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/19/38/89/12893819_2.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12893819",
+      "raw": {
+        "price_orig": "0",
+        "goodsNo": 12893819,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12893819",
+        "img_url": "https://image2.lotteimall.com/goods/19/38/89/12893819_2.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품20",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[6개월] 종근당건강 프로메가 알티지 오메가3 비타민D (430mg x 60캡슐 x 6박스) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품20",
+            "eventLabel": "[6개월] 종근당건강 프로메가 알티지 오메가3 비타민D (430mg x 60캡슐 x 6박스) ",
+            "ga_prPs": "SC_2_4_20",
+            "ga_prPr": "89,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_20"
+          }
+        },
+        "name": "[6개월] 종근당건강 프로메가 알티지 오메가3 비타민D (430mg x 60캡슐 x 6박스) ",
+        "price_disc": "89,000",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355813_R8",
+      "start_time": "11:35",
+      "end_time": "12:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12893833",
+      "product_name": "[3통] 락토핏 인지력 케어 (2g*30포*3통)",
+      "brand_name": "종근당건강",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 198000,
+      "sale_price": 198000,
+      "benefit_price": 198000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/33/38/89/12893833_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12893833",
+      "raw": {
+        "price_orig": "0",
+        "goodsNo": 12893833,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12893833",
+        "img_url": "https://image2.lotteimall.com/goods/33/38/89/12893833_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품21",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[3통] 락토핏 인지력 케어 (2g*30포*3통) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품21",
+            "eventLabel": "[3통] 락토핏 인지력 케어 (2g*30포*3통) ",
+            "ga_prPs": "SC_2_4_21",
+            "ga_prPr": "198,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_21"
+          }
+        },
+        "name": "[3통] 락토핏 인지력 케어 (2g*30포*3통) ",
+        "price_disc": "198,000",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355823_0",
+      "start_time": "20:45",
+      "end_time": "21:45",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5001072755101",
+      "product_name": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포)",
+      "brand_name": "grainon",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 65000,
+      "sale_price": 65000,
+      "benefit_price": 65000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/55/27/07/5001072755_13.jpg/dims/resizemc/640x360/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5001072755101",
+      "raw": {
+        "gaStrRefresh": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_새로고침",
+            "eventCategory": "편성표",
+            "ga_prName": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_새로고침",
+            "eventLabel": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) ",
+            "ga_prPs": "SC_2_5_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_1"
+          }
+        },
+        "gaStrSend": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_보내기",
+            "eventCategory": "편성표",
+            "ga_prName": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_보내기",
+            "eventLabel": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) ",
+            "ga_prPs": "SC_2_5_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_2"
+          }
+        },
+        "talkViewYn": "N",
+        "vodUrl": "",
+        "benefit5": "무료배송",
+        "hae_flag": "N",
+        "gaStrAlarm": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_방송알림",
+            "eventCategory": "편성표",
+            "ga_prName": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_방송알림",
+            "eventLabel": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) ",
+            "ga_prPs": "SC_2_2_5"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_5"
+          }
+        },
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로구매",
+            "eventCategory": "편성표",
+            "ga_prName": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로구매",
+            "eventLabel": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) ",
+            "ga_prPs": "SC_2_2_6"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_6"
+          }
+        },
+        "mmsg": "",
+        "discount": 0,
+        "price_disc": "65,000",
+        "stime": "20:45",
+        "gaStrTimeLine": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_타임테이블",
+            "eventCategory": "편성표",
+            "ga_prName": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_타임테이블",
+            "eventLabel": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) ",
+            "ga_prPs": "SC_2_1_22"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_1_22"
+          }
+        },
+        "isInfoBd": false,
+        "orderBtnStr": "바로구매",
+        "related": [],
+        "gaStrPlay": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_영상재생",
+            "eventCategory": "편성표",
+            "ga_prName": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_영상재생",
+            "eventLabel": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) ",
+            "ga_prPs": "SC_2_2_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_2"
+          }
+        },
+        "soo_flag": "N",
+        "bdPrgmId": "355823",
+        "brand": "grainon",
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5001072755101",
+        "goodsNo": 5001072755101,
+        "sdate": "2026-12-28",
+        "gaStrTalk": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡",
+            "eventCategory": "편성표",
+            "ga_prName": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡",
+            "eventLabel": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) ",
+            "ga_prPs": "SC_2_2_4"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_4"
+          }
+        },
+        "time_img_url": "https://image2.lotteimall.com/goods/55/27/07/5001072755_1.jpg/dims/resizemc/280x280/optimize",
+        "orderCount": 21,
+        "gaStrList": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_편성상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_편성상품",
+            "eventLabel": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) ",
+            "ga_prPs": "SC_2_2_3",
+            "ga_prPr": "65,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_3"
+          }
+        },
+        "relatedAdd": [],
+        "alarmLinkAttr": "L_03_5001072755101",
+        "edate": "2026-12-28",
+        "soldOut": "N",
+        "tempSwagStr": "",
+        "goodsType": "01",
+        "price_orig": "0",
+        "ja_flag": "Y",
+        "img_url": "https://image2.lotteimall.com/goods/55/27/07/5001072755_13.jpg/dims/resizemc/640x360/optimize",
+        "byrAgeLmtCd": "0",
+        "etime": "21:45",
+        "name": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) ",
+        "idx": 21,
+        "rglrSbscTxt": ""
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261228_355825_0",
+      "start_time": "22:55",
+      "end_time": "23:55",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12857376",
+      "product_name": "[상담예약] 세라젬 마스터 의료기기 구독",
+      "brand_name": "세라젬",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": true,
+      "normal_price": null,
+      "sale_price": null,
+      "benefit_price": null,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/76/73/85/12857376_13.jpg/dims/resizemc/640x360/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12857376",
+      "raw": {
+        "gaStrRefresh": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_새로고침",
+            "eventCategory": "편성표",
+            "ga_prName": "[상담예약] 세라젬 마스터  의료기기  구독 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_새로고침",
+            "eventLabel": "[상담예약] 세라젬 마스터  의료기기  구독 ",
+            "ga_prPs": "SC_2_5_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_1"
+          }
+        },
+        "gaStrSend": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_보내기",
+            "eventCategory": "편성표",
+            "ga_prName": "[상담예약] 세라젬 마스터  의료기기  구독 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_보내기",
+            "eventLabel": "[상담예약] 세라젬 마스터  의료기기  구독 ",
+            "ga_prPs": "SC_2_5_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_2"
+          }
+        },
+        "talkViewYn": "N",
+        "vodUrl": "",
+        "hae_flag": "N",
+        "gaStrAlarm": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_방송알림",
+            "eventCategory": "편성표",
+            "ga_prName": "[상담예약] 세라젬 마스터  의료기기  구독 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_방송알림",
+            "eventLabel": "[상담예약] 세라젬 마스터  의료기기  구독 ",
+            "ga_prPs": "SC_2_2_5"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_5"
+          }
+        },
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로구매",
+            "eventCategory": "편성표",
+            "ga_prName": "[상담예약] 세라젬 마스터  의료기기  구독 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로구매",
+            "eventLabel": "[상담예약] 세라젬 마스터  의료기기  구독 ",
+            "ga_prPs": "SC_2_2_6"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_6"
+          }
+        },
+        "mmsg": "방송 중 구매가능",
+        "soldOutLabel": "Y",
+        "discount": 0,
+        "price_disc": "0",
+        "stime": "22:55",
+        "gaStrTimeLine": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_타임테이블",
+            "eventCategory": "편성표",
+            "ga_prName": "[상담예약] 세라젬 마스터  의료기기  구독 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_타임테이블",
+            "eventLabel": "[상담예약] 세라젬 마스터  의료기기  구독 ",
+            "ga_prPs": "SC_2_1_23"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_1_23"
+          }
+        },
+        "isInfoBd": false,
+        "orderBtnStr": "상담접수",
+        "related": [],
+        "gaStrPlay": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_영상재생",
+            "eventCategory": "편성표",
+            "ga_prName": "[상담예약] 세라젬 마스터  의료기기  구독 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_영상재생",
+            "eventLabel": "[상담예약] 세라젬 마스터  의료기기  구독 ",
+            "ga_prPs": "SC_2_2_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_2"
+          }
+        },
+        "soo_flag": "N",
+        "bdPrgmId": "355825",
+        "brand": "세라젬",
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12857376",
+        "goodsNo": 12857376,
+        "sdate": "2026-12-28",
+        "gaStrTalk": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡",
+            "eventCategory": "편성표",
+            "ga_prName": "[상담예약] 세라젬 마스터  의료기기  구독 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡",
+            "eventLabel": "[상담예약] 세라젬 마스터  의료기기  구독 ",
+            "ga_prPs": "SC_2_2_4"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_4"
+          }
+        },
+        "time_img_url": "https://image2.lotteimall.com/goods/76/73/85/12857376_2.jpg/dims/resizemc/280x280/optimize",
+        "orderCount": 0,
+        "gaStrList": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_편성상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[상담예약] 세라젬 마스터  의료기기  구독 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_편성상품",
+            "eventLabel": "[상담예약] 세라젬 마스터  의료기기  구독 ",
+            "ga_prPs": "SC_2_2_3",
+            "ga_prPr": "상담접수 상품"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_3"
+          }
+        },
+        "relatedAdd": [],
+        "alarmLinkAttr": "L_03_12857376",
+        "edate": "2026-12-28",
+        "soldOut": "Y",
+        "tempSwagStr": "",
+        "goodsType": "10",
+        "price_orig": "0",
+        "ja_flag": "Y",
+        "img_url": "https://image2.lotteimall.com/goods/76/73/85/12857376_13.jpg/dims/resizemc/640x360/optimize",
+        "byrAgeLmtCd": "0",
+        "etime": "23:55",
+        "name": "[상담예약] 세라젬 마스터  의료기기  구독 ",
+        "idx": 22,
+        "rglrSbscTxt": ""
+      }
+    }
+  ],
+  "adapter_version": "1.1.0",
+  "crawled_at": "2026-12-19T06:21:02.367+09:00",
+  "total_items": 23
+}

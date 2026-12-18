@@ -1,0 +1,82 @@
+{
+  "channel_code": "GS",
+  "channel_name": "GS샵",
+  "broadcast_date": "2027-01-01",
+  "source_url": "https://www.gsshop.com/main/broadSchedule?mseq=W00323&mainYn=Y&naviId=323&broadDate=20270101",
+  "total_broadcasts": 2,
+  "items": [
+    {
+      "broadcast_id": "GS_20270101_20270101071500_665836_0",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1123415661",
+      "product_name": "[상담만 받아도 특별한혜택] (무)원스톱프리미엄암보험_치료비플랜",
+      "brand_name": "상담만 받아도 특별한혜택",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": true,
+      "normal_price": null,
+      "sale_price": null,
+      "benefit_price": null,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://static.m-gs.kr/planprd/banner_NEW_SUB/45199489_03.jpg",
+      "product_url": "https://minsu.gsshop.com/m2/counsel/broadCounselForm.jsp?cmd=read&flag=info&company_cd=L52&product_cd=L52123&product_type=102&product_display_type=38&mediafrtv=Me&MALIVE=Y&chanlCd=MC&broadType=ALL&mseq=W00323-C_ALL_LIVE-CONSULT&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20270101071500_665836",
+        "broadType": "LIVE",
+        "startAttr": "20270101071500",
+        "endAttr": "20270101081500",
+        "prdCd": "1123415661",
+        "rating": null,
+        "reviewCnt": null,
+        "benefits": []
+      }
+    },
+    {
+      "broadcast_id": "GS_20270101_20270101203500_665849_0",
+      "start_time": "20:35",
+      "end_time": "22:45",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1143430988",
+      "product_name": "정관장 홍삼천국샷 홍삼앰플 6+4박스(140병)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 428800,
+      "sale_price": 418800,
+      "benefit_price": 418800,
+      "discount_rate": 2,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/43/43/1143430988_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1143430988&lseq=397375&pgmID=665849&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20270101203500_665849",
+        "broadType": "LIVE",
+        "startAttr": "20270101203500",
+        "endAttr": "20270101224500",
+        "prdCd": "1143430988",
+        "rating": null,
+        "reviewCnt": null,
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    }
+  ],
+  "adapter_version": "1.1.0",
+  "crawled_at": "2026-12-19T06:22:29.874+09:00",
+  "total_items": 2
+}

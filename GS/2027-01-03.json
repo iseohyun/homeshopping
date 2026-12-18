@@ -1,0 +1,277 @@
+{
+  "channel_code": "GS",
+  "channel_name": "GS샵",
+  "broadcast_date": "2027-01-03",
+  "source_url": "https://www.gsshop.com/main/broadSchedule?mseq=W00323&mainYn=Y&naviId=323&broadDate=20270103",
+  "total_broadcasts": 4,
+  "items": [
+    {
+      "broadcast_id": "GS_20270103_20270103060000_665869_0",
+      "start_time": "06:00",
+      "end_time": "06:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1134106913",
+      "product_name": "[상담만 받아도 특별한 혜택] 나에게맞춘플러스간편건강보험(입원간병)",
+      "brand_name": "상담만 받아도 특별한 혜택",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": true,
+      "normal_price": null,
+      "sale_price": null,
+      "benefit_price": null,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://static.m-gs.kr/planprd/banner_NEW_SUB/45199483_03.jpg",
+      "product_url": "https://minsu.gsshop.com/m2/counsel/broadCounselForm.jsp?cmd=read&flag=info&company_cd=N13&product_cd=N13155&chanlCd=MC&broadType=ALL&mseq=W00323-C_ALL_LIVE-CONSULT&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20270103060000_665869",
+        "broadType": "LIVE",
+        "startAttr": "20270103060000",
+        "endAttr": "20270103064000",
+        "prdCd": "1134106913",
+        "rating": null,
+        "reviewCnt": null,
+        "benefits": []
+      }
+    },
+    {
+      "broadcast_id": "GS_20270103_20270103173800_667630_0",
+      "start_time": "17:38",
+      "end_time": "18:38",
+      "program_name": "",
+      "broadcaster": "빅마마",
+      "product_id": "1085863733",
+      "product_name": "빅마마 이혜정의시크릿코인 코인형8팩(편안한6+개운한2)+스틱형2팩(편안한2)+편안한5알,총205개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 59900,
+      "sale_price": 58900,
+      "benefit_price": 58900,
+      "discount_rate": 2,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/10/85/86/1085863733_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1085863733&lseq=397375&pgmID=667630&mseq=W00323-C_ALL_MYSHOP-PRD",
+      "raw": {
+        "pgmInfo": "20270103173800_667630",
+        "broadType": "DATA",
+        "startAttr": "20270103173800",
+        "endAttr": "20270103183800",
+        "prdCd": "1085863733",
+        "rating": "4.8점",
+        "reviewCnt": "1,848건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20270103_20270103213500_665883_0",
+      "start_time": "21:35",
+      "end_time": "22:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1133661560",
+      "product_name": "[에몬스] 위브릭 4인 듀얼스윙H 기능성 패브릭 소파+스툴",
+      "brand_name": "에몬스",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 2189000,
+      "sale_price": 2189000,
+      "benefit_price": 2189000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/33/66/1133661560_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1133661560&lseq=397375&pgmID=665883&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20270103213500_665883",
+        "broadType": "LIVE",
+        "startAttr": "20270103213500",
+        "endAttr": "20270103224000",
+        "prdCd": "1133661560",
+        "rating": "4.8점",
+        "reviewCnt": "33건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20270103_20270103213500_665883_1",
+      "start_time": "21:35",
+      "end_time": "22:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1133661758",
+      "product_name": "[에몬스] 위브릭 3인 듀얼스윙H 기능성 패브릭 소파",
+      "brand_name": "에몬스",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 1499000,
+      "sale_price": 1499000,
+      "benefit_price": 1499000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1133661758/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1133661758&lseq=397375&pgmID=665883&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20270103213500_665883",
+        "broadType": "LIVE",
+        "startAttr": "20270103213500",
+        "endAttr": "20270103224000",
+        "prdCd": "1133661758",
+        "rating": "4.9점",
+        "reviewCnt": "19건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20270103_20270103213500_665883_2",
+      "start_time": "21:35",
+      "end_time": "22:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1133661826",
+      "product_name": "[에몬스] 위브릭 3인 듀얼스윙H 기능성 패브릭 소파+스툴",
+      "brand_name": "에몬스",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 1789000,
+      "sale_price": 1789000,
+      "benefit_price": 1789000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1133661826/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1133661826&lseq=397375&pgmID=665883&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20270103213500_665883",
+        "broadType": "LIVE",
+        "startAttr": "20270103213500",
+        "endAttr": "20270103224000",
+        "prdCd": "1133661826",
+        "rating": "4.8점",
+        "reviewCnt": "5건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20270103_20270103213500_665883_3",
+      "start_time": "21:35",
+      "end_time": "22:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1133661704",
+      "product_name": "[에몬스] 위브릭 4인 듀얼스윙H 기능성 패브릭 소파",
+      "brand_name": "에몬스",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 1899000,
+      "sale_price": 1899000,
+      "benefit_price": 1899000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1133661704/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1133661704&lseq=397375&pgmID=665883&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20270103213500_665883",
+        "broadType": "LIVE",
+        "startAttr": "20270103213500",
+        "endAttr": "20270103224000",
+        "prdCd": "1133661704",
+        "rating": "4.8점",
+        "reviewCnt": "44건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20270103_20270103224000_665884_0",
+      "start_time": "22:40",
+      "end_time": "23:50",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1135166086",
+      "product_name": "뉴 퍼퓸 탈취제 더블구성 20개(미드나잇체리8+유칼립포레스트8+무향4)+우드케이스1개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 89800,
+      "sale_price": 89800,
+      "benefit_price": 89800,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/35/16/1135166086_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1135166086&lseq=397375&pgmID=665884&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20270103224000_665884",
+        "broadType": "LIVE",
+        "startAttr": "20270103224000",
+        "endAttr": "20270103235000",
+        "prdCd": "1135166086",
+        "rating": "4.6점",
+        "reviewCnt": "3,317건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    }
+  ],
+  "adapter_version": "1.1.0",
+  "crawled_at": "2026-12-19T06:22:59.432+09:00",
+  "total_items": 7
+}

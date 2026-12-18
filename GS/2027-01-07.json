@@ -1,0 +1,125 @@
+{
+  "channel_code": "GS",
+  "channel_name": "GS샵",
+  "broadcast_date": "2027-01-07",
+  "source_url": "https://www.gsshop.com/main/broadSchedule?mseq=W00323&mainYn=Y&naviId=323&broadDate=20270107",
+  "total_broadcasts": 1,
+  "items": [
+    {
+      "broadcast_id": "GS_20270107_20270107061500_665945_0",
+      "start_time": "06:15",
+      "end_time": "07:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1135837502",
+      "product_name": "스마트 디자인 금고_미니",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 118000,
+      "sale_price": 118000,
+      "benefit_price": 118000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/35/83/1135837502_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1135837502&lseq=397375&pgmID=665945&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20270107061500_665945",
+        "broadType": "LIVE",
+        "startAttr": "20270107061500",
+        "endAttr": "20270107071500",
+        "prdCd": "1135837502",
+        "rating": "4.8점",
+        "reviewCnt": "20건",
+        "benefits": [
+          "무료배송",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20270107_20270107061500_665945_1",
+      "start_time": "06:15",
+      "end_time": "07:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1135836632",
+      "product_name": "스마트 디자인 금고_중형(스탠다드형)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 158000,
+      "sale_price": 158000,
+      "benefit_price": 158000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1135836632/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1135836632&lseq=397375&pgmID=665945&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20270107061500_665945",
+        "broadType": "LIVE",
+        "startAttr": "20270107061500",
+        "endAttr": "20270107071500",
+        "prdCd": "1135836632",
+        "rating": "4.5점",
+        "reviewCnt": "145건",
+        "benefits": [
+          "무료배송",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20270107_20270107061500_665945_2",
+      "start_time": "06:15",
+      "end_time": "07:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1135837828",
+      "product_name": "스마트 디자인 금고_중형 2개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 268000,
+      "sale_price": 268000,
+      "benefit_price": 268000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1135837828/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1135837828&lseq=397375&pgmID=665945&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20270107061500_665945",
+        "broadType": "LIVE",
+        "startAttr": "20270107061500",
+        "endAttr": "20270107071500",
+        "prdCd": "1135837828",
+        "rating": "4.5점",
+        "reviewCnt": "46건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    }
+  ],
+  "adapter_version": "1.1.0",
+  "crawled_at": "2026-12-19T06:23:32.014+09:00",
+  "total_items": 3
+}

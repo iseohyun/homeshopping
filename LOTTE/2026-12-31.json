@@ -1,0 +1,2026 @@
+{
+  "channel_code": "LOTTE",
+  "channel_name": "롯데홈쇼핑",
+  "broadcast_date": "2026-12-31",
+  "source_url": "https://www.lotteimall.com/main/scheduleLive.lotte?bdDate=20261231&date=2026-12-31",
+  "total_broadcasts": 5,
+  "items": [
+    {
+      "broadcast_id": "LOTTE_20261231_356097_0",
+      "start_time": "05:15",
+      "end_time": "06:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12903277",
+      "product_name": "[뉴트리코어] ○방송에서만[12+6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 18박스(1박스:1,000mgX30캡슐",
+      "brand_name": "뉴트리코어",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 269000,
+      "sale_price": 249000,
+      "benefit_price": 249000,
+      "discount_rate": 7,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/77/32/90/12903277_13.jpg/dims/resizemc/640x360/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12903277",
+      "raw": {
+        "gaStrRefresh": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_새로고침",
+            "eventCategory": "편성표",
+            "ga_prName": "[뉴트리코어] ○방송에서만[12+6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 18박스(1박스:1,000mgX30캡슐 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_새로고침",
+            "eventLabel": "[뉴트리코어] ○방송에서만[12+6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 18박스(1박스:1,000mgX30캡슐 ",
+            "ga_prPs": "SC_2_5_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_1"
+          }
+        },
+        "gaStrSend": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_보내기",
+            "eventCategory": "편성표",
+            "ga_prName": "[뉴트리코어] ○방송에서만[12+6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 18박스(1박스:1,000mgX30캡슐 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_보내기",
+            "eventLabel": "[뉴트리코어] ○방송에서만[12+6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 18박스(1박스:1,000mgX30캡슐 ",
+            "ga_prPs": "SC_2_5_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_2"
+          }
+        },
+        "talkViewYn": "N",
+        "vodUrl": "",
+        "benefit5": "무료배송",
+        "hae_flag": "N",
+        "gaStrAlarm": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_방송알림",
+            "eventCategory": "편성표",
+            "ga_prName": "[뉴트리코어] ○방송에서만[12+6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 18박스(1박스:1,000mgX30캡슐 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_방송알림",
+            "eventLabel": "[뉴트리코어] ○방송에서만[12+6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 18박스(1박스:1,000mgX30캡슐 ",
+            "ga_prPs": "SC_2_2_5"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_5"
+          }
+        },
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로구매",
+            "eventCategory": "편성표",
+            "ga_prName": "[뉴트리코어] ○방송에서만[12+6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 18박스(1박스:1,000mgX30캡슐 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로구매",
+            "eventLabel": "[뉴트리코어] ○방송에서만[12+6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 18박스(1박스:1,000mgX30캡슐 ",
+            "ga_prPs": "SC_2_2_6"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_6"
+          }
+        },
+        "mmsg": "방송 중 구매가능",
+        "soldOutLabel": "Y",
+        "discount": 7,
+        "price_disc": "249,000",
+        "stime": "05:15",
+        "gaStrTimeLine": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_타임테이블",
+            "eventCategory": "편성표",
+            "ga_prName": "[뉴트리코어] ○방송에서만[12+6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 18박스(1박스:1,000mgX30캡슐 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_타임테이블",
+            "eventLabel": "[뉴트리코어] ○방송에서만[12+6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 18박스(1박스:1,000mgX30캡슐 ",
+            "ga_prPs": "SC_2_1_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_1_1"
+          }
+        },
+        "isInfoBd": false,
+        "gaStrDetail": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_더보기",
+            "eventCategory": "편성표",
+            "ga_prName": "더보기",
+            "eventType": "event",
+            "eventAction": "라이브TV_더보기",
+            "eventLabel": "더보기",
+            "ga_prPs": "SC_2_3_0"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_0"
+          }
+        },
+        "orderBtnStr": "바로구매",
+        "related": [
+          {
+            "goodsNo": 12879593,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12879593",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[뉴트리코어] ○[6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 6박스(1박스:1,000mgX30캡슐) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께 방송하는 상품",
+                "eventLabel": "[뉴트리코어] ○[6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 6박스(1박스:1,000mgX30캡슐) ",
+                "ga_prPs": "SC_2_3_2",
+                "ga_prPr": "169,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_3_2"
+              }
+            },
+            "price_disc": "169,000",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매",
+            "price_orig": "0",
+            "img_url": "https://image2.lotteimall.com/goods/93/95/87/12879593_1.jpg/dims/resizemc/280x280/optimize",
+            "byrAgeLmtCd": "0",
+            "name": "[뉴트리코어] ○[6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 6박스(1박스:1,000mgX30캡슐) "
+          }
+        ],
+        "gaStrPlay": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_영상재생",
+            "eventCategory": "편성표",
+            "ga_prName": "[뉴트리코어] ○방송에서만[12+6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 18박스(1박스:1,000mgX30캡슐 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_영상재생",
+            "eventLabel": "[뉴트리코어] ○방송에서만[12+6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 18박스(1박스:1,000mgX30캡슐 ",
+            "ga_prPs": "SC_2_2_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_2"
+          }
+        },
+        "soo_flag": "N",
+        "bdPrgmId": "356097",
+        "brand": "뉴트리코어",
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12903277",
+        "goodsNo": 12903277,
+        "sdate": "2026-12-31",
+        "gaStrTalk": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡",
+            "eventCategory": "편성표",
+            "ga_prName": "[뉴트리코어] ○방송에서만[12+6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 18박스(1박스:1,000mgX30캡슐 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡",
+            "eventLabel": "[뉴트리코어] ○방송에서만[12+6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 18박스(1박스:1,000mgX30캡슐 ",
+            "ga_prPs": "SC_2_2_4"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_4"
+          }
+        },
+        "time_img_url": "https://image2.lotteimall.com/goods/77/32/90/12903277_1.jpg/dims/resizemc/280x280/optimize",
+        "orderCount": 7222,
+        "gaStrList": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_편성상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[뉴트리코어] ○방송에서만[12+6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 18박스(1박스:1,000mgX30캡슐 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_편성상품",
+            "eventLabel": "[뉴트리코어] ○방송에서만[12+6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 18박스(1박스:1,000mgX30캡슐 ",
+            "ga_prPs": "SC_2_2_3",
+            "ga_prPr": "249,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_3"
+          }
+        },
+        "relatedAdd": [],
+        "alarmLinkAttr": "L_03_12903277",
+        "edate": "2026-12-31",
+        "soldOut": "Y",
+        "tempSwagStr": "",
+        "goodsType": "00",
+        "price_orig": "269,000",
+        "ja_flag": "N",
+        "img_url": "https://image2.lotteimall.com/goods/77/32/90/12903277_13.jpg/dims/resizemc/640x360/optimize",
+        "byrAgeLmtCd": "0",
+        "etime": "06:15",
+        "name": "[뉴트리코어] ○방송에서만[12+6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 18박스(1박스:1,000mgX30캡슐 ",
+        "idx": 0,
+        "benefit7": "무이자",
+        "rglrSbscTxt": ""
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261231_356097_R1",
+      "start_time": "05:15",
+      "end_time": "06:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12879593",
+      "product_name": "[뉴트리코어] ○[6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 6박스(1박스:1,000mgX30캡슐)",
+      "brand_name": "뉴트리코어",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 169000,
+      "sale_price": 169000,
+      "benefit_price": 169000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/93/95/87/12879593_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12879593",
+      "raw": {
+        "goodsNo": 12879593,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12879593",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[뉴트리코어] ○[6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 6박스(1박스:1,000mgX30캡슐) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[뉴트리코어] ○[6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 6박스(1박스:1,000mgX30캡슐) ",
+            "ga_prPs": "SC_2_3_2",
+            "ga_prPr": "169,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_2"
+          }
+        },
+        "price_disc": "169,000",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "img_url": "https://image2.lotteimall.com/goods/93/95/87/12879593_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[뉴트리코어] ○[6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 6박스(1박스:1,000mgX30캡슐) "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261231_356102_0",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5001078768101",
+      "product_name": "[방송에서만!]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 8박스(총 56포)[오리지널, 단호박고구마, 바나나, 초코]",
+      "brand_name": "이롬",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 165000,
+      "sale_price": 165000,
+      "benefit_price": 165000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/68/87/07/5001078768_13.jpg/dims/resizemc/640x360/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5001078768101",
+      "raw": {
+        "gaStrRefresh": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_새로고침",
+            "eventCategory": "편성표",
+            "ga_prName": "[방송에서만!]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 8박스(총 56포)[오리지널, 단호박고구마, 바나나, 초코] ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_새로고침",
+            "eventLabel": "[방송에서만!]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 8박스(총 56포)[오리지널, 단호박고구마, 바나나, 초코] ",
+            "ga_prPs": "SC_2_5_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_1"
+          }
+        },
+        "gaStrSend": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_보내기",
+            "eventCategory": "편성표",
+            "ga_prName": "[방송에서만!]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 8박스(총 56포)[오리지널, 단호박고구마, 바나나, 초코] ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_보내기",
+            "eventLabel": "[방송에서만!]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 8박스(총 56포)[오리지널, 단호박고구마, 바나나, 초코] ",
+            "ga_prPs": "SC_2_5_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_2"
+          }
+        },
+        "talkViewYn": "N",
+        "vodUrl": "",
+        "benefit5": "무료배송",
+        "hae_flag": "N",
+        "gaStrAlarm": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_방송알림",
+            "eventCategory": "편성표",
+            "ga_prName": "[방송에서만!]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 8박스(총 56포)[오리지널, 단호박고구마, 바나나, 초코] ",
+            "eventType": "event",
+            "eventAction": "라이브TV_방송알림",
+            "eventLabel": "[방송에서만!]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 8박스(총 56포)[오리지널, 단호박고구마, 바나나, 초코] ",
+            "ga_prPs": "SC_2_2_5"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_5"
+          }
+        },
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로구매",
+            "eventCategory": "편성표",
+            "ga_prName": "[방송에서만!]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 8박스(총 56포)[오리지널, 단호박고구마, 바나나, 초코] ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로구매",
+            "eventLabel": "[방송에서만!]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 8박스(총 56포)[오리지널, 단호박고구마, 바나나, 초코] ",
+            "ga_prPs": "SC_2_2_6"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_6"
+          }
+        },
+        "mmsg": "방송 중 구매가능",
+        "soldOutLabel": "Y",
+        "discount": 0,
+        "price_disc": "165,000",
+        "stime": "10:25",
+        "gaStrTimeLine": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_타임테이블",
+            "eventCategory": "편성표",
+            "ga_prName": "[방송에서만!]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 8박스(총 56포)[오리지널, 단호박고구마, 바나나, 초코] ",
+            "eventType": "event",
+            "eventAction": "라이브TV_타임테이블",
+            "eventLabel": "[방송에서만!]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 8박스(총 56포)[오리지널, 단호박고구마, 바나나, 초코] ",
+            "ga_prPs": "SC_2_1_3"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_1_3"
+          }
+        },
+        "isInfoBd": false,
+        "gaStrDetail": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_더보기",
+            "eventCategory": "편성표",
+            "ga_prName": "더보기",
+            "eventType": "event",
+            "eventAction": "라이브TV_더보기",
+            "eventLabel": "더보기",
+            "ga_prPs": "SC_2_4_0"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_0"
+          }
+        },
+        "orderBtnStr": "바로구매",
+        "related": [
+          {
+            "goodsNo": 5001066588101,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5001066588101",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[싱글]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 4박스(총 28포)[오리지널, 단호박고구마, 바나나, 초코] ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께 방송하는 상품",
+                "eventLabel": "[싱글]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 4박스(총 28포)[오리지널, 단호박고구마, 바나나, 초코] ",
+                "ga_prPs": "SC_2_3_4",
+                "ga_prPr": "100,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_3_4"
+              }
+            },
+            "price_disc": "100,000",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매",
+            "price_orig": "0",
+            "img_url": "https://image2.lotteimall.com/goods/88/65/06/5001066588_1.jpg/dims/resizemc/280x280/optimize",
+            "byrAgeLmtCd": "0",
+            "name": "[싱글]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 4박스(총 28포)[오리지널, 단호박고구마, 바나나, 초코] "
+          }
+        ],
+        "gaStrPlay": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_영상재생",
+            "eventCategory": "편성표",
+            "ga_prName": "[방송에서만!]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 8박스(총 56포)[오리지널, 단호박고구마, 바나나, 초코] ",
+            "eventType": "event",
+            "eventAction": "라이브TV_영상재생",
+            "eventLabel": "[방송에서만!]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 8박스(총 56포)[오리지널, 단호박고구마, 바나나, 초코] ",
+            "ga_prPs": "SC_2_2_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_2"
+          }
+        },
+        "soo_flag": "N",
+        "bdPrgmId": "356102",
+        "brand": "이롬",
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5001078768101",
+        "goodsNo": 5001078768101,
+        "sdate": "2026-12-31",
+        "gaStrTalk": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡",
+            "eventCategory": "편성표",
+            "ga_prName": "[방송에서만!]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 8박스(총 56포)[오리지널, 단호박고구마, 바나나, 초코] ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡",
+            "eventLabel": "[방송에서만!]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 8박스(총 56포)[오리지널, 단호박고구마, 바나나, 초코] ",
+            "ga_prPs": "SC_2_2_4"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_4"
+          }
+        },
+        "time_img_url": "https://image2.lotteimall.com/goods/68/87/07/5001078768_1.jpg/dims/resizemc/280x280/optimize",
+        "orderCount": 335,
+        "gaStrList": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_편성상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[방송에서만!]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 8박스(총 56포)[오리지널, 단호박고구마, 바나나, 초코] ",
+            "eventType": "product",
+            "eventAction": "라이브TV_편성상품",
+            "eventLabel": "[방송에서만!]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 8박스(총 56포)[오리지널, 단호박고구마, 바나나, 초코] ",
+            "ga_prPs": "SC_2_2_3",
+            "ga_prPr": "165,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_3"
+          }
+        },
+        "relatedAdd": [
+          {
+            "price_orig": "25,000",
+            "goodsNo": 12923697,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12923697",
+            "img_url": "https://image2.lotteimall.com/goods/97/36/92/12923697_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품5",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[이롬] ♥[10개입] 황성주 박사의 데이 크런치 프로틴바(초코) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품5",
+                "eventLabel": "[이롬] ♥[10개입] 황성주 박사의 데이 크런치 프로틴바(초코) ",
+                "ga_prPs": "SC_2_4_5",
+                "ga_prPr": "22,500"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_5"
+              }
+            },
+            "name": "[이롬] ♥[10개입] 황성주 박사의 데이 크런치 프로틴바(초코) ",
+            "price_disc": "22,500",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "00",
+            "orderBtnStr": "바로구매"
+          },
+          {
+            "price_orig": "58,000",
+            "goodsNo": 12923688,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12923688",
+            "img_url": "https://image2.lotteimall.com/goods/88/36/92/12923688_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품6",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[이롬] ♥[4박스] 이롬 홀 그레인 저당 그래놀라 총 28포(3g x 7포 x 4박스) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품6",
+                "eventLabel": "[이롬] ♥[4박스] 이롬 홀 그레인 저당 그래놀라 총 28포(3g x 7포 x 4박스) ",
+                "ga_prPs": "SC_2_4_6",
+                "ga_prPr": "52,200"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_6"
+              }
+            },
+            "name": "[이롬] ♥[4박스] 이롬 홀 그레인 저당 그래놀라 총 28포(3g x 7포 x 4박스) ",
+            "price_disc": "52,200",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "00",
+            "orderBtnStr": "바로구매"
+          },
+          {
+            "price_orig": "29,000",
+            "goodsNo": 12923679,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12923679",
+            "img_url": "https://image2.lotteimall.com/goods/79/36/92/12923679_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품7",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[이롬] ♥이롬 홀 그레인 저당 그래놀라 (3g x 7포 x 2박스) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품7",
+                "eventLabel": "[이롬] ♥이롬 홀 그레인 저당 그래놀라 (3g x 7포 x 2박스) ",
+                "ga_prPs": "SC_2_4_7",
+                "ga_prPr": "26,100"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_7"
+              }
+            },
+            "name": "[이롬] ♥이롬 홀 그레인 저당 그래놀라 (3g x 7포 x 2박스) ",
+            "price_disc": "26,100",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "00",
+            "orderBtnStr": "바로구매"
+          },
+          {
+            "price_orig": "49,000",
+            "goodsNo": 12923629,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12923629",
+            "img_url": "https://image2.lotteimall.com/goods/29/36/92/12923629_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품8",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[이롬] ♥[1박스]황성주 박사의 발효건강식 (30g x 30포 x 1박스) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품8",
+                "eventLabel": "[이롬] ♥[1박스]황성주 박사의 발효건강식 (30g x 30포 x 1박스) ",
+                "ga_prPs": "SC_2_4_8",
+                "ga_prPr": "44,100"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_8"
+              }
+            },
+            "name": "[이롬] ♥[1박스]황성주 박사의 발효건강식 (30g x 30포 x 1박스) ",
+            "price_disc": "44,100",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "00",
+            "orderBtnStr": "바로구매"
+          },
+          {
+            "price_orig": "49,000",
+            "goodsNo": 12923624,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12923624",
+            "img_url": "https://image2.lotteimall.com/goods/24/36/92/12923624_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품9",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[이롬] ♥[1박스]황성주 박사의 영양식 (30g x 30포 x 1박스) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품9",
+                "eventLabel": "[이롬] ♥[1박스]황성주 박사의 영양식 (30g x 30포 x 1박스) ",
+                "ga_prPs": "SC_2_4_9",
+                "ga_prPr": "44,100"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_9"
+              }
+            },
+            "name": "[이롬] ♥[1박스]황성주 박사의 영양식 (30g x 30포 x 1박스) ",
+            "price_disc": "44,100",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "00",
+            "orderBtnStr": "바로구매"
+          },
+          {
+            "price_orig": "249,000",
+            "goodsNo": 12923609,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12923609",
+            "img_url": "https://image2.lotteimall.com/goods/09/36/92/12923609_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품10",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[이롬] ♥[4박스]황성주 박사의 라이프밀 (30g x14포 x 4박스) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품10",
+                "eventLabel": "[이롬] ♥[4박스]황성주 박사의 라이프밀 (30g x14포 x 4박스) ",
+                "ga_prPs": "SC_2_4_10",
+                "ga_prPr": "224,100"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_10"
+              }
+            },
+            "name": "[이롬] ♥[4박스]황성주 박사의 라이프밀 (30g x14포 x 4박스) ",
+            "price_disc": "224,100",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "00",
+            "orderBtnStr": "바로구매"
+          },
+          {
+            "price_orig": "298,000",
+            "goodsNo": 12923603,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12923603",
+            "img_url": "https://image2.lotteimall.com/goods/03/36/92/12923603_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품11",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[이롬] ♥[6박스]황성주 박사의 라이프밀 (30g x14포 x 6박스) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품11",
+                "eventLabel": "[이롬] ♥[6박스]황성주 박사의 라이프밀 (30g x14포 x 6박스) ",
+                "ga_prPs": "SC_2_4_11",
+                "ga_prPr": "268,200"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_11"
+              }
+            },
+            "name": "[이롬] ♥[6박스]황성주 박사의 라이프밀 (30g x14포 x 6박스) ",
+            "price_disc": "268,200",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "00",
+            "orderBtnStr": "바로구매"
+          }
+        ],
+        "alarmLinkAttr": "L_03_5001078768101",
+        "edate": "2026-12-31",
+        "soldOut": "Y",
+        "tempSwagStr": "",
+        "goodsType": "01",
+        "price_orig": "0",
+        "ja_flag": "Y",
+        "img_url": "https://image2.lotteimall.com/goods/68/87/07/5001078768_13.jpg/dims/resizemc/640x360/optimize",
+        "byrAgeLmtCd": "0",
+        "etime": "11:35",
+        "name": "[방송에서만!]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 8박스(총 56포)[오리지널, 단호박고구마, 바나나, 초코] ",
+        "idx": 2,
+        "benefit7": "무이자",
+        "rglrSbscTxt": ""
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261231_356102_R1",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5001066588101",
+      "product_name": "[싱글]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 4박스(총 28포)[오리지널, 단호박고구마, 바나나, 초코]",
+      "brand_name": "이롬",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 100000,
+      "sale_price": 100000,
+      "benefit_price": 100000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/88/65/06/5001066588_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5001066588101",
+      "raw": {
+        "goodsNo": 5001066588101,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5001066588101",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[싱글]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 4박스(총 28포)[오리지널, 단호박고구마, 바나나, 초코] ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[싱글]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 4박스(총 28포)[오리지널, 단호박고구마, 바나나, 초코] ",
+            "ga_prPs": "SC_2_3_4",
+            "ga_prPr": "100,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_4"
+          }
+        },
+        "price_disc": "100,000",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "img_url": "https://image2.lotteimall.com/goods/88/65/06/5001066588_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[싱글]황성주 박사의 데이업 프로틴 쉐이크 4가지맛 4박스(총 28포)[오리지널, 단호박고구마, 바나나, 초코] "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261231_356102_R2",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12923697",
+      "product_name": "[이롬] ♥[10개입] 황성주 박사의 데이 크런치 프로틴바(초코)",
+      "brand_name": "이롬",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 25000,
+      "sale_price": 22500,
+      "benefit_price": 22500,
+      "discount_rate": 10,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/97/36/92/12923697_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12923697",
+      "raw": {
+        "price_orig": "25,000",
+        "goodsNo": 12923697,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12923697",
+        "img_url": "https://image2.lotteimall.com/goods/97/36/92/12923697_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품5",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[이롬] ♥[10개입] 황성주 박사의 데이 크런치 프로틴바(초코) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품5",
+            "eventLabel": "[이롬] ♥[10개입] 황성주 박사의 데이 크런치 프로틴바(초코) ",
+            "ga_prPs": "SC_2_4_5",
+            "ga_prPr": "22,500"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_5"
+          }
+        },
+        "name": "[이롬] ♥[10개입] 황성주 박사의 데이 크런치 프로틴바(초코) ",
+        "price_disc": "22,500",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261231_356102_R3",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12923688",
+      "product_name": "[이롬] ♥[4박스] 이롬 홀 그레인 저당 그래놀라 총 28포(3g x 7포 x 4박스)",
+      "brand_name": "이롬",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 58000,
+      "sale_price": 52200,
+      "benefit_price": 52200,
+      "discount_rate": 10,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/88/36/92/12923688_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12923688",
+      "raw": {
+        "price_orig": "58,000",
+        "goodsNo": 12923688,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12923688",
+        "img_url": "https://image2.lotteimall.com/goods/88/36/92/12923688_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품6",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[이롬] ♥[4박스] 이롬 홀 그레인 저당 그래놀라 총 28포(3g x 7포 x 4박스) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품6",
+            "eventLabel": "[이롬] ♥[4박스] 이롬 홀 그레인 저당 그래놀라 총 28포(3g x 7포 x 4박스) ",
+            "ga_prPs": "SC_2_4_6",
+            "ga_prPr": "52,200"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_6"
+          }
+        },
+        "name": "[이롬] ♥[4박스] 이롬 홀 그레인 저당 그래놀라 총 28포(3g x 7포 x 4박스) ",
+        "price_disc": "52,200",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261231_356102_R4",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12923679",
+      "product_name": "[이롬] ♥이롬 홀 그레인 저당 그래놀라 (3g x 7포 x 2박스)",
+      "brand_name": "이롬",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 29000,
+      "sale_price": 26100,
+      "benefit_price": 26100,
+      "discount_rate": 10,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/79/36/92/12923679_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12923679",
+      "raw": {
+        "price_orig": "29,000",
+        "goodsNo": 12923679,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12923679",
+        "img_url": "https://image2.lotteimall.com/goods/79/36/92/12923679_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품7",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[이롬] ♥이롬 홀 그레인 저당 그래놀라 (3g x 7포 x 2박스) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품7",
+            "eventLabel": "[이롬] ♥이롬 홀 그레인 저당 그래놀라 (3g x 7포 x 2박스) ",
+            "ga_prPs": "SC_2_4_7",
+            "ga_prPr": "26,100"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_7"
+          }
+        },
+        "name": "[이롬] ♥이롬 홀 그레인 저당 그래놀라 (3g x 7포 x 2박스) ",
+        "price_disc": "26,100",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261231_356102_R5",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12923629",
+      "product_name": "[이롬] ♥[1박스]황성주 박사의 발효건강식 (30g x 30포 x 1박스)",
+      "brand_name": "이롬",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 49000,
+      "sale_price": 44100,
+      "benefit_price": 44100,
+      "discount_rate": 10,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/29/36/92/12923629_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12923629",
+      "raw": {
+        "price_orig": "49,000",
+        "goodsNo": 12923629,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12923629",
+        "img_url": "https://image2.lotteimall.com/goods/29/36/92/12923629_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품8",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[이롬] ♥[1박스]황성주 박사의 발효건강식 (30g x 30포 x 1박스) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품8",
+            "eventLabel": "[이롬] ♥[1박스]황성주 박사의 발효건강식 (30g x 30포 x 1박스) ",
+            "ga_prPs": "SC_2_4_8",
+            "ga_prPr": "44,100"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_8"
+          }
+        },
+        "name": "[이롬] ♥[1박스]황성주 박사의 발효건강식 (30g x 30포 x 1박스) ",
+        "price_disc": "44,100",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261231_356102_R6",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12923624",
+      "product_name": "[이롬] ♥[1박스]황성주 박사의 영양식 (30g x 30포 x 1박스)",
+      "brand_name": "이롬",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 49000,
+      "sale_price": 44100,
+      "benefit_price": 44100,
+      "discount_rate": 10,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/24/36/92/12923624_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12923624",
+      "raw": {
+        "price_orig": "49,000",
+        "goodsNo": 12923624,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12923624",
+        "img_url": "https://image2.lotteimall.com/goods/24/36/92/12923624_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품9",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[이롬] ♥[1박스]황성주 박사의 영양식 (30g x 30포 x 1박스) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품9",
+            "eventLabel": "[이롬] ♥[1박스]황성주 박사의 영양식 (30g x 30포 x 1박스) ",
+            "ga_prPs": "SC_2_4_9",
+            "ga_prPr": "44,100"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_9"
+          }
+        },
+        "name": "[이롬] ♥[1박스]황성주 박사의 영양식 (30g x 30포 x 1박스) ",
+        "price_disc": "44,100",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261231_356102_R7",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12923609",
+      "product_name": "[이롬] ♥[4박스]황성주 박사의 라이프밀 (30g x14포 x 4박스)",
+      "brand_name": "이롬",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 249000,
+      "sale_price": 224100,
+      "benefit_price": 224100,
+      "discount_rate": 10,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/09/36/92/12923609_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12923609",
+      "raw": {
+        "price_orig": "249,000",
+        "goodsNo": 12923609,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12923609",
+        "img_url": "https://image2.lotteimall.com/goods/09/36/92/12923609_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품10",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[이롬] ♥[4박스]황성주 박사의 라이프밀 (30g x14포 x 4박스) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품10",
+            "eventLabel": "[이롬] ♥[4박스]황성주 박사의 라이프밀 (30g x14포 x 4박스) ",
+            "ga_prPs": "SC_2_4_10",
+            "ga_prPr": "224,100"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_10"
+          }
+        },
+        "name": "[이롬] ♥[4박스]황성주 박사의 라이프밀 (30g x14포 x 4박스) ",
+        "price_disc": "224,100",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261231_356102_R8",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12923603",
+      "product_name": "[이롬] ♥[6박스]황성주 박사의 라이프밀 (30g x14포 x 6박스)",
+      "brand_name": "이롬",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 298000,
+      "sale_price": 268200,
+      "benefit_price": 268200,
+      "discount_rate": 10,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/03/36/92/12923603_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12923603",
+      "raw": {
+        "price_orig": "298,000",
+        "goodsNo": 12923603,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12923603",
+        "img_url": "https://image2.lotteimall.com/goods/03/36/92/12923603_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품11",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[이롬] ♥[6박스]황성주 박사의 라이프밀 (30g x14포 x 6박스) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품11",
+            "eventLabel": "[이롬] ♥[6박스]황성주 박사의 라이프밀 (30g x14포 x 6박스) ",
+            "ga_prPs": "SC_2_4_11",
+            "ga_prPr": "268,200"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_11"
+          }
+        },
+        "name": "[이롬] ♥[6박스]황성주 박사의 라이프밀 (30g x14포 x 6박스) ",
+        "price_disc": "268,200",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261231_356105_0",
+      "start_time": "13:35",
+      "end_time": "14:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5001678163101",
+      "product_name": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스",
+      "brand_name": "에스더포뮬러",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/63/81/67/5001678163_13.jpg/dims/resizemc/640x360/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5001678163101",
+      "raw": {
+        "gaStrRefresh": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_새로고침",
+            "eventCategory": "편성표",
+            "ga_prName": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_새로고침",
+            "eventLabel": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_5_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_1"
+          }
+        },
+        "gaStrSend": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_보내기",
+            "eventCategory": "편성표",
+            "ga_prName": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_보내기",
+            "eventLabel": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_5_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_2"
+          }
+        },
+        "talkViewYn": "N",
+        "vodUrl": "",
+        "benefit5": "무료배송",
+        "hae_flag": "N",
+        "gaStrAlarm": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_방송알림",
+            "eventCategory": "편성표",
+            "ga_prName": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_방송알림",
+            "eventLabel": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_2_5"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_5"
+          }
+        },
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로구매",
+            "eventCategory": "편성표",
+            "ga_prName": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로구매",
+            "eventLabel": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_2_6"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_6"
+          }
+        },
+        "mmsg": "방송 중 구매가능",
+        "soldOutLabel": "Y",
+        "discount": 0,
+        "price_disc": "89,000",
+        "stime": "13:35",
+        "gaStrTimeLine": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_타임테이블",
+            "eventCategory": "편성표",
+            "ga_prName": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_타임테이블",
+            "eventLabel": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_1_12"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_1_12"
+          }
+        },
+        "isInfoBd": false,
+        "orderBtnStr": "바로구매",
+        "related": [],
+        "gaStrPlay": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_영상재생",
+            "eventCategory": "편성표",
+            "ga_prName": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_영상재생",
+            "eventLabel": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_2_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_2"
+          }
+        },
+        "soo_flag": "N",
+        "bdPrgmId": "356105",
+        "brand": "에스더포뮬러",
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5001678163101",
+        "goodsNo": 5001678163101,
+        "sdate": "2026-12-31",
+        "gaStrTalk": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡",
+            "eventCategory": "편성표",
+            "ga_prName": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡",
+            "eventLabel": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_2_4"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_4"
+          }
+        },
+        "time_img_url": "https://image2.lotteimall.com/goods/63/81/67/5001678163_1.jpg/dims/resizemc/280x280/optimize",
+        "orderCount": 1460,
+        "gaStrList": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_편성상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_편성상품",
+            "eventLabel": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+            "ga_prPs": "SC_2_2_3",
+            "ga_prPr": "89,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_3"
+          }
+        },
+        "relatedAdd": [],
+        "alarmLinkAttr": "L_03_5001678163101",
+        "edate": "2026-12-31",
+        "soldOut": "Y",
+        "tempSwagStr": "",
+        "goodsType": "01",
+        "price_orig": "0",
+        "ja_flag": "Y",
+        "img_url": "https://image2.lotteimall.com/goods/63/81/67/5001678163_13.jpg/dims/resizemc/640x360/optimize",
+        "byrAgeLmtCd": "0",
+        "etime": "14:35",
+        "name": "[국민영양] 여에스더 마그네슘 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
+        "idx": 11,
+        "benefit7": "무이자",
+        "rglrSbscTxt": ""
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261231_356112_0",
+      "start_time": "19:35",
+      "end_time": "20:45",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5004684876101",
+      "product_name": "[grainon] ★반값세일+플레이팅 팬+파로3봉★골드 파로효소 캡슐레이션 16박스+보랄 더 플레이트[2개입]+그레인온 파로 3봉",
+      "brand_name": "grainon",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 272000,
+      "sale_price": 272000,
+      "benefit_price": 272000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/76/48/68/5004684876_13.jpg/dims/resizemc/640x360/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5004684876101",
+      "raw": {
+        "gaStrRefresh": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_새로고침",
+            "eventCategory": "편성표",
+            "ga_prName": "[grainon] ★반값세일+플레이팅 팬+파로3봉★골드 파로효소 캡슐레이션 16박스+보랄 더 플레이트[2개입]+그레인온 파로 3봉 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_새로고침",
+            "eventLabel": "[grainon] ★반값세일+플레이팅 팬+파로3봉★골드 파로효소 캡슐레이션 16박스+보랄 더 플레이트[2개입]+그레인온 파로 3봉 ",
+            "ga_prPs": "SC_2_5_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_1"
+          }
+        },
+        "gaStrSend": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_보내기",
+            "eventCategory": "편성표",
+            "ga_prName": "[grainon] ★반값세일+플레이팅 팬+파로3봉★골드 파로효소 캡슐레이션 16박스+보랄 더 플레이트[2개입]+그레인온 파로 3봉 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_보내기",
+            "eventLabel": "[grainon] ★반값세일+플레이팅 팬+파로3봉★골드 파로효소 캡슐레이션 16박스+보랄 더 플레이트[2개입]+그레인온 파로 3봉 ",
+            "ga_prPs": "SC_2_5_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_2"
+          }
+        },
+        "talkViewYn": "N",
+        "vodUrl": "",
+        "benefit5": "무료배송",
+        "hae_flag": "N",
+        "gaStrAlarm": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_방송알림",
+            "eventCategory": "편성표",
+            "ga_prName": "[grainon] ★반값세일+플레이팅 팬+파로3봉★골드 파로효소 캡슐레이션 16박스+보랄 더 플레이트[2개입]+그레인온 파로 3봉 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_방송알림",
+            "eventLabel": "[grainon] ★반값세일+플레이팅 팬+파로3봉★골드 파로효소 캡슐레이션 16박스+보랄 더 플레이트[2개입]+그레인온 파로 3봉 ",
+            "ga_prPs": "SC_2_2_5"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_5"
+          }
+        },
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로구매",
+            "eventCategory": "편성표",
+            "ga_prName": "[grainon] ★반값세일+플레이팅 팬+파로3봉★골드 파로효소 캡슐레이션 16박스+보랄 더 플레이트[2개입]+그레인온 파로 3봉 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로구매",
+            "eventLabel": "[grainon] ★반값세일+플레이팅 팬+파로3봉★골드 파로효소 캡슐레이션 16박스+보랄 더 플레이트[2개입]+그레인온 파로 3봉 ",
+            "ga_prPs": "SC_2_2_6"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_6"
+          }
+        },
+        "mmsg": "방송 중 구매가능",
+        "soldOutLabel": "Y",
+        "discount": 0,
+        "price_disc": "272,000",
+        "stime": "19:35",
+        "gaStrTimeLine": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_타임테이블",
+            "eventCategory": "편성표",
+            "ga_prName": "[grainon] ★반값세일+플레이팅 팬+파로3봉★골드 파로효소 캡슐레이션 16박스+보랄 더 플레이트[2개입]+그레인온 파로 3봉 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_타임테이블",
+            "eventLabel": "[grainon] ★반값세일+플레이팅 팬+파로3봉★골드 파로효소 캡슐레이션 16박스+보랄 더 플레이트[2개입]+그레인온 파로 3봉 ",
+            "ga_prPs": "SC_2_1_13"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_1_13"
+          }
+        },
+        "isInfoBd": false,
+        "gaStrDetail": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_더보기",
+            "eventCategory": "편성표",
+            "ga_prName": "더보기",
+            "eventType": "event",
+            "eventAction": "라이브TV_더보기",
+            "eventLabel": "더보기",
+            "ga_prPs": "SC_2_3_0"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_0"
+          }
+        },
+        "orderBtnStr": "바로구매",
+        "related": [
+          {
+            "goodsNo": 5001790281101,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5001790281101",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께 방송하는 상품",
+                "eventLabel": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) ",
+                "ga_prPs": "SC_2_3_14",
+                "ga_prPr": "65,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_3_14"
+              }
+            },
+            "price_disc": "65,000",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매",
+            "price_orig": "0",
+            "img_url": "https://image2.lotteimall.com/goods/81/02/79/5001790281_1.jpg/dims/resizemc/280x280/optimize",
+            "byrAgeLmtCd": "0",
+            "name": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) "
+          }
+        ],
+        "gaStrPlay": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_영상재생",
+            "eventCategory": "편성표",
+            "ga_prName": "[grainon] ★반값세일+플레이팅 팬+파로3봉★골드 파로효소 캡슐레이션 16박스+보랄 더 플레이트[2개입]+그레인온 파로 3봉 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_영상재생",
+            "eventLabel": "[grainon] ★반값세일+플레이팅 팬+파로3봉★골드 파로효소 캡슐레이션 16박스+보랄 더 플레이트[2개입]+그레인온 파로 3봉 ",
+            "ga_prPs": "SC_2_2_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_2"
+          }
+        },
+        "soo_flag": "N",
+        "bdPrgmId": "356112",
+        "brand": "grainon",
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5004684876101",
+        "goodsNo": 5004684876101,
+        "sdate": "2026-12-31",
+        "gaStrTalk": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡",
+            "eventCategory": "편성표",
+            "ga_prName": "[grainon] ★반값세일+플레이팅 팬+파로3봉★골드 파로효소 캡슐레이션 16박스+보랄 더 플레이트[2개입]+그레인온 파로 3봉 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡",
+            "eventLabel": "[grainon] ★반값세일+플레이팅 팬+파로3봉★골드 파로효소 캡슐레이션 16박스+보랄 더 플레이트[2개입]+그레인온 파로 3봉 ",
+            "ga_prPs": "SC_2_2_4"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_4"
+          }
+        },
+        "time_img_url": "https://image2.lotteimall.com/goods/76/48/68/5004684876_1.jpg/dims/resizemc/280x280/optimize",
+        "orderCount": 0,
+        "gaStrList": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_편성상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[grainon] ★반값세일+플레이팅 팬+파로3봉★골드 파로효소 캡슐레이션 16박스+보랄 더 플레이트[2개입]+그레인온 파로 3봉 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_편성상품",
+            "eventLabel": "[grainon] ★반값세일+플레이팅 팬+파로3봉★골드 파로효소 캡슐레이션 16박스+보랄 더 플레이트[2개입]+그레인온 파로 3봉 ",
+            "ga_prPs": "SC_2_2_3",
+            "ga_prPr": "272,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_3"
+          }
+        },
+        "relatedAdd": [],
+        "alarmLinkAttr": "L_03_5004684876101",
+        "edate": "2026-12-31",
+        "soldOut": "Y",
+        "tempSwagStr": "",
+        "goodsType": "01",
+        "price_orig": "0",
+        "ja_flag": "Y",
+        "img_url": "https://image2.lotteimall.com/goods/76/48/68/5004684876_13.jpg/dims/resizemc/640x360/optimize",
+        "byrAgeLmtCd": "0",
+        "etime": "20:45",
+        "name": "[grainon] ★반값세일+플레이팅 팬+파로3봉★골드 파로효소 캡슐레이션 16박스+보랄 더 플레이트[2개입]+그레인온 파로 3봉 ",
+        "idx": 12,
+        "benefit7": "무이자",
+        "rglrSbscTxt": ""
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261231_356112_R1",
+      "start_time": "19:35",
+      "end_time": "20:45",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5001790281101",
+      "product_name": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포)",
+      "brand_name": "grainon",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 65000,
+      "sale_price": 65000,
+      "benefit_price": 65000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/81/02/79/5001790281_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5001790281101",
+      "raw": {
+        "goodsNo": 5001790281101,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5001790281101",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) ",
+            "ga_prPs": "SC_2_3_14",
+            "ga_prPr": "65,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_14"
+          }
+        },
+        "price_disc": "65,000",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "img_url": "https://image2.lotteimall.com/goods/81/02/79/5001790281_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[grainon] 그레인온 캡슐레이션 효소 1박스(1.8g*30포) "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261231_356113_0",
+      "start_time": "20:45",
+      "end_time": "22:50",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12922976",
+      "product_name": "[베르판] 팬탑 포터블 램프 VERPAN PANTOP Portable Lamp",
+      "brand_name": "베르판",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 300000,
+      "sale_price": 255000,
+      "benefit_price": 255000,
+      "discount_rate": 15,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/76/29/92/12922976_13.jpg/dims/resizemc/640x360/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12922976",
+      "raw": {
+        "gaStrRefresh": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_새로고침",
+            "eventCategory": "편성표",
+            "ga_prName": "[베르판] 팬탑 포터블 램프 VERPAN PANTOP Portable Lamp ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_새로고침",
+            "eventLabel": "[베르판] 팬탑 포터블 램프 VERPAN PANTOP Portable Lamp ",
+            "ga_prPs": "SC_2_5_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_1"
+          }
+        },
+        "gaStrSend": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_보내기",
+            "eventCategory": "편성표",
+            "ga_prName": "[베르판] 팬탑 포터블 램프 VERPAN PANTOP Portable Lamp ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_보내기",
+            "eventLabel": "[베르판] 팬탑 포터블 램프 VERPAN PANTOP Portable Lamp ",
+            "ga_prPs": "SC_2_5_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_2"
+          }
+        },
+        "talkViewYn": "N",
+        "vodUrl": "",
+        "benefit5": "무료배송",
+        "hae_flag": "N",
+        "gaStrAlarm": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_방송알림",
+            "eventCategory": "편성표",
+            "ga_prName": "[베르판] 팬탑 포터블 램프 VERPAN PANTOP Portable Lamp ",
+            "eventType": "event",
+            "eventAction": "라이브TV_방송알림",
+            "eventLabel": "[베르판] 팬탑 포터블 램프 VERPAN PANTOP Portable Lamp ",
+            "ga_prPs": "SC_2_2_5"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_5"
+          }
+        },
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로구매",
+            "eventCategory": "편성표",
+            "ga_prName": "[베르판] 팬탑 포터블 램프 VERPAN PANTOP Portable Lamp ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로구매",
+            "eventLabel": "[베르판] 팬탑 포터블 램프 VERPAN PANTOP Portable Lamp ",
+            "ga_prPs": "SC_2_2_6"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_6"
+          }
+        },
+        "mmsg": "",
+        "discount": 15,
+        "price_disc": "255,000",
+        "stime": "20:45",
+        "gaStrTimeLine": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_타임테이블",
+            "eventCategory": "편성표",
+            "ga_prName": "[베르판] 팬탑 포터블 램프 VERPAN PANTOP Portable Lamp ",
+            "eventType": "event",
+            "eventAction": "라이브TV_타임테이블",
+            "eventLabel": "[베르판] 팬탑 포터블 램프 VERPAN PANTOP Portable Lamp ",
+            "ga_prPs": "SC_2_1_15"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_1_15"
+          }
+        },
+        "isInfoBd": false,
+        "gaStrDetail": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_더보기",
+            "eventCategory": "편성표",
+            "ga_prName": "더보기",
+            "eventType": "event",
+            "eventAction": "라이브TV_더보기",
+            "eventLabel": "더보기",
+            "ga_prPs": "SC_2_3_0"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_0"
+          }
+        },
+        "orderBtnStr": "바로구매",
+        "related": [
+          {
+            "goodsNo": 12924437,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12924437",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[베르판] VP 글로브 펜던트 400 VP Globe Pendant (설치비포함) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께 방송하는 상품",
+                "eventLabel": "[베르판] VP 글로브 펜던트 400 VP Globe Pendant (설치비포함) ",
+                "ga_prPs": "SC_2_3_16",
+                "ga_prPr": "2,397,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_3_16"
+              }
+            },
+            "price_disc": "2,397,000",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "00",
+            "orderBtnStr": "바로구매",
+            "price_orig": "2,820,000",
+            "img_url": "https://image2.lotteimall.com/goods/37/44/92/12924437_1.jpg/dims/resizemc/280x280/optimize",
+            "byrAgeLmtCd": "0",
+            "name": "[베르판] VP 글로브 펜던트 400 VP Globe Pendant (설치비포함) "
+          },
+          {
+            "goodsNo": 12924414,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12924414",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[베르판] VP 글로브 펜던트 280 VP Globe Pendant (설치비포함) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께 방송하는 상품",
+                "eventLabel": "[베르판] VP 글로브 펜던트 280 VP Globe Pendant (설치비포함) ",
+                "ga_prPs": "SC_2_3_17",
+                "ga_prPr": "1,530,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_3_17"
+              }
+            },
+            "price_disc": "1,530,000",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "00",
+            "orderBtnStr": "바로구매",
+            "price_orig": "1,800,000",
+            "img_url": "https://image2.lotteimall.com/goods/14/44/92/12924414_1.jpg/dims/resizemc/280x280/optimize",
+            "byrAgeLmtCd": "0",
+            "name": "[베르판] VP 글로브 펜던트 280 VP Globe Pendant (설치비포함) "
+          }
+        ],
+        "gaStrPlay": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_영상재생",
+            "eventCategory": "편성표",
+            "ga_prName": "[베르판] 팬탑 포터블 램프 VERPAN PANTOP Portable Lamp ",
+            "eventType": "event",
+            "eventAction": "라이브TV_영상재생",
+            "eventLabel": "[베르판] 팬탑 포터블 램프 VERPAN PANTOP Portable Lamp ",
+            "ga_prPs": "SC_2_2_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_2"
+          }
+        },
+        "soo_flag": "N",
+        "bdPrgmId": "356113",
+        "pgmMap": {
+          "linkInfo": "/contstmpl/viewContsTmplDetail.lotte?conts_no=73",
+          "gaStrPgm": {
+            "ga": {
+              "ga_prList": "편성표_라이브TV_인기방송",
+              "eventCategory": "편성표",
+              "ga_prName": "최유라쇼",
+              "eventType": "promotion",
+              "eventAction": "라이브TV_인기방송",
+              "eventLabel": "최유라쇼",
+              "ga_prPs": "SC_2_2_1"
+            },
+            "webLog": {
+              "webLogName": "llog",
+              "webLogValue": "SC_2_2_1"
+            }
+          },
+          "titSpdp": "73",
+          "titNm": "최유라쇼",
+          "titImg": "https://image.lotteimall.com/upload/poplbdct/1002_40_20260910092435.png"
+        },
+        "brand": "베르판",
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12922976",
+        "goodsNo": 12922976,
+        "sdate": "2026-12-31",
+        "gaStrTalk": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡",
+            "eventCategory": "편성표",
+            "ga_prName": "[베르판] 팬탑 포터블 램프 VERPAN PANTOP Portable Lamp ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡",
+            "eventLabel": "[베르판] 팬탑 포터블 램프 VERPAN PANTOP Portable Lamp ",
+            "ga_prPs": "SC_2_2_4"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_4"
+          }
+        },
+        "time_img_url": "https://image2.lotteimall.com/goods/76/29/92/12922976_6.jpg/dims/resizemc/280x280/optimize",
+        "orderCount": 2439,
+        "gaStrList": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_편성상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[베르판] 팬탑 포터블 램프 VERPAN PANTOP Portable Lamp ",
+            "eventType": "product",
+            "eventAction": "라이브TV_편성상품",
+            "eventLabel": "[베르판] 팬탑 포터블 램프 VERPAN PANTOP Portable Lamp ",
+            "ga_prPs": "SC_2_2_3",
+            "ga_prPr": "255,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_3"
+          }
+        },
+        "relatedAdd": [],
+        "alarmLinkAttr": "L_03_12922976",
+        "edate": "2026-12-31",
+        "soldOut": "N",
+        "tempSwagStr": "",
+        "goodsType": "00",
+        "price_orig": "300,000",
+        "ja_flag": "Y",
+        "img_url": "https://image2.lotteimall.com/goods/76/29/92/12922976_13.jpg/dims/resizemc/640x360/optimize",
+        "byrAgeLmtCd": "0",
+        "etime": "22:50",
+        "name": "[베르판] 팬탑 포터블 램프 VERPAN PANTOP Portable Lamp ",
+        "idx": 14,
+        "rglrSbscTxt": ""
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261231_356113_R1",
+      "start_time": "20:45",
+      "end_time": "22:50",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12924437",
+      "product_name": "[베르판] VP 글로브 펜던트 400 VP Globe Pendant (설치비포함)",
+      "brand_name": "베르판",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 2820000,
+      "sale_price": 2397000,
+      "benefit_price": 2397000,
+      "discount_rate": 15,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/37/44/92/12924437_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12924437",
+      "raw": {
+        "goodsNo": 12924437,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12924437",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[베르판] VP 글로브 펜던트 400 VP Globe Pendant (설치비포함) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[베르판] VP 글로브 펜던트 400 VP Globe Pendant (설치비포함) ",
+            "ga_prPs": "SC_2_3_16",
+            "ga_prPr": "2,397,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_16"
+          }
+        },
+        "price_disc": "2,397,000",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매",
+        "price_orig": "2,820,000",
+        "img_url": "https://image2.lotteimall.com/goods/37/44/92/12924437_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[베르판] VP 글로브 펜던트 400 VP Globe Pendant (설치비포함) "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20261231_356113_R2",
+      "start_time": "20:45",
+      "end_time": "22:50",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12924414",
+      "product_name": "[베르판] VP 글로브 펜던트 280 VP Globe Pendant (설치비포함)",
+      "brand_name": "베르판",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 1800000,
+      "sale_price": 1530000,
+      "benefit_price": 1530000,
+      "discount_rate": 15,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/14/44/92/12924414_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12924414",
+      "raw": {
+        "goodsNo": 12924414,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12924414",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[베르판] VP 글로브 펜던트 280 VP Globe Pendant (설치비포함) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[베르판] VP 글로브 펜던트 280 VP Globe Pendant (설치비포함) ",
+            "ga_prPs": "SC_2_3_17",
+            "ga_prPr": "1,530,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_17"
+          }
+        },
+        "price_disc": "1,530,000",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매",
+        "price_orig": "1,800,000",
+        "img_url": "https://image2.lotteimall.com/goods/14/44/92/12924414_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[베르판] VP 글로브 펜던트 280 VP Globe Pendant (설치비포함) "
+      }
+    }
+  ],
+  "adapter_version": "1.1.0",
+  "crawled_at": "2026-12-19T06:22:09.672+09:00",
+  "total_items": 17
+}

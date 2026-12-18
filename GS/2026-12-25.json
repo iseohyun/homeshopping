@@ -1,0 +1,2866 @@
+{
+  "channel_code": "GS",
+  "channel_name": "GS샵",
+  "broadcast_date": "2026-12-25",
+  "source_url": "https://www.gsshop.com/main/broadSchedule?mseq=W00323&mainYn=Y&naviId=323&broadDate=20261225",
+  "total_broadcasts": 30,
+  "items": [
+    {
+      "broadcast_id": "GS_20261225_20261225010000_665706_0",
+      "start_time": "01:00",
+      "end_time": "02:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1128844565",
+      "product_name": "오브제 워시콤보 스팀+미니워시 FH25ESX,FH25GSX",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 5230000,
+      "sale_price": 5230000,
+      "benefit_price": 5230000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/28/84/1128844565_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1128844565&lseq=397375&pgmID=665706&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20261225010000_665706",
+        "broadType": "LIVE",
+        "startAttr": "20261225010000",
+        "endAttr": "20261225020000",
+        "prdCd": "1128844565",
+        "rating": "4.8점",
+        "reviewCnt": "15건",
+        "benefits": [
+          "무료배송",
+          "무이자"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225010000_665706_1",
+      "start_time": "01:00",
+      "end_time": "02:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1128857491",
+      "product_name": "오브제 워시콤보 스팀 세탁건조기 FH25ES,FH25GS",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 4580000,
+      "sale_price": 4580000,
+      "benefit_price": 4580000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1128857491/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1128857491&lseq=397375&pgmID=665706&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225010000_665706",
+        "broadType": "LIVE",
+        "startAttr": "20261225010000",
+        "endAttr": "20261225020000",
+        "prdCd": "1128857491",
+        "rating": "5.0점",
+        "reviewCnt": "7건",
+        "benefits": [
+          "무료배송",
+          "무이자"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225010000_665706_2",
+      "start_time": "01:00",
+      "end_time": "02:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1129040133",
+      "product_name": "트롬 오브제컬렉션 미니워시 4KG FX4EC FX4GC",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 1000000,
+      "sale_price": 1000000,
+      "benefit_price": 1000000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1129040133/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1129040133&lseq=397375&pgmID=665706&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225010000_665706",
+        "broadType": "LIVE",
+        "startAttr": "20261225010000",
+        "endAttr": "20261225020000",
+        "prdCd": "1129040133",
+        "rating": null,
+        "reviewCnt": null,
+        "benefits": [
+          "무료배송"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225020000_673350_0",
+      "start_time": "02:00",
+      "end_time": "03:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1101748451",
+      "product_name": "[복잡한 자동차 구매, 한번에 해결] 카라고 맞춤형 구매/이용 솔루션",
+      "brand_name": "복잡한 자동차 구매, 한번에 해결",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 40,
+      "sale_price": 40,
+      "benefit_price": 40,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/01/74/1101748451_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1101748451&lseq=397375&pgmID=673350&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20261225020000_673350",
+        "broadType": "LIVE",
+        "startAttr": "20261225020000",
+        "endAttr": "20261225030000",
+        "prdCd": "1101748451",
+        "rating": "4.0점",
+        "reviewCnt": "4건",
+        "benefits": []
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225025100_667198_0",
+      "start_time": "02:51",
+      "end_time": "03:11",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1134533948",
+      "product_name": "콘드로이친 1200 콘레이티+MBP+K2 12개월분 + 글루타치온 1박스(30매) 더",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 329000,
+      "sale_price": 329000,
+      "benefit_price": 329000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/34/53/1134533948_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1134533948&lseq=397375&pgmID=667198&mseq=W00323-C_ALL_MYSHOP-PRD",
+      "raw": {
+        "pgmInfo": "20261225025100_667198",
+        "broadType": "DATA",
+        "startAttr": "20261225025100",
+        "endAttr": "20261225031100",
+        "prdCd": "1134533948",
+        "rating": "4.7점",
+        "reviewCnt": "268건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225025100_667198_1",
+      "start_time": "02:51",
+      "end_time": "03:11",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1068196890",
+      "product_name": "콘드로이친 1200 콘레이티+MBP+K2 6개월분",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 199000,
+      "sale_price": 199000,
+      "benefit_price": 199000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1068196890/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1068196890&lseq=397375&pgmID=667198&mseq=W00323-C_ALL_MYSHOP-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225025100_667198",
+        "broadType": "DATA",
+        "startAttr": "20261225025100",
+        "endAttr": "20261225031100",
+        "prdCd": "1068196890",
+        "rating": "4.6점",
+        "reviewCnt": "716건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225030000_673351_0",
+      "start_time": "03:00",
+      "end_time": "04:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1142481273",
+      "product_name": "24K볼륨베르나반지세트+(방송)총3캐럿테니스쌍지+24K펜던트목걸이3종+24K포나인클로버2종+24K천연석팔찌1종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 898000,
+      "sale_price": 898000,
+      "benefit_price": 898000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/42/48/1142481273_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1142481273&lseq=397375&pgmID=673351&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20261225030000_673351",
+        "broadType": "LIVE",
+        "startAttr": "20261225030000",
+        "endAttr": "20261225040000",
+        "prdCd": "1142481273",
+        "rating": "4.2점",
+        "reviewCnt": "16건",
+        "benefits": [
+          "무료배송",
+          "무이자"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225030000_673351_1",
+      "start_time": "03:00",
+      "end_time": "04:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1142550016",
+      "product_name": "24K볼륨글로리하트귀걸이+(방송)24K펜던트목걸이3종+24K포나인클로버2종+24K천연석팔찌1종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 799000,
+      "sale_price": 799000,
+      "benefit_price": 799000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1142550016/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1142550016&lseq=397375&pgmID=673351&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225030000_673351",
+        "broadType": "LIVE",
+        "startAttr": "20261225030000",
+        "endAttr": "20261225040000",
+        "prdCd": "1142550016",
+        "rating": "3.6점",
+        "reviewCnt": "5건",
+        "benefits": [
+          "무료배송",
+          "무이자"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225030000_673351_2",
+      "start_time": "03:00",
+      "end_time": "04:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1142559082",
+      "product_name": "24K볼륨글로리하트목걸이+(방송)24K펜던트목걸이3종+24K포나인클로버2종+24K천연석팔찌1종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 2790000,
+      "sale_price": 2790000,
+      "benefit_price": 2790000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1142559082/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1142559082&lseq=397375&pgmID=673351&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225030000_673351",
+        "broadType": "LIVE",
+        "startAttr": "20261225030000",
+        "endAttr": "20261225040000",
+        "prdCd": "1142559082",
+        "rating": null,
+        "reviewCnt": null,
+        "benefits": [
+          "무료배송",
+          "무이자"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225030000_673351_3",
+      "start_time": "03:00",
+      "end_time": "04:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1142560162",
+      "product_name": "24K볼륨글로리하트팔찌+(방송)24K펜던트목걸이3종+24K포나인클로버2종+24K천연석팔찌1종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 1590000,
+      "sale_price": 1590000,
+      "benefit_price": 1590000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1142560162/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1142560162&lseq=397375&pgmID=673351&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225030000_673351",
+        "broadType": "LIVE",
+        "startAttr": "20261225030000",
+        "endAttr": "20261225040000",
+        "prdCd": "1142560162",
+        "rating": "5.0점",
+        "reviewCnt": "1건",
+        "benefits": [
+          "무료배송",
+          "무이자"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225030000_673351_4",
+      "start_time": "03:00",
+      "end_time": "04:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1142560313",
+      "product_name": "24K볼륨베르나뱅글팔찌+(방송)24K펜던트목걸이3종+24K포나인클로버2종+24K천연석팔찌1종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 2190000,
+      "sale_price": 2190000,
+      "benefit_price": 2190000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1142560313/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1142560313&lseq=397375&pgmID=673351&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225030000_673351",
+        "broadType": "LIVE",
+        "startAttr": "20261225030000",
+        "endAttr": "20261225040000",
+        "prdCd": "1142560313",
+        "rating": null,
+        "reviewCnt": null,
+        "benefits": [
+          "무료배송",
+          "무이자"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225030000_673351_5",
+      "start_time": "03:00",
+      "end_time": "04:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1142560912",
+      "product_name": "24K볼륨베르나반지",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 599000,
+      "sale_price": 599000,
+      "benefit_price": 599000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1142560912/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1142560912&lseq=397375&pgmID=673351&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225030000_673351",
+        "broadType": "LIVE",
+        "startAttr": "20261225030000",
+        "endAttr": "20261225040000",
+        "prdCd": "1142560912",
+        "rating": null,
+        "reviewCnt": null,
+        "benefits": [
+          "무료배송",
+          "무이자"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225030000_673351_6",
+      "start_time": "03:00",
+      "end_time": "04:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1142561217",
+      "product_name": "24K순금펜던트목걸이1종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 399000,
+      "sale_price": 399000,
+      "benefit_price": 399000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1142561217/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1142561217&lseq=397375&pgmID=673351&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225030000_673351",
+        "broadType": "LIVE",
+        "startAttr": "20261225030000",
+        "endAttr": "20261225040000",
+        "prdCd": "1142561217",
+        "rating": null,
+        "reviewCnt": null,
+        "benefits": [
+          "무료배송",
+          "무이자"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225040000_673352_0",
+      "start_time": "04:00",
+      "end_time": "04:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1132139291",
+      "product_name": "26FW 캐시울 핸드메이드 숄코트 [런칭 가격 189,900원]",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 149900,
+      "sale_price": 149900,
+      "benefit_price": 149900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/32/13/1132139291_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1132139291&lseq=397375&pgmID=673352&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20261225040000_673352",
+        "broadType": "LIVE",
+        "startAttr": "20261225040000",
+        "endAttr": "20261225043000",
+        "prdCd": "1132139291",
+        "rating": "4.3점",
+        "reviewCnt": "56건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225040000_673352_1",
+      "start_time": "04:00",
+      "end_time": "04:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1132138391",
+      "product_name": "26FW 윈터 기모 배럴 팬츠 [런칭 가격 69,900원]",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1132138391/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1132138391&lseq=397375&pgmID=673352&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225040000_673352",
+        "broadType": "LIVE",
+        "startAttr": "20261225040000",
+        "endAttr": "20261225043000",
+        "prdCd": "1132138391",
+        "rating": "4.5점",
+        "reviewCnt": "122건",
+        "benefits": [
+          "무료배송",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225043000_673353_0",
+      "start_time": "04:30",
+      "end_time": "05:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1139134946",
+      "product_name": "[해운대] 하운드 호텔 4인 2박 / 객실 + 조식 + 루프탑 무제한 수영장 + 주중 22시간 스테이",
+      "brand_name": "해운대",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 348000,
+      "sale_price": 348000,
+      "benefit_price": 348000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/39/13/1139134946_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1139134946&lseq=397375&pgmID=673353&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20261225043000_673353",
+        "broadType": "LIVE",
+        "startAttr": "20261225043000",
+        "endAttr": "20261225050000",
+        "prdCd": "1139134946",
+        "rating": null,
+        "reviewCnt": null,
+        "benefits": [
+          "무이자"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225043000_673353_1",
+      "start_time": "04:30",
+      "end_time": "05:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1139173732",
+      "product_name": "[해운대] 하운드 호텔 3인 2박 / 객실 + 조식 + 루프탑 무제한 수영장 + 주중 22시간 스테이",
+      "brand_name": "해운대",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 288000,
+      "sale_price": 288000,
+      "benefit_price": 288000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1139173732/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1139173732&lseq=397375&pgmID=673353&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225043000_673353",
+        "broadType": "LIVE",
+        "startAttr": "20261225043000",
+        "endAttr": "20261225050000",
+        "prdCd": "1139173732",
+        "rating": null,
+        "reviewCnt": null,
+        "benefits": [
+          "무이자"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225043000_673353_2",
+      "start_time": "04:30",
+      "end_time": "05:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1139173817",
+      "product_name": "[해운대] 하운드 호텔 2인 2박 / 객실 + 조식 + 루프탑 무제한 수영장 + 주중 22시간 스테이",
+      "brand_name": "해운대",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 209000,
+      "sale_price": 209000,
+      "benefit_price": 209000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1139173817/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1139173817&lseq=397375&pgmID=673353&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225043000_673353",
+        "broadType": "LIVE",
+        "startAttr": "20261225043000",
+        "endAttr": "20261225050000",
+        "prdCd": "1139173817",
+        "rating": null,
+        "reviewCnt": null,
+        "benefits": [
+          "무이자"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225043000_673353_3",
+      "start_time": "04:30",
+      "end_time": "05:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1139173957",
+      "product_name": "[해운대] 하운드 호텔 4인 1박 / 객실 + 조식 + 루프탑 무제한 수영장 + 주중 22시간 스테이",
+      "brand_name": "해운대",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 179000,
+      "sale_price": 179000,
+      "benefit_price": 179000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1139173957/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1139173957&lseq=397375&pgmID=673353&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225043000_673353",
+        "broadType": "LIVE",
+        "startAttr": "20261225043000",
+        "endAttr": "20261225050000",
+        "prdCd": "1139173957",
+        "rating": null,
+        "reviewCnt": null,
+        "benefits": [
+          "무이자"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225043000_673353_4",
+      "start_time": "04:30",
+      "end_time": "05:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1139173974",
+      "product_name": "[해운대] 하운드 호텔 3인 1박 / 객실 + 조식 + 루프탑 무제한 수영장 + 주중 22시간 스테이",
+      "brand_name": "해운대",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 149000,
+      "sale_price": 149000,
+      "benefit_price": 149000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1139173974/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1139173974&lseq=397375&pgmID=673353&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225043000_673353",
+        "broadType": "LIVE",
+        "startAttr": "20261225043000",
+        "endAttr": "20261225050000",
+        "prdCd": "1139173974",
+        "rating": null,
+        "reviewCnt": null,
+        "benefits": [
+          "무이자"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225043000_673353_5",
+      "start_time": "04:30",
+      "end_time": "05:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1139174037",
+      "product_name": "[해운대] 하운드 호텔 2인 1박 / 객실 + 조식 + 루프탑 무제한 수영장 + 주중 22시간 스테이",
+      "brand_name": "해운대",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 109000,
+      "sale_price": 109000,
+      "benefit_price": 109000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1139174037/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1139174037&lseq=397375&pgmID=673353&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225043000_673353",
+        "broadType": "LIVE",
+        "startAttr": "20261225043000",
+        "endAttr": "20261225050000",
+        "prdCd": "1139174037",
+        "rating": null,
+        "reviewCnt": null,
+        "benefits": [
+          "무이자"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225045400_667206_0",
+      "start_time": "04:54",
+      "end_time": "05:34",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1127285887",
+      "product_name": "스마일 링클패치 방송구성 (총460패치 / 체험분 10패치 포함)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 69900,
+      "sale_price": 69900,
+      "benefit_price": 69900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/27/28/1127285887_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1127285887&lseq=397375&pgmID=667206&mseq=W00323-C_ALL_MYSHOP-PRD",
+      "raw": {
+        "pgmInfo": "20261225045400_667206",
+        "broadType": "DATA",
+        "startAttr": "20261225045400",
+        "endAttr": "20261225053400",
+        "prdCd": "1127285887",
+        "rating": "4.6점",
+        "reviewCnt": "200건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225050000_673354_0",
+      "start_time": "05:00",
+      "end_time": "06:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1095180797",
+      "product_name": "플리스 기모 밴딩팬츠 4종 [런칭 가격 79,900원]",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/10/95/18/1095180797_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1095180797&lseq=397375&pgmID=673354&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20261225050000_673354",
+        "broadType": "LIVE",
+        "startAttr": "20261225050000",
+        "endAttr": "20261225060000",
+        "prdCd": "1095180797",
+        "rating": "4.2점",
+        "reviewCnt": "274건",
+        "benefits": [
+          "무료배송",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225053500_667208_0",
+      "start_time": "05:35",
+      "end_time": "05:55",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1142550776",
+      "product_name": "꽃게액젓 500ml x 6병",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 46900,
+      "sale_price": 46900,
+      "benefit_price": 46900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1142550776/1/550",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1142550776&lseq=397375&pgmID=667208&mseq=W00323-C_ALL_MYSHOP-PRD",
+      "raw": {
+        "pgmInfo": "20261225053500_667208",
+        "broadType": "DATA",
+        "startAttr": "20261225053500",
+        "endAttr": "20261225055500",
+        "prdCd": "1142550776",
+        "rating": null,
+        "reviewCnt": null,
+        "benefits": [
+          "무료배송"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225060000_665707_0",
+      "start_time": "06:00",
+      "end_time": "07:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1143503274",
+      "product_name": "26FW 최신상 남성용 패딩본딩 반반팬츠 2종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 109000,
+      "sale_price": 98100,
+      "benefit_price": 98100,
+      "discount_rate": 10,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/43/50/1143503274_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1143503274&lseq=397375&pgmID=665707&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20261225060000_665707",
+        "broadType": "LIVE",
+        "startAttr": "20261225060000",
+        "endAttr": "20261225071500",
+        "prdCd": "1143503274",
+        "rating": "4.7점",
+        "reviewCnt": "19건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225060000_665707_1",
+      "start_time": "06:00",
+      "end_time": "07:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1143503633",
+      "product_name": "26FW 최신상 여성용 패딩본딩 반반팬츠 2종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 109000,
+      "sale_price": 98100,
+      "benefit_price": 98100,
+      "discount_rate": 10,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1143503633/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1143503633&lseq=397375&pgmID=665707&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225060000_665707",
+        "broadType": "LIVE",
+        "startAttr": "20261225060000",
+        "endAttr": "20261225071500",
+        "prdCd": "1143503633",
+        "rating": "4.5점",
+        "reviewCnt": "21건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225060000_665707_2",
+      "start_time": "06:00",
+      "end_time": "07:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1140173389",
+      "product_name": "26FW 최신상 남성용 융기모 본딩바지 3종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 129000,
+      "sale_price": 116100,
+      "benefit_price": 116100,
+      "discount_rate": 10,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1140173389/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1140173389&lseq=397375&pgmID=665707&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225060000_665707",
+        "broadType": "LIVE",
+        "startAttr": "20261225060000",
+        "endAttr": "20261225071500",
+        "prdCd": "1140173389",
+        "rating": "4.6점",
+        "reviewCnt": "231건",
+        "benefits": [
+          "무료배송",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225060000_665707_3",
+      "start_time": "06:00",
+      "end_time": "07:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1140173854",
+      "product_name": "26FW 최신상 여성용 융기모 본딩바지 3종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 129000,
+      "sale_price": 116100,
+      "benefit_price": 116100,
+      "discount_rate": 10,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1140173854/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1140173854&lseq=397375&pgmID=665707&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225060000_665707",
+        "broadType": "LIVE",
+        "startAttr": "20261225060000",
+        "endAttr": "20261225071500",
+        "prdCd": "1140173854",
+        "rating": "4.6점",
+        "reviewCnt": "88건",
+        "benefits": [
+          "무료배송",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225063600_667211_0",
+      "start_time": "06:36",
+      "end_time": "07:36",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1133046341",
+      "product_name": "26FW 소프트 모달 브라탑 3종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 39900,
+      "sale_price": 39900,
+      "benefit_price": 39900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/33/04/1133046341_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1133046341&lseq=397375&pgmID=667211&mseq=W00323-C_ALL_MYSHOP-PRD",
+      "raw": {
+        "pgmInfo": "20261225063600_667211",
+        "broadType": "DATA",
+        "startAttr": "20261225063600",
+        "endAttr": "20261225073600",
+        "prdCd": "1133046341",
+        "rating": "4.1점",
+        "reviewCnt": "336건",
+        "benefits": [
+          "무료배송",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225071500_665708_0",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1135951321",
+      "product_name": "26년 FW 최신상 남성 플리스 집업 4종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 69000,
+      "sale_price": 69000,
+      "benefit_price": 69000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/35/95/1135951321_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1135951321&lseq=397375&pgmID=665708&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20261225071500_665708",
+        "broadType": "LIVE",
+        "startAttr": "20261225071500",
+        "endAttr": "20261225081500",
+        "prdCd": "1135951321",
+        "rating": "4.7점",
+        "reviewCnt": "111건",
+        "benefits": [
+          "무료배송",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225071500_665708_1",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1135951634",
+      "product_name": "26년 FW 최신상 여성 플리스 집업티 4종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 69000,
+      "sale_price": 69000,
+      "benefit_price": 69000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1135951634/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1135951634&lseq=397375&pgmID=665708&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225071500_665708",
+        "broadType": "LIVE",
+        "startAttr": "20261225071500",
+        "endAttr": "20261225081500",
+        "prdCd": "1135951634",
+        "rating": "4.7점",
+        "reviewCnt": "28건",
+        "benefits": [
+          "무료배송",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225071500_665708_2",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1136337754",
+      "product_name": "26년 FW 최신상 남성 클라우드 웜 양면기모 티셔츠 5종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 49000,
+      "sale_price": 49000,
+      "benefit_price": 49000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1136337754/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1136337754&lseq=397375&pgmID=665708&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225071500_665708",
+        "broadType": "LIVE",
+        "startAttr": "20261225071500",
+        "endAttr": "20261225081500",
+        "prdCd": "1136337754",
+        "rating": "4.5점",
+        "reviewCnt": "21건",
+        "benefits": [
+          "무료배송",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225071500_665708_3",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1136337773",
+      "product_name": "26년 FW 최신상 여성 클라우드 웜 양면기모 티셔츠 5종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 49000,
+      "sale_price": 49000,
+      "benefit_price": 49000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1136337773/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1136337773&lseq=397375&pgmID=665708&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225071500_665708",
+        "broadType": "LIVE",
+        "startAttr": "20261225071500",
+        "endAttr": "20261225081500",
+        "prdCd": "1136337773",
+        "rating": "4.2점",
+        "reviewCnt": "13건",
+        "benefits": [
+          "무료배송",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225092500_665710_0",
+      "start_time": "09:25",
+      "end_time": "10:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1142987291",
+      "product_name": "2026년[최신상] 도미나스 크림 시즌7(7세대) VIP 패키지+스팟앰플3통최다+체험분최대용량",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 159000,
+      "sale_price": 159000,
+      "benefit_price": 159000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/42/98/1142987291_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1142987291&lseq=397375&pgmID=665710&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20261225092500_665710",
+        "broadType": "LIVE",
+        "startAttr": "20261225092500",
+        "endAttr": "20261225102500",
+        "prdCd": "1142987291",
+        "rating": "4.7점",
+        "reviewCnt": "114건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225092500_665710_1",
+      "start_time": "09:25",
+      "end_time": "10:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1129390619",
+      "product_name": "2026 최신상 트라넥삼산 크림 [도미나스] 크림 7세대 기본구성",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 119000,
+      "sale_price": 119000,
+      "benefit_price": 119000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1129390619/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1129390619&lseq=397375&pgmID=665710&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225092500_665710",
+        "broadType": "LIVE",
+        "startAttr": "20261225092500",
+        "endAttr": "20261225102500",
+        "prdCd": "1129390619",
+        "rating": "4.7점",
+        "reviewCnt": "11,951건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225092500_665710_2",
+      "start_time": "09:25",
+      "end_time": "10:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1129389733",
+      "product_name": "2026최신상 트라넥삼산 크림 [도미나스] 크림 7세대 단품",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 70000,
+      "sale_price": 70000,
+      "benefit_price": 70000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1129389733/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1129389733&lseq=397375&pgmID=665710&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225092500_665710",
+        "broadType": "LIVE",
+        "startAttr": "20261225092500",
+        "endAttr": "20261225102500",
+        "prdCd": "1129389733",
+        "rating": "4.7점",
+        "reviewCnt": "11,266건",
+        "benefits": [
+          "무료배송",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225093600_667214_0",
+      "start_time": "09:36",
+      "end_time": "10:36",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1108270089",
+      "product_name": "기미케어쿠션] 도미나스 쿠션시즌2 GS단독 본품2+리필4(총6개용량)+트라넥삼산 마스크팩 2박스(8매)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/08/27/1108270089_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1108270089&lseq=397375&pgmID=667214&mseq=W00323-C_ALL_MYSHOP-PRD",
+      "raw": {
+        "pgmInfo": "20261225093600_667214",
+        "broadType": "DATA",
+        "startAttr": "20261225093600",
+        "endAttr": "20261225103600",
+        "prdCd": "1108270089",
+        "rating": "4.5점",
+        "reviewCnt": "315건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225113500_665712_0",
+      "start_time": "11:35",
+      "end_time": "12:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1141407415",
+      "product_name": "[GS단독] 아이다 단백질 100 랩핑 크림 기본 패키지",
+      "brand_name": "GS단독",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 159000,
+      "sale_price": 159000,
+      "benefit_price": 159000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/41/40/1141407415_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1141407415&lseq=397375&pgmID=665712&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20261225113500_665712",
+        "broadType": "LIVE",
+        "startAttr": "20261225113500",
+        "endAttr": "20261225123500",
+        "prdCd": "1141407415",
+        "rating": "4.7점",
+        "reviewCnt": "899건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225113500_665712_1",
+      "start_time": "11:35",
+      "end_time": "12:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1141052972",
+      "product_name": "단백질 100 랩핑 크림 1통 (80ml)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 112000,
+      "sale_price": 112000,
+      "benefit_price": 112000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1141052972/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1141052972&lseq=397375&pgmID=665712&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225113500_665712",
+        "broadType": "LIVE",
+        "startAttr": "20261225113500",
+        "endAttr": "20261225123500",
+        "prdCd": "1141052972",
+        "rating": "4.7점",
+        "reviewCnt": "899건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225113600_667216_0",
+      "start_time": "11:36",
+      "end_time": "12:36",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1137753061",
+      "product_name": "26FW 이태리 램스킨 헝가리 구스 다운",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 349000,
+      "sale_price": 349000,
+      "benefit_price": 349000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/37/75/1137753061_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1137753061&lseq=397375&pgmID=667216&mseq=W00323-C_ALL_MYSHOP-PRD",
+      "raw": {
+        "pgmInfo": "20261225113600_667216",
+        "broadType": "DATA",
+        "startAttr": "20261225113600",
+        "endAttr": "20261225123600",
+        "prdCd": "1137753061",
+        "rating": "4.7점",
+        "reviewCnt": "322건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225133000_665714_0",
+      "start_time": "13:30",
+      "end_time": "14:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1137274121",
+      "product_name": "캡슐레이션효소 12박스+무선 텀블러 블렌더+카무트효소G 1박스",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 418000,
+      "sale_price": 418000,
+      "benefit_price": 418000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/37/27/1137274121_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1137274121&lseq=397375&pgmID=665714&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20261225133000_665714",
+        "broadType": "LIVE",
+        "startAttr": "20261225133000",
+        "endAttr": "20261225143000",
+        "prdCd": "1137274121",
+        "rating": "4.7점",
+        "reviewCnt": "778건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225143000_665715_0",
+      "start_time": "14:30",
+      "end_time": "15:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1080423917",
+      "product_name": "F25 ACE 무선 습건식 청소기",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 799000,
+      "sale_price": 799000,
+      "benefit_price": 799000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/10/80/42/1080423917_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1080423917&lseq=397375&pgmID=665715&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20261225143000_665715",
+        "broadType": "LIVE",
+        "startAttr": "20261225143000",
+        "endAttr": "20261225153000",
+        "prdCd": "1080423917",
+        "rating": "4.6점",
+        "reviewCnt": "852건",
+        "benefits": [
+          "무료배송"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225163000_665717_0",
+      "start_time": "16:30",
+      "end_time": "17:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1107928676",
+      "product_name": "관절엔 콘드로이친1200 12개월분 + 주영 오메가 2개월분",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 648000,
+      "sale_price": 648000,
+      "benefit_price": 648000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/07/92/1107928676_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1107928676&lseq=397375&pgmID=665717&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20261225163000_665717",
+        "broadType": "LIVE",
+        "startAttr": "20261225163000",
+        "endAttr": "20261225173000",
+        "prdCd": "1107928676",
+        "rating": "4.8점",
+        "reviewCnt": "6,110건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225163000_665717_1",
+      "start_time": "16:30",
+      "end_time": "17:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1048083327",
+      "product_name": "관절엔 콘드로이친1200 8개월분 (900mg x 60정 x 8박스)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 459000,
+      "sale_price": 459000,
+      "benefit_price": 459000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1048083327/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1048083327&lseq=397375&pgmID=665717&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225163000_665717",
+        "broadType": "LIVE",
+        "startAttr": "20261225163000",
+        "endAttr": "20261225173000",
+        "prdCd": "1048083327",
+        "rating": "4.7점",
+        "reviewCnt": "15,411건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225163000_665717_2",
+      "start_time": "16:30",
+      "end_time": "17:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1048082713",
+      "product_name": "관절엔 콘드로이친1200 4개월분 (900mg x 60정 x 4박스)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 268000,
+      "sale_price": 268000,
+      "benefit_price": 268000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1048082713/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1048082713&lseq=397375&pgmID=665717&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225163000_665717",
+        "broadType": "LIVE",
+        "startAttr": "20261225163000",
+        "endAttr": "20261225173000",
+        "prdCd": "1048082713",
+        "rating": "4.7점",
+        "reviewCnt": "12,556건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225163000_665717_3",
+      "start_time": "16:30",
+      "end_time": "17:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "91022677",
+      "product_name": "관절엔 콘드로이친1200 1개월분 (900mg x 60정 x 1박스)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 99000,
+      "sale_price": 99000,
+      "benefit_price": 99000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/91022677/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=91022677&lseq=397375&pgmID=665717&mseq=W00323-C_ALL_LIVE-WITH_PRD",
+      "raw": {
+        "pgmInfo": "20261225163000_665717",
+        "broadType": "LIVE",
+        "startAttr": "20261225163000",
+        "endAttr": "20261225173000",
+        "prdCd": "91022677",
+        "rating": "4.7점",
+        "reviewCnt": "10,794건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225163800_667223_0",
+      "start_time": "16:38",
+      "end_time": "17:38",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1105090167",
+      "product_name": "더컬패키지 GP201미용실고데기+GP103CV핑크미니고데기+블랙파우치 3종모두 파격가",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 269000,
+      "sale_price": 269000,
+      "benefit_price": 269000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/05/09/1105090167_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1105090167&lseq=397375&pgmID=667223&mseq=W00323-C_ALL_MYSHOP-PRD",
+      "raw": {
+        "pgmInfo": "20261225163800_667223",
+        "broadType": "DATA",
+        "startAttr": "20261225163800",
+        "endAttr": "20261225173800",
+        "prdCd": "1105090167",
+        "rating": "4.7점",
+        "reviewCnt": "1,609건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225163800_667223_1",
+      "start_time": "16:38",
+      "end_time": "17:38",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1105090509",
+      "product_name": "더컬패키지 GP201미용실고데기+GP103CV퍼플미니고데기+블랙파우치 3종모두 파격가",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 269000,
+      "sale_price": 269000,
+      "benefit_price": 269000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1105090509/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1105090509&lseq=397375&pgmID=667223&mseq=W00323-C_ALL_MYSHOP-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225163800_667223",
+        "broadType": "DATA",
+        "startAttr": "20261225163800",
+        "endAttr": "20261225173800",
+        "prdCd": "1105090509",
+        "rating": "4.7점",
+        "reviewCnt": "1,609건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225173800_667224_0",
+      "start_time": "17:38",
+      "end_time": "18:38",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1137830665",
+      "product_name": "빨아쓰는 천연양모 100% 침구풀세트 SK 세탁망 증정",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 422000,
+      "sale_price": 422000,
+      "benefit_price": 422000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1137830665/1/550",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1137830665&lseq=397375&pgmID=667224&mseq=W00323-C_ALL_MYSHOP-PRD",
+      "raw": {
+        "pgmInfo": "20261225173800_667224",
+        "broadType": "DATA",
+        "startAttr": "20261225173800",
+        "endAttr": "20261225183800",
+        "prdCd": "1137830665",
+        "rating": "4.4점",
+        "reviewCnt": "314건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225173800_667224_1",
+      "start_time": "17:38",
+      "end_time": "18:38",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1137831227",
+      "product_name": "빨아쓰는 천연양모 100% 침구풀세트 Q 세탁망 증정",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 387000,
+      "sale_price": 387000,
+      "benefit_price": 387000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1137831227/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1137831227&lseq=397375&pgmID=667224&mseq=W00323-C_ALL_MYSHOP-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225173800_667224",
+        "broadType": "DATA",
+        "startAttr": "20261225173800",
+        "endAttr": "20261225183800",
+        "prdCd": "1137831227",
+        "rating": "4.4점",
+        "reviewCnt": "314건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225173800_667224_2",
+      "start_time": "17:38",
+      "end_time": "18:38",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1137831502",
+      "product_name": "빨아쓰는 천연양모 100% 침구풀세트 SS 세탁망 증정",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 314000,
+      "sale_price": 314000,
+      "benefit_price": 314000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1137831502/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1137831502&lseq=397375&pgmID=667224&mseq=W00323-C_ALL_MYSHOP-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225173800_667224",
+        "broadType": "DATA",
+        "startAttr": "20261225173800",
+        "endAttr": "20261225183800",
+        "prdCd": "1137831502",
+        "rating": "4.4점",
+        "reviewCnt": "314건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225183000_665719_0",
+      "start_time": "18:30",
+      "end_time": "19:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1099632588",
+      "product_name": "[SS+SS 세탁망] 라뽐므 순면 40수 구스 이불 슈퍼싱글2장+세탁망",
+      "brand_name": "SS+SS 세탁망",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 169900,
+      "sale_price": 169900,
+      "benefit_price": 169900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1099632588/1/550",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1099632588&lseq=397375&pgmID=665719&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20261225183000_665719",
+        "broadType": "LIVE",
+        "startAttr": "20261225183000",
+        "endAttr": "20261225193000",
+        "prdCd": "1099632588",
+        "rating": "4.4점",
+        "reviewCnt": "258건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225183000_665719_1",
+      "start_time": "18:30",
+      "end_time": "19:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1099632700",
+      "product_name": "[Q+Q 세탁망] 라뽐므 순면 40수 구스 이불 퀸2장+세탁망",
+      "brand_name": "Q+Q 세탁망",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 189900,
+      "sale_price": 189900,
+      "benefit_price": 189900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1099632700/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1099632700&lseq=397375&pgmID=665719&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225183000_665719",
+        "broadType": "LIVE",
+        "startAttr": "20261225183000",
+        "endAttr": "20261225193000",
+        "prdCd": "1099632700",
+        "rating": "4.5점",
+        "reviewCnt": "302건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225183000_665719_2",
+      "start_time": "18:30",
+      "end_time": "19:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1099632838",
+      "product_name": "[K+K 세탁망] 라뽐므 순면 40수 구스 이불 킹2장+세탁망",
+      "brand_name": "K+K 세탁망",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 209900,
+      "sale_price": 209900,
+      "benefit_price": 209900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1099632838/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1099632838&lseq=397375&pgmID=665719&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225183000_665719",
+        "broadType": "LIVE",
+        "startAttr": "20261225183000",
+        "endAttr": "20261225193000",
+        "prdCd": "1099632838",
+        "rating": "4.4점",
+        "reviewCnt": "202건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225183800_667225_0",
+      "start_time": "18:38",
+      "end_time": "19:38",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1141665456",
+      "product_name": "[9+9] 다이어트 유산균 비에날씬 9박스+플러스 90포",
+      "brand_name": "9+9",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 548000,
+      "sale_price": 548000,
+      "benefit_price": 548000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/41/66/1141665456_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1141665456&lseq=397375&pgmID=667225&mseq=W00323-C_ALL_MYSHOP-PRD",
+      "raw": {
+        "pgmInfo": "20261225183800_667225",
+        "broadType": "DATA",
+        "startAttr": "20261225183800",
+        "endAttr": "20261225193800",
+        "prdCd": "1141665456",
+        "rating": "4.6점",
+        "reviewCnt": "350건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225183800_667225_1",
+      "start_time": "18:38",
+      "end_time": "19:38",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "67058129",
+      "product_name": "비에날씬 다이어트 모유유래 유산균 24주(6박스)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 376000,
+      "sale_price": 376000,
+      "benefit_price": 376000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/67058129/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=67058129&lseq=397375&pgmID=667225&mseq=W00323-C_ALL_MYSHOP-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225183800_667225",
+        "broadType": "DATA",
+        "startAttr": "20261225183800",
+        "endAttr": "20261225193800",
+        "prdCd": "67058129",
+        "rating": "4.6점",
+        "reviewCnt": "5,867건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225183800_667225_2",
+      "start_time": "18:38",
+      "end_time": "19:38",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "59006743",
+      "product_name": "비에날씬 다이어트 BNR17 모유유래 유산균 12주(3박스)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 198000,
+      "sale_price": 198000,
+      "benefit_price": 198000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/59006743/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=59006743&lseq=397375&pgmID=667225&mseq=W00323-C_ALL_MYSHOP-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225183800_667225",
+        "broadType": "DATA",
+        "startAttr": "20261225183800",
+        "endAttr": "20261225193800",
+        "prdCd": "59006743",
+        "rating": "4.6점",
+        "reviewCnt": "5,128건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225193000_665720_0",
+      "start_time": "19:30",
+      "end_time": "20:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1143674498",
+      "product_name": "가히 최신상 캐비어 멀티밤 CV 6주년 고객헌정구성",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 199000,
+      "sale_price": 199000,
+      "benefit_price": 199000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/43/67/1143674498_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1143674498&lseq=397375&pgmID=665720&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20261225193000_665720",
+        "broadType": "LIVE",
+        "startAttr": "20261225193000",
+        "endAttr": "20261225203500",
+        "prdCd": "1143674498",
+        "rating": "4.8점",
+        "reviewCnt": "1,038건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225193000_665720_1",
+      "start_time": "19:30",
+      "end_time": "20:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1143492128",
+      "product_name": "가히 캐비어밤 기본구성(본품5)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 165000,
+      "sale_price": 165000,
+      "benefit_price": 165000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1143492128/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1143492128&lseq=397375&pgmID=665720&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225193000_665720",
+        "broadType": "LIVE",
+        "startAttr": "20261225193000",
+        "endAttr": "20261225203500",
+        "prdCd": "1143492128",
+        "rating": "5.0점",
+        "reviewCnt": "24건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225193800_667226_0",
+      "start_time": "19:38",
+      "end_time": "20:38",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "61404630",
+      "product_name": "원스톱 인테리어 상담예약",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 35,
+      "sale_price": 35,
+      "benefit_price": 35,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://static.m-gs.kr/image/61/40/61404630_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=61404630&lseq=397375&pgmID=667226&mseq=W00323-C_ALL_MYSHOP-PRD",
+      "raw": {
+        "pgmInfo": "20261225193800_667226",
+        "broadType": "DATA",
+        "startAttr": "20261225193800",
+        "endAttr": "20261225203800",
+        "prdCd": "61404630",
+        "rating": "3.5점",
+        "reviewCnt": "222건",
+        "benefits": []
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225203500_665721_0",
+      "start_time": "20:35",
+      "end_time": "21:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1130335516",
+      "product_name": "Qrevo 2 Pro 로봇청소기",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 1390000,
+      "sale_price": 1390000,
+      "benefit_price": 1390000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/30/33/1130335516_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1130335516&lseq=397375&pgmID=665721&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20261225203500_665721",
+        "broadType": "LIVE",
+        "startAttr": "20261225203500",
+        "endAttr": "20261225214000",
+        "prdCd": "1130335516",
+        "rating": "4.8점",
+        "reviewCnt": "2,165건",
+        "benefits": [
+          "무료배송",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225203800_667227_0",
+      "start_time": "20:38",
+      "end_time": "21:38",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1132140157",
+      "product_name": "26FW 리얼 하이넥 무스탕+미니백 [런칭 가격 899,900원]",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 799900,
+      "sale_price": 799900,
+      "benefit_price": 799900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/32/14/1132140157_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1132140157&lseq=397375&pgmID=667227&mseq=W00323-C_ALL_MYSHOP-PRD",
+      "raw": {
+        "pgmInfo": "20261225203800_667227",
+        "broadType": "DATA",
+        "startAttr": "20261225203800",
+        "endAttr": "20261225213800",
+        "prdCd": "1132140157",
+        "rating": "3.9점",
+        "reviewCnt": "6건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225203800_667227_1",
+      "start_time": "20:38",
+      "end_time": "21:38",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1130331734",
+      "product_name": "26FW 실크 레터링 풀오버 2종 [런칭 가격 79,900원]",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1130331734/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1130331734&lseq=397375&pgmID=667227&mseq=W00323-C_ALL_MYSHOP-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225203800_667227",
+        "broadType": "DATA",
+        "startAttr": "20261225203800",
+        "endAttr": "20261225213800",
+        "prdCd": "1130331734",
+        "rating": "4.6점",
+        "reviewCnt": "197건",
+        "benefits": [
+          "무료배송",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225203800_667227_2",
+      "start_time": "20:38",
+      "end_time": "21:38",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1130332492",
+      "product_name": "26FW 리얼 레더 버뮤다 [런칭 가격 189,900원]",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 159900,
+      "sale_price": 159900,
+      "benefit_price": 159900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1130332492/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1130332492&lseq=397375&pgmID=667227&mseq=W00323-C_ALL_MYSHOP-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225203800_667227",
+        "broadType": "DATA",
+        "startAttr": "20261225203800",
+        "endAttr": "20261225213800",
+        "prdCd": "1130332492",
+        "rating": "4.6점",
+        "reviewCnt": "32건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225203800_667227_3",
+      "start_time": "20:38",
+      "end_time": "21:38",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1130332887",
+      "product_name": "26FW 리얼 레더 스커트 [런칭 가격 189,900원]",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 159900,
+      "sale_price": 159900,
+      "benefit_price": 159900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1130332887/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1130332887&lseq=397375&pgmID=667227&mseq=W00323-C_ALL_MYSHOP-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225203800_667227",
+        "broadType": "DATA",
+        "startAttr": "20261225203800",
+        "endAttr": "20261225213800",
+        "prdCd": "1130332887",
+        "rating": "4.7점",
+        "reviewCnt": "78건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225214000_668305_0",
+      "start_time": "21:40",
+      "end_time": "22:45",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1137849466",
+      "product_name": "26FW 양가죽 스트레치 부츠",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 169000,
+      "sale_price": 169000,
+      "benefit_price": 169000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/37/84/1137849466_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1137849466&lseq=397375&pgmID=668305&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20261225214000_668305",
+        "broadType": "LIVE",
+        "startAttr": "20261225214000",
+        "endAttr": "20261225224500",
+        "prdCd": "1137849466",
+        "rating": "4.6점",
+        "reviewCnt": "54건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225214000_668305_1",
+      "start_time": "21:40",
+      "end_time": "22:45",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1135693994",
+      "product_name": "26FW 이태리 스웨이드 핸드백",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 199000,
+      "sale_price": 199000,
+      "benefit_price": 199000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1135693994/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1135693994&lseq=397375&pgmID=668305&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225214000_668305",
+        "broadType": "LIVE",
+        "startAttr": "20261225214000",
+        "endAttr": "20261225224500",
+        "prdCd": "1135693994",
+        "rating": "4.5점",
+        "reviewCnt": "46건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225214000_668305_2",
+      "start_time": "21:40",
+      "end_time": "22:45",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1137832450",
+      "product_name": "26FW 캐시미어 블렌드 양말 5종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 39900,
+      "sale_price": 39900,
+      "benefit_price": 39900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1137832450/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1137832450&lseq=397375&pgmID=668305&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225214000_668305",
+        "broadType": "LIVE",
+        "startAttr": "20261225214000",
+        "endAttr": "20261225224500",
+        "prdCd": "1137832450",
+        "rating": "4.7점",
+        "reviewCnt": "46건",
+        "benefits": [
+          "무료배송",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225214000_668305_3",
+      "start_time": "21:40",
+      "end_time": "22:45",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1135286069",
+      "product_name": "26FW 코튼 크레오라 양말 7종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 29900,
+      "sale_price": 29900,
+      "benefit_price": 29900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1135286069/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1135286069&lseq=397375&pgmID=668305&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225214000_668305",
+        "broadType": "LIVE",
+        "startAttr": "20261225214000",
+        "endAttr": "20261225224500",
+        "prdCd": "1135286069",
+        "rating": "4.5점",
+        "reviewCnt": "80건",
+        "benefits": [
+          "무료배송",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225214000_668305_4",
+      "start_time": "21:40",
+      "end_time": "22:45",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1046716715",
+      "product_name": "레지나 버진울 코트",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 1690000,
+      "sale_price": 1690000,
+      "benefit_price": 1690000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1046716715/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1046716715&lseq=397375&pgmID=668305&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225214000_668305",
+        "broadType": "LIVE",
+        "startAttr": "20261225214000",
+        "endAttr": "20261225224500",
+        "prdCd": "1046716715",
+        "rating": "4.9점",
+        "reviewCnt": "12건",
+        "benefits": [
+          "무료배송"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225233800_667230_0",
+      "start_time": "23:38",
+      "end_time": "00:38",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1135696587",
+      "product_name": "유기농 올리브오일 6병 (산도 0.15 최고스펙 스페인 올리브유)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 79900,
+      "sale_price": 79900,
+      "benefit_price": 79900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1135696587/1/550",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1135696587&lseq=397375&pgmID=667230&mseq=W00323-C_ALL_MYSHOP-PRD",
+      "raw": {
+        "pgmInfo": "20261225233800_667230",
+        "broadType": "DATA",
+        "startAttr": "20261225233800",
+        "endAttr": "20261226003800",
+        "prdCd": "1135696587",
+        "rating": "4.7점",
+        "reviewCnt": "774건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225233800_667230_1",
+      "start_time": "23:38",
+      "end_time": "00:38",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1120666403",
+      "product_name": "유기농 올리브오일 8병+포 1박스 (산도 0.15 최고스펙 스페인 올리브유)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 99900,
+      "sale_price": 99900,
+      "benefit_price": 99900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1120666403/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1120666403&lseq=397375&pgmID=667230&mseq=W00323-C_ALL_MYSHOP-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225233800_667230",
+        "broadType": "DATA",
+        "startAttr": "20261225233800",
+        "endAttr": "20261226003800",
+        "prdCd": "1120666403",
+        "rating": "4.7점",
+        "reviewCnt": "831건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225235500_665723_0",
+      "start_time": "23:55",
+      "end_time": "01:05",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1135951321",
+      "product_name": "26년 FW 최신상 남성 플리스 집업 4종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 69000,
+      "sale_price": 69000,
+      "benefit_price": 69000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/35/95/1135951321_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1135951321&lseq=397375&pgmID=665723&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20261225235500_665723",
+        "broadType": "LIVE",
+        "startAttr": "20261225235500",
+        "endAttr": "20261226010500",
+        "prdCd": "1135951321",
+        "rating": "4.7점",
+        "reviewCnt": "111건",
+        "benefits": [
+          "무료배송",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225235500_665723_1",
+      "start_time": "23:55",
+      "end_time": "01:05",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1135951634",
+      "product_name": "26년 FW 최신상 여성 플리스 집업티 4종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 69000,
+      "sale_price": 69000,
+      "benefit_price": 69000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1135951634/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1135951634&lseq=397375&pgmID=665723&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225235500_665723",
+        "broadType": "LIVE",
+        "startAttr": "20261225235500",
+        "endAttr": "20261226010500",
+        "prdCd": "1135951634",
+        "rating": "4.7점",
+        "reviewCnt": "28건",
+        "benefits": [
+          "무료배송",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225235500_665723_2",
+      "start_time": "23:55",
+      "end_time": "01:05",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1136337754",
+      "product_name": "26년 FW 최신상 남성 클라우드 웜 양면기모 티셔츠 5종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 49000,
+      "sale_price": 49000,
+      "benefit_price": 49000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1136337754/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1136337754&lseq=397375&pgmID=665723&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225235500_665723",
+        "broadType": "LIVE",
+        "startAttr": "20261225235500",
+        "endAttr": "20261226010500",
+        "prdCd": "1136337754",
+        "rating": "4.5점",
+        "reviewCnt": "21건",
+        "benefits": [
+          "무료배송",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261225_20261225235500_665723_3",
+      "start_time": "23:55",
+      "end_time": "01:05",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1136337773",
+      "product_name": "26년 FW 최신상 여성 클라우드 웜 양면기모 티셔츠 5종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 49000,
+      "sale_price": 49000,
+      "benefit_price": 49000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1136337773/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1136337773&lseq=397375&pgmID=665723&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "20261225235500_665723",
+        "broadType": "LIVE",
+        "startAttr": "20261225235500",
+        "endAttr": "20261226010500",
+        "prdCd": "1136337773",
+        "rating": "4.2점",
+        "reviewCnt": "13건",
+        "benefits": [
+          "무료배송",
+          "카드/앱 할인"
+        ]
+      }
+    }
+  ],
+  "adapter_version": "1.1.0",
+  "crawled_at": "2026-12-19T06:19:34.839+09:00",
+  "total_items": 76
+}

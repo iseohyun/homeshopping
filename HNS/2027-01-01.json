@@ -1,0 +1,43 @@
+{
+  "channel_code": "HNS",
+  "channel_name": "홈앤쇼핑",
+  "broadcast_date": "2027-01-01",
+  "source_url": "https://www.hnsmall.com/display/tvschedule-list?categoryCode=60000059&areaCode=8005369&broadDay=20270101",
+  "total_broadcasts": 1,
+  "items": [
+    {
+      "broadcast_id": "HNS_20270101_2350_0_0",
+      "start_time": "23:50",
+      "end_time": "01:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "87291114",
+      "product_name": "[넛세린/NEW] 슈퍼 넛 너리싱 밤 인텐스 매니아구성 (너리싱밤110mlx4개+밤 50ml1개)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/114/87291114_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87291114",
+      "raw": {
+        "startTime": "23:50",
+        "endTime": "01:00",
+        "slotLabel": "넛세린너리싱밤",
+        "goodsCode": "87291114",
+        "title": "[넛세린/NEW] 슈퍼 넛 너리싱 밤 인텐스 매니아구성 (너리싱밤110mlx4개+밤 50ml1개)",
+        "salePrice": 89000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/114/87291114_wide.jpg"
+      }
+    }
+  ],
+  "adapter_version": "1.1.0",
+  "crawled_at": "2026-12-19T06:22:34.199+09:00",
+  "total_items": 1
+}

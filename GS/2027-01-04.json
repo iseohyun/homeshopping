@@ -1,0 +1,82 @@
+{
+  "channel_code": "GS",
+  "channel_name": "GS샵",
+  "broadcast_date": "2027-01-04",
+  "source_url": "https://www.gsshop.com/main/broadSchedule?mseq=W00323&mainYn=Y&naviId=323&broadDate=20270104",
+  "total_broadcasts": 2,
+  "items": [
+    {
+      "broadcast_id": "GS_20270104_20270104133500_665896_0",
+      "start_time": "13:35",
+      "end_time": "14:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1142992607",
+      "product_name": "최고가 엑스퍼트 풀기초 12종 (프로폴리스세럼3통포함)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 109000,
+      "sale_price": 109000,
+      "benefit_price": 109000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/42/99/1142992607_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1142992607&lseq=397375&pgmID=665896&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20270104133500_665896",
+        "broadType": "LIVE",
+        "startAttr": "20270104133500",
+        "endAttr": "20270104143500",
+        "prdCd": "1142992607",
+        "rating": "4.5점",
+        "reviewCnt": "24건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20270104_20270104183500_665901_0",
+      "start_time": "18:35",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1123415661",
+      "product_name": "[상담만 받아도 특별한혜택] (무)원스톱프리미엄암보험_치료비플랜",
+      "brand_name": "상담만 받아도 특별한혜택",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": true,
+      "normal_price": null,
+      "sale_price": null,
+      "benefit_price": null,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://static.m-gs.kr/planprd/banner_NEW_SUB/45199489_03.jpg",
+      "product_url": "https://minsu.gsshop.com/m2/counsel/broadCounselForm.jsp?cmd=read&flag=info&company_cd=L52&product_cd=L52123&product_type=102&product_display_type=38&mediafrtv=Me&MALIVE=Y&chanlCd=MC&broadType=ALL&mseq=W00323-C_ALL_LIVE-CONSULT&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20270104183500_665901",
+        "broadType": "LIVE",
+        "startAttr": "20270104183500",
+        "endAttr": "20270104193500",
+        "prdCd": "1123415661",
+        "rating": null,
+        "reviewCnt": null,
+        "benefits": []
+      }
+    }
+  ],
+  "adapter_version": "1.1.0",
+  "crawled_at": "2026-12-19T06:23:14.625+09:00",
+  "total_items": 2
+}

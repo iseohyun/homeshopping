@@ -1,0 +1,1533 @@
+{
+  "channel_code": "LOTTE",
+  "channel_name": "롯데홈쇼핑",
+  "broadcast_date": "2027-01-02",
+  "source_url": "https://www.lotteimall.com/main/scheduleLive.lotte?bdDate=20270102&date=2027-01-02",
+  "total_broadcasts": 2,
+  "items": [
+    {
+      "broadcast_id": "LOTTE_20270102_357086_0",
+      "start_time": "06:15",
+      "end_time": "07:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12875214",
+      "product_name": "[닥터린] ☆방송에서만![12+6박스] 닥터린 파비플로라X알파CD 18박스(1박스:20gX14포)",
+      "brand_name": "닥터린",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 259000,
+      "sale_price": 259000,
+      "benefit_price": 259000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/14/52/87/12875214_13.jpg/dims/resizemc/640x360/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12875214",
+      "raw": {
+        "gaStrRefresh": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_새로고침",
+            "eventCategory": "편성표",
+            "ga_prName": "[닥터린] ☆방송에서만![12+6박스] 닥터린 파비플로라X알파CD 18박스(1박스:20gX14포)",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_새로고침",
+            "eventLabel": "[닥터린] ☆방송에서만![12+6박스] 닥터린 파비플로라X알파CD 18박스(1박스:20gX14포)",
+            "ga_prPs": "SC_2_5_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_1"
+          }
+        },
+        "gaStrSend": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_보내기",
+            "eventCategory": "편성표",
+            "ga_prName": "[닥터린] ☆방송에서만![12+6박스] 닥터린 파비플로라X알파CD 18박스(1박스:20gX14포)",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_보내기",
+            "eventLabel": "[닥터린] ☆방송에서만![12+6박스] 닥터린 파비플로라X알파CD 18박스(1박스:20gX14포)",
+            "ga_prPs": "SC_2_5_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_2"
+          }
+        },
+        "talkViewYn": "N",
+        "vodUrl": "",
+        "benefit5": "무료배송",
+        "hae_flag": "N",
+        "gaStrAlarm": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_방송알림",
+            "eventCategory": "편성표",
+            "ga_prName": "[닥터린] ☆방송에서만![12+6박스] 닥터린 파비플로라X알파CD 18박스(1박스:20gX14포)",
+            "eventType": "event",
+            "eventAction": "라이브TV_방송알림",
+            "eventLabel": "[닥터린] ☆방송에서만![12+6박스] 닥터린 파비플로라X알파CD 18박스(1박스:20gX14포)",
+            "ga_prPs": "SC_2_2_5"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_5"
+          }
+        },
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로구매",
+            "eventCategory": "편성표",
+            "ga_prName": "[닥터린] ☆방송에서만![12+6박스] 닥터린 파비플로라X알파CD 18박스(1박스:20gX14포)",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로구매",
+            "eventLabel": "[닥터린] ☆방송에서만![12+6박스] 닥터린 파비플로라X알파CD 18박스(1박스:20gX14포)",
+            "ga_prPs": "SC_2_2_6"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_6"
+          }
+        },
+        "mmsg": "방송 중 구매가능",
+        "soldOutLabel": "Y",
+        "discount": 0,
+        "price_disc": "259,000",
+        "stime": "06:15",
+        "gaStrTimeLine": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_타임테이블",
+            "eventCategory": "편성표",
+            "ga_prName": "[닥터린] ☆방송에서만![12+6박스] 닥터린 파비플로라X알파CD 18박스(1박스:20gX14포)",
+            "eventType": "event",
+            "eventAction": "라이브TV_타임테이블",
+            "eventLabel": "[닥터린] ☆방송에서만![12+6박스] 닥터린 파비플로라X알파CD 18박스(1박스:20gX14포)",
+            "ga_prPs": "SC_2_1_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_1_1"
+          }
+        },
+        "isInfoBd": false,
+        "gaStrDetail": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_더보기",
+            "eventCategory": "편성표",
+            "ga_prName": "더보기",
+            "eventType": "event",
+            "eventAction": "라이브TV_더보기",
+            "eventLabel": "더보기",
+            "ga_prPs": "SC_2_4_0"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_0"
+          }
+        },
+        "orderBtnStr": "바로구매",
+        "related": [
+          {
+            "goodsNo": 12891578,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12891578",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[6박스] 닥터린 파비플로라X알파CD 6박스(1박스:20gX14포) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께 방송하는 상품",
+                "eventLabel": "[6박스] 닥터린 파비플로라X알파CD 6박스(1박스:20gX14포) ",
+                "ga_prPs": "SC_2_3_2",
+                "ga_prPr": "111,300"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_3_2"
+              }
+            },
+            "price_disc": "111,300",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "00",
+            "orderBtnStr": "바로구매",
+            "price_orig": "159,000",
+            "img_url": "https://image2.lotteimall.com/goods/78/15/89/12891578_1.jpg/dims/resizemc/280x280/optimize",
+            "byrAgeLmtCd": "0",
+            "name": "[6박스] 닥터린 파비플로라X알파CD 6박스(1박스:20gX14포) "
+          }
+        ],
+        "gaStrPlay": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_영상재생",
+            "eventCategory": "편성표",
+            "ga_prName": "[닥터린] ☆방송에서만![12+6박스] 닥터린 파비플로라X알파CD 18박스(1박스:20gX14포)",
+            "eventType": "event",
+            "eventAction": "라이브TV_영상재생",
+            "eventLabel": "[닥터린] ☆방송에서만![12+6박스] 닥터린 파비플로라X알파CD 18박스(1박스:20gX14포)",
+            "ga_prPs": "SC_2_2_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_2"
+          }
+        },
+        "soo_flag": "N",
+        "bdPrgmId": "357086",
+        "brand": "닥터린",
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12875214",
+        "goodsNo": 12875214,
+        "sdate": "2027-01-02",
+        "gaStrTalk": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡",
+            "eventCategory": "편성표",
+            "ga_prName": "[닥터린] ☆방송에서만![12+6박스] 닥터린 파비플로라X알파CD 18박스(1박스:20gX14포)",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡",
+            "eventLabel": "[닥터린] ☆방송에서만![12+6박스] 닥터린 파비플로라X알파CD 18박스(1박스:20gX14포)",
+            "ga_prPs": "SC_2_2_4"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_4"
+          }
+        },
+        "time_img_url": "https://image2.lotteimall.com/goods/14/52/87/12875214_1.jpg/dims/resizemc/280x280/optimize",
+        "orderCount": 3352,
+        "gaStrList": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_편성상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[닥터린] ☆방송에서만![12+6박스] 닥터린 파비플로라X알파CD 18박스(1박스:20gX14포)",
+            "eventType": "product",
+            "eventAction": "라이브TV_편성상품",
+            "eventLabel": "[닥터린] ☆방송에서만![12+6박스] 닥터린 파비플로라X알파CD 18박스(1박스:20gX14포)",
+            "ga_prPs": "SC_2_2_3",
+            "ga_prPr": "259,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_3"
+          }
+        },
+        "relatedAdd": [
+          {
+            "price_orig": "199,000",
+            "goodsNo": 12875349,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12875349",
+            "img_url": "https://image2.lotteimall.com/goods/49/53/87/12875349_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품3",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[9박스] 닥터린 파비플로라X알파CD 9박스(1박스:20gX14포) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품3",
+                "eventLabel": "[9박스] 닥터린 파비플로라X알파CD 9박스(1박스:20gX14포) ",
+                "ga_prPs": "SC_2_4_3",
+                "ga_prPr": "139,300"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_3"
+              }
+            },
+            "name": "[9박스] 닥터린 파비플로라X알파CD 9박스(1박스:20gX14포) ",
+            "price_disc": "139,300",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "00",
+            "orderBtnStr": "바로구매"
+          },
+          {
+            "price_orig": "50,000",
+            "goodsNo": 12875354,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12875354",
+            "img_url": "https://image2.lotteimall.com/goods/54/53/87/12875354_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품4",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[단품] 닥터린 파비플로라X알파CD 1박스(20gX14포) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품4",
+                "eventLabel": "[단품] 닥터린 파비플로라X알파CD 1박스(20gX14포) ",
+                "ga_prPs": "SC_2_4_4",
+                "ga_prPr": "35,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_4"
+              }
+            },
+            "name": "[단품] 닥터린 파비플로라X알파CD 1박스(20gX14포) ",
+            "price_disc": "35,000",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "00",
+            "orderBtnStr": "바로구매"
+          },
+          {
+            "price_orig": "0",
+            "goodsNo": 12881371,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12881371",
+            "img_url": "https://image2.lotteimall.com/goods/71/13/88/12881371_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품5",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[닥터린] ○[6박스]닥터린 하이퍼셀 대마종자유 (1,250mg X 30캡슐 X 6박스) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품5",
+                "eventLabel": "[닥터린] ○[6박스]닥터린 하이퍼셀 대마종자유 (1,250mg X 30캡슐 X 6박스) ",
+                "ga_prPs": "SC_2_4_5",
+                "ga_prPr": "179,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_5"
+              }
+            },
+            "name": "[닥터린] ○[6박스]닥터린 하이퍼셀 대마종자유 (1,250mg X 30캡슐 X 6박스) ",
+            "price_disc": "179,000",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매"
+          },
+          {
+            "price_orig": "329,000",
+            "goodsNo": 12885517,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12885517",
+            "img_url": "https://image2.lotteimall.com/goods/17/55/88/12885517_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품6",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[닥터린] ■[12박스] 닥터린 콘드로이친 1200 콘레이티+MBP+K2 12박스 (1박스:1,200mgX30정)  ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품6",
+                "eventLabel": "[닥터린] ■[12박스] 닥터린 콘드로이친 1200 콘레이티+MBP+K2 12박스 (1박스:1,200mgX30정)  ",
+                "ga_prPs": "SC_2_4_6",
+                "ga_prPr": "230,300"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_6"
+              }
+            },
+            "name": "[닥터린] ■[12박스] 닥터린 콘드로이친 1200 콘레이티+MBP+K2 12박스 (1박스:1,200mgX30정)  ",
+            "price_disc": "230,300",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "00",
+            "orderBtnStr": "바로구매"
+          },
+          {
+            "price_orig": "329,000",
+            "goodsNo": 12885197,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12885197",
+            "img_url": "https://image2.lotteimall.com/goods/97/51/88/12885197_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품7",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[닥터린] □[12개월] 닥터린 콘드로이친 1200 콘레이티+MBP 12박스 (1박스:1,200mgX30정) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품7",
+                "eventLabel": "[닥터린] □[12개월] 닥터린 콘드로이친 1200 콘레이티+MBP 12박스 (1박스:1,200mgX30정) ",
+                "ga_prPs": "SC_2_4_7",
+                "ga_prPr": "230,300"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_7"
+              }
+            },
+            "name": "[닥터린] □[12개월] 닥터린 콘드로이친 1200 콘레이티+MBP 12박스 (1박스:1,200mgX30정) ",
+            "price_disc": "230,300",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "00",
+            "orderBtnStr": "바로구매"
+          },
+          {
+            "price_orig": "199,000",
+            "goodsNo": 12885198,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12885198",
+            "img_url": "https://image2.lotteimall.com/goods/98/51/88/12885198_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품8",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[닥터린] □[6개월] 닥터린 콘드로이친 1200 콘레이티+MBP 6박스 (1박스:1,200mgX30정) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품8",
+                "eventLabel": "[닥터린] □[6개월] 닥터린 콘드로이친 1200 콘레이티+MBP 6박스 (1박스:1,200mgX30정) ",
+                "ga_prPs": "SC_2_4_8",
+                "ga_prPr": "139,300"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_8"
+              }
+            },
+            "name": "[닥터린] □[6개월] 닥터린 콘드로이친 1200 콘레이티+MBP 6박스 (1박스:1,200mgX30정) ",
+            "price_disc": "139,300",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "00",
+            "orderBtnStr": "바로구매"
+          },
+          {
+            "price_orig": "199,000",
+            "goodsNo": 12885518,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12885518",
+            "img_url": "https://image2.lotteimall.com/goods/18/55/88/12885518_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품9",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[닥터린] ■[6박스] 닥터린 콘드로이친 1200 콘레이티+MBP+K2 6박스 (1박스:1,200mgX30정)  ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품9",
+                "eventLabel": "[닥터린] ■[6박스] 닥터린 콘드로이친 1200 콘레이티+MBP+K2 6박스 (1박스:1,200mgX30정)  ",
+                "ga_prPs": "SC_2_4_9",
+                "ga_prPr": "139,300"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_9"
+              }
+            },
+            "name": "[닥터린] ■[6박스] 닥터린 콘드로이친 1200 콘레이티+MBP+K2 6박스 (1박스:1,200mgX30정)  ",
+            "price_disc": "139,300",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "00",
+            "orderBtnStr": "바로구매"
+          },
+          {
+            "price_orig": "198,000",
+            "goodsNo": 12820892,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12820892",
+            "img_url": "https://image2.lotteimall.com/goods/92/08/82/12820892_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품10",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[닥터린] ○[12개월] 닥터린 하이퍼셀 오메가3 ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품10",
+                "eventLabel": "[닥터린] ○[12개월] 닥터린 하이퍼셀 오메가3 ",
+                "ga_prPs": "SC_2_4_10",
+                "ga_prPr": "138,600"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_10"
+              }
+            },
+            "name": "[닥터린] ○[12개월] 닥터린 하이퍼셀 오메가3 ",
+            "price_disc": "138,600",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "00",
+            "orderBtnStr": "바로구매"
+          }
+        ],
+        "alarmLinkAttr": "L_03_12875214",
+        "edate": "2027-01-02",
+        "soldOut": "Y",
+        "tempSwagStr": "",
+        "goodsType": "01",
+        "price_orig": "0",
+        "ja_flag": "Y",
+        "img_url": "https://image2.lotteimall.com/goods/14/52/87/12875214_13.jpg/dims/resizemc/640x360/optimize",
+        "byrAgeLmtCd": "0",
+        "etime": "07:20",
+        "name": "[닥터린] ☆방송에서만![12+6박스] 닥터린 파비플로라X알파CD 18박스(1박스:20gX14포)",
+        "idx": 0,
+        "benefit7": "무이자",
+        "rglrSbscTxt": ""
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270102_357086_R1",
+      "start_time": "06:15",
+      "end_time": "07:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12891578",
+      "product_name": "[6박스] 닥터린 파비플로라X알파CD 6박스(1박스:20gX14포)",
+      "brand_name": "닥터린",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 159000,
+      "sale_price": 111300,
+      "benefit_price": 111300,
+      "discount_rate": 30,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/78/15/89/12891578_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12891578",
+      "raw": {
+        "goodsNo": 12891578,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12891578",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[6박스] 닥터린 파비플로라X알파CD 6박스(1박스:20gX14포) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[6박스] 닥터린 파비플로라X알파CD 6박스(1박스:20gX14포) ",
+            "ga_prPs": "SC_2_3_2",
+            "ga_prPr": "111,300"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_2"
+          }
+        },
+        "price_disc": "111,300",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매",
+        "price_orig": "159,000",
+        "img_url": "https://image2.lotteimall.com/goods/78/15/89/12891578_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[6박스] 닥터린 파비플로라X알파CD 6박스(1박스:20gX14포) "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270102_357086_R2",
+      "start_time": "06:15",
+      "end_time": "07:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12875349",
+      "product_name": "[9박스] 닥터린 파비플로라X알파CD 9박스(1박스:20gX14포)",
+      "brand_name": "닥터린",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 199000,
+      "sale_price": 139300,
+      "benefit_price": 139300,
+      "discount_rate": 30,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/49/53/87/12875349_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12875349",
+      "raw": {
+        "price_orig": "199,000",
+        "goodsNo": 12875349,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12875349",
+        "img_url": "https://image2.lotteimall.com/goods/49/53/87/12875349_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품3",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[9박스] 닥터린 파비플로라X알파CD 9박스(1박스:20gX14포) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품3",
+            "eventLabel": "[9박스] 닥터린 파비플로라X알파CD 9박스(1박스:20gX14포) ",
+            "ga_prPs": "SC_2_4_3",
+            "ga_prPr": "139,300"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_3"
+          }
+        },
+        "name": "[9박스] 닥터린 파비플로라X알파CD 9박스(1박스:20gX14포) ",
+        "price_disc": "139,300",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270102_357086_R3",
+      "start_time": "06:15",
+      "end_time": "07:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12875354",
+      "product_name": "[단품] 닥터린 파비플로라X알파CD 1박스(20gX14포)",
+      "brand_name": "닥터린",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 50000,
+      "sale_price": 35000,
+      "benefit_price": 35000,
+      "discount_rate": 30,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/54/53/87/12875354_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12875354",
+      "raw": {
+        "price_orig": "50,000",
+        "goodsNo": 12875354,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12875354",
+        "img_url": "https://image2.lotteimall.com/goods/54/53/87/12875354_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품4",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[단품] 닥터린 파비플로라X알파CD 1박스(20gX14포) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품4",
+            "eventLabel": "[단품] 닥터린 파비플로라X알파CD 1박스(20gX14포) ",
+            "ga_prPs": "SC_2_4_4",
+            "ga_prPr": "35,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_4"
+          }
+        },
+        "name": "[단품] 닥터린 파비플로라X알파CD 1박스(20gX14포) ",
+        "price_disc": "35,000",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270102_357086_R4",
+      "start_time": "06:15",
+      "end_time": "07:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12881371",
+      "product_name": "[닥터린] ○[6박스]닥터린 하이퍼셀 대마종자유 (1,250mg X 30캡슐 X 6박스)",
+      "brand_name": "닥터린",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 179000,
+      "sale_price": 179000,
+      "benefit_price": 179000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/71/13/88/12881371_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12881371",
+      "raw": {
+        "price_orig": "0",
+        "goodsNo": 12881371,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12881371",
+        "img_url": "https://image2.lotteimall.com/goods/71/13/88/12881371_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품5",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[닥터린] ○[6박스]닥터린 하이퍼셀 대마종자유 (1,250mg X 30캡슐 X 6박스) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품5",
+            "eventLabel": "[닥터린] ○[6박스]닥터린 하이퍼셀 대마종자유 (1,250mg X 30캡슐 X 6박스) ",
+            "ga_prPs": "SC_2_4_5",
+            "ga_prPr": "179,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_5"
+          }
+        },
+        "name": "[닥터린] ○[6박스]닥터린 하이퍼셀 대마종자유 (1,250mg X 30캡슐 X 6박스) ",
+        "price_disc": "179,000",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270102_357086_R5",
+      "start_time": "06:15",
+      "end_time": "07:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12885517",
+      "product_name": "[닥터린] ■[12박스] 닥터린 콘드로이친 1200 콘레이티+MBP+K2 12박스 (1박스:1,200mgX30정)",
+      "brand_name": "닥터린",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 329000,
+      "sale_price": 230300,
+      "benefit_price": 230300,
+      "discount_rate": 30,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/17/55/88/12885517_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12885517",
+      "raw": {
+        "price_orig": "329,000",
+        "goodsNo": 12885517,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12885517",
+        "img_url": "https://image2.lotteimall.com/goods/17/55/88/12885517_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품6",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[닥터린] ■[12박스] 닥터린 콘드로이친 1200 콘레이티+MBP+K2 12박스 (1박스:1,200mgX30정)  ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품6",
+            "eventLabel": "[닥터린] ■[12박스] 닥터린 콘드로이친 1200 콘레이티+MBP+K2 12박스 (1박스:1,200mgX30정)  ",
+            "ga_prPs": "SC_2_4_6",
+            "ga_prPr": "230,300"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_6"
+          }
+        },
+        "name": "[닥터린] ■[12박스] 닥터린 콘드로이친 1200 콘레이티+MBP+K2 12박스 (1박스:1,200mgX30정)  ",
+        "price_disc": "230,300",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270102_357086_R6",
+      "start_time": "06:15",
+      "end_time": "07:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12885197",
+      "product_name": "[닥터린] □[12개월] 닥터린 콘드로이친 1200 콘레이티+MBP 12박스 (1박스:1,200mgX30정)",
+      "brand_name": "닥터린",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 329000,
+      "sale_price": 230300,
+      "benefit_price": 230300,
+      "discount_rate": 30,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/97/51/88/12885197_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12885197",
+      "raw": {
+        "price_orig": "329,000",
+        "goodsNo": 12885197,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12885197",
+        "img_url": "https://image2.lotteimall.com/goods/97/51/88/12885197_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품7",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[닥터린] □[12개월] 닥터린 콘드로이친 1200 콘레이티+MBP 12박스 (1박스:1,200mgX30정) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품7",
+            "eventLabel": "[닥터린] □[12개월] 닥터린 콘드로이친 1200 콘레이티+MBP 12박스 (1박스:1,200mgX30정) ",
+            "ga_prPs": "SC_2_4_7",
+            "ga_prPr": "230,300"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_7"
+          }
+        },
+        "name": "[닥터린] □[12개월] 닥터린 콘드로이친 1200 콘레이티+MBP 12박스 (1박스:1,200mgX30정) ",
+        "price_disc": "230,300",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270102_357086_R7",
+      "start_time": "06:15",
+      "end_time": "07:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12885198",
+      "product_name": "[닥터린] □[6개월] 닥터린 콘드로이친 1200 콘레이티+MBP 6박스 (1박스:1,200mgX30정)",
+      "brand_name": "닥터린",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 199000,
+      "sale_price": 139300,
+      "benefit_price": 139300,
+      "discount_rate": 30,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/98/51/88/12885198_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12885198",
+      "raw": {
+        "price_orig": "199,000",
+        "goodsNo": 12885198,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12885198",
+        "img_url": "https://image2.lotteimall.com/goods/98/51/88/12885198_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품8",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[닥터린] □[6개월] 닥터린 콘드로이친 1200 콘레이티+MBP 6박스 (1박스:1,200mgX30정) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품8",
+            "eventLabel": "[닥터린] □[6개월] 닥터린 콘드로이친 1200 콘레이티+MBP 6박스 (1박스:1,200mgX30정) ",
+            "ga_prPs": "SC_2_4_8",
+            "ga_prPr": "139,300"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_8"
+          }
+        },
+        "name": "[닥터린] □[6개월] 닥터린 콘드로이친 1200 콘레이티+MBP 6박스 (1박스:1,200mgX30정) ",
+        "price_disc": "139,300",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270102_357086_R8",
+      "start_time": "06:15",
+      "end_time": "07:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12885518",
+      "product_name": "[닥터린] ■[6박스] 닥터린 콘드로이친 1200 콘레이티+MBP+K2 6박스 (1박스:1,200mgX30정)",
+      "brand_name": "닥터린",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 199000,
+      "sale_price": 139300,
+      "benefit_price": 139300,
+      "discount_rate": 30,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/18/55/88/12885518_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12885518",
+      "raw": {
+        "price_orig": "199,000",
+        "goodsNo": 12885518,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12885518",
+        "img_url": "https://image2.lotteimall.com/goods/18/55/88/12885518_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품9",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[닥터린] ■[6박스] 닥터린 콘드로이친 1200 콘레이티+MBP+K2 6박스 (1박스:1,200mgX30정)  ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품9",
+            "eventLabel": "[닥터린] ■[6박스] 닥터린 콘드로이친 1200 콘레이티+MBP+K2 6박스 (1박스:1,200mgX30정)  ",
+            "ga_prPs": "SC_2_4_9",
+            "ga_prPr": "139,300"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_9"
+          }
+        },
+        "name": "[닥터린] ■[6박스] 닥터린 콘드로이친 1200 콘레이티+MBP+K2 6박스 (1박스:1,200mgX30정)  ",
+        "price_disc": "139,300",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270102_357086_R9",
+      "start_time": "06:15",
+      "end_time": "07:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12820892",
+      "product_name": "[닥터린] ○[12개월] 닥터린 하이퍼셀 오메가3",
+      "brand_name": "닥터린",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 198000,
+      "sale_price": 138600,
+      "benefit_price": 138600,
+      "discount_rate": 30,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/92/08/82/12820892_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12820892",
+      "raw": {
+        "price_orig": "198,000",
+        "goodsNo": 12820892,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12820892",
+        "img_url": "https://image2.lotteimall.com/goods/92/08/82/12820892_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품10",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[닥터린] ○[12개월] 닥터린 하이퍼셀 오메가3 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품10",
+            "eventLabel": "[닥터린] ○[12개월] 닥터린 하이퍼셀 오메가3 ",
+            "ga_prPs": "SC_2_4_10",
+            "ga_prPr": "138,600"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_10"
+          }
+        },
+        "name": "[닥터린] ○[12개월] 닥터린 하이퍼셀 오메가3 ",
+        "price_disc": "138,600",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270102_357089_0",
+      "start_time": "09:20",
+      "end_time": "10:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12885525",
+      "product_name": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[6박스] 덴프스 알티지오메가 Q10",
+      "brand_name": "덴프스",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 148000,
+      "sale_price": 148000,
+      "benefit_price": 148000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/25/55/88/12885525_13.jpg/dims/resizemc/640x360/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12885525",
+      "raw": {
+        "gaStrRefresh": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_새로고침",
+            "eventCategory": "편성표",
+            "ga_prName": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[6박스] 덴프스 알티지오메가 Q10 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_새로고침",
+            "eventLabel": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[6박스] 덴프스 알티지오메가 Q10 ",
+            "ga_prPs": "SC_2_5_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_1"
+          }
+        },
+        "gaStrSend": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_보내기",
+            "eventCategory": "편성표",
+            "ga_prName": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[6박스] 덴프스 알티지오메가 Q10 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_보내기",
+            "eventLabel": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[6박스] 덴프스 알티지오메가 Q10 ",
+            "ga_prPs": "SC_2_5_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_2"
+          }
+        },
+        "talkViewYn": "N",
+        "vodUrl": "",
+        "benefit5": "무료배송",
+        "hae_flag": "N",
+        "gaStrAlarm": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_방송알림",
+            "eventCategory": "편성표",
+            "ga_prName": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[6박스] 덴프스 알티지오메가 Q10 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_방송알림",
+            "eventLabel": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[6박스] 덴프스 알티지오메가 Q10 ",
+            "ga_prPs": "SC_2_2_5"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_5"
+          }
+        },
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로구매",
+            "eventCategory": "편성표",
+            "ga_prName": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[6박스] 덴프스 알티지오메가 Q10 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로구매",
+            "eventLabel": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[6박스] 덴프스 알티지오메가 Q10 ",
+            "ga_prPs": "SC_2_2_6"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_6"
+          }
+        },
+        "mmsg": "방송 중 구매가능",
+        "soldOutLabel": "Y",
+        "discount": 0,
+        "price_disc": "148,000",
+        "stime": "09:20",
+        "gaStrTimeLine": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_타임테이블",
+            "eventCategory": "편성표",
+            "ga_prName": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[6박스] 덴프스 알티지오메가 Q10 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_타임테이블",
+            "eventLabel": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[6박스] 덴프스 알티지오메가 Q10 ",
+            "ga_prPs": "SC_2_1_11"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_1_11"
+          }
+        },
+        "isInfoBd": false,
+        "gaStrDetail": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_더보기",
+            "eventCategory": "편성표",
+            "ga_prName": "더보기",
+            "eventType": "event",
+            "eventAction": "라이브TV_더보기",
+            "eventLabel": "더보기",
+            "ga_prPs": "SC_2_4_0"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_0"
+          }
+        },
+        "orderBtnStr": "바로구매",
+        "related": [
+          {
+            "goodsNo": 12885526,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12885526",
+            "mmsg": "방송 중 구매가능",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[12박스] 덴프스 알티지오메가 Q10 ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께 방송하는 상품",
+                "eventLabel": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[12박스] 덴프스 알티지오메가 Q10 ",
+                "ga_prPs": "SC_2_3_12",
+                "ga_prPr": "296,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_3_12"
+              }
+            },
+            "ignoreFlag": "Y",
+            "price_disc": "296,000",
+            "tempSwagStr": "",
+            "soldOut": "Y",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매",
+            "price_orig": "0",
+            "mmsgTxt": "일시품절",
+            "img_url": "https://image2.lotteimall.com/goods/26/55/88/12885526_1.jpg/dims/resizemc/280x280/optimize",
+            "byrAgeLmtCd": "0",
+            "name": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[12박스] 덴프스 알티지오메가 Q10 "
+          }
+        ],
+        "gaStrPlay": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_영상재생",
+            "eventCategory": "편성표",
+            "ga_prName": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[6박스] 덴프스 알티지오메가 Q10 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_영상재생",
+            "eventLabel": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[6박스] 덴프스 알티지오메가 Q10 ",
+            "ga_prPs": "SC_2_2_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_2"
+          }
+        },
+        "soo_flag": "N",
+        "bdPrgmId": "357089",
+        "pgmMap": {
+          "linkInfo": "/contstmpl/viewContsTmplDetail.lotte?conts_no=73",
+          "gaStrPgm": {
+            "ga": {
+              "ga_prList": "편성표_라이브TV_인기방송",
+              "eventCategory": "편성표",
+              "ga_prName": "최유라쇼",
+              "eventType": "promotion",
+              "eventAction": "라이브TV_인기방송",
+              "eventLabel": "최유라쇼",
+              "ga_prPs": "SC_2_2_1"
+            },
+            "webLog": {
+              "webLogName": "llog",
+              "webLogValue": "SC_2_2_1"
+            }
+          },
+          "titSpdp": "73",
+          "titNm": "최유라쇼",
+          "titImg": "https://image.lotteimall.com/upload/poplbdct/1002_40_20260910092435.png"
+        },
+        "brand": "덴프스",
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12885525",
+        "goodsNo": 12885525,
+        "sdate": "2027-01-02",
+        "gaStrTalk": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡",
+            "eventCategory": "편성표",
+            "ga_prName": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[6박스] 덴프스 알티지오메가 Q10 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡",
+            "eventLabel": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[6박스] 덴프스 알티지오메가 Q10 ",
+            "ga_prPs": "SC_2_2_4"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_4"
+          }
+        },
+        "time_img_url": "https://image2.lotteimall.com/goods/25/55/88/12885525_1.jpg/dims/resizemc/280x280/optimize",
+        "orderCount": 7106,
+        "gaStrList": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_편성상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[6박스] 덴프스 알티지오메가 Q10 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_편성상품",
+            "eventLabel": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[6박스] 덴프스 알티지오메가 Q10 ",
+            "ga_prPs": "SC_2_2_3",
+            "ga_prPr": "148,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_3"
+          }
+        },
+        "relatedAdd": [
+          {
+            "price_orig": "0",
+            "goodsNo": 12885527,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12885527",
+            "img_url": "https://image2.lotteimall.com/goods/27/55/88/12885527_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품13",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[1박스] 덴프스 알티지오메가 Q10 ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품13",
+                "eventLabel": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[1박스] 덴프스 알티지오메가 Q10 ",
+                "ga_prPs": "SC_2_4_13",
+                "ga_prPr": "85,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_13"
+              }
+            },
+            "name": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[1박스] 덴프스 알티지오메가 Q10 ",
+            "price_disc": "85,000",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매"
+          },
+          {
+            "price_orig": "0",
+            "goodsNo": 12893086,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12893086",
+            "img_url": "https://image2.lotteimall.com/goods/86/30/89/12893086_1.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품14",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[미리주문][6박스] 덴프스 알티지오메가 Q10 ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품14",
+                "eventLabel": "[미리주문][6박스] 덴프스 알티지오메가 Q10 ",
+                "ga_prPs": "SC_2_4_14",
+                "ga_prPr": "208,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_14"
+              }
+            },
+            "name": "[미리주문][6박스] 덴프스 알티지오메가 Q10 ",
+            "price_disc": "208,000",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매"
+          },
+          {
+            "price_orig": "0",
+            "goodsNo": 12780960,
+            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12780960",
+            "img_url": "https://image2.lotteimall.com/goods/60/09/78/12780960_2.jpg/dims/resizemc/280x280/optimize",
+            "mmsg": "",
+            "gaStrProduct": {
+              "ga": {
+                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품15",
+                "eventCategory": "편성표",
+                "ga_prId": "",
+                "ga_prName": "[덴마크 유산균이야기] □[덴프스]덴마크 유산균이야기 6병(12개월분) ",
+                "eventType": "product",
+                "eventAction": "라이브TV_함께사면 좋은 상품15",
+                "eventLabel": "[덴마크 유산균이야기] □[덴프스]덴마크 유산균이야기 6병(12개월분) ",
+                "ga_prPs": "SC_2_4_15",
+                "ga_prPr": "198,000"
+              },
+              "webLog": {
+                "webLogName": "llog",
+                "webLogValue": "SC_2_4_15"
+              }
+            },
+            "name": "[덴마크 유산균이야기] □[덴프스]덴마크 유산균이야기 6병(12개월분) ",
+            "price_disc": "198,000",
+            "tempSwagStr": "",
+            "soldOut": "N",
+            "goodsType": "01",
+            "orderBtnStr": "바로구매"
+          }
+        ],
+        "alarmLinkAttr": "L_03_12885525",
+        "edate": "2027-01-02",
+        "soldOut": "Y",
+        "tempSwagStr": "",
+        "goodsType": "01",
+        "price_orig": "0",
+        "ja_flag": "Y",
+        "img_url": "https://image2.lotteimall.com/goods/25/55/88/12885525_13.jpg/dims/resizemc/640x360/optimize",
+        "byrAgeLmtCd": "0",
+        "etime": "10:20",
+        "name": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[6박스] 덴프스 알티지오메가 Q10 ",
+        "idx": 10,
+        "benefit7": "무이자",
+        "rglrSbscTxt": ""
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270102_357089_R1",
+      "start_time": "09:20",
+      "end_time": "10:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12885526",
+      "product_name": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[12박스] 덴프스 알티지오메가 Q10",
+      "brand_name": "덴프스",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 296000,
+      "sale_price": 296000,
+      "benefit_price": 296000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/26/55/88/12885526_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12885526",
+      "raw": {
+        "goodsNo": 12885526,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12885526",
+        "mmsg": "방송 중 구매가능",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[12박스] 덴프스 알티지오메가 Q10 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[12박스] 덴프스 알티지오메가 Q10 ",
+            "ga_prPs": "SC_2_3_12",
+            "ga_prPr": "296,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_12"
+          }
+        },
+        "ignoreFlag": "Y",
+        "price_disc": "296,000",
+        "tempSwagStr": "",
+        "soldOut": "Y",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "mmsgTxt": "일시품절",
+        "img_url": "https://image2.lotteimall.com/goods/26/55/88/12885526_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[12박스] 덴프스 알티지오메가 Q10 "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270102_357089_R2",
+      "start_time": "09:20",
+      "end_time": "10:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12885527",
+      "product_name": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[1박스] 덴프스 알티지오메가 Q10",
+      "brand_name": "덴프스",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 85000,
+      "sale_price": 85000,
+      "benefit_price": 85000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/27/55/88/12885527_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12885527",
+      "raw": {
+        "price_orig": "0",
+        "goodsNo": 12885527,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12885527",
+        "img_url": "https://image2.lotteimall.com/goods/27/55/88/12885527_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품13",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[1박스] 덴프스 알티지오메가 Q10 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품13",
+            "eventLabel": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[1박스] 덴프스 알티지오메가 Q10 ",
+            "ga_prPs": "SC_2_4_13",
+            "ga_prPr": "85,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_13"
+          }
+        },
+        "name": "[덴프스] ♥단독!식물성rTG 900+코엔자임Q10★[1박스] 덴프스 알티지오메가 Q10 ",
+        "price_disc": "85,000",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270102_357089_R3",
+      "start_time": "09:20",
+      "end_time": "10:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12893086",
+      "product_name": "[미리주문][6박스] 덴프스 알티지오메가 Q10",
+      "brand_name": "덴프스",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 208000,
+      "sale_price": 208000,
+      "benefit_price": 208000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/86/30/89/12893086_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12893086",
+      "raw": {
+        "price_orig": "0",
+        "goodsNo": 12893086,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12893086",
+        "img_url": "https://image2.lotteimall.com/goods/86/30/89/12893086_1.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품14",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[미리주문][6박스] 덴프스 알티지오메가 Q10 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품14",
+            "eventLabel": "[미리주문][6박스] 덴프스 알티지오메가 Q10 ",
+            "ga_prPs": "SC_2_4_14",
+            "ga_prPr": "208,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_14"
+          }
+        },
+        "name": "[미리주문][6박스] 덴프스 알티지오메가 Q10 ",
+        "price_disc": "208,000",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270102_357089_R4",
+      "start_time": "09:20",
+      "end_time": "10:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12780960",
+      "product_name": "[덴마크 유산균이야기] □[덴프스]덴마크 유산균이야기 6병(12개월분)",
+      "brand_name": "덴프스",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 198000,
+      "sale_price": 198000,
+      "benefit_price": 198000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/60/09/78/12780960_2.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12780960",
+      "raw": {
+        "price_orig": "0",
+        "goodsNo": 12780960,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12780960",
+        "img_url": "https://image2.lotteimall.com/goods/60/09/78/12780960_2.jpg/dims/resizemc/280x280/optimize",
+        "mmsg": "",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품15",
+            "eventCategory": "편성표",
+            "ga_prId": "",
+            "ga_prName": "[덴마크 유산균이야기] □[덴프스]덴마크 유산균이야기 6병(12개월분) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품15",
+            "eventLabel": "[덴마크 유산균이야기] □[덴프스]덴마크 유산균이야기 6병(12개월분) ",
+            "ga_prPs": "SC_2_4_15",
+            "ga_prPr": "198,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_15"
+          }
+        },
+        "name": "[덴마크 유산균이야기] □[덴프스]덴마크 유산균이야기 6병(12개월분) ",
+        "price_disc": "198,000",
+        "tempSwagStr": "",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매"
+      }
+    }
+  ],
+  "adapter_version": "1.1.0",
+  "crawled_at": "2026-12-19T06:22:47.981+09:00",
+  "total_items": 15
+}
