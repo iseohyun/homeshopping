@@ -1,0 +1,58 @@
+name: Daily Analysis Cache Build (00:30 KST)
+
+on:
+  schedule:
+    # 매일 00:30 KST (전일 15:30 UTC)
+    - cron: '30 15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: 'homeshopping-data-branch'
+  cancel-in-progress: false
+
+jobs:
+  build-cache:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main scripts
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Prepare data branch worktree
+        run: |
+          git fetch origin data || true
+          if git show-ref --verify --quiet refs/remotes/origin/data; then
+            git worktree add -B data .data-branch origin/data
+          else
+            echo "data 브랜치가 아직 없어 main의 public/data로 초기화합니다."
+            git worktree add --orphan -b data .data-branch
+            cp -r public/data/* .data-branch/ 2>/dev/null || true
+          fi
+          rm -rf public/data
+          ln -s "$(pwd)/.data-branch" public/data
+
+      - name: Build precomputed analysis-cache.json
+        run: node scripts/build-analysis-cache.mjs
+
+      - name: Commit and push analysis-cache.json to data branch
+        run: |
+          cd .data-branch
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add analysis-cache.json
+          if git diff --cached --quiet; then
+            echo "analysis-cache.json에 변경 사항이 없습니다."
+          else
+            TODAY=$(TZ=Asia/Seoul date +%Y-%m-%d)
+            git commit -m "chore(cache): prebuild analysis-cache.json ($TODAY 00:30 KST)"
+            git push origin data
+          fi

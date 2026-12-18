@@ -6,7 +6,12 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "crawl": "node scripts/crawl-schedules.mjs",
+    "build:cache": "node scripts/build-analysis-cache.mjs",
+    "crawl:backfill": "node scripts/crawl-backfill.mjs",
+    "data:sync": "node scripts/sync-data-branch.mjs",
+    "data:watch": "node scripts/sync-data-branch.mjs --watch --interval=60 --push"
   },
   "dependencies": {
     "lucide-react": "^0.460.0",

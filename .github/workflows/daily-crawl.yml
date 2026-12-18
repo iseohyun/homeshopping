@@ -1,0 +1,71 @@
+name: Daily Schedule Crawl (00:05 KST)
+
+on:
+  schedule:
+    # 매일 00:05 KST (전일 15:05 UTC)
+    - cron: '5 15 * * *'
+  workflow_dispatch:
+    inputs:
+      target_date:
+        description: '수집 기준일 (YYYY-MM-DD, 비우면 오늘 KST)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: 'homeshopping-data-branch'
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main scripts
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Prepare data branch worktree
+        run: |
+          git fetch origin data || true
+          if git show-ref --verify --quiet refs/remotes/origin/data; then
+            git worktree add -B data .data-branch origin/data
+          else
+            git worktree add --orphan -b data .data-branch
+          fi
+          rm -rf public/data
+          ln -s "$(pwd)/.data-branch" public/data
+
+      - name: Run daily schedule crawler (KST)
+        env:
+          TARGET_DATE: ${{ github.event.inputs.target_date }}
+        run: |
+          if [ -n "$TARGET_DATE" ]; then
+            node scripts/crawl-schedules.mjs "$TARGET_DATE"
+          else
+            TODAY=$(TZ=Asia/Seoul date +%Y-%m-%d)
+            TOMORROW=$(TZ=Asia/Seoul date -d "+1 day" +%Y-%m-%d)
+            node scripts/crawl-schedules.mjs "$TODAY"
+            node scripts/crawl-schedules.mjs "$TOMORROW"
+          fi
+
+      - name: Commit and push to data branch
+        run: |
+          cd .data-branch
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "변경된 수집 데이터가 없습니다."
+          else
+            TODAY=$(TZ=Asia/Seoul date +%Y-%m-%d)
+            git commit -m "chore(data): daily schedule crawl ($TODAY 00:05 KST)"
+            git push origin data
+          fi
