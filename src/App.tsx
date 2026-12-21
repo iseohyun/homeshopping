@@ -28,6 +28,7 @@ import { PriceRangeSlider } from './components/PriceRangeSlider';
 import { ScheduleDbView } from './components/ScheduleDbView';
 import { SettingsView } from './components/SettingsView';
 import { useAnalysisData } from './hooks/useAnalysisData';
+import { useAxis } from './hooks/useAxis';
 import {
   type KeywordCategory,
   VISIBLE_KEYWORD_CATEGORIES,
@@ -171,9 +172,24 @@ export function App() {
   const [analysisTab, setAnalysisTab] = useState<AnalysisTab>('grass');
   const [collectionSubView, setCollectionSubView] = useState<CollectionSubView>('dashboard');
   const [activeChannelCode, setActiveChannelCode] = useState<string>(CHANNELS[0].code);
-  const [panelOpen, setPanelOpen] = useState<boolean>(() =>
-    typeof window !== 'undefined' ? window.innerWidth > 960 : true
+  // 패널 상태는 세 칸마다 따로: 전체는 처음 열림, 반쪽은 처음 닫힘(덮는 패널), 모바일은 서랍(처음 닫힘)
+  const axis = useAxis();
+  const [fullPanel, setFullPanel] = useState<boolean>(true);
+  const [halfPanel, setHalfPanel] = useState<boolean>(false);
+  const [drawerOpen, setDrawerOpen] = useState<boolean>(false);
+  const panelOpen = axis === 'full' ? fullPanel : axis === 'half' ? halfPanel : drawerOpen;
+  const setPanelOpen = useCallback(
+    (v: boolean | ((prev: boolean) => boolean)) => {
+      const set = axis === 'full' ? setFullPanel : axis === 'half' ? setHalfPanel : setDrawerOpen;
+      set((prev) => (typeof v === 'function' ? v(prev) : v));
+    },
+    [axis]
   );
+  useEffect(() => {
+    // 칸이 바뀌면 덮는 패널 · 서랍은 닫는다
+    setHalfPanel(false);
+    setDrawerOpen(false);
+  }, [axis]);
   const [headerDrawer, setHeaderDrawer] = useState<HeaderDrawer>('none');
   const [settings, setSettings] = useState<AppSettings>(loadSettings);
   const [filter, setFilter] = useState<FilterState>(loadFilterFromUrl);
@@ -516,13 +532,19 @@ export function App() {
 
   return (
     <ErrorBoundary>
-      <div className="app-shell">
+      <div
+        className="app-shell cg-shell"
+        data-side="left"
+        data-panel={axis === 'mobile' || panelOpen ? 'open' : undefined}
+        data-drawer={axis === 'mobile' && drawerOpen ? 'open' : undefined}
+      >
+        <aside className="cg-sidebar">
         {/* 왼쪽 아이콘 레일: 위쪽(DB · 분석) / 아래쪽(Info) */}
-        <nav className="app-rail" aria-label="주 메뉴 레일">
-          <div className="rail-group">
+        <nav className="app-rail cg-rail" aria-label="주 메뉴 레일">
+          <div className="rail-group cg-rail-group">
             <button
               type="button"
-              className={`rail-btn ${activePage === 'db' ? 'is-active' : ''}`}
+              className={`rail-btn cg-rail-btn ${activePage === 'db' ? 'is-active' : ''}`}
               aria-label="홈쇼핑 편성표 DB"
               title="홈쇼핑 편성표 DB"
               aria-pressed={activePage === 'db'}
@@ -532,7 +554,7 @@ export function App() {
             </button>
             <button
               type="button"
-              className={`rail-btn ${activePage === 'analysis' ? 'is-active' : ''}`}
+              className={`rail-btn cg-rail-btn ${activePage === 'analysis' ? 'is-active' : ''}`}
               aria-label="키워드 분석"
               title="키워드 분석 · 1년 잔디그래프"
               aria-pressed={activePage === 'analysis'}
@@ -544,10 +566,10 @@ export function App() {
               <BarChart3 size={20} />
             </button>
           </div>
-          <div className="rail-group">
+          <div className="rail-group cg-rail-group">
             <button
               type="button"
-              className={`rail-btn ${activePage === 'info' ? 'is-active' : ''}`}
+              className={`rail-btn cg-rail-btn ${activePage === 'info' ? 'is-active' : ''}`}
               aria-label="크롤링 서비스 정보 (Info)"
               title="크롤링 서비스 정보 (빅4 + 특화 3사)"
               aria-pressed={activePage === 'info'}
@@ -561,16 +583,9 @@ export function App() {
           </div>
         </nav>
 
-        {/* 모바일 백드롭 */}
-        <div
-          className={`app-backdrop ${panelOpen ? 'is-open' : ''}`}
-          onClick={() => setPanelOpen(false)}
-          aria-hidden="true"
-        />
-
         {/* 펼침 패널 (폭 240px) */}
-        <aside className={`app-panel ${panelOpen ? '' : 'is-closed'}`} aria-label="사이드바 패널">
-          <div className="panel-head">
+        <section className="app-panel cg-panel" aria-label="사이드바 패널">
+          <div className="panel-head cg-panel-head">
             <h2 className="panel-title">{panelTitle}</h2>
             <button
               type="button"
@@ -582,7 +597,7 @@ export function App() {
             </button>
           </div>
 
-          <div className="panel-body">
+          <div className="panel-body cg-panel-body">
             {activePage === 'db' && (
               <>
                 <div className="panel-section-row">
@@ -797,15 +812,19 @@ export function App() {
             )}
           </div>
 
-          <div className="panel-foot">
+          <div className="panel-foot cg-panel-foot">
             <span>{APP_VERSION_DISPLAY}</span>
             <span title="빌드 태그">{BUILD_TAG}</span>
           </div>
+        </section>
         </aside>
 
+        {/* 모바일 서랍의 덮개 */}
+        <div className="cg-backdrop" onClick={() => setDrawerOpen(false)} aria-hidden="true" />
+
         {/* 우측 헤더 + 헤더 패널(필터/설정) + 본문 */}
-        <div className="app-body">
-          <header className="app-header">
+        <div className="app-body cg-column">
+          <header className="app-header cg-header">
             <div className="header-left">
               <button
                 type="button"
@@ -815,7 +834,7 @@ export function App() {
               >
                 <Menu size={18} />
               </button>
-              <span className="header-title">홈쇼핑 DB</span>
+              <span className="header-title cg-title">홈쇼핑 DB</span>
             </div>
 
             {/* 헤더 중앙 탭: 분석 화면은 [수집데이터 | 잔디 그래프], 그 외에는 7개 홈쇼핑 채널 탭 */}
@@ -1148,7 +1167,7 @@ export function App() {
             </div>
           )}
 
-          <main className="app-main">
+          <main className="app-main cg-main">
             <ErrorBoundary>
               {activePage === 'db' && (
                 <ScheduleDbView
