@@ -60,7 +60,6 @@
           }
         },
         "talkViewYn": "N",
-        "vodUrl": "",
         "benefit5": "무료배송",
         "hae_flag": "N",
         "gaStrAlarm": {
@@ -115,7 +114,6 @@
         },
         "isInfoBd": false,
         "orderBtnStr": "바로구매",
-        "related": [],
         "gaStrPlay": {
           "ga": {
             "ga_prList": "편성표_라이브TV_영상재생",
@@ -158,7 +156,6 @@
           "ga": {
             "ga_prList": "편성표_라이브TV_편성상품",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[에스더포뮬러] ♥국민영양♥ 여에스더 콘드로이친 뮤코다당단백 10박스+라벨디어스 유기농 컬리케일 1박스 ",
             "eventType": "product",
             "eventAction": "라이브TV_편성상품",
@@ -171,11 +168,9 @@
             "webLogValue": "SC_2_2_3"
           }
         },
-        "relatedAdd": [],
         "alarmLinkAttr": "L_03_5002804278101",
         "edate": "2026-12-30",
         "soldOut": "Y",
-        "tempSwagStr": "",
         "goodsType": "01",
         "price_orig": "0",
         "ja_flag": "N",
@@ -184,8 +179,7 @@
         "etime": "01:00",
         "name": "[에스더포뮬러] ♥국민영양♥ 여에스더 콘드로이친 뮤코다당단백 10박스+라벨디어스 유기농 컬리케일 1박스 ",
         "idx": 0,
-        "benefit7": "무이자",
-        "rglrSbscTxt": ""
+        "benefit7": "무이자"
       }
     },
     {
@@ -243,7 +237,6 @@
           }
         },
         "talkViewYn": "N",
-        "vodUrl": "",
         "benefit5": "무료배송",
         "hae_flag": "N",
         "gaStrAlarm": {
@@ -276,7 +269,6 @@
             "webLogValue": "SC_2_2_6"
           }
         },
-        "mmsg": "",
         "discount": 0,
         "price_disc": "189,000",
         "stime": "10:25",
@@ -312,39 +304,6 @@
           }
         },
         "orderBtnStr": "바로구매",
-        "related": [
-          {
-            "goodsNo": 12929711,
-            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12929711",
-            "mmsg": "",
-            "gaStrProduct": {
-              "ga": {
-                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
-                "eventCategory": "편성표",
-                "ga_prId": "",
-                "ga_prName": "[런칭가:138,000원] 울캐시미어 블렌디드 그랑데 숄 머플러 ",
-                "eventType": "product",
-                "eventAction": "라이브TV_함께 방송하는 상품",
-                "eventLabel": "[런칭가:138,000원] 울캐시미어 블렌디드 그랑데 숄 머플러 ",
-                "ga_prPs": "SC_2_3_3",
-                "ga_prPr": "78,000"
-              },
-              "webLog": {
-                "webLogName": "llog",
-                "webLogValue": "SC_2_3_3"
-              }
-            },
-            "price_disc": "78,000",
-            "tempSwagStr": "",
-            "soldOut": "N",
-            "goodsType": "01",
-            "orderBtnStr": "바로구매",
-            "price_orig": "78,000",
-            "img_url": "https://image2.lotteimall.com/goods/11/97/92/12929711_1.jpg/dims/resizemc/280x280/optimize",
-            "byrAgeLmtCd": "0",
-            "name": "[런칭가:138,000원] 울캐시미어 블렌디드 그랑데 숄 머플러 "
-          }
-        ],
         "gaStrPlay": {
           "ga": {
             "ga_prList": "편성표_라이브TV_영상재생",
@@ -387,7 +346,6 @@
           "ga": {
             "ga_prList": "편성표_라이브TV_편성상품",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[직]베네치아 양가죽 인트레치아토 백팩 ",
             "eventType": "product",
             "eventAction": "라이브TV_편성상품",
@@ -400,72 +358,9 @@
             "webLogValue": "SC_2_2_3"
           }
         },
-        "relatedAdd": [
-          {
-            "price_orig": "0",
-            "goodsNo": 12921263,
-            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12921263",
-            "img_url": "https://image2.lotteimall.com/goods/63/12/92/12921263_1.jpg/dims/resizemc/280x280/optimize",
-            "mmsg": "",
-            "gaStrProduct": {
-              "ga": {
-                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품4",
-                "eventCategory": "편성표",
-                "ga_prId": "",
-                "ga_prName": "[사만사타바사] 양가죽 인트레치아토 알마 듀에토백  ",
-                "eventType": "product",
-                "eventAction": "라이브TV_함께사면 좋은 상품4",
-                "eventLabel": "[사만사타바사] 양가죽 인트레치아토 알마 듀에토백  ",
-                "ga_prPs": "SC_2_4_4",
-                "ga_prPr": "125,000"
-              },
-              "webLog": {
-                "webLogName": "llog",
-                "webLogValue": "SC_2_4_4"
-              }
-            },
-            "name": "[사만사타바사] 양가죽 인트레치아토 알마 듀에토백  ",
-            "price_disc": "125,000",
-            "tempSwagStr": "",
-            "soldOut": "N",
-            "goodsType": "01",
-            "orderBtnStr": "바로구매"
-          },
-          {
-            "price_orig": "78,000",
-            "goodsNo": 12930600,
-            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12930600",
-            "img_url": "https://image2.lotteimall.com/goods/00/06/93/12930600_1.jpg/dims/resizemc/280x280/optimize",
-            "mmsg": "",
-            "gaStrProduct": {
-              "ga": {
-                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품5",
-                "eventCategory": "편성표",
-                "ga_prId": "",
-                "ga_prName": "[사만사타바사] 사만사타바사 26FW 울캐시미어 블렌디드 그랑데 머플러 ",
-                "eventType": "product",
-                "eventAction": "라이브TV_함께사면 좋은 상품5",
-                "eventLabel": "[사만사타바사] 사만사타바사 26FW 울캐시미어 블렌디드 그랑데 머플러 ",
-                "ga_prPs": "SC_2_4_5",
-                "ga_prPr": "78,000"
-              },
-              "webLog": {
-                "webLogName": "llog",
-                "webLogValue": "SC_2_4_5"
-              }
-            },
-            "name": "[사만사타바사] 사만사타바사 26FW 울캐시미어 블렌디드 그랑데 머플러 ",
-            "price_disc": "78,000",
-            "tempSwagStr": "",
-            "soldOut": "N",
-            "goodsType": "01",
-            "orderBtnStr": "바로구매"
-          }
-        ],
         "alarmLinkAttr": "L_03_12906742",
         "edate": "2026-12-30",
         "soldOut": "N",
-        "tempSwagStr": "",
         "goodsType": "01",
         "price_orig": "0",
         "ja_flag": "Y",
@@ -474,8 +369,7 @@
         "etime": "11:35",
         "name": "[직]베네치아 양가죽 인트레치아토 백팩 ",
         "idx": 1,
-        "benefit7": "무이자",
-        "rglrSbscTxt": ""
+        "benefit7": "무이자"
       }
     },
     {
@@ -504,12 +398,10 @@
       "raw": {
         "goodsNo": 12929711,
         "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12929711",
-        "mmsg": "",
         "gaStrProduct": {
           "ga": {
             "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[런칭가:138,000원] 울캐시미어 블렌디드 그랑데 숄 머플러 ",
             "eventType": "product",
             "eventAction": "라이브TV_함께 방송하는 상품",
@@ -523,7 +415,6 @@
           }
         },
         "price_disc": "78,000",
-        "tempSwagStr": "",
         "soldOut": "N",
         "goodsType": "01",
         "orderBtnStr": "바로구매",
@@ -561,12 +452,10 @@
         "goodsNo": 12921263,
         "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12921263",
         "img_url": "https://image2.lotteimall.com/goods/63/12/92/12921263_1.jpg/dims/resizemc/280x280/optimize",
-        "mmsg": "",
         "gaStrProduct": {
           "ga": {
             "ga_prList": "편성표_라이브TV_함께사면 좋은 상품4",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[사만사타바사] 양가죽 인트레치아토 알마 듀에토백  ",
             "eventType": "product",
             "eventAction": "라이브TV_함께사면 좋은 상품4",
@@ -581,7 +470,6 @@
         },
         "name": "[사만사타바사] 양가죽 인트레치아토 알마 듀에토백  ",
         "price_disc": "125,000",
-        "tempSwagStr": "",
         "soldOut": "N",
         "goodsType": "01",
         "orderBtnStr": "바로구매"
@@ -615,12 +503,10 @@
         "goodsNo": 12930600,
         "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12930600",
         "img_url": "https://image2.lotteimall.com/goods/00/06/93/12930600_1.jpg/dims/resizemc/280x280/optimize",
-        "mmsg": "",
         "gaStrProduct": {
           "ga": {
             "ga_prList": "편성표_라이브TV_함께사면 좋은 상품5",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[사만사타바사] 사만사타바사 26FW 울캐시미어 블렌디드 그랑데 머플러 ",
             "eventType": "product",
             "eventAction": "라이브TV_함께사면 좋은 상품5",
@@ -635,7 +521,6 @@
         },
         "name": "[사만사타바사] 사만사타바사 26FW 울캐시미어 블렌디드 그랑데 머플러 ",
         "price_disc": "78,000",
-        "tempSwagStr": "",
         "soldOut": "N",
         "goodsType": "01",
         "orderBtnStr": "바로구매"
@@ -696,7 +581,6 @@
           }
         },
         "talkViewYn": "N",
-        "vodUrl": "",
         "benefit5": "무료배송",
         "hae_flag": "N",
         "gaStrAlarm": {
@@ -766,39 +650,6 @@
           }
         },
         "orderBtnStr": "바로구매",
-        "related": [
-          {
-            "goodsNo": 12882386,
-            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12882386",
-            "mmsg": "",
-            "gaStrProduct": {
-              "ga": {
-                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
-                "eventCategory": "편성표",
-                "ga_prId": "",
-                "ga_prName": "[덴프스] ♥최신상♥ 비타민+루테인+밀크씨슬 한번에! [싱글] 덴프스 트루바이타민 올인원 5박스 ",
-                "eventType": "product",
-                "eventAction": "라이브TV_함께 방송하는 상품",
-                "eventLabel": "[덴프스] ♥최신상♥ 비타민+루테인+밀크씨슬 한번에! [싱글] 덴프스 트루바이타민 올인원 5박스 ",
-                "ga_prPs": "SC_2_3_7",
-                "ga_prPr": "228,000"
-              },
-              "webLog": {
-                "webLogName": "llog",
-                "webLogValue": "SC_2_3_7"
-              }
-            },
-            "price_disc": "228,000",
-            "tempSwagStr": "",
-            "soldOut": "N",
-            "goodsType": "01",
-            "orderBtnStr": "바로구매",
-            "price_orig": "0",
-            "img_url": "https://image2.lotteimall.com/goods/86/23/88/12882386_1.jpg/dims/resizemc/280x280/optimize",
-            "byrAgeLmtCd": "0",
-            "name": "[덴프스] ♥최신상♥ 비타민+루테인+밀크씨슬 한번에! [싱글] 덴프스 트루바이타민 올인원 5박스 "
-          }
-        ],
         "gaStrPlay": {
           "ga": {
             "ga_prList": "편성표_라이브TV_영상재생",
@@ -841,7 +692,6 @@
           "ga": {
             "ga_prList": "편성표_라이브TV_편성상품",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[덴프스] ♥최신상♥ 비타민+루테인+밀크씨슬 한번에! [더블] 덴프스 트루바이타민 올인원 10박스 ",
             "eventType": "product",
             "eventAction": "라이브TV_편성상품",
@@ -854,72 +704,9 @@
             "webLogValue": "SC_2_2_3"
           }
         },
-        "relatedAdd": [
-          {
-            "price_orig": "0",
-            "goodsNo": 12882390,
-            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12882390",
-            "img_url": "https://image2.lotteimall.com/goods/90/23/88/12882390_1.jpg/dims/resizemc/280x280/optimize",
-            "mmsg": "",
-            "gaStrProduct": {
-              "ga": {
-                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품8",
-                "eventCategory": "편성표",
-                "ga_prId": "",
-                "ga_prName": "[덴프스] ♥최신상♥ 비타민+루테인+밀크씨슬 한번에! [단품] 덴프스 트루바이타민 올인원 1박스 ",
-                "eventType": "product",
-                "eventAction": "라이브TV_함께사면 좋은 상품8",
-                "eventLabel": "[덴프스] ♥최신상♥ 비타민+루테인+밀크씨슬 한번에! [단품] 덴프스 트루바이타민 올인원 1박스 ",
-                "ga_prPs": "SC_2_4_8",
-                "ga_prPr": "93,000"
-              },
-              "webLog": {
-                "webLogName": "llog",
-                "webLogValue": "SC_2_4_8"
-              }
-            },
-            "name": "[덴프스] ♥최신상♥ 비타민+루테인+밀크씨슬 한번에! [단품] 덴프스 트루바이타민 올인원 1박스 ",
-            "price_disc": "93,000",
-            "tempSwagStr": "",
-            "soldOut": "N",
-            "goodsType": "01",
-            "orderBtnStr": "바로구매"
-          },
-          {
-            "price_orig": "0",
-            "goodsNo": 12929585,
-            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12929585",
-            "img_url": "https://image2.lotteimall.com/goods/85/95/92/12929585_1.jpg/dims/resizemc/280x280/optimize",
-            "mmsg": "",
-            "gaStrProduct": {
-              "ga": {
-                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품9",
-                "eventCategory": "편성표",
-                "ga_prId": "",
-                "ga_prName": "[덴프스] ♥최신상♥[3박스]비타민+루테인+밀크씨슬 한번에! 덴프스 트루바이타민 올인원 3박스 ",
-                "eventType": "product",
-                "eventAction": "라이브TV_함께사면 좋은 상품9",
-                "eventLabel": "[덴프스] ♥최신상♥[3박스]비타민+루테인+밀크씨슬 한번에! 덴프스 트루바이타민 올인원 3박스 ",
-                "ga_prPs": "SC_2_4_9",
-                "ga_prPr": "208,000"
-              },
-              "webLog": {
-                "webLogName": "llog",
-                "webLogValue": "SC_2_4_9"
-              }
-            },
-            "name": "[덴프스] ♥최신상♥[3박스]비타민+루테인+밀크씨슬 한번에! 덴프스 트루바이타민 올인원 3박스 ",
-            "price_disc": "208,000",
-            "tempSwagStr": "",
-            "soldOut": "N",
-            "goodsType": "01",
-            "orderBtnStr": "바로구매"
-          }
-        ],
         "alarmLinkAttr": "L_03_12894471",
         "edate": "2026-12-30",
         "soldOut": "Y",
-        "tempSwagStr": "",
         "goodsType": "00",
         "price_orig": "278,000",
         "ja_flag": "Y",
@@ -928,8 +715,7 @@
         "etime": "14:35",
         "name": "[덴프스] ♥최신상♥ 비타민+루테인+밀크씨슬 한번에! [더블] 덴프스 트루바이타민 올인원 10박스 ",
         "idx": 5,
-        "benefit7": "무이자",
-        "rglrSbscTxt": ""
+        "benefit7": "무이자"
       }
     },
     {
@@ -958,12 +744,10 @@
       "raw": {
         "goodsNo": 12882386,
         "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12882386",
-        "mmsg": "",
         "gaStrProduct": {
           "ga": {
             "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[덴프스] ♥최신상♥ 비타민+루테인+밀크씨슬 한번에! [싱글] 덴프스 트루바이타민 올인원 5박스 ",
             "eventType": "product",
             "eventAction": "라이브TV_함께 방송하는 상품",
@@ -977,7 +761,6 @@
           }
         },
         "price_disc": "228,000",
-        "tempSwagStr": "",
         "soldOut": "N",
         "goodsType": "01",
         "orderBtnStr": "바로구매",
@@ -1015,12 +798,10 @@
         "goodsNo": 12882390,
         "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12882390",
         "img_url": "https://image2.lotteimall.com/goods/90/23/88/12882390_1.jpg/dims/resizemc/280x280/optimize",
-        "mmsg": "",
         "gaStrProduct": {
           "ga": {
             "ga_prList": "편성표_라이브TV_함께사면 좋은 상품8",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[덴프스] ♥최신상♥ 비타민+루테인+밀크씨슬 한번에! [단품] 덴프스 트루바이타민 올인원 1박스 ",
             "eventType": "product",
             "eventAction": "라이브TV_함께사면 좋은 상품8",
@@ -1035,7 +816,6 @@
         },
         "name": "[덴프스] ♥최신상♥ 비타민+루테인+밀크씨슬 한번에! [단품] 덴프스 트루바이타민 올인원 1박스 ",
         "price_disc": "93,000",
-        "tempSwagStr": "",
         "soldOut": "N",
         "goodsType": "01",
         "orderBtnStr": "바로구매"
@@ -1069,12 +849,10 @@
         "goodsNo": 12929585,
         "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12929585",
         "img_url": "https://image2.lotteimall.com/goods/85/95/92/12929585_1.jpg/dims/resizemc/280x280/optimize",
-        "mmsg": "",
         "gaStrProduct": {
           "ga": {
             "ga_prList": "편성표_라이브TV_함께사면 좋은 상품9",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[덴프스] ♥최신상♥[3박스]비타민+루테인+밀크씨슬 한번에! 덴프스 트루바이타민 올인원 3박스 ",
             "eventType": "product",
             "eventAction": "라이브TV_함께사면 좋은 상품9",
@@ -1089,7 +867,6 @@
         },
         "name": "[덴프스] ♥최신상♥[3박스]비타민+루테인+밀크씨슬 한번에! 덴프스 트루바이타민 올인원 3박스 ",
         "price_disc": "208,000",
-        "tempSwagStr": "",
         "soldOut": "N",
         "goodsType": "01",
         "orderBtnStr": "바로구매"
@@ -1150,7 +927,6 @@
           }
         },
         "talkViewYn": "N",
-        "vodUrl": "",
         "benefit5": "무료배송",
         "hae_flag": "N",
         "gaStrAlarm": {
@@ -1220,70 +996,6 @@
           }
         },
         "orderBtnStr": "바로구매",
-        "related": [
-          {
-            "goodsNo": 12931831,
-            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12931831",
-            "mmsg": "",
-            "gaStrProduct": {
-              "ga": {
-                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
-                "eventCategory": "편성표",
-                "ga_prId": "",
-                "ga_prName": "[3개세트]리조이스 에뮤오일 연고 3개 ",
-                "eventType": "product",
-                "eventAction": "라이브TV_함께 방송하는 상품",
-                "eventLabel": "[3개세트]리조이스 에뮤오일 연고 3개 ",
-                "ga_prPs": "SC_2_3_15",
-                "ga_prPr": "109,000"
-              },
-              "webLog": {
-                "webLogName": "llog",
-                "webLogValue": "SC_2_3_15"
-              }
-            },
-            "price_disc": "109,000",
-            "tempSwagStr": "",
-            "soldOut": "N",
-            "goodsType": "01",
-            "orderBtnStr": "바로구매",
-            "price_orig": "0",
-            "img_url": "https://image2.lotteimall.com/goods/31/18/93/12931831_1.jpg/dims/resizemc/280x280/optimize",
-            "byrAgeLmtCd": "0",
-            "name": "[3개세트]리조이스 에뮤오일 연고 3개 "
-          },
-          {
-            "goodsNo": 12931833,
-            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12931833",
-            "mmsg": "",
-            "gaStrProduct": {
-              "ga": {
-                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
-                "eventCategory": "편성표",
-                "ga_prId": "",
-                "ga_prName": "[단품]리조이스 에뮤오일 연고 1개 ",
-                "eventType": "product",
-                "eventAction": "라이브TV_함께 방송하는 상품",
-                "eventLabel": "[단품]리조이스 에뮤오일 연고 1개 ",
-                "ga_prPs": "SC_2_3_16",
-                "ga_prPr": "55,000"
-              },
-              "webLog": {
-                "webLogName": "llog",
-                "webLogValue": "SC_2_3_16"
-              }
-            },
-            "price_disc": "55,000",
-            "tempSwagStr": "",
-            "soldOut": "N",
-            "goodsType": "01",
-            "orderBtnStr": "바로구매",
-            "price_orig": "0",
-            "img_url": "https://image2.lotteimall.com/goods/33/18/93/12931833_1.jpg/dims/resizemc/280x280/optimize",
-            "byrAgeLmtCd": "0",
-            "name": "[단품]리조이스 에뮤오일 연고 1개 "
-          }
-        ],
         "gaStrPlay": {
           "ga": {
             "ga_prList": "편성표_라이브TV_영상재생",
@@ -1347,7 +1059,6 @@
           "ga": {
             "ga_prList": "편성표_라이브TV_편성상품",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[리조이스] ☆방송에서만 무료체험☆[5개세트]리조이스 에뮤오일 연고 5개 (1개 무료체험) ",
             "eventType": "product",
             "eventAction": "라이브TV_편성상품",
@@ -1360,11 +1071,9 @@
             "webLogValue": "SC_2_2_3"
           }
         },
-        "relatedAdd": [],
         "alarmLinkAttr": "L_03_12931825",
         "edate": "2026-12-30",
         "soldOut": "Y",
-        "tempSwagStr": "",
         "goodsType": "01",
         "price_orig": "0",
         "ja_flag": "Y",
@@ -1373,8 +1082,7 @@
         "etime": "22:55",
         "name": "[리조이스] ☆방송에서만 무료체험☆[5개세트]리조이스 에뮤오일 연고 5개 (1개 무료체험) ",
         "idx": 13,
-        "benefit7": "무이자",
-        "rglrSbscTxt": ""
+        "benefit7": "무이자"
       }
     },
     {
@@ -1403,12 +1111,10 @@
       "raw": {
         "goodsNo": 12931831,
         "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12931831",
-        "mmsg": "",
         "gaStrProduct": {
           "ga": {
             "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[3개세트]리조이스 에뮤오일 연고 3개 ",
             "eventType": "product",
             "eventAction": "라이브TV_함께 방송하는 상품",
@@ -1422,7 +1128,6 @@
           }
         },
         "price_disc": "109,000",
-        "tempSwagStr": "",
         "soldOut": "N",
         "goodsType": "01",
         "orderBtnStr": "바로구매",
@@ -1458,12 +1163,10 @@
       "raw": {
         "goodsNo": 12931833,
         "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12931833",
-        "mmsg": "",
         "gaStrProduct": {
           "ga": {
             "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[단품]리조이스 에뮤오일 연고 1개 ",
             "eventType": "product",
             "eventAction": "라이브TV_함께 방송하는 상품",
@@ -1477,7 +1180,6 @@
           }
         },
         "price_disc": "55,000",
-        "tempSwagStr": "",
         "soldOut": "N",
         "goodsType": "01",
         "orderBtnStr": "바로구매",

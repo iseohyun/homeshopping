@@ -60,7 +60,6 @@
           }
         },
         "talkViewYn": "N",
-        "vodUrl": "",
         "benefit5": "무료배송",
         "hae_flag": "N",
         "gaStrAlarm": {
@@ -130,39 +129,6 @@
           }
         },
         "orderBtnStr": "바로구매",
-        "related": [
-          {
-            "goodsNo": 12879593,
-            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12879593",
-            "mmsg": "",
-            "gaStrProduct": {
-              "ga": {
-                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
-                "eventCategory": "편성표",
-                "ga_prId": "",
-                "ga_prName": "[뉴트리코어] ○[6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 6박스(1박스:1,000mgX30캡슐) ",
-                "eventType": "product",
-                "eventAction": "라이브TV_함께 방송하는 상품",
-                "eventLabel": "[뉴트리코어] ○[6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 6박스(1박스:1,000mgX30캡슐) ",
-                "ga_prPs": "SC_2_3_3",
-                "ga_prPr": "169,000"
-              },
-              "webLog": {
-                "webLogName": "llog",
-                "webLogValue": "SC_2_3_3"
-              }
-            },
-            "price_disc": "169,000",
-            "tempSwagStr": "",
-            "soldOut": "N",
-            "goodsType": "01",
-            "orderBtnStr": "바로구매",
-            "price_orig": "0",
-            "img_url": "https://image2.lotteimall.com/goods/93/95/87/12879593_1.jpg/dims/resizemc/280x280/optimize",
-            "byrAgeLmtCd": "0",
-            "name": "[뉴트리코어] ○[6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 6박스(1박스:1,000mgX30캡슐) "
-          }
-        ],
         "gaStrPlay": {
           "ga": {
             "ga_prList": "편성표_라이브TV_영상재생",
@@ -205,7 +171,6 @@
           "ga": {
             "ga_prList": "편성표_라이브TV_편성상품",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[뉴트리코어] ○방송에서만[12+6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 18박스(1박스:1,000mgX30캡슐 ",
             "eventType": "product",
             "eventAction": "라이브TV_편성상품",
@@ -218,11 +183,9 @@
             "webLogValue": "SC_2_2_3"
           }
         },
-        "relatedAdd": [],
         "alarmLinkAttr": "L_03_12903277",
         "edate": "2026-12-29",
         "soldOut": "Y",
-        "tempSwagStr": "",
         "goodsType": "00",
         "price_orig": "269,000",
         "ja_flag": "N",
@@ -231,8 +194,7 @@
         "etime": "06:15",
         "name": "[뉴트리코어] ○방송에서만[12+6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 18박스(1박스:1,000mgX30캡슐 ",
         "idx": 1,
-        "benefit7": "무이자",
-        "rglrSbscTxt": ""
+        "benefit7": "무이자"
       }
     },
     {
@@ -261,12 +223,10 @@
       "raw": {
         "goodsNo": 12879593,
         "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12879593",
-        "mmsg": "",
         "gaStrProduct": {
           "ga": {
             "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[뉴트리코어] ○[6개월]뉴트리코어 하이퍼셀 코엔자임 Q10 맥스 6박스(1박스:1,000mgX30캡슐) ",
             "eventType": "product",
             "eventAction": "라이브TV_함께 방송하는 상품",
@@ -280,7 +240,6 @@
           }
         },
         "price_disc": "169,000",
-        "tempSwagStr": "",
         "soldOut": "N",
         "goodsType": "01",
         "orderBtnStr": "바로구매",
@@ -345,7 +304,6 @@
           }
         },
         "talkViewYn": "N",
-        "vodUrl": "",
         "benefit5": "무료배송",
         "hae_flag": "N",
         "gaStrAlarm": {
@@ -400,7 +358,6 @@
         },
         "isInfoBd": false,
         "orderBtnStr": "바로구매",
-        "related": [],
         "gaStrPlay": {
           "ga": {
             "ga_prList": "편성표_라이브TV_영상재생",
@@ -443,7 +400,6 @@
           "ga": {
             "ga_prList": "편성표_라이브TV_편성상품",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[국민영양] 여에스더 루테인&지아잔틴 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
             "eventType": "product",
             "eventAction": "라이브TV_편성상품",
@@ -456,11 +412,9 @@
             "webLogValue": "SC_2_2_3"
           }
         },
-        "relatedAdd": [],
         "alarmLinkAttr": "L_03_5001678842101",
         "edate": "2026-12-29",
         "soldOut": "Y",
-        "tempSwagStr": "",
         "goodsType": "01",
         "price_orig": "0",
         "ja_flag": "Y",
@@ -469,8 +423,7 @@
         "etime": "07:15",
         "name": "[국민영양] 여에스더 루테인&지아잔틴 10개월분+라벨디어스 유기농 컬리케일 1박스 ",
         "idx": 3,
-        "benefit7": "무이자",
-        "rglrSbscTxt": ""
+        "benefit7": "무이자"
       }
     },
     {
@@ -528,7 +481,6 @@
           }
         },
         "talkViewYn": "N",
-        "vodUrl": "",
         "benefit5": "무료배송",
         "hae_flag": "N",
         "gaStrAlarm": {
@@ -598,41 +550,6 @@
           }
         },
         "orderBtnStr": "바로구매",
-        "related": [
-          {
-            "goodsNo": 12917350,
-            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12917350",
-            "mmsg": "방송 중 구매가능",
-            "gaStrProduct": {
-              "ga": {
-                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
-                "eventCategory": "편성표",
-                "ga_prId": "",
-                "ga_prName": "[홍성호 흑염소진액] ◆울릉도 마가목 흑염소◆ 홍성호 울릉도 마가목 흑염소진액 프리미엄 (70ml x 33포 x 1박스) ",
-                "eventType": "product",
-                "eventAction": "라이브TV_함께 방송하는 상품",
-                "eventLabel": "[홍성호 흑염소진액] ◆울릉도 마가목 흑염소◆ 홍성호 울릉도 마가목 흑염소진액 프리미엄 (70ml x 33포 x 1박스) ",
-                "ga_prPs": "SC_2_3_6",
-                "ga_prPr": "148,000"
-              },
-              "webLog": {
-                "webLogName": "llog",
-                "webLogValue": "SC_2_3_6"
-              }
-            },
-            "ignoreFlag": "Y",
-            "price_disc": "148,000",
-            "tempSwagStr": "",
-            "soldOut": "Y",
-            "goodsType": "01",
-            "orderBtnStr": "바로구매",
-            "price_orig": "0",
-            "mmsgTxt": "일시품절",
-            "img_url": "https://image2.lotteimall.com/goods/50/73/91/12917350_1.jpg/dims/resizemc/280x280/optimize",
-            "byrAgeLmtCd": "0",
-            "name": "[홍성호 흑염소진액] ◆울릉도 마가목 흑염소◆ 홍성호 울릉도 마가목 흑염소진액 프리미엄 (70ml x 33포 x 1박스) "
-          }
-        ],
         "gaStrPlay": {
           "ga": {
             "ga_prList": "편성표_라이브TV_영상재생",
@@ -675,7 +592,6 @@
           "ga": {
             "ga_prList": "편성표_라이브TV_편성상품",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[홍성호 흑염소진액] ◆울릉도 마가목 흑염소◆방송에서만 체험분 6팩◆ 홍성호 울릉도 마가목 흑염소진액 프리미엄 (70ml x 33포 x 2박스) ",
             "eventType": "product",
             "eventAction": "라이브TV_편성상품",
@@ -688,72 +604,9 @@
             "webLogValue": "SC_2_2_3"
           }
         },
-        "relatedAdd": [
-          {
-            "price_orig": "0",
-            "goodsNo": 12917352,
-            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12917352",
-            "img_url": "https://image2.lotteimall.com/goods/52/73/91/12917352_1.jpg/dims/resizemc/280x280/optimize",
-            "mmsg": "",
-            "gaStrProduct": {
-              "ga": {
-                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품7",
-                "eventCategory": "편성표",
-                "ga_prId": "",
-                "ga_prName": "[홍성호 흑염소진액] ◆울릉도 마가목 흑염소◆홍성호 울릉도 마가목 흑염소진액 프리미엄 (70ml x 33포 x 1박스) ",
-                "eventType": "product",
-                "eventAction": "라이브TV_함께사면 좋은 상품7",
-                "eventLabel": "[홍성호 흑염소진액] ◆울릉도 마가목 흑염소◆홍성호 울릉도 마가목 흑염소진액 프리미엄 (70ml x 33포 x 1박스) ",
-                "ga_prPs": "SC_2_4_7",
-                "ga_prPr": "148,000"
-              },
-              "webLog": {
-                "webLogName": "llog",
-                "webLogValue": "SC_2_4_7"
-              }
-            },
-            "name": "[홍성호 흑염소진액] ◆울릉도 마가목 흑염소◆홍성호 울릉도 마가목 흑염소진액 프리미엄 (70ml x 33포 x 1박스) ",
-            "price_disc": "148,000",
-            "tempSwagStr": "",
-            "soldOut": "N",
-            "goodsType": "01",
-            "orderBtnStr": "바로구매"
-          },
-          {
-            "price_orig": "0",
-            "goodsNo": 12917353,
-            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12917353",
-            "img_url": "https://image2.lotteimall.com/goods/53/73/91/12917353_1.jpg/dims/resizemc/280x280/optimize",
-            "mmsg": "",
-            "gaStrProduct": {
-              "ga": {
-                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품8",
-                "eventCategory": "편성표",
-                "ga_prId": "",
-                "ga_prName": "[홍성호 흑염소진액] ◆울릉도 마가목 흑염소◆홍성호 울릉도 마가목 흑염소진액 프리미엄 (70ml x 33포 x 2박스) ",
-                "eventType": "product",
-                "eventAction": "라이브TV_함께사면 좋은 상품8",
-                "eventLabel": "[홍성호 흑염소진액] ◆울릉도 마가목 흑염소◆홍성호 울릉도 마가목 흑염소진액 프리미엄 (70ml x 33포 x 2박스) ",
-                "ga_prPs": "SC_2_4_8",
-                "ga_prPr": "286,000"
-              },
-              "webLog": {
-                "webLogName": "llog",
-                "webLogValue": "SC_2_4_8"
-              }
-            },
-            "name": "[홍성호 흑염소진액] ◆울릉도 마가목 흑염소◆홍성호 울릉도 마가목 흑염소진액 프리미엄 (70ml x 33포 x 2박스) ",
-            "price_disc": "286,000",
-            "tempSwagStr": "",
-            "soldOut": "N",
-            "goodsType": "01",
-            "orderBtnStr": "바로구매"
-          }
-        ],
         "alarmLinkAttr": "L_03_12917351",
         "edate": "2026-12-29",
         "soldOut": "Y",
-        "tempSwagStr": "",
         "goodsType": "00",
         "price_orig": "286,000",
         "ja_flag": "Y",
@@ -762,8 +615,7 @@
         "etime": "11:35",
         "name": "[홍성호 흑염소진액] ◆울릉도 마가목 흑염소◆방송에서만 체험분 6팩◆ 홍성호 울릉도 마가목 흑염소진액 프리미엄 (70ml x 33포 x 2박스) ",
         "idx": 4,
-        "benefit7": "무이자",
-        "rglrSbscTxt": ""
+        "benefit7": "무이자"
       }
     },
     {
@@ -797,7 +649,6 @@
           "ga": {
             "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[홍성호 흑염소진액] ◆울릉도 마가목 흑염소◆ 홍성호 울릉도 마가목 흑염소진액 프리미엄 (70ml x 33포 x 1박스) ",
             "eventType": "product",
             "eventAction": "라이브TV_함께 방송하는 상품",
@@ -812,7 +663,6 @@
         },
         "ignoreFlag": "Y",
         "price_disc": "148,000",
-        "tempSwagStr": "",
         "soldOut": "Y",
         "goodsType": "01",
         "orderBtnStr": "바로구매",
@@ -851,12 +701,10 @@
         "goodsNo": 12917352,
         "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12917352",
         "img_url": "https://image2.lotteimall.com/goods/52/73/91/12917352_1.jpg/dims/resizemc/280x280/optimize",
-        "mmsg": "",
         "gaStrProduct": {
           "ga": {
             "ga_prList": "편성표_라이브TV_함께사면 좋은 상품7",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[홍성호 흑염소진액] ◆울릉도 마가목 흑염소◆홍성호 울릉도 마가목 흑염소진액 프리미엄 (70ml x 33포 x 1박스) ",
             "eventType": "product",
             "eventAction": "라이브TV_함께사면 좋은 상품7",
@@ -871,7 +719,6 @@
         },
         "name": "[홍성호 흑염소진액] ◆울릉도 마가목 흑염소◆홍성호 울릉도 마가목 흑염소진액 프리미엄 (70ml x 33포 x 1박스) ",
         "price_disc": "148,000",
-        "tempSwagStr": "",
         "soldOut": "N",
         "goodsType": "01",
         "orderBtnStr": "바로구매"
@@ -905,12 +752,10 @@
         "goodsNo": 12917353,
         "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12917353",
         "img_url": "https://image2.lotteimall.com/goods/53/73/91/12917353_1.jpg/dims/resizemc/280x280/optimize",
-        "mmsg": "",
         "gaStrProduct": {
           "ga": {
             "ga_prList": "편성표_라이브TV_함께사면 좋은 상품8",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[홍성호 흑염소진액] ◆울릉도 마가목 흑염소◆홍성호 울릉도 마가목 흑염소진액 프리미엄 (70ml x 33포 x 2박스) ",
             "eventType": "product",
             "eventAction": "라이브TV_함께사면 좋은 상품8",
@@ -925,7 +770,6 @@
         },
         "name": "[홍성호 흑염소진액] ◆울릉도 마가목 흑염소◆홍성호 울릉도 마가목 흑염소진액 프리미엄 (70ml x 33포 x 2박스) ",
         "price_disc": "286,000",
-        "tempSwagStr": "",
         "soldOut": "N",
         "goodsType": "01",
         "orderBtnStr": "바로구매"
@@ -985,7 +829,6 @@
           }
         },
         "talkViewYn": "N",
-        "vodUrl": "",
         "benefit5": "무료배송",
         "hae_flag": "N",
         "gaStrAlarm": {
@@ -1055,41 +898,6 @@
           }
         },
         "orderBtnStr": "바로구매",
-        "related": [
-          {
-            "goodsNo": 12929299,
-            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12929299",
-            "mmsg": "방송 중 구매가능",
-            "gaStrProduct": {
-              "ga": {
-                "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
-                "eventCategory": "편성표",
-                "ga_prId": "",
-                "ga_prName": "[샘트리] ★패밀리 패키지★샘트리 촉촉한 맛병아리콩 240봉(20g * 20봉 * 12팩) ",
-                "eventType": "product",
-                "eventAction": "라이브TV_함께 방송하는 상품",
-                "eventLabel": "[샘트리] ★패밀리 패키지★샘트리 촉촉한 맛병아리콩 240봉(20g * 20봉 * 12팩) ",
-                "ga_prPs": "SC_2_3_10",
-                "ga_prPr": "98,900"
-              },
-              "webLog": {
-                "webLogName": "llog",
-                "webLogValue": "SC_2_3_10"
-              }
-            },
-            "ignoreFlag": "Y",
-            "price_disc": "98,900",
-            "tempSwagStr": "",
-            "soldOut": "Y",
-            "goodsType": "00",
-            "orderBtnStr": "바로구매",
-            "price_orig": "100,900",
-            "mmsgTxt": "일시품절",
-            "img_url": "https://image2.lotteimall.com/goods/99/92/92/12929299_1.jpg/dims/resizemc/280x280/optimize",
-            "byrAgeLmtCd": "0",
-            "name": "[샘트리] ★패밀리 패키지★샘트리 촉촉한 맛병아리콩 240봉(20g * 20봉 * 12팩) "
-          }
-        ],
         "gaStrPlay": {
           "ga": {
             "ga_prList": "편성표_라이브TV_영상재생",
@@ -1153,7 +961,6 @@
           "ga": {
             "ga_prList": "편성표_라이브TV_편성상품",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[샘트리] ★쇼리 패키지★샘트리 촉촉한 맛병아리콩 120봉(20g * 20봉 * 6팩) ",
             "eventType": "product",
             "eventAction": "라이브TV_편성상품",
@@ -1166,132 +973,9 @@
             "webLogValue": "SC_2_2_3"
           }
         },
-        "relatedAdd": [
-          {
-            "price_orig": "0",
-            "goodsNo": 12929292,
-            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12929292",
-            "img_url": "https://image2.lotteimall.com/goods/92/92/92/12929292_1.jpg/dims/resizemc/280x280/optimize",
-            "mmsg": "",
-            "gaStrProduct": {
-              "ga": {
-                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품11",
-                "eventCategory": "편성표",
-                "ga_prId": "",
-                "ga_prName": "[샘트리] 샘트리 촉촉한 맛병아리콩 80봉(20g * 20봉 * 4팩) ",
-                "eventType": "product",
-                "eventAction": "라이브TV_함께사면 좋은 상품11",
-                "eventLabel": "[샘트리] 샘트리 촉촉한 맛병아리콩 80봉(20g * 20봉 * 4팩) ",
-                "ga_prPs": "SC_2_4_11",
-                "ga_prPr": "42,900"
-              },
-              "webLog": {
-                "webLogName": "llog",
-                "webLogValue": "SC_2_4_11"
-              }
-            },
-            "name": "[샘트리] 샘트리 촉촉한 맛병아리콩 80봉(20g * 20봉 * 4팩) ",
-            "price_disc": "42,900",
-            "tempSwagStr": "",
-            "soldOut": "N",
-            "goodsType": "01",
-            "orderBtnStr": "바로구매"
-          },
-          {
-            "price_orig": "0",
-            "goodsNo": 12929293,
-            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12929293",
-            "img_url": "https://image2.lotteimall.com/goods/93/92/92/12929293_1.jpg/dims/resizemc/280x280/optimize",
-            "mmsg": "",
-            "gaStrProduct": {
-              "ga": {
-                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품12",
-                "eventCategory": "편성표",
-                "ga_prId": "",
-                "ga_prName": "[샘트리] 샘트리 촉촉한 맛병아리콩 40봉(20g * 20봉 * 2팩) ",
-                "eventType": "product",
-                "eventAction": "라이브TV_함께사면 좋은 상품12",
-                "eventLabel": "[샘트리] 샘트리 촉촉한 맛병아리콩 40봉(20g * 20봉 * 2팩) ",
-                "ga_prPs": "SC_2_4_12",
-                "ga_prPr": "21,900"
-              },
-              "webLog": {
-                "webLogName": "llog",
-                "webLogValue": "SC_2_4_12"
-              }
-            },
-            "name": "[샘트리] 샘트리 촉촉한 맛병아리콩 40봉(20g * 20봉 * 2팩) ",
-            "price_disc": "21,900",
-            "tempSwagStr": "",
-            "soldOut": "N",
-            "goodsType": "01",
-            "orderBtnStr": "바로구매"
-          },
-          {
-            "price_orig": "0",
-            "goodsNo": 12929290,
-            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12929290",
-            "img_url": "https://image2.lotteimall.com/goods/90/92/92/12929290_1.jpg/dims/resizemc/280x280/optimize",
-            "mmsg": "",
-            "gaStrProduct": {
-              "ga": {
-                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품13",
-                "eventCategory": "편성표",
-                "ga_prId": "",
-                "ga_prName": "[샘트리] 샘트리 촉촉한 맛병아리콩 20봉(20g * 20봉 * 1팩) ",
-                "eventType": "product",
-                "eventAction": "라이브TV_함께사면 좋은 상품13",
-                "eventLabel": "[샘트리] 샘트리 촉촉한 맛병아리콩 20봉(20g * 20봉 * 1팩) ",
-                "ga_prPs": "SC_2_4_13",
-                "ga_prPr": "12,900"
-              },
-              "webLog": {
-                "webLogName": "llog",
-                "webLogValue": "SC_2_4_13"
-              }
-            },
-            "name": "[샘트리] 샘트리 촉촉한 맛병아리콩 20봉(20g * 20봉 * 1팩) ",
-            "price_disc": "12,900",
-            "tempSwagStr": "",
-            "soldOut": "N",
-            "goodsType": "01",
-            "orderBtnStr": "바로구매"
-          },
-          {
-            "price_orig": "0",
-            "goodsNo": 5004461117301,
-            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5004461117301",
-            "img_url": "https://image2.lotteimall.com/goods/17/11/46/5004461117_1.jpg/dims/resizemc/280x280/optimize",
-            "mmsg": "",
-            "gaStrProduct": {
-              "ga": {
-                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품14",
-                "eventCategory": "편성표",
-                "ga_prId": "",
-                "ga_prName": "[식물성 단백질 간식] 부드럽고 고소한 무가당 병아리콩 40봉 ",
-                "eventType": "product",
-                "eventAction": "라이브TV_함께사면 좋은 상품14",
-                "eventLabel": "[식물성 단백질 간식] 부드럽고 고소한 무가당 병아리콩 40봉 ",
-                "ga_prPs": "SC_2_4_14",
-                "ga_prPr": "22,900"
-              },
-              "webLog": {
-                "webLogName": "llog",
-                "webLogValue": "SC_2_4_14"
-              }
-            },
-            "name": "[식물성 단백질 간식] 부드럽고 고소한 무가당 병아리콩 40봉 ",
-            "price_disc": "22,900",
-            "tempSwagStr": "",
-            "soldOut": "N",
-            "goodsType": "01",
-            "orderBtnStr": "바로구매"
-          }
-        ],
         "alarmLinkAttr": "L_03_12929297",
         "edate": "2026-12-29",
         "soldOut": "Y",
-        "tempSwagStr": "",
         "goodsType": "00",
         "price_orig": "50,900",
         "ja_flag": "Y",
@@ -1299,8 +983,7 @@
         "byrAgeLmtCd": "0",
         "etime": "18:35",
         "name": "[샘트리] ★쇼리 패키지★샘트리 촉촉한 맛병아리콩 120봉(20g * 20봉 * 6팩) ",
-        "idx": 8,
-        "rglrSbscTxt": ""
+        "idx": 8
       }
     },
     {
@@ -1333,7 +1016,6 @@
           "ga": {
             "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[샘트리] ★패밀리 패키지★샘트리 촉촉한 맛병아리콩 240봉(20g * 20봉 * 12팩) ",
             "eventType": "product",
             "eventAction": "라이브TV_함께 방송하는 상품",
@@ -1348,7 +1030,6 @@
         },
         "ignoreFlag": "Y",
         "price_disc": "98,900",
-        "tempSwagStr": "",
         "soldOut": "Y",
         "goodsType": "00",
         "orderBtnStr": "바로구매",
@@ -1386,12 +1067,10 @@
         "goodsNo": 12929292,
         "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12929292",
         "img_url": "https://image2.lotteimall.com/goods/92/92/92/12929292_1.jpg/dims/resizemc/280x280/optimize",
-        "mmsg": "",
         "gaStrProduct": {
           "ga": {
             "ga_prList": "편성표_라이브TV_함께사면 좋은 상품11",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[샘트리] 샘트리 촉촉한 맛병아리콩 80봉(20g * 20봉 * 4팩) ",
             "eventType": "product",
             "eventAction": "라이브TV_함께사면 좋은 상품11",
@@ -1406,7 +1085,6 @@
         },
         "name": "[샘트리] 샘트리 촉촉한 맛병아리콩 80봉(20g * 20봉 * 4팩) ",
         "price_disc": "42,900",
-        "tempSwagStr": "",
         "soldOut": "N",
         "goodsType": "01",
         "orderBtnStr": "바로구매"
@@ -1439,12 +1117,10 @@
         "goodsNo": 12929293,
         "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12929293",
         "img_url": "https://image2.lotteimall.com/goods/93/92/92/12929293_1.jpg/dims/resizemc/280x280/optimize",
-        "mmsg": "",
         "gaStrProduct": {
           "ga": {
             "ga_prList": "편성표_라이브TV_함께사면 좋은 상품12",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[샘트리] 샘트리 촉촉한 맛병아리콩 40봉(20g * 20봉 * 2팩) ",
             "eventType": "product",
             "eventAction": "라이브TV_함께사면 좋은 상품12",
@@ -1459,7 +1135,6 @@
         },
         "name": "[샘트리] 샘트리 촉촉한 맛병아리콩 40봉(20g * 20봉 * 2팩) ",
         "price_disc": "21,900",
-        "tempSwagStr": "",
         "soldOut": "N",
         "goodsType": "01",
         "orderBtnStr": "바로구매"
@@ -1492,12 +1167,10 @@
         "goodsNo": 12929290,
         "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12929290",
         "img_url": "https://image2.lotteimall.com/goods/90/92/92/12929290_1.jpg/dims/resizemc/280x280/optimize",
-        "mmsg": "",
         "gaStrProduct": {
           "ga": {
             "ga_prList": "편성표_라이브TV_함께사면 좋은 상품13",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[샘트리] 샘트리 촉촉한 맛병아리콩 20봉(20g * 20봉 * 1팩) ",
             "eventType": "product",
             "eventAction": "라이브TV_함께사면 좋은 상품13",
@@ -1512,7 +1185,6 @@
         },
         "name": "[샘트리] 샘트리 촉촉한 맛병아리콩 20봉(20g * 20봉 * 1팩) ",
         "price_disc": "12,900",
-        "tempSwagStr": "",
         "soldOut": "N",
         "goodsType": "01",
         "orderBtnStr": "바로구매"
@@ -1545,12 +1217,10 @@
         "goodsNo": 5004461117301,
         "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5004461117301",
         "img_url": "https://image2.lotteimall.com/goods/17/11/46/5004461117_1.jpg/dims/resizemc/280x280/optimize",
-        "mmsg": "",
         "gaStrProduct": {
           "ga": {
             "ga_prList": "편성표_라이브TV_함께사면 좋은 상품14",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[식물성 단백질 간식] 부드럽고 고소한 무가당 병아리콩 40봉 ",
             "eventType": "product",
             "eventAction": "라이브TV_함께사면 좋은 상품14",
@@ -1565,7 +1235,6 @@
         },
         "name": "[식물성 단백질 간식] 부드럽고 고소한 무가당 병아리콩 40봉 ",
         "price_disc": "22,900",
-        "tempSwagStr": "",
         "soldOut": "N",
         "goodsType": "01",
         "orderBtnStr": "바로구매"
@@ -1623,7 +1292,6 @@
           }
         },
         "talkViewYn": "N",
-        "vodUrl": "",
         "hae_flag": "N",
         "gaStrAlarm": {
           "ga": {
@@ -1692,7 +1360,6 @@
           }
         },
         "orderBtnStr": "상담접수",
-        "related": [],
         "gaStrPlay": {
           "ga": {
             "ga_prList": "편성표_라이브TV_영상재생",
@@ -1735,7 +1402,6 @@
           "ga": {
             "ga_prList": "편성표_라이브TV_편성상품",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[메가스터디교육] 엠베스트 중등 온라인 학습(14일 무료체험) ",
             "eventType": "product",
             "eventAction": "라이브TV_편성상품",
@@ -1748,44 +1414,9 @@
             "webLogValue": "SC_2_2_3"
           }
         },
-        "relatedAdd": [
-          {
-            "goodsNo": 12883161,
-            "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12883161",
-            "mmsg": "일시품절",
-            "gaStrProduct": {
-              "ga": {
-                "ga_prList": "편성표_라이브TV_함께사면 좋은 상품16",
-                "eventCategory": "편성표",
-                "ga_prId": "",
-                "ga_prName": "[메가스터디교육] 엘리하이 초등 온라인 학습(14일 무료체험) ",
-                "eventType": "product",
-                "eventAction": "라이브TV_함께사면 좋은 상품16",
-                "eventLabel": "[메가스터디교육] 엘리하이 초등 온라인 학습(14일 무료체험) ",
-                "ga_prPs": "SC_2_4_16",
-                "ga_prPr": "상담접수 상품"
-              },
-              "webLog": {
-                "webLogName": "llog",
-                "webLogValue": "SC_2_4_16"
-              }
-            },
-            "ignoreFlag": "Y",
-            "price_disc": "상담접수 상품",
-            "tempSwagStr": "",
-            "soldOut": "Y",
-            "goodsType": "10",
-            "orderBtnStr": "상담접수",
-            "price_orig": "0",
-            "mmsgTxt": "일시품절",
-            "img_url": "https://image2.lotteimall.com/goods/61/31/88/12883161_1.jpg/dims/resizemc/280x280/optimize",
-            "name": "[메가스터디교육] 엘리하이 초등 온라인 학습(14일 무료체험) "
-          }
-        ],
         "alarmLinkAttr": "L_03_12795861",
         "edate": "2026-12-29",
         "soldOut": "Y",
-        "tempSwagStr": "",
         "goodsType": "10",
         "price_orig": "0",
         "ja_flag": "Y",
@@ -1793,8 +1424,7 @@
         "byrAgeLmtCd": "0",
         "etime": "22:55",
         "name": "[메가스터디교육] 엠베스트 중등 온라인 학습(14일 무료체험) ",
-        "idx": 14,
-        "rglrSbscTxt": ""
+        "idx": 14
       }
     },
     {
@@ -1825,7 +1455,6 @@
           "ga": {
             "ga_prList": "편성표_라이브TV_함께사면 좋은 상품16",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[메가스터디교육] 엘리하이 초등 온라인 학습(14일 무료체험) ",
             "eventType": "product",
             "eventAction": "라이브TV_함께사면 좋은 상품16",
@@ -1840,7 +1469,6 @@
         },
         "ignoreFlag": "Y",
         "price_disc": "상담접수 상품",
-        "tempSwagStr": "",
         "soldOut": "Y",
         "goodsType": "10",
         "orderBtnStr": "상담접수",
@@ -1905,7 +1533,6 @@
           }
         },
         "talkViewYn": "N",
-        "vodUrl": "",
         "benefit5": "무료배송",
         "hae_flag": "N",
         "gaStrAlarm": {
@@ -1960,7 +1587,6 @@
         },
         "isInfoBd": false,
         "orderBtnStr": "바로구매",
-        "related": [],
         "gaStrPlay": {
           "ga": {
             "ga_prList": "편성표_라이브TV_영상재생",
@@ -2003,7 +1629,6 @@
           "ga": {
             "ga_prList": "편성표_라이브TV_편성상품",
             "eventCategory": "편성표",
-            "ga_prId": "",
             "ga_prName": "[에스더포뮬러] ♥국민영양♥ 여에스더 콘드로이친 뮤코다당단백 10박스+라벨디어스 유기농 컬리케일 1박스 ",
             "eventType": "product",
             "eventAction": "라이브TV_편성상품",
@@ -2016,11 +1641,9 @@
             "webLogValue": "SC_2_2_3"
           }
         },
-        "relatedAdd": [],
         "alarmLinkAttr": "L_03_5002804278101",
         "edate": "2026-12-30",
         "soldOut": "Y",
-        "tempSwagStr": "",
         "goodsType": "01",
         "price_orig": "0",
         "ja_flag": "N",
@@ -2029,8 +1652,7 @@
         "etime": "01:00",
         "name": "[에스더포뮬러] ♥국민영양♥ 여에스더 콘드로이친 뮤코다당단백 10박스+라벨디어스 유기농 컬리케일 1박스 ",
         "idx": 16,
-        "benefit7": "무이자",
-        "rglrSbscTxt": ""
+        "benefit7": "무이자"
       }
     }
   ],
