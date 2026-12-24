@@ -3,7 +3,7 @@
   "channel_name": "홈앤쇼핑",
   "broadcast_date": "2026-12-23",
   "source_url": "https://www.hnsmall.com/display/tvschedule-list?categoryCode=60000059&areaCode=8005369&broadDay=20261223",
-  "total_broadcasts": 16,
+  "total_broadcasts": 24,
   "items": [
     {
       "broadcast_id": "HNS_20261223_0100_0_0",
@@ -425,6 +425,37 @@
       }
     },
     {
+      "broadcast_id": "HNS_20261223_0600_5_1",
+      "start_time": "06:00",
+      "end_time": "07:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86745428",
+      "product_name": "[뉴트리코어] 하이퍼셀 멜라토닌 크림앰플 30ml x 4개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 169000,
+      "sale_price": 169000,
+      "benefit_price": 169000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/428/86745428_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86745428",
+      "raw": {
+        "startTime": "06:00",
+        "endTime": "07:15",
+        "slotLabel": "뉴트리코어크림앰플",
+        "goodsCode": "86745428",
+        "title": "[뉴트리코어] 하이퍼셀 멜라토닌 크림앰플 30ml x 4개",
+        "salePrice": 169000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/428/86745428_g.jpg"
+      }
+    },
+    {
       "broadcast_id": "HNS_20261223_0715_6_0",
       "start_time": "07:15",
       "end_time": "08:15",
@@ -487,7 +518,139 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1135_7_0",
+      "broadcast_id": "HNS_20261223_0815_7_0",
+      "start_time": "08:15",
+      "end_time": "09:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88326009",
+      "product_name": "[단독][50%세일][그레인온]골드 파로효소 캡슐레이션 13박스+저압냄비+골드카무트효소",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 225000,
+      "sale_price": 225000,
+      "benefit_price": 225000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/009/88326009_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88326009",
+      "raw": {
+        "startTime": "08:15",
+        "endTime": "09:25",
+        "slotLabel": "그레인온캡슐레이션파로효소",
+        "goodsCode": "88326009",
+        "title": "[단독][50%세일][그레인온]골드 파로효소 캡슐레이션 13박스+저압냄비+골드카무트효소",
+        "salePrice": 225000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/009/88326009_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261223_0925_8_0",
+      "start_time": "09:25",
+      "end_time": "10:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89187499",
+      "product_name": "[모발 타겟 염색/무료체험] 온리헤어 에코 컬러 염색제 9박스+염색키트+무료체험분",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 109000,
+      "sale_price": 109000,
+      "benefit_price": 109000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/499/89187499_wide.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89187499",
+      "raw": {
+        "startTime": "09:25",
+        "endTime": "10:25",
+        "slotLabel": "허니블룸염모제",
+        "goodsCode": "89187499",
+        "title": "[모발 타겟 염색/무료체험] 온리헤어 에코 컬러 염색제 9박스+염색키트+무료체험분",
+        "salePrice": 109000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/499/89187499_wide.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261223_1025_9_0",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89099296",
+      "product_name": "[최신상/시즌17] NEW 뷰티피플 철벽녀 촉촉리프팅쿠션 본품 3개+리필3개+오브제립스틱1개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 89900,
+      "sale_price": 89900,
+      "benefit_price": 89900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/296/89099296_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89099296",
+      "raw": {
+        "startTime": "10:25",
+        "endTime": "11:35",
+        "slotLabel": "뷰티피플철벽녀파운데이션",
+        "goodsCode": "89099296",
+        "title": "[최신상/시즌17] NEW 뷰티피플 철벽녀 촉촉리프팅쿠션 본품 3개+리필3개+오브제립스틱1개",
+        "salePrice": 89900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/296/89099296_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261223_1025_9_1",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86223310",
+      "product_name": "[10개용량]NEW 최신상 뷰티피플 철벽녀-에이징리커버리 촉촉리프팅쿠션 본품5개+리필5개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 138000,
+      "sale_price": 138000,
+      "benefit_price": 138000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/310/86223310_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86223310",
+      "raw": {
+        "startTime": "10:25",
+        "endTime": "11:35",
+        "slotLabel": "뷰티피플철벽녀파운데이션",
+        "goodsCode": "86223310",
+        "title": "[10개용량]NEW 최신상 뷰티피플 철벽녀-에이징리커버리 촉촉리프팅쿠션 본품5개+리필5개",
+        "salePrice": 138000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/310/86223310_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261223_1135_10_0",
       "start_time": "11:35",
       "end_time": "12:40",
       "program_name": "",
@@ -518,7 +681,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1135_7_1",
+      "broadcast_id": "HNS_20261223_1135_10_1",
       "start_time": "11:35",
       "end_time": "12:40",
       "program_name": "",
@@ -549,7 +712,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1240_8_0",
+      "broadcast_id": "HNS_20261223_1240_11_0",
       "start_time": "12:40",
       "end_time": "13:30",
       "program_name": "",
@@ -580,7 +743,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1240_8_1",
+      "broadcast_id": "HNS_20261223_1240_11_1",
       "start_time": "12:40",
       "end_time": "13:30",
       "program_name": "",
@@ -611,13 +774,13 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1240_8_2",
+      "broadcast_id": "HNS_20261223_1240_11_2",
       "start_time": "12:40",
       "end_time": "13:30",
       "program_name": "",
       "broadcaster": null,
       "product_id": "88835584",
-      "product_name": "[슈퍼싱글/1+1]누앤 목화솜 퀼팅 카페트",
+      "product_name": "[대형/1+1]누앤 목화솜 퀼팅 카페트",
       "brand_name": null,
       "category": null,
       "is_representative": false,
@@ -635,14 +798,14 @@
         "endTime": "13:30",
         "slotLabel": "누앤극세사카페트",
         "goodsCode": "88835584",
-        "title": "[슈퍼싱글/1+1]누앤 목화솜 퀼팅 카페트",
+        "title": "[대형/1+1]누앤 목화솜 퀼팅 카페트",
         "salePrice": 89900,
         "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/584/88835584_g.jpg"
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1330_9_0",
+      "broadcast_id": "HNS_20261223_1330_12_0",
       "start_time": "13:30",
       "end_time": "14:20",
       "program_name": "",
@@ -673,7 +836,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1330_9_1",
+      "broadcast_id": "HNS_20261223_1330_12_1",
       "start_time": "13:30",
       "end_time": "14:20",
       "program_name": "",
@@ -689,9 +852,7 @@
       "benefit_price": 59900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/743/88387743_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88387743",
       "raw": {
@@ -701,14 +862,12 @@
         "goodsCode": "88387743",
         "title": "(싱글세트) 생말로 프리미엄 디자인 호텔타올 10장",
         "salePrice": 59900,
-        "benefitMatches": [
-          "5%적립"
-        ],
+        "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/743/88387743_g.jpg"
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1330_9_2",
+      "broadcast_id": "HNS_20261223_1330_12_2",
       "start_time": "13:30",
       "end_time": "14:20",
       "program_name": "",
@@ -743,7 +902,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1330_9_3",
+      "broadcast_id": "HNS_20261223_1330_12_3",
       "start_time": "13:30",
       "end_time": "14:20",
       "program_name": "",
@@ -778,7 +937,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1330_9_4",
+      "broadcast_id": "HNS_20261223_1330_12_4",
       "start_time": "13:30",
       "end_time": "14:20",
       "program_name": "",
@@ -813,7 +972,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1330_9_5",
+      "broadcast_id": "HNS_20261223_1330_12_5",
       "start_time": "13:30",
       "end_time": "14:20",
       "program_name": "",
@@ -848,7 +1007,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1330_9_6",
+      "broadcast_id": "HNS_20261223_1330_12_6",
       "start_time": "13:30",
       "end_time": "14:20",
       "program_name": "",
@@ -883,7 +1042,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1330_9_7",
+      "broadcast_id": "HNS_20261223_1330_12_7",
       "start_time": "13:30",
       "end_time": "14:20",
       "program_name": "",
@@ -918,7 +1077,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1330_9_8",
+      "broadcast_id": "HNS_20261223_1330_12_8",
       "start_time": "13:30",
       "end_time": "14:20",
       "program_name": "",
@@ -953,7 +1112,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1330_9_9",
+      "broadcast_id": "HNS_20261223_1330_12_9",
       "start_time": "13:30",
       "end_time": "14:20",
       "program_name": "",
@@ -988,7 +1147,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1330_9_10",
+      "broadcast_id": "HNS_20261223_1330_12_10",
       "start_time": "13:30",
       "end_time": "14:20",
       "program_name": "",
@@ -1023,7 +1182,38 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1510_10_0",
+      "broadcast_id": "HNS_20261223_1420_13_0",
+      "start_time": "14:20",
+      "end_time": "15:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89187427",
+      "product_name": "[앱 1만원 적립] 수려한 효 녹용 기초세트 (기초 12종+ 쇼핑백2+상품평시 크림1통)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 168000,
+      "sale_price": 168000,
+      "benefit_price": 168000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/427/89187427_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89187427",
+      "raw": {
+        "startTime": "14:20",
+        "endTime": "15:10",
+        "slotLabel": "수려한기초세트",
+        "goodsCode": "89187427",
+        "title": "[앱 1만원 적립] 수려한 효 녹용 기초세트 (기초 12종+ 쇼핑백2+상품평시 크림1통)",
+        "salePrice": 168000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/427/89187427_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261223_1510_14_0",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -1054,7 +1244,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1600_11_0",
+      "broadcast_id": "HNS_20261223_1600_15_0",
       "start_time": "16:00",
       "end_time": "16:50",
       "program_name": "",
@@ -1085,7 +1275,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1600_11_1",
+      "broadcast_id": "HNS_20261223_1600_15_1",
       "start_time": "16:00",
       "end_time": "16:50",
       "program_name": "",
@@ -1116,7 +1306,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1600_11_2",
+      "broadcast_id": "HNS_20261223_1600_15_2",
       "start_time": "16:00",
       "end_time": "16:50",
       "program_name": "",
@@ -1147,7 +1337,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1650_12_0",
+      "broadcast_id": "HNS_20261223_1650_16_0",
       "start_time": "16:50",
       "end_time": "17:40",
       "program_name": "",
@@ -1178,7 +1368,38 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_0",
+      "broadcast_id": "HNS_20261223_1740_17_0",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "81568341",
+      "product_name": "[1++ 한우] 이재훈셰프 구이세트 8팩(팩당 150g)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 70900,
+      "sale_price": 70900,
+      "benefit_price": 70900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/341/81568341_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=81568341",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "이재훈한우구이세트",
+        "goodsCode": "81568341",
+        "title": "[1++ 한우] 이재훈셰프 구이세트 8팩(팩당 150g)",
+        "salePrice": 70900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/341/81568341_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261223_1840_18_0",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1209,7 +1430,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_1",
+      "broadcast_id": "HNS_20261223_1840_18_1",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1240,7 +1461,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_2",
+      "broadcast_id": "HNS_20261223_1840_18_2",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1275,7 +1496,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_3",
+      "broadcast_id": "HNS_20261223_1840_18_3",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1310,7 +1531,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_4",
+      "broadcast_id": "HNS_20261223_1840_18_4",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1345,7 +1566,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_5",
+      "broadcast_id": "HNS_20261223_1840_18_5",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1380,7 +1601,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_6",
+      "broadcast_id": "HNS_20261223_1840_18_6",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1411,7 +1632,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_7",
+      "broadcast_id": "HNS_20261223_1840_18_7",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1442,7 +1663,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_8",
+      "broadcast_id": "HNS_20261223_1840_18_8",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1477,7 +1698,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_9",
+      "broadcast_id": "HNS_20261223_1840_18_9",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1512,7 +1733,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_10",
+      "broadcast_id": "HNS_20261223_1840_18_10",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1547,7 +1768,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_11",
+      "broadcast_id": "HNS_20261223_1840_18_11",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1582,7 +1803,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_12",
+      "broadcast_id": "HNS_20261223_1840_18_12",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1617,7 +1838,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_13",
+      "broadcast_id": "HNS_20261223_1840_18_13",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1648,7 +1869,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_14",
+      "broadcast_id": "HNS_20261223_1840_18_14",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1679,7 +1900,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_15",
+      "broadcast_id": "HNS_20261223_1840_18_15",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1714,7 +1935,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_16",
+      "broadcast_id": "HNS_20261223_1840_18_16",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1745,7 +1966,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_17",
+      "broadcast_id": "HNS_20261223_1840_18_17",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1780,7 +2001,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_18",
+      "broadcast_id": "HNS_20261223_1840_18_18",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1811,7 +2032,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_19",
+      "broadcast_id": "HNS_20261223_1840_18_19",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1842,7 +2063,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_20",
+      "broadcast_id": "HNS_20261223_1840_18_20",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1873,7 +2094,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_21",
+      "broadcast_id": "HNS_20261223_1840_18_21",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1904,7 +2125,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_22",
+      "broadcast_id": "HNS_20261223_1840_18_22",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1935,7 +2156,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_23",
+      "broadcast_id": "HNS_20261223_1840_18_23",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1966,7 +2187,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_24",
+      "broadcast_id": "HNS_20261223_1840_18_24",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1997,7 +2218,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_25",
+      "broadcast_id": "HNS_20261223_1840_18_25",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -2028,7 +2249,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_26",
+      "broadcast_id": "HNS_20261223_1840_18_26",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -2063,7 +2284,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_27",
+      "broadcast_id": "HNS_20261223_1840_18_27",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -2094,7 +2315,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_28",
+      "broadcast_id": "HNS_20261223_1840_18_28",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -2125,7 +2346,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_29",
+      "broadcast_id": "HNS_20261223_1840_18_29",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -2160,7 +2381,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_30",
+      "broadcast_id": "HNS_20261223_1840_18_30",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -2191,7 +2412,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_1840_13_31",
+      "broadcast_id": "HNS_20261223_1840_18_31",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -2222,7 +2443,38 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_2045_14_0",
+      "broadcast_id": "HNS_20261223_1935_19_0",
+      "start_time": "19:35",
+      "end_time": "20:45",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89121036",
+      "product_name": "[앱 1만원 적립] 수려한 효 녹용 기초세트 (기초 12종+ 쇼핑백2+상품평시 크림1통)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 168000,
+      "sale_price": 168000,
+      "benefit_price": 168000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/036/89121036_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89121036",
+      "raw": {
+        "startTime": "19:35",
+        "endTime": "20:45",
+        "slotLabel": "수려한기초세트",
+        "goodsCode": "89121036",
+        "title": "[앱 1만원 적립] 수려한 효 녹용 기초세트 (기초 12종+ 쇼핑백2+상품평시 크림1통)",
+        "salePrice": 168000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/036/89121036_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261223_2045_20_0",
       "start_time": "20:45",
       "end_time": "21:45",
       "program_name": "",
@@ -2253,7 +2505,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_2145_15_0",
+      "broadcast_id": "HNS_20261223_2145_21_0",
       "start_time": "21:45",
       "end_time": "22:55",
       "program_name": "",
@@ -2284,7 +2536,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_2145_15_1",
+      "broadcast_id": "HNS_20261223_2145_21_1",
       "start_time": "21:45",
       "end_time": "22:55",
       "program_name": "",
@@ -2315,7 +2567,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_2145_15_2",
+      "broadcast_id": "HNS_20261223_2145_21_2",
       "start_time": "21:45",
       "end_time": "22:55",
       "program_name": "",
@@ -2346,7 +2598,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_2145_15_3",
+      "broadcast_id": "HNS_20261223_2145_21_3",
       "start_time": "21:45",
       "end_time": "22:55",
       "program_name": "",
@@ -2377,77 +2629,240 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261223_2145_15_4",
-      "start_time": "21:45",
-      "end_time": "22:55",
+      "broadcast_id": "HNS_20261223_2255_22_0",
+      "start_time": "22:55",
+      "end_time": "23:55",
       "program_name": "",
       "broadcaster": null,
-      "product_id": "87367855",
-      "product_name": "[진도] 26FW 풀스킨 휘메일 밍크 하이넥 자켓(블랙)",
+      "product_id": "88973962",
+      "product_name": "[독일1등브랜드] 아르데코 퍼펙트 틴트 파운데이션 3개 + 쿠션케이스 1종",
       "brand_name": null,
       "category": null,
-      "is_representative": false,
+      "is_representative": true,
       "is_consultation": false,
-      "normal_price": 2190000,
-      "sale_price": 2190000,
-      "benefit_price": 2190000,
+      "normal_price": 109000,
+      "sale_price": 109000,
+      "benefit_price": 109000,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
         "5%적립"
       ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/855/87367855_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87367855",
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/962/88973962_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88973962",
       "raw": {
-        "startTime": "21:45",
-        "endTime": "22:55",
-        "slotLabel": "진도엘페풀스킨모피",
-        "goodsCode": "87367855",
-        "title": "[진도] 26FW 풀스킨 휘메일 밍크 하이넥 자켓(블랙)",
-        "salePrice": 2190000,
+        "startTime": "22:55",
+        "endTime": "23:55",
+        "slotLabel": "아르데코파운데이션",
+        "goodsCode": "88973962",
+        "title": "[독일1등브랜드] 아르데코 퍼펙트 틴트 파운데이션 3개 + 쿠션케이스 1종",
+        "salePrice": 109000,
         "benefitMatches": [
           "5%적립"
         ],
-        "imgSrc": "//image.hnsmall.com/images/goods/855/87367855_g.jpg"
+        "imgSrc": "//image.hnsmall.com/images/goods/962/88973962_wide.jpg"
       }
     },
     {
-      "broadcast_id": "HNS_20261223_2145_15_5",
-      "start_time": "21:45",
-      "end_time": "22:55",
+      "broadcast_id": "HNS_20261223_2255_22_1",
+      "start_time": "22:55",
+      "end_time": "23:55",
       "program_name": "",
       "broadcaster": null,
-      "product_id": "87367856",
-      "product_name": "[진도] 26FW 풀스킨 휘메일 밍크 하이넥 자켓(유색)",
+      "product_id": "67642907",
+      "product_name": "[독일직수입] 캐트리스 리퀴드 캐머플라지 하이 커버리지 컨실러 1개(3종 중 택1)",
       "brand_name": null,
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 2390000,
-      "sale_price": 2390000,
-      "benefit_price": 2390000,
+      "normal_price": 10200,
+      "sale_price": 10200,
+      "benefit_price": 10200,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
         "5%적립"
       ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/856/87367856_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87367856",
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/907/67642907_g.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=67642907",
       "raw": {
-        "startTime": "21:45",
-        "endTime": "22:55",
-        "slotLabel": "진도엘페풀스킨모피",
-        "goodsCode": "87367856",
-        "title": "[진도] 26FW 풀스킨 휘메일 밍크 하이넥 자켓(유색)",
-        "salePrice": 2390000,
+        "startTime": "22:55",
+        "endTime": "23:55",
+        "slotLabel": "아르데코파운데이션",
+        "goodsCode": "67642907",
+        "title": "[독일직수입] 캐트리스 리퀴드 캐머플라지 하이 커버리지 컨실러 1개(3종 중 택1)",
+        "salePrice": 10200,
         "benefitMatches": [
           "5%적립"
         ],
-        "imgSrc": "//image.hnsmall.com/images/goods/856/87367856_g.jpg"
+        "imgSrc": "//image.hnsmall.com/images/goods/907/67642907_g.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261223_2255_22_2",
+      "start_time": "22:55",
+      "end_time": "23:55",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "67643019",
+      "product_name": "[독일직수입]캐트리스 타이니 트레져스 아이섀도우 팔레트 (색상 3종 중 택1)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 12000,
+      "sale_price": 12000,
+      "benefit_price": 12000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/019/67643019_g.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=67643019",
+      "raw": {
+        "startTime": "22:55",
+        "endTime": "23:55",
+        "slotLabel": "아르데코파운데이션",
+        "goodsCode": "67643019",
+        "title": "[독일직수입]캐트리스 타이니 트레져스 아이섀도우 팔레트 (색상 3종 중 택1)",
+        "salePrice": 12000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/019/67643019_g.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261223_2255_22_3",
+      "start_time": "22:55",
+      "end_time": "23:55",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "45120645",
+      "product_name": "[독일직수입/아르데코] 원더스킨 프라이머 1개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 33000,
+      "sale_price": 33000,
+      "benefit_price": 33000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/645/45120645_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=45120645",
+      "raw": {
+        "startTime": "22:55",
+        "endTime": "23:55",
+        "slotLabel": "아르데코파운데이션",
+        "goodsCode": "45120645",
+        "title": "[독일직수입/아르데코] 원더스킨 프라이머 1개",
+        "salePrice": 33000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/645/45120645_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261223_2255_22_4",
+      "start_time": "22:55",
+      "end_time": "23:55",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "67643013",
+      "product_name": "[독일직수입]캐트리스 더 아이섀도우 팔레트(색상 3종 중 택1)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 13500,
+      "sale_price": 13500,
+      "benefit_price": 13500,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/013/67643013_g.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=67643013",
+      "raw": {
+        "startTime": "22:55",
+        "endTime": "23:55",
+        "slotLabel": "아르데코파운데이션",
+        "goodsCode": "67643013",
+        "title": "[독일직수입]캐트리스 더 아이섀도우 팔레트(색상 3종 중 택1)",
+        "salePrice": 13500,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/013/67643013_g.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261223_2355_23_0",
+      "start_time": "23:55",
+      "end_time": "01:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85855896",
+      "product_name": "[원데이 립 타투] 얼리언스 티슈 오프 글로우 립 스테인 세트 (4종+랜덤1종+상품평시 1종)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 88000,
+      "sale_price": 88000,
+      "benefit_price": 88000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/896/85855896_wide.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85855896",
+      "raw": {
+        "startTime": "23:55",
+        "endTime": "01:00",
+        "slotLabel": "얼리언스립틴트",
+        "goodsCode": "85855896",
+        "title": "[원데이 립 타투] 얼리언스 티슈 오프 글로우 립 스테인 세트 (4종+랜덤1종+상품평시 1종)",
+        "salePrice": 88000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/896/85855896_wide.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261223_2355_23_1",
+      "start_time": "23:55",
+      "end_time": "01:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86585011",
+      "product_name": "[원데이 립 타투/1개] 얼리언스 티슈 오프 글로우 립 스테인 코랄레드 1개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 39000,
+      "sale_price": 39000,
+      "benefit_price": 39000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/011/86585011_g.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86585011",
+      "raw": {
+        "startTime": "23:55",
+        "endTime": "01:00",
+        "slotLabel": "얼리언스립틴트",
+        "goodsCode": "86585011",
+        "title": "[원데이 립 타투/1개] 얼리언스 티슈 오프 글로우 립 스테인 코랄레드 1개",
+        "salePrice": 39000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/011/86585011_g.png"
       }
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-19T06:18:41.115+09:00",
-  "total_items": 75
+  "crawled_at": "2026-12-24T20:10:21.937+09:00",
+  "total_items": 88
 }

@@ -3,7 +3,7 @@
   "channel_name": "홈앤쇼핑",
   "broadcast_date": "2026-12-24",
   "source_url": "https://www.hnsmall.com/display/tvschedule-list?categoryCode=60000059&areaCode=8005369&broadDay=20261224",
-  "total_broadcasts": 15,
+  "total_broadcasts": 24,
   "items": [
     {
       "broadcast_id": "HNS_20261224_0100_0_0",
@@ -421,13 +421,137 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_0925_6_0",
+      "broadcast_id": "HNS_20261224_0715_6_0",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86553700",
+      "product_name": "[맥스튜어트] 26FW 윈터 맥스튜어트 코지 여성 본딩 데님팬츠 2종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 55000,
+      "sale_price": 55000,
+      "benefit_price": 55000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/700/86553700_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86553700",
+      "raw": {
+        "startTime": "07:15",
+        "endTime": "08:15",
+        "slotLabel": "맥스튜어트데님팬츠FW(기모)",
+        "goodsCode": "86553700",
+        "title": "[맥스튜어트] 26FW 윈터 맥스튜어트 코지 여성 본딩 데님팬츠 2종",
+        "salePrice": 55000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/700/86553700_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_0715_6_1",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86553728",
+      "product_name": "[맥스튜어트] 26FW 윈터 맥스튜어트 코지 남성 본딩 데님팬츠 2종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 55000,
+      "sale_price": 55000,
+      "benefit_price": 55000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/728/86553728_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86553728",
+      "raw": {
+        "startTime": "07:15",
+        "endTime": "08:15",
+        "slotLabel": "맥스튜어트데님팬츠FW(기모)",
+        "goodsCode": "86553728",
+        "title": "[맥스튜어트] 26FW 윈터 맥스튜어트 코지 남성 본딩 데님팬츠 2종",
+        "salePrice": 55000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/728/86553728_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_0815_7_0",
+      "start_time": "08:15",
+      "end_time": "09:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89177011",
+      "product_name": "[최신상] 엘로엘 피토크레스 리프팅 캐럿 크림 기본세트 (100ml 3개)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 99000,
+      "sale_price": 99000,
+      "benefit_price": 99000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/011/89177011_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89177011",
+      "raw": {
+        "startTime": "08:15",
+        "endTime": "09:25",
+        "slotLabel": "엘로엘크림",
+        "goodsCode": "89177011",
+        "title": "[최신상] 엘로엘 피토크레스 리프팅 캐럿 크림 기본세트 (100ml 3개)",
+        "salePrice": 99000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/011/89177011_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_0815_7_1",
+      "start_time": "08:15",
+      "end_time": "09:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89177025",
+      "product_name": "[최신상] 엘로엘 피토크레스 리프팅 캐럿 크림 집중패키지 (100ml 5개)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 129000,
+      "sale_price": 129000,
+      "benefit_price": 129000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/025/89177025_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89177025",
+      "raw": {
+        "startTime": "08:15",
+        "endTime": "09:25",
+        "slotLabel": "엘로엘크림",
+        "goodsCode": "89177025",
+        "title": "[최신상] 엘로엘 피토크레스 리프팅 캐럿 크림 집중패키지 (100ml 5개)",
+        "salePrice": 129000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/025/89177025_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_0925_8_0",
       "start_time": "09:25",
       "end_time": "10:25",
       "program_name": "",
       "broadcaster": null,
       "product_id": "88835770",
-      "product_name": "[에스깔리에] 26FW 울 블렌디드 아가일 스팽글 비즈 니트 풀오버 1종",
+      "product_name": "[에스깔리에] 26FW 아가일 스팽글 비즈 니트 풀오버 1종",
       "brand_name": null,
       "category": null,
       "is_representative": true,
@@ -443,29 +567,29 @@
       "raw": {
         "startTime": "09:25",
         "endTime": "10:25",
-        "slotLabel": "에스깔리에(니트FW+팬츠FW+베스트/조끼FW+스커트FW+핸드백)",
+        "slotLabel": "에스깔리에(니트FW+팬츠FW+스커트FW+핸드백)",
         "goodsCode": "88835770",
-        "title": "[에스깔리에] 26FW 울 블렌디드 아가일 스팽글 비즈 니트 풀오버 1종",
+        "title": "[에스깔리에] 26FW 아가일 스팽글 비즈 니트 풀오버 1종",
         "salePrice": 55000,
         "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/770/88835770_wide.jpg"
       }
     },
     {
-      "broadcast_id": "HNS_20261224_0925_6_1",
+      "broadcast_id": "HNS_20261224_0925_8_1",
       "start_time": "09:25",
       "end_time": "10:25",
       "program_name": "",
       "broadcaster": null,
       "product_id": "88835751",
-      "product_name": "[에스깔리에] 26FW 울 블렌디드 밀라노 니트 팬츠",
+      "product_name": "[에스깔리에] 26FW 밀라노 니트 팬츠",
       "brand_name": null,
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 55000,
-      "sale_price": 55000,
-      "benefit_price": 55000,
+      "normal_price": 49000,
+      "sale_price": 49000,
+      "benefit_price": 49000,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [],
@@ -474,16 +598,16 @@
       "raw": {
         "startTime": "09:25",
         "endTime": "10:25",
-        "slotLabel": "에스깔리에(니트FW+팬츠FW+베스트/조끼FW+스커트FW+핸드백)",
+        "slotLabel": "에스깔리에(니트FW+팬츠FW+스커트FW+핸드백)",
         "goodsCode": "88835751",
-        "title": "[에스깔리에] 26FW 울 블렌디드 밀라노 니트 팬츠",
-        "salePrice": 55000,
+        "title": "[에스깔리에] 26FW 밀라노 니트 팬츠",
+        "salePrice": 49000,
         "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/751/88835751_g.jpg"
       }
     },
     {
-      "broadcast_id": "HNS_20261224_0925_6_2",
+      "broadcast_id": "HNS_20261224_0925_8_2",
       "start_time": "09:25",
       "end_time": "10:25",
       "program_name": "",
@@ -505,7 +629,7 @@
       "raw": {
         "startTime": "09:25",
         "endTime": "10:25",
-        "slotLabel": "에스깔리에(니트FW+팬츠FW+베스트/조끼FW+스커트FW+핸드백)",
+        "slotLabel": "에스깔리에(니트FW+팬츠FW+스커트FW+핸드백)",
         "goodsCode": "87423061",
         "title": "[에스깔리에] 26FW 여성 퀼팅 사이드 슬릿 패딩 스커트 1종",
         "salePrice": 49000,
@@ -514,38 +638,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_0925_6_3",
-      "start_time": "09:25",
-      "end_time": "10:25",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "87423067",
-      "product_name": "[에스깔리에] 26 FW 여성 FAUX FUR 리버시블 패딩 베스트 1종",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 69000,
-      "sale_price": 69000,
-      "benefit_price": 69000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/067/87423067_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87423067",
-      "raw": {
-        "startTime": "09:25",
-        "endTime": "10:25",
-        "slotLabel": "에스깔리에(니트FW+팬츠FW+베스트/조끼FW+스커트FW+핸드백)",
-        "goodsCode": "87423067",
-        "title": "[에스깔리에] 26 FW 여성 FAUX FUR 리버시블 패딩 베스트 1종",
-        "salePrice": 69000,
-        "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/067/87423067_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261224_0925_6_4",
+      "broadcast_id": "HNS_20261224_0925_8_3",
       "start_time": "09:25",
       "end_time": "10:25",
       "program_name": "",
@@ -567,7 +660,7 @@
       "raw": {
         "startTime": "09:25",
         "endTime": "10:25",
-        "slotLabel": "에스깔리에(니트FW+팬츠FW+베스트/조끼FW+스커트FW+핸드백)",
+        "slotLabel": "에스깔리에(니트FW+팬츠FW+스커트FW+핸드백)",
         "goodsCode": "87422973",
         "title": "[에스깔리에] 26 FW 스팽글 비즈 니트백",
         "salePrice": 44000,
@@ -576,7 +669,38 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_1135_7_0",
+      "broadcast_id": "HNS_20261224_1025_9_0",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86005536",
+      "product_name": "[고객감사특가][꼼빠니아] 26FW 다이아몬드 퀼팅 자켓 1종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/536/86005536_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86005536",
+      "raw": {
+        "startTime": "10:25",
+        "endTime": "11:35",
+        "slotLabel": "꼼빠니아점퍼FW(패딩)",
+        "goodsCode": "86005536",
+        "title": "[고객감사특가][꼼빠니아] 26FW 다이아몬드 퀼팅 자켓 1종",
+        "salePrice": 49900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/536/86005536_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1135_10_0",
       "start_time": "11:35",
       "end_time": "12:40",
       "program_name": "",
@@ -607,7 +731,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_1135_7_1",
+      "broadcast_id": "HNS_20261224_1135_10_1",
       "start_time": "11:35",
       "end_time": "12:40",
       "program_name": "",
@@ -638,7 +762,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_1135_7_2",
+      "broadcast_id": "HNS_20261224_1135_10_2",
       "start_time": "11:35",
       "end_time": "12:40",
       "program_name": "",
@@ -669,7 +793,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_1240_8_0",
+      "broadcast_id": "HNS_20261224_1240_11_0",
       "start_time": "12:40",
       "end_time": "13:30",
       "program_name": "",
@@ -704,7 +828,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_1240_8_1",
+      "broadcast_id": "HNS_20261224_1240_11_1",
       "start_time": "12:40",
       "end_time": "13:30",
       "program_name": "",
@@ -739,7 +863,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_1330_9_0",
+      "broadcast_id": "HNS_20261224_1330_12_0",
       "start_time": "13:30",
       "end_time": "14:20",
       "program_name": "",
@@ -774,7 +898,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_1330_9_1",
+      "broadcast_id": "HNS_20261224_1330_12_1",
       "start_time": "13:30",
       "end_time": "14:20",
       "program_name": "",
@@ -809,7 +933,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_1330_9_2",
+      "broadcast_id": "HNS_20261224_1330_12_2",
       "start_time": "13:30",
       "end_time": "14:20",
       "program_name": "",
@@ -844,7 +968,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_1330_9_3",
+      "broadcast_id": "HNS_20261224_1330_12_3",
       "start_time": "13:30",
       "end_time": "14:20",
       "program_name": "",
@@ -879,7 +1003,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_1330_9_4",
+      "broadcast_id": "HNS_20261224_1330_12_4",
       "start_time": "13:30",
       "end_time": "14:20",
       "program_name": "",
@@ -914,7 +1038,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_1330_9_5",
+      "broadcast_id": "HNS_20261224_1330_12_5",
       "start_time": "13:30",
       "end_time": "14:20",
       "program_name": "",
@@ -949,7 +1073,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_1330_9_6",
+      "broadcast_id": "HNS_20261224_1330_12_6",
       "start_time": "13:30",
       "end_time": "14:20",
       "program_name": "",
@@ -984,7 +1108,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_1330_9_7",
+      "broadcast_id": "HNS_20261224_1330_12_7",
       "start_time": "13:30",
       "end_time": "14:20",
       "program_name": "",
@@ -1019,7 +1143,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_1330_9_8",
+      "broadcast_id": "HNS_20261224_1330_12_8",
       "start_time": "13:30",
       "end_time": "14:20",
       "program_name": "",
@@ -1054,7 +1178,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_1420_10_0",
+      "broadcast_id": "HNS_20261224_1420_13_0",
       "start_time": "14:20",
       "end_time": "15:10",
       "program_name": "",
@@ -1089,7 +1213,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_1420_10_1",
+      "broadcast_id": "HNS_20261224_1420_13_1",
       "start_time": "14:20",
       "end_time": "15:10",
       "program_name": "",
@@ -1120,7 +1244,835 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_1840_11_0",
+      "broadcast_id": "HNS_20261224_1510_14_0",
+      "start_time": "15:10",
+      "end_time": "16:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88326009",
+      "product_name": "[단독][50%세일][그레인온]골드 파로효소 캡슐레이션 13박스+저압냄비+골드카무트효소",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 225000,
+      "sale_price": 225000,
+      "benefit_price": 225000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/009/88326009_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88326009",
+      "raw": {
+        "startTime": "15:10",
+        "endTime": "16:00",
+        "slotLabel": "그레인온캡슐레이션파로효소",
+        "goodsCode": "88326009",
+        "title": "[단독][50%세일][그레인온]골드 파로효소 캡슐레이션 13박스+저압냄비+골드카무트효소",
+        "salePrice": 225000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/009/88326009_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1600_15_0",
+      "start_time": "16:00",
+      "end_time": "16:50",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "87283056",
+      "product_name": "[홈앤단독/10%세일] 온작 이영자 파김치 2kg",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 29610,
+      "sale_price": 29610,
+      "benefit_price": 29610,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/056/87283056_wide.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87283056",
+      "raw": {
+        "startTime": "16:00",
+        "endTime": "16:50",
+        "slotLabel": "온작이영자파김치",
+        "goodsCode": "87283056",
+        "title": "[홈앤단독/10%세일] 온작 이영자 파김치 2kg",
+        "salePrice": 29610,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/056/87283056_wide.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1600_15_1",
+      "start_time": "16:00",
+      "end_time": "16:50",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86004272",
+      "product_name": "[온작] 이영자 왕 떡갈비 25팩 + 치즈 떡갈비 5팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 59900,
+      "sale_price": 59900,
+      "benefit_price": 59900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/272/86004272_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86004272",
+      "raw": {
+        "startTime": "16:00",
+        "endTime": "16:50",
+        "slotLabel": "온작이영자파김치",
+        "goodsCode": "86004272",
+        "title": "[온작] 이영자 왕 떡갈비 25팩 + 치즈 떡갈비 5팩",
+        "salePrice": 59900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/272/86004272_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1600_15_2",
+      "start_time": "16:00",
+      "end_time": "16:50",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "84201953",
+      "product_name": "[온작] 이영자 순살 갈비탕 8팩 (팩당 600g)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 59900,
+      "sale_price": 59900,
+      "benefit_price": 59900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/953/84201953_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=84201953",
+      "raw": {
+        "startTime": "16:00",
+        "endTime": "16:50",
+        "slotLabel": "온작이영자파김치",
+        "goodsCode": "84201953",
+        "title": "[온작] 이영자 순살 갈비탕 8팩 (팩당 600g)",
+        "salePrice": 59900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/953/84201953_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1650_16_0",
+      "start_time": "16:50",
+      "end_time": "17:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89021972",
+      "product_name": "(방송에서만1통더) 광령푸드 제주 젓갈세트 4+1통 (한치젓3통+꽃멸치젓2통)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 43900,
+      "sale_price": 43900,
+      "benefit_price": 43900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/972/89021972_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89021972",
+      "raw": {
+        "startTime": "16:50",
+        "endTime": "17:40",
+        "slotLabel": "광령푸드젓갈세트",
+        "goodsCode": "89021972",
+        "title": "(방송에서만1통더) 광령푸드 제주 젓갈세트 4+1통 (한치젓3통+꽃멸치젓2통)",
+        "salePrice": 43900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/972/89021972_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1740_17_0",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86310920",
+      "product_name": "(방송에서만 2마리+소스 증정)수산대로 국내산 손질 통오징어 12마리 (총 1.8kg 이상)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/920/86310920_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86310920",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로오징어",
+        "goodsCode": "86310920",
+        "title": "(방송에서만 2마리+소스 증정)수산대로 국내산 손질 통오징어 12마리 (총 1.8kg 이상)",
+        "salePrice": 49900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/920/86310920_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1740_17_1",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86311471",
+      "product_name": "수산대로 국내산 손질 통오징어 10마리 (총 1.5kg 이상, 손질 후 140~180g)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/471/86311471_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86311471",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로오징어",
+        "goodsCode": "86311471",
+        "title": "수산대로 국내산 손질 통오징어 10마리 (총 1.5kg 이상, 손질 후 140~180g)",
+        "salePrice": 49900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/471/86311471_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1740_17_2",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85809129",
+      "product_name": "왕특대 훈제 점보 통닭다리 250g이상 X 5팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 21500,
+      "sale_price": 21500,
+      "benefit_price": 21500,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/129/85809129_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85809129",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로오징어",
+        "goodsCode": "85809129",
+        "title": "왕특대 훈제 점보 통닭다리 250g이상 X 5팩",
+        "salePrice": 21500,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/129/85809129_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1740_17_3",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85809156",
+      "product_name": "[새담] 흑마늘 오리훈제 슬라이스 200g x 5팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 29900,
+      "sale_price": 29900,
+      "benefit_price": 29900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/156/85809156_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85809156",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로오징어",
+        "goodsCode": "85809156",
+        "title": "[새담] 흑마늘 오리훈제 슬라이스 200g x 5팩",
+        "salePrice": 29900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/156/85809156_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1740_17_4",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85809183",
+      "product_name": "[새담] 흑마늘 오리주물럭 200g x 5팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 28900,
+      "sale_price": 28900,
+      "benefit_price": 28900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/183/85809183_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85809183",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로오징어",
+        "goodsCode": "85809183",
+        "title": "[새담] 흑마늘 오리주물럭 200g x 5팩",
+        "salePrice": 28900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/183/85809183_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1740_17_5",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85809193",
+      "product_name": "[새담] 춘천직송 순살 춘천닭갈비 500g x 3팩 + 간장닭갈비 500g x 1팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 22900,
+      "sale_price": 22900,
+      "benefit_price": 22900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/193/85809193_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85809193",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로오징어",
+        "goodsCode": "85809193",
+        "title": "[새담] 춘천직송 순살 춘천닭갈비 500g x 3팩 + 간장닭갈비 500g x 1팩",
+        "salePrice": 22900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/193/85809193_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1740_17_6",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85809202",
+      "product_name": "[새담] 국내산 한돈 불향가득 연탄불고기 250g x 5팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 24900,
+      "sale_price": 24900,
+      "benefit_price": 24900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/202/85809202_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85809202",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로오징어",
+        "goodsCode": "85809202",
+        "title": "[새담] 국내산 한돈 불향가득 연탄불고기 250g x 5팩",
+        "salePrice": 24900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/202/85809202_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1740_17_7",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85850922",
+      "product_name": "[상등급] 황금들녘 명품 신동진쌀 10kg",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 50900,
+      "sale_price": 50900,
+      "benefit_price": 50900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/922/85850922_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85850922",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로오징어",
+        "goodsCode": "85850922",
+        "title": "[상등급] 황금들녘 명품 신동진쌀 10kg",
+        "salePrice": 50900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/922/85850922_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1740_17_8",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85851560",
+      "product_name": "[정성담은] 전라도 나주배로 알타리 총각김치 5kg",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 39900,
+      "sale_price": 39900,
+      "benefit_price": 39900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/560/85851560_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85851560",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로오징어",
+        "goodsCode": "85851560",
+        "title": "[정성담은] 전라도 나주배로 알타리 총각김치 5kg",
+        "salePrice": 39900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/560/85851560_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1740_17_9",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85851600",
+      "product_name": "[정성담은] 전자레인지2분 순살 고등어구이 60g x 6팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 33900,
+      "sale_price": 33900,
+      "benefit_price": 33900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/600/85851600_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85851600",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로오징어",
+        "goodsCode": "85851600",
+        "title": "[정성담은] 전자레인지2분 순살 고등어구이 60g x 6팩",
+        "salePrice": 33900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/600/85851600_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1740_17_10",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85851651",
+      "product_name": "[통영직배송] 새담 반건조박대 10미(31-33cm내외)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 37900,
+      "sale_price": 37900,
+      "benefit_price": 37900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/651/85851651_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85851651",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로오징어",
+        "goodsCode": "85851651",
+        "title": "[통영직배송] 새담 반건조박대 10미(31-33cm내외)",
+        "salePrice": 37900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/651/85851651_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1740_17_11",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85851716",
+      "product_name": "[새담] 천연벌꿀 꿀스틱 세트 3호(10g x 24개/아카시아,밤)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 22900,
+      "sale_price": 22900,
+      "benefit_price": 22900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/716/85851716_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85851716",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로오징어",
+        "goodsCode": "85851716",
+        "title": "[새담] 천연벌꿀 꿀스틱 세트 3호(10g x 24개/아카시아,밤)",
+        "salePrice": 22900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/716/85851716_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1740_17_12",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85851797",
+      "product_name": "[스마일벌꿀] 국내산 사양벌꿀 2.4kg",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 24900,
+      "sale_price": 24900,
+      "benefit_price": 24900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/797/85851797_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85851797",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로오징어",
+        "goodsCode": "85851797",
+        "title": "[스마일벌꿀] 국내산 사양벌꿀 2.4kg",
+        "salePrice": 24900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/797/85851797_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1740_17_13",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85851880",
+      "product_name": "[새담] 한우사골담은 도가니탕 500g x 5팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 23900,
+      "sale_price": 23900,
+      "benefit_price": 23900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/880/85851880_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85851880",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로오징어",
+        "goodsCode": "85851880",
+        "title": "[새담] 한우사골담은 도가니탕 500g x 5팩",
+        "salePrice": 23900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/880/85851880_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1740_17_14",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85852117",
+      "product_name": "[새담] 우거지 소고기국밥 500g x 4팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 27900,
+      "sale_price": 27900,
+      "benefit_price": 27900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/117/85852117_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85852117",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로오징어",
+        "goodsCode": "85852117",
+        "title": "[새담] 우거지 소고기국밥 500g x 4팩",
+        "salePrice": 27900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/117/85852117_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1740_17_15",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85852183",
+      "product_name": "[남해촌놈들] 조개의여왕 제철 백합조개 3kg",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 21900,
+      "sale_price": 21900,
+      "benefit_price": 21900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/183/85852183_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85852183",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로오징어",
+        "goodsCode": "85852183",
+        "title": "[남해촌놈들] 조개의여왕 제철 백합조개 3kg",
+        "salePrice": 21900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/183/85852183_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1740_17_16",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85853099",
+      "product_name": "[영광떡공방] 우리쌀로 빚은 생모시 송편 10개입 x 6팩(동부 3팩+검정깨 3팩)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 29900,
+      "sale_price": 29900,
+      "benefit_price": 29900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/099/85853099_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85853099",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로오징어",
+        "goodsCode": "85853099",
+        "title": "[영광떡공방] 우리쌀로 빚은 생모시 송편 10개입 x 6팩(동부 3팩+검정깨 3팩)",
+        "salePrice": 29900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/099/85853099_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1740_17_17",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88449987",
+      "product_name": "[올바른가] 국내산 명품 뼈없는 순살 갈비탕 500g x 7팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 35500,
+      "sale_price": 35500,
+      "benefit_price": 35500,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/987/88449987_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88449987",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로오징어",
+        "goodsCode": "88449987",
+        "title": "[올바른가] 국내산 명품 뼈없는 순살 갈비탕 500g x 7팩",
+        "salePrice": 35500,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/987/88449987_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1740_17_18",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85795656",
+      "product_name": "[새담] 정성담은 돼지목살 왕구이 600g x 3팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 21900,
+      "sale_price": 21900,
+      "benefit_price": 21900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/656/85795656_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85795656",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로오징어",
+        "goodsCode": "85795656",
+        "title": "[새담] 정성담은 돼지목살 왕구이 600g x 3팩",
+        "salePrice": 21900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/656/85795656_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_1840_18_0",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -1155,9 +2107,9 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_1935_12_0",
-      "start_time": "19:35",
-      "end_time": "20:45",
+      "broadcast_id": "HNS_20261224__19_0",
+      "start_time": "",
+      "end_time": "",
       "program_name": "",
       "broadcaster": null,
       "product_id": "88959466",
@@ -1175,8 +2127,8 @@
       "thumbnail_url": "https://image.hnsmall.com/images/goods/466/88959466_wide.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88959466",
       "raw": {
-        "startTime": "19:35",
-        "endTime": "20:45",
+        "startTime": "",
+        "endTime": "",
         "slotLabel": "바엘앰플",
         "goodsCode": "88959466",
         "title": "[방송에서만] 바엘 파로쌀 광채 앰플 항산화점보패키지(앰플 50mlX6병+광채크림 70mlX2+점보앰플 150mlX1)",
@@ -1186,9 +2138,9 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_1935_12_1",
-      "start_time": "19:35",
-      "end_time": "20:45",
+      "broadcast_id": "HNS_20261224__19_1",
+      "start_time": "",
+      "end_time": "",
       "program_name": "",
       "broadcaster": null,
       "product_id": "88959406",
@@ -1202,22 +2154,26 @@
       "benefit_price": 279000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/406/88959406_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88959406",
       "raw": {
-        "startTime": "19:35",
-        "endTime": "20:45",
+        "startTime": "",
+        "endTime": "",
         "slotLabel": "바엘앰플",
         "goodsCode": "88959406",
         "title": "[방송에서만] 바엘 파로쌀 광채 앰플 점보 완벽더블패키지(앰플 50mlX12병+광채크림 70mlX4+점보앰플 150mlX2)",
         "salePrice": 279000,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/406/88959406_g.jpg"
       }
     },
     {
-      "broadcast_id": "HNS_20261224_2045_13_0",
+      "broadcast_id": "HNS_20261224_2045_20_0",
       "start_time": "20:45",
       "end_time": "21:45",
       "program_name": "",
@@ -1248,7 +2204,38 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224_2255_14_0",
+      "broadcast_id": "HNS_20261224_2145_21_0",
+      "start_time": "21:45",
+      "end_time": "22:55",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88432882",
+      "product_name": "[대한항공] 미서부 일주 9/10일 vs 미동부/캐나다 일주 10일",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": true,
+      "normal_price": null,
+      "sale_price": null,
+      "benefit_price": null,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/882/88432882_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88432882",
+      "raw": {
+        "startTime": "21:45",
+        "endTime": "22:55",
+        "slotLabel": "하나투어여행소개미동부/미서부",
+        "goodsCode": "88432882",
+        "title": "[대한항공] 미서부 일주 9/10일 vs 미동부/캐나다 일주 10일",
+        "salePrice": null,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/882/88432882_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_2255_22_0",
       "start_time": "22:55",
       "end_time": "23:55",
       "program_name": "",
@@ -1259,9 +2246,9 @@
       "category": null,
       "is_representative": true,
       "is_consultation": false,
-      "normal_price": 59900,
-      "sale_price": 59900,
-      "benefit_price": 59900,
+      "normal_price": 39900,
+      "sale_price": 39900,
+      "benefit_price": 39900,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [],
@@ -1273,13 +2260,44 @@
         "slotLabel": "데일리블루점퍼FW",
         "goodsCode": "85828061",
         "title": "[데일리블루]26FW 더블 웜 플리스 후드 코트",
-        "salePrice": 59900,
+        "salePrice": 39900,
         "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/061/85828061_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261224_2355_23_0",
+      "start_time": "23:55",
+      "end_time": "01:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88125155",
+      "product_name": "[방송에서만]블랑로더 판타지 글로우 스킨 쿠션 대표가쏜다 패키지 (본품 2개+리필 4개+립타투틴트 1종+리뷰시 트위드파우치 1종 )",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 89900,
+      "sale_price": 89900,
+      "benefit_price": 89900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/155/88125155_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88125155",
+      "raw": {
+        "startTime": "23:55",
+        "endTime": "01:00",
+        "slotLabel": "블랑로더쿠션",
+        "goodsCode": "88125155",
+        "title": "[방송에서만]블랑로더 판타지 글로우 스킨 쿠션 대표가쏜다 패키지 (본품 2개+리필 4개+립타투틴트 1종+리뷰시 트위드파우치 1종 )",
+        "salePrice": 89900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/155/88125155_wide.jpg"
       }
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-19T06:19:13.888+09:00",
-  "total_items": 39
+  "crawled_at": "2026-12-24T20:10:55.239+09:00",
+  "total_items": 69
 }

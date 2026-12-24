@@ -3,10 +3,72 @@
   "channel_name": "홈앤쇼핑",
   "broadcast_date": "2026-12-25",
   "source_url": "https://www.hnsmall.com/display/tvschedule-list?categoryCode=60000059&areaCode=8005369&broadDay=20261225",
-  "total_broadcasts": 15,
+  "total_broadcasts": 26,
   "items": [
     {
-      "broadcast_id": "HNS_20261225_0200_0_0",
+      "broadcast_id": "HNS_20261225_0100_0_0",
+      "start_time": "01:00",
+      "end_time": "02:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86091658",
+      "product_name": "[방송에서만 8+4][더블]데이즈온 유기농 냉압착 홍화씨오일 100%(6ml x 14포 x 8박스)+4박스 더",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 248000,
+      "sale_price": 248000,
+      "benefit_price": 248000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/658/86091658_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86091658",
+      "raw": {
+        "startTime": "01:00",
+        "endTime": "02:00",
+        "slotLabel": "데이즈온홍화씨오일",
+        "goodsCode": "86091658",
+        "title": "[방송에서만 8+4][더블]데이즈온 유기농 냉압착 홍화씨오일 100%(6ml x 14포 x 8박스)+4박스 더",
+        "salePrice": 248000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/658/86091658_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_0100_0_1",
+      "start_time": "01:00",
+      "end_time": "02:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86091659",
+      "product_name": "[싱글]데이즈온 유기농 냉압착 홍화씨오일 100%(6ml x 14포 x 4박스)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 179000,
+      "sale_price": 179000,
+      "benefit_price": 179000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/659/86091659_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86091659",
+      "raw": {
+        "startTime": "01:00",
+        "endTime": "02:00",
+        "slotLabel": "데이즈온홍화씨오일",
+        "goodsCode": "86091659",
+        "title": "[싱글]데이즈온 유기농 냉압착 홍화씨오일 100%(6ml x 14포 x 4박스)",
+        "salePrice": 179000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/659/86091659_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_0200_1_0",
       "start_time": "02:00",
       "end_time": "03:05",
       "program_name": "",
@@ -37,7 +99,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0200_0_1",
+      "broadcast_id": "HNS_20261225_0200_1_1",
       "start_time": "02:00",
       "end_time": "03:05",
       "program_name": "",
@@ -68,7 +130,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0200_0_2",
+      "broadcast_id": "HNS_20261225_0200_1_2",
       "start_time": "02:00",
       "end_time": "03:05",
       "program_name": "",
@@ -99,7 +161,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0305_1_0",
+      "broadcast_id": "HNS_20261225_0305_2_0",
       "start_time": "03:05",
       "end_time": "03:20",
       "program_name": "",
@@ -130,7 +192,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0320_2_0",
+      "broadcast_id": "HNS_20261225_0320_3_0",
       "start_time": "03:20",
       "end_time": "03:35",
       "program_name": "",
@@ -161,7 +223,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0335_3_0",
+      "broadcast_id": "HNS_20261225_0335_4_0",
       "start_time": "03:35",
       "end_time": "04:00",
       "program_name": "",
@@ -192,7 +254,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0335_3_1",
+      "broadcast_id": "HNS_20261225_0335_4_1",
       "start_time": "03:35",
       "end_time": "04:00",
       "program_name": "",
@@ -227,7 +289,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0335_3_2",
+      "broadcast_id": "HNS_20261225_0335_4_2",
       "start_time": "03:35",
       "end_time": "04:00",
       "program_name": "",
@@ -262,7 +324,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0335_3_3",
+      "broadcast_id": "HNS_20261225_0335_4_3",
       "start_time": "03:35",
       "end_time": "04:00",
       "program_name": "",
@@ -297,7 +359,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0335_3_4",
+      "broadcast_id": "HNS_20261225_0335_4_4",
       "start_time": "03:35",
       "end_time": "04:00",
       "program_name": "",
@@ -332,7 +394,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0400_4_0",
+      "broadcast_id": "HNS_20261225_0400_5_0",
       "start_time": "04:00",
       "end_time": "05:00",
       "program_name": "",
@@ -348,7 +410,9 @@
       "benefit_price": 69900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/575/85199575_wide.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85199575",
       "raw": {
@@ -358,12 +422,14 @@
         "goodsCode": "85199575",
         "title": "[뷰티피플/초특가구성] 촉촉 볼륨 오브제 립스틱 5종 + 가방 랜덤 1종",
         "salePrice": 69900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/575/85199575_wide.jpg"
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0400_4_1",
+      "broadcast_id": "HNS_20261225_0400_5_1",
       "start_time": "04:00",
       "end_time": "05:00",
       "program_name": "",
@@ -379,7 +445,9 @@
       "benefit_price": 129800,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/956/85340956_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85340956",
       "raw": {
@@ -389,12 +457,14 @@
         "goodsCode": "85340956",
         "title": "[뷰티피플/매니아구성] 촉촉 볼륨 오브제 립스틱 10종",
         "salePrice": 129800,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/956/85340956_g.jpg"
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0400_4_2",
+      "broadcast_id": "HNS_20261225_0400_5_2",
       "start_time": "04:00",
       "end_time": "05:00",
       "program_name": "",
@@ -425,13 +495,13 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0500_5_0",
+      "broadcast_id": "HNS_20261225_0500_6_0",
       "start_time": "05:00",
       "end_time": "06:00",
       "program_name": "",
       "broadcaster": null,
-      "product_id": "86776674",
-      "product_name": "[라디에스/단독더블패키지] 퍼펙트 컬&볼륨 헤어에센스 크림 100ml x 8개",
+      "product_id": "86091912",
+      "product_name": "[라디에스] 퍼펙트 컬&볼륨 헤어에센스 크림 100ml x 8개 완벽더블패키지",
       "brand_name": null,
       "category": null,
       "is_representative": true,
@@ -444,23 +514,23 @@
       "benefit_tags": [
         "5%적립"
       ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/674/86776674_wide.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86776674",
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/912/86091912_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86091912",
       "raw": {
         "startTime": "05:00",
         "endTime": "06:00",
         "slotLabel": "라디에스헤어에센스",
-        "goodsCode": "86776674",
-        "title": "[라디에스/단독더블패키지] 퍼펙트 컬&볼륨 헤어에센스 크림 100ml x 8개",
+        "goodsCode": "86091912",
+        "title": "[라디에스] 퍼펙트 컬&볼륨 헤어에센스 크림 100ml x 8개 완벽더블패키지",
         "salePrice": 119000,
         "benefitMatches": [
           "5%적립"
         ],
-        "imgSrc": "//image.hnsmall.com/images/goods/674/86776674_wide.jpg"
+        "imgSrc": "//image.hnsmall.com/images/goods/912/86091912_wide.jpg"
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0500_5_1",
+      "broadcast_id": "HNS_20261225_0500_6_1",
       "start_time": "05:00",
       "end_time": "06:00",
       "program_name": "",
@@ -495,7 +565,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0600_6_0",
+      "broadcast_id": "HNS_20261225_0600_7_0",
       "start_time": "06:00",
       "end_time": "07:15",
       "program_name": "",
@@ -526,7 +596,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0600_6_1",
+      "broadcast_id": "HNS_20261225_0600_7_1",
       "start_time": "06:00",
       "end_time": "07:15",
       "program_name": "",
@@ -542,7 +612,9 @@
       "benefit_price": 279000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/406/88959406_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88959406",
       "raw": {
@@ -552,12 +624,14 @@
         "goodsCode": "88959406",
         "title": "[방송에서만] 바엘 파로쌀 광채 앰플 점보 완벽더블패키지(앰플 50mlX12병+광채크림 70mlX4+점보앰플 150mlX2)",
         "salePrice": 279000,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/406/88959406_g.jpg"
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0715_7_0",
+      "broadcast_id": "HNS_20261225_0715_8_0",
       "start_time": "07:15",
       "end_time": "08:15",
       "program_name": "",
@@ -588,7 +662,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0715_7_1",
+      "broadcast_id": "HNS_20261225_0715_8_1",
       "start_time": "07:15",
       "end_time": "08:15",
       "program_name": "",
@@ -619,7 +693,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0715_7_2",
+      "broadcast_id": "HNS_20261225_0715_8_2",
       "start_time": "07:15",
       "end_time": "08:15",
       "program_name": "",
@@ -650,7 +724,38 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0925_8_0",
+      "broadcast_id": "HNS_20261225_0815_9_0",
+      "start_time": "08:15",
+      "end_time": "09:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89244945",
+      "product_name": "[2026 최신상] PMD 근육 자극 V업 풀페이스 탄력 기기 + 콜라겐 앰플2개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 198000,
+      "sale_price": 198000,
+      "benefit_price": 198000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/945/89244945_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89244945",
+      "raw": {
+        "startTime": "08:15",
+        "endTime": "09:25",
+        "slotLabel": "PMD페이스기기",
+        "goodsCode": "89244945",
+        "title": "[2026 최신상] PMD 근육 자극 V업 풀페이스 탄력 기기 + 콜라겐 앰플2개",
+        "salePrice": 198000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/945/89244945_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_0925_10_0",
       "start_time": "09:25",
       "end_time": "10:25",
       "program_name": "",
@@ -681,38 +786,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0925_8_1",
-      "start_time": "09:25",
-      "end_time": "10:25",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "87090806",
-      "product_name": "[CRESSON] 크레송 26FW 시그니처 듀얼 풀스킨 다운코트",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 399000,
-      "sale_price": 399000,
-      "benefit_price": 399000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/806/87090806_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87090806",
-      "raw": {
-        "startTime": "09:25",
-        "endTime": "10:25",
-        "slotLabel": "크레송다운코트FW",
-        "goodsCode": "87090806",
-        "title": "[CRESSON] 크레송 26FW 시그니처 듀얼 풀스킨 다운코트",
-        "salePrice": 399000,
-        "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/806/87090806_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1025_9_0",
+      "broadcast_id": "HNS_20261225_1025_11_0",
       "start_time": "10:25",
       "end_time": "11:35",
       "program_name": "",
@@ -743,438 +817,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1025_9_1",
-      "start_time": "10:25",
-      "end_time": "11:35",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "81153565",
-      "product_name": "[오모떼] 26 텐션업 광폭 라이크라 레이스 브라팬티 5세트(OB69)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 179900,
-      "sale_price": 179900,
-      "benefit_price": 179900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/565/81153565_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=81153565",
-      "raw": {
-        "startTime": "10:25",
-        "endTime": "11:35",
-        "slotLabel": "오모떼브라팬티세트",
-        "goodsCode": "81153565",
-        "title": "[오모떼] 26 텐션업 광폭 라이크라 레이스 브라팬티 5세트(OB69)",
-        "salePrice": 179900,
-        "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/565/81153565_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1025_9_2",
-      "start_time": "10:25",
-      "end_time": "11:35",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "81348496",
-      "product_name": "[오모떼] 프리미엄소재-라이크라 레이스 사각팬티 8종(OG58)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 49900,
-      "sale_price": 49900,
-      "benefit_price": 49900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/496/81348496_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=81348496",
-      "raw": {
-        "startTime": "10:25",
-        "endTime": "11:35",
-        "slotLabel": "오모떼브라팬티세트",
-        "goodsCode": "81348496",
-        "title": "[오모떼] 프리미엄소재-라이크라 레이스 사각팬티 8종(OG58)",
-        "salePrice": 49900,
-        "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/496/81348496_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1025_9_3",
-      "start_time": "10:25",
-      "end_time": "11:35",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "81348501",
-      "product_name": "[마지막찬스][오모떼] 텐션업 라이크라 풀커버 레이스 브라팬티 5세트(OB55)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 79900,
-      "sale_price": 79900,
-      "benefit_price": 79900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/501/81348501_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=81348501",
-      "raw": {
-        "startTime": "10:25",
-        "endTime": "11:35",
-        "slotLabel": "오모떼브라팬티세트",
-        "goodsCode": "81348501",
-        "title": "[마지막찬스][오모떼] 텐션업 라이크라 풀커버 레이스 브라팬티 5세트(OB55)",
-        "salePrice": 79900,
-        "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/501/81348501_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1025_9_4",
-      "start_time": "10:25",
-      "end_time": "11:35",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "81348751",
-      "product_name": "[오모떼] 프리컷 눈꽃젤리브라 4세트(OB56)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 79900,
-      "sale_price": 79900,
-      "benefit_price": 79900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/751/81348751_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=81348751",
-      "raw": {
-        "startTime": "10:25",
-        "endTime": "11:35",
-        "slotLabel": "오모떼브라팬티세트",
-        "goodsCode": "81348751",
-        "title": "[오모떼] 프리컷 눈꽃젤리브라 4세트(OB56)",
-        "salePrice": 79900,
-        "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/751/81348751_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1025_9_5",
-      "start_time": "10:25",
-      "end_time": "11:35",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "81348960",
-      "product_name": "[오모떼] 26 맥스커버 프론트스냅 똑딱브라 패키지(4세트(OB514)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 89900,
-      "sale_price": 89900,
-      "benefit_price": 89900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/960/81348960_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=81348960",
-      "raw": {
-        "startTime": "10:25",
-        "endTime": "11:35",
-        "slotLabel": "오모떼브라팬티세트",
-        "goodsCode": "81348960",
-        "title": "[오모떼] 26 맥스커버 프론트스냅 똑딱브라 패키지(4세트(OB514)",
-        "salePrice": 89900,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/960/81348960_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1025_9_6",
-      "start_time": "10:25",
-      "end_time": "11:35",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "81349565",
-      "product_name": "[오모떼] 26 프리미엄 라이크라레이스 팬티 8종(OG58)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 77000,
-      "sale_price": 77000,
-      "benefit_price": 77000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/565/81349565_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=81349565",
-      "raw": {
-        "startTime": "10:25",
-        "endTime": "11:35",
-        "slotLabel": "오모떼브라팬티세트",
-        "goodsCode": "81349565",
-        "title": "[오모떼] 26 프리미엄 라이크라레이스 팬티 8종(OG58)",
-        "salePrice": 77000,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/565/81349565_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1025_9_7",
-      "start_time": "10:25",
-      "end_time": "11:35",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "81352071",
-      "product_name": "[오모떼] 26 프론트스냅 똑딱브라 스킨패키지 4세트(OB64)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 89900,
-      "sale_price": 89900,
-      "benefit_price": 89900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/071/81352071_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=81352071",
-      "raw": {
-        "startTime": "10:25",
-        "endTime": "11:35",
-        "slotLabel": "오모떼브라팬티세트",
-        "goodsCode": "81352071",
-        "title": "[오모떼] 26 프론트스냅 똑딱브라 스킨패키지 4세트(OB64)",
-        "salePrice": 89900,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/071/81352071_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1025_9_8",
-      "start_time": "10:25",
-      "end_time": "11:35",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "81352513",
-      "product_name": "[상시용][오모떼] 26 프론트스냅 라이트핏 똑딱브라 4세트(OB513)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 89900,
-      "sale_price": 89900,
-      "benefit_price": 89900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/513/81352513_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=81352513",
-      "raw": {
-        "startTime": "10:25",
-        "endTime": "11:35",
-        "slotLabel": "오모떼브라팬티세트",
-        "goodsCode": "81352513",
-        "title": "[상시용][오모떼] 26 프론트스냅 라이트핏 똑딱브라 4세트(OB513)",
-        "salePrice": 89900,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/513/81352513_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1025_9_9",
-      "start_time": "10:25",
-      "end_time": "11:35",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "81447086",
-      "product_name": "[오모떼] 맥스쉐이핑 노와이어 브라팬티 6세트(OB66)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 99900,
-      "sale_price": 99900,
-      "benefit_price": 99900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/086/81447086_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=81447086",
-      "raw": {
-        "startTime": "10:25",
-        "endTime": "11:35",
-        "slotLabel": "오모떼브라팬티세트",
-        "goodsCode": "81447086",
-        "title": "[오모떼] 맥스쉐이핑 노와이어 브라팬티 6세트(OB66)",
-        "salePrice": 99900,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/086/81447086_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1025_9_10",
-      "start_time": "10:25",
-      "end_time": "11:35",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "81352260",
-      "product_name": "[오모떼] 26 프론트스냅 인견 똑딱브라 4세트(OB68)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 89900,
-      "sale_price": 89900,
-      "benefit_price": 89900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/260/81352260_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=81352260",
-      "raw": {
-        "startTime": "10:25",
-        "endTime": "11:35",
-        "slotLabel": "오모떼브라팬티세트",
-        "goodsCode": "81352260",
-        "title": "[오모떼] 26 프론트스냅 인견 똑딱브라 4세트(OB68)",
-        "salePrice": 89900,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/260/81352260_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1025_9_11",
-      "start_time": "10:25",
-      "end_time": "11:35",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "81348942",
-      "product_name": "[90,95호 사이즈만][오모떼] 라이크라 시크릿 보정팬티 6종(OG57)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 39900,
-      "sale_price": 39900,
-      "benefit_price": 39900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/942/81348942_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=81348942",
-      "raw": {
-        "startTime": "10:25",
-        "endTime": "11:35",
-        "slotLabel": "오모떼브라팬티세트",
-        "goodsCode": "81348942",
-        "title": "[90,95호 사이즈만][오모떼] 라이크라 시크릿 보정팬티 6종(OG57)",
-        "salePrice": 39900,
-        "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/942/81348942_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1025_9_12",
-      "start_time": "10:25",
-      "end_time": "11:35",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "82361916",
-      "product_name": "[텐텐][오모떼] 맥스 쉐이핑 노와이어 브라팬티 6세트(OB62)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 99900,
-      "sale_price": 99900,
-      "benefit_price": 99900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/916/82361916_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=82361916",
-      "raw": {
-        "startTime": "10:25",
-        "endTime": "11:35",
-        "slotLabel": "오모떼브라팬티세트",
-        "goodsCode": "82361916",
-        "title": "[텐텐][오모떼] 맥스 쉐이핑 노와이어 브라팬티 6세트(OB62)",
-        "salePrice": 99900,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/916/82361916_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1025_9_13",
-      "start_time": "10:25",
-      "end_time": "11:35",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "83261909",
-      "product_name": "[오모떼] 스킨&누디 맥스커버 브라팬티 5세트(OB65)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 89900,
-      "sale_price": 89900,
-      "benefit_price": 89900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/909/83261909_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=83261909",
-      "raw": {
-        "startTime": "10:25",
-        "endTime": "11:35",
-        "slotLabel": "오모떼브라팬티세트",
-        "goodsCode": "83261909",
-        "title": "[오모떼] 스킨&누디 맥스커버 브라팬티 5세트(OB65)",
-        "salePrice": 89900,
-        "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/909/83261909_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1025_9_14",
+      "broadcast_id": "HNS_20261225_1025_11_1",
       "start_time": "10:25",
       "end_time": "11:35",
       "program_name": "",
@@ -1205,7 +848,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1025_9_15",
+      "broadcast_id": "HNS_20261225_1025_11_2",
       "start_time": "10:25",
       "end_time": "11:35",
       "program_name": "",
@@ -1236,108 +879,317 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1025_9_16",
-      "start_time": "10:25",
-      "end_time": "11:35",
+      "broadcast_id": "HNS_20261225_1135_12_0",
+      "start_time": "11:35",
+      "end_time": "12:40",
       "program_name": "",
       "broadcaster": null,
-      "product_id": "81348502",
-      "product_name": "[마지막사이즈 초특가][오모떼] 프리미엄 텐션업 라이크라 레이스 브라팬티(OB52)",
+      "product_id": "87128525",
+      "product_name": "[방송중할인][더블]데이즈온 파라다이스 그레인 버닝 (6+3)박스",
       "brand_name": null,
       "category": null,
-      "is_representative": false,
+      "is_representative": true,
       "is_consultation": false,
-      "normal_price": 79900,
-      "sale_price": 79900,
-      "benefit_price": 79900,
+      "normal_price": 223200,
+      "sale_price": 223200,
+      "benefit_price": 223200,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/502/81348502_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=81348502",
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/525/87128525_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87128525",
       "raw": {
-        "startTime": "10:25",
-        "endTime": "11:35",
-        "slotLabel": "오모떼브라팬티세트",
-        "goodsCode": "81348502",
-        "title": "[마지막사이즈 초특가][오모떼] 프리미엄 텐션업 라이크라 레이스 브라팬티(OB52)",
-        "salePrice": 79900,
+        "startTime": "11:35",
+        "endTime": "12:40",
+        "slotLabel": "데이즈온파라다이스그레인",
+        "goodsCode": "87128525",
+        "title": "[방송중할인][더블]데이즈온 파라다이스 그레인 버닝 (6+3)박스",
+        "salePrice": 223200,
         "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/502/81348502_g.jpg"
+        "imgSrc": "//image.hnsmall.com/images/goods/525/87128525_wide.jpg"
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1025_9_17",
-      "start_time": "10:25",
-      "end_time": "11:35",
+      "broadcast_id": "HNS_20261225_1135_12_1",
+      "start_time": "11:35",
+      "end_time": "12:40",
       "program_name": "",
       "broadcaster": null,
-      "product_id": "88488479",
-      "product_name": "[오모떼]미라클 시그니쳐- 이집트면 브라팬티 5세트(OB63)",
+      "product_id": "86574779",
+      "product_name": "[싱글]데이즈온 파라다이스 그레인 버닝 6주분(700mg x 28정 x 3박스)",
       "brand_name": null,
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 79900,
-      "sale_price": 79900,
-      "benefit_price": 79900,
+      "normal_price": 179000,
+      "sale_price": 179000,
+      "benefit_price": 179000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/479/88488479_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88488479",
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/779/86574779_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86574779",
       "raw": {
-        "startTime": "10:25",
-        "endTime": "11:35",
-        "slotLabel": "오모떼브라팬티세트",
-        "goodsCode": "88488479",
-        "title": "[오모떼]미라클 시그니쳐- 이집트면 브라팬티 5세트(OB63)",
-        "salePrice": 79900,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/479/88488479_g.jpg"
+        "startTime": "11:35",
+        "endTime": "12:40",
+        "slotLabel": "데이즈온파라다이스그레인",
+        "goodsCode": "86574779",
+        "title": "[싱글]데이즈온 파라다이스 그레인 버닝 6주분(700mg x 28정 x 3박스)",
+        "salePrice": 179000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/779/86574779_g.jpg"
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1025_9_18",
-      "start_time": "10:25",
-      "end_time": "11:35",
+      "broadcast_id": "HNS_20261225_1240_13_0",
+      "start_time": "12:40",
+      "end_time": "13:30",
       "program_name": "",
       "broadcaster": null,
-      "product_id": "88488422",
-      "product_name": "[빅사이즈 포함][오모떼]올데이 편안한 브라팬티 6세트(OF51)",
+      "product_id": "87896199",
+      "product_name": "[앱10%할인] 맥스클리닉 더블트러플 오일폼 (오일폼x9 + 바디워시1+파우치10매 + 무료체험2메)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 119800,
+      "sale_price": 119800,
+      "benefit_price": 119800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/199/87896199_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87896199",
+      "raw": {
+        "startTime": "12:40",
+        "endTime": "13:30",
+        "slotLabel": "맥스클리닉클렌징폼",
+        "goodsCode": "87896199",
+        "title": "[앱10%할인] 맥스클리닉 더블트러플 오일폼 (오일폼x9 + 바디워시1+파우치10매 + 무료체험2메)",
+        "salePrice": 119800,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/199/87896199_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_1240_13_1",
+      "start_time": "12:40",
+      "end_time": "13:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "81856649",
+      "product_name": "[맥스클리닉/5병] 더블트러플 바이옴 오일폼 110g 5개",
       "brand_name": null,
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 79900,
-      "sale_price": 79900,
-      "benefit_price": 79900,
+      "normal_price": 89800,
+      "sale_price": 89800,
+      "benefit_price": 89800,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/422/88488422_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88488422",
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/649/81856649_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=81856649",
       "raw": {
-        "startTime": "10:25",
-        "endTime": "11:35",
-        "slotLabel": "오모떼브라팬티세트",
-        "goodsCode": "88488422",
-        "title": "[빅사이즈 포함][오모떼]올데이 편안한 브라팬티 6세트(OF51)",
-        "salePrice": 79900,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/422/88488422_g.jpg"
+        "startTime": "12:40",
+        "endTime": "13:30",
+        "slotLabel": "맥스클리닉클렌징폼",
+        "goodsCode": "81856649",
+        "title": "[맥스클리닉/5병] 더블트러플 바이옴 오일폼 110g 5개",
+        "salePrice": 89800,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/649/81856649_g.jpg"
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_0",
+      "broadcast_id": "HNS_20261225_1330_14_0",
+      "start_time": "13:30",
+      "end_time": "14:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85346609",
+      "product_name": "[CK스포츠] 여성 26FW 소프트 플리스 기모 후드 셋업 2종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 88000,
+      "sale_price": 88000,
+      "benefit_price": 88000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/609/85346609_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85346609",
+      "raw": {
+        "startTime": "13:30",
+        "endTime": "14:20",
+        "slotLabel": "CK(점퍼FW(패딩)+트랙수트)",
+        "goodsCode": "85346609",
+        "title": "[CK스포츠] 여성 26FW 소프트 플리스 기모 후드 셋업 2종",
+        "salePrice": 88000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/609/85346609_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_1330_14_1",
+      "start_time": "13:30",
+      "end_time": "14:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85346830",
+      "product_name": "[CK스포츠] 남성 26FW 소프트 플리스 기모 후드 셋업 2종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 88000,
+      "sale_price": 88000,
+      "benefit_price": 88000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/830/85346830_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85346830",
+      "raw": {
+        "startTime": "13:30",
+        "endTime": "14:20",
+        "slotLabel": "CK(점퍼FW(패딩)+트랙수트)",
+        "goodsCode": "85346830",
+        "title": "[CK스포츠] 남성 26FW 소프트 플리스 기모 후드 셋업 2종",
+        "salePrice": 88000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/830/85346830_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_1330_14_2",
+      "start_time": "13:30",
+      "end_time": "14:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85795231",
+      "product_name": "[CK스포츠] 여성 NEW 컬러패딩 1종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 77000,
+      "sale_price": 77000,
+      "benefit_price": 77000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/231/85795231_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85795231",
+      "raw": {
+        "startTime": "13:30",
+        "endTime": "14:20",
+        "slotLabel": "CK(점퍼FW(패딩)+트랙수트)",
+        "goodsCode": "85795231",
+        "title": "[CK스포츠] 여성 NEW 컬러패딩 1종",
+        "salePrice": 77000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/231/85795231_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_1330_14_3",
+      "start_time": "13:30",
+      "end_time": "14:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85795503",
+      "product_name": "[CK스포츠] 남성 NEW 컬러패딩 1종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 77000,
+      "sale_price": 77000,
+      "benefit_price": 77000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/503/85795503_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85795503",
+      "raw": {
+        "startTime": "13:30",
+        "endTime": "14:20",
+        "slotLabel": "CK(점퍼FW(패딩)+트랙수트)",
+        "goodsCode": "85795503",
+        "title": "[CK스포츠] 남성 NEW 컬러패딩 1종",
+        "salePrice": 77000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/503/85795503_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_1420_15_0",
+      "start_time": "14:20",
+      "end_time": "15:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "84827175",
+      "product_name": "[CK스포츠] 여성 모크넥 4종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 66000,
+      "sale_price": 66000,
+      "benefit_price": 66000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/175/84827175_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=84827175",
+      "raw": {
+        "startTime": "14:20",
+        "endTime": "15:10",
+        "slotLabel": "CK(티셔츠FW+코디세트상의FW)",
+        "goodsCode": "84827175",
+        "title": "[CK스포츠] 여성 모크넥 4종",
+        "salePrice": 66000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/175/84827175_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_1420_15_1",
+      "start_time": "14:20",
+      "end_time": "15:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85856729",
+      "product_name": "[CK스포츠] 남녀공용 패딩베스트 1종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 66000,
+      "sale_price": 66000,
+      "benefit_price": 66000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/729/85856729_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85856729",
+      "raw": {
+        "startTime": "14:20",
+        "endTime": "15:10",
+        "slotLabel": "CK(티셔츠FW+코디세트상의FW)",
+        "goodsCode": "85856729",
+        "title": "[CK스포츠] 남녀공용 패딩베스트 1종",
+        "salePrice": 66000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/729/85856729_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_1510_16_0",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -1368,7 +1220,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_1",
+      "broadcast_id": "HNS_20261225_1510_16_1",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -1403,7 +1255,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_2",
+      "broadcast_id": "HNS_20261225_1510_16_2",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -1438,7 +1290,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_3",
+      "broadcast_id": "HNS_20261225_1510_16_3",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -1473,7 +1325,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_4",
+      "broadcast_id": "HNS_20261225_1510_16_4",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -1508,7 +1360,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_5",
+      "broadcast_id": "HNS_20261225_1510_16_5",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -1543,7 +1395,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_6",
+      "broadcast_id": "HNS_20261225_1510_16_6",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -1578,7 +1430,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_7",
+      "broadcast_id": "HNS_20261225_1510_16_7",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -1613,7 +1465,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_8",
+      "broadcast_id": "HNS_20261225_1510_16_8",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -1644,7 +1496,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_9",
+      "broadcast_id": "HNS_20261225_1510_16_9",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -1679,7 +1531,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_10",
+      "broadcast_id": "HNS_20261225_1510_16_10",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -1714,7 +1566,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_11",
+      "broadcast_id": "HNS_20261225_1510_16_11",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -1749,7 +1601,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_12",
+      "broadcast_id": "HNS_20261225_1510_16_12",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -1784,7 +1636,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_13",
+      "broadcast_id": "HNS_20261225_1510_16_13",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -1819,7 +1671,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_14",
+      "broadcast_id": "HNS_20261225_1510_16_14",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -1854,7 +1706,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_15",
+      "broadcast_id": "HNS_20261225_1510_16_15",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -1889,7 +1741,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_16",
+      "broadcast_id": "HNS_20261225_1510_16_16",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -1924,7 +1776,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_17",
+      "broadcast_id": "HNS_20261225_1510_16_17",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -1955,7 +1807,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_18",
+      "broadcast_id": "HNS_20261225_1510_16_18",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -1990,7 +1842,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_19",
+      "broadcast_id": "HNS_20261225_1510_16_19",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -2025,7 +1877,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_20",
+      "broadcast_id": "HNS_20261225_1510_16_20",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -2060,7 +1912,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_21",
+      "broadcast_id": "HNS_20261225_1510_16_21",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -2095,7 +1947,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_22",
+      "broadcast_id": "HNS_20261225_1510_16_22",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -2130,7 +1982,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_23",
+      "broadcast_id": "HNS_20261225_1510_16_23",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -2165,7 +2017,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_24",
+      "broadcast_id": "HNS_20261225_1510_16_24",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -2200,7 +2052,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_25",
+      "broadcast_id": "HNS_20261225_1510_16_25",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -2235,7 +2087,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_26",
+      "broadcast_id": "HNS_20261225_1510_16_26",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -2270,7 +2122,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_27",
+      "broadcast_id": "HNS_20261225_1510_16_27",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -2305,7 +2157,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_10_28",
+      "broadcast_id": "HNS_20261225_1510_16_28",
       "start_time": "15:10",
       "end_time": "16:00",
       "program_name": "",
@@ -2336,7 +2188,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1600_11_0",
+      "broadcast_id": "HNS_20261225_1600_17_0",
       "start_time": "16:00",
       "end_time": "16:50",
       "program_name": "",
@@ -2367,7 +2219,197 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_2140_12_0",
+      "broadcast_id": "HNS_20261225_1650_18_0",
+      "start_time": "16:50",
+      "end_time": "17:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "72014008",
+      "product_name": "디마떼오 피자 4종/20팩(감자베이컨,디아볼라,고르곤졸라,바질콤비네이션)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 60900,
+      "sale_price": 60900,
+      "benefit_price": 60900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/008/72014008_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=72014008",
+      "raw": {
+        "startTime": "16:50",
+        "endTime": "17:40",
+        "slotLabel": "디마떼오피자",
+        "goodsCode": "72014008",
+        "title": "디마떼오 피자 4종/20팩(감자베이컨,디아볼라,고르곤졸라,바질콤비네이션)",
+        "salePrice": 60900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/008/72014008_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_1740_19_0",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89120953",
+      "product_name": "[여기어때 특집] NO팁/NO옵션 오사카/교토/나라 2박3일 (월드체인 5성급 포함)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": true,
+      "normal_price": null,
+      "sale_price": null,
+      "benefit_price": null,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/953/89120953_wide.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89120953",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "여기어때여행소개오사카",
+        "goodsCode": "89120953",
+        "title": "[여기어때 특집] NO팁/NO옵션 오사카/교토/나라 2박3일 (월드체인 5성급 포함)",
+        "salePrice": null,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/953/89120953_wide.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_1840_20_0",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89120972",
+      "product_name": "[여기어때 특집] 280불 상당 포함 보홀 5일 vs 세부 4일/5일 (꿈의 휴양지 품격 리조트)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": true,
+      "normal_price": null,
+      "sale_price": null,
+      "benefit_price": null,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/972/89120972_wide.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89120972",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "여기어때여행소개보홀",
+        "goodsCode": "89120972",
+        "title": "[여기어때 특집] 280불 상당 포함 보홀 5일 vs 세부 4일/5일 (꿈의 휴양지 품격 리조트)",
+        "salePrice": null,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/972/89120972_wide.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_1935_21_0",
+      "start_time": "19:35",
+      "end_time": "20:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "87128525",
+      "product_name": "[방송중할인][더블]데이즈온 파라다이스 그레인 버닝 (6+3)박스",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 223200,
+      "sale_price": 223200,
+      "benefit_price": 223200,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/525/87128525_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87128525",
+      "raw": {
+        "startTime": "19:35",
+        "endTime": "20:40",
+        "slotLabel": "데이즈온파라다이스그레인",
+        "goodsCode": "87128525",
+        "title": "[방송중할인][더블]데이즈온 파라다이스 그레인 버닝 (6+3)박스",
+        "salePrice": 223200,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/525/87128525_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_1935_21_1",
+      "start_time": "19:35",
+      "end_time": "20:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86574779",
+      "product_name": "[싱글]데이즈온 파라다이스 그레인 버닝 6주분(700mg x 28정 x 3박스)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 179000,
+      "sale_price": 179000,
+      "benefit_price": 179000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/779/86574779_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86574779",
+      "raw": {
+        "startTime": "19:35",
+        "endTime": "20:40",
+        "slotLabel": "데이즈온파라다이스그레인",
+        "goodsCode": "86574779",
+        "title": "[싱글]데이즈온 파라다이스 그레인 버닝 6주분(700mg x 28정 x 3박스)",
+        "salePrice": 179000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/779/86574779_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_2040_22_0",
+      "start_time": "20:40",
+      "end_time": "21:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88326027",
+      "product_name": "[특집][50%세일][그레인온]골드 파로효소 캡슐레이션 13박스+주물냄비",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 225000,
+      "sale_price": 225000,
+      "benefit_price": 225000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/027/88326027_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88326027",
+      "raw": {
+        "startTime": "20:40",
+        "endTime": "21:40",
+        "slotLabel": "그레인온캡슐레이션파로효소",
+        "goodsCode": "88326027",
+        "title": "[특집][50%세일][그레인온]골드 파로효소 캡슐레이션 13박스+주물냄비",
+        "salePrice": 225000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/027/88326027_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_2140_23_0",
       "start_time": "21:40",
       "end_time": "22:45",
       "program_name": "",
@@ -2398,13 +2440,44 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_2140_12_1",
+      "broadcast_id": "HNS_20261225_2140_23_1",
       "start_time": "21:40",
       "end_time": "22:45",
       "program_name": "",
       "broadcaster": null,
-      "product_id": "86507139",
-      "product_name": "[방송에서만][데미안(DEMIAN)] 26FW 아뜰리에 울 블렌딩 핸드메이드 롱 코트 1종",
+      "product_id": "89244692",
+      "product_name": "[방송에서만][데미안(DEMIAN)] 26FW 아뜰리에 울 블렌딩 핸드메이드 롱 코트 1종 (블랙, 틸그린)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 144000,
+      "sale_price": 144000,
+      "benefit_price": 144000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/692/89244692_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89244692",
+      "raw": {
+        "startTime": "21:40",
+        "endTime": "22:45",
+        "slotLabel": "데미안(가디건FW(울)+롱코트FW(울))",
+        "goodsCode": "89244692",
+        "title": "[방송에서만][데미안(DEMIAN)] 26FW 아뜰리에 울 블렌딩 핸드메이드 롱 코트 1종 (블랙, 틸그린)",
+        "salePrice": 144000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/692/89244692_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_2140_23_2",
+      "start_time": "21:40",
+      "end_time": "22:45",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89245380",
+      "product_name": "[방송에서만][데미안(DEMIAN)] 26FW 아뜰리에 울 블렌딩 핸드메이드 롱 코트 1종 (차콜그레이, 멜란지베이지)",
       "brand_name": null,
       "category": null,
       "is_representative": false,
@@ -2415,21 +2488,21 @@
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/139/86507139_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86507139",
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/380/89245380_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89245380",
       "raw": {
         "startTime": "21:40",
         "endTime": "22:45",
         "slotLabel": "데미안(가디건FW(울)+롱코트FW(울))",
-        "goodsCode": "86507139",
-        "title": "[방송에서만][데미안(DEMIAN)] 26FW 아뜰리에 울 블렌딩 핸드메이드 롱 코트 1종",
+        "goodsCode": "89245380",
+        "title": "[방송에서만][데미안(DEMIAN)] 26FW 아뜰리에 울 블렌딩 핸드메이드 롱 코트 1종 (차콜그레이, 멜란지베이지)",
         "salePrice": 155000,
         "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/139/86507139_g.jpg"
+        "imgSrc": "//image.hnsmall.com/images/goods/380/89245380_g.jpg"
       }
     },
     {
-      "broadcast_id": "HNS_20261225_2245_13_0",
+      "broadcast_id": "HNS_20261225_2245_24_0",
       "start_time": "22:45",
       "end_time": "23:50",
       "program_name": "",
@@ -2460,7 +2533,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_2245_13_1",
+      "broadcast_id": "HNS_20261225_2245_24_1",
       "start_time": "22:45",
       "end_time": "23:50",
       "program_name": "",
@@ -2491,7 +2564,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_2350_14_0",
+      "broadcast_id": "HNS_20261225_2350_25_0",
       "start_time": "23:50",
       "end_time": "01:00",
       "program_name": "",
@@ -2522,7 +2595,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_2350_14_1",
+      "broadcast_id": "HNS_20261225_2350_25_1",
       "start_time": "23:50",
       "end_time": "01:00",
       "program_name": "",
@@ -2553,7 +2626,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_2350_14_2",
+      "broadcast_id": "HNS_20261225_2350_25_2",
       "start_time": "23:50",
       "end_time": "01:00",
       "program_name": "",
@@ -2584,7 +2657,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_2350_14_3",
+      "broadcast_id": "HNS_20261225_2350_25_3",
       "start_time": "23:50",
       "end_time": "01:00",
       "program_name": "",
@@ -2615,7 +2688,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_2350_14_4",
+      "broadcast_id": "HNS_20261225_2350_25_4",
       "start_time": "23:50",
       "end_time": "01:00",
       "program_name": "",
@@ -2647,6 +2720,6 @@
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-19T06:19:45.508+09:00",
-  "total_items": 80
+  "crawled_at": "2026-12-24T20:11:30.268+09:00",
+  "total_items": 83
 }
