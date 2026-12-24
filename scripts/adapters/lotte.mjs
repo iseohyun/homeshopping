@@ -1,3 +1,7 @@
+/**
+ * @file lotte.mjs
+ * @description 롯데홈쇼핑(LOTTE) TV편성표 API 크롤러 어댑터 (연관 상품 정식 추출 + raw 정리 포함).
+ */
 import { JSON_HEADERS, absUrl, cleanRawObject, decodeHtml, extractBroadcaster, parsePrice } from './base.mjs';
 
 export const lotteAdapter = {

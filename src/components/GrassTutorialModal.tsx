@@ -1,3 +1,7 @@
+/**
+ * @file GrassTutorialModal.tsx
+ * @description 첫 방문 사용자를 위한 키워드 잔디 그래프 사용법 안내 모달 컴포넌트.
+ */
 import { useEffect } from 'react';
 import { X } from 'lucide-react';
 import { BUILD_TAG } from '../version';

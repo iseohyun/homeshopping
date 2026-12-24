@@ -1,3 +1,7 @@
+/**
+ * @file PriceRangeSlider.tsx
+ * @description DB 필터 서랍용 로그 스케일·5단위 자석 듀얼 핸들 가격 범위 슬라이더 컴포넌트.
+ */
 import { useMemo } from 'react';
 import {
   buildLogMagnetSteps,

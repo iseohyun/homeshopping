@@ -1,3 +1,7 @@
+/**
+ * @file cj.mjs
+ * @description CJ온스타일(CJ) TV편성표 API 크롤러 어댑터.
+ */
 import { JSON_HEADERS, absUrl, decodeHtml, extractBroadcaster, formatEpochToKstHHMM, parsePrice } from './base.mjs';
 
 export const cjAdapter = {

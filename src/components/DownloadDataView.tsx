@@ -1,3 +1,7 @@
+/**
+ * @file DownloadDataView.tsx
+ * @description 데이터 다운로드 탭: 쇼핑몰 선택 표(열 토글 지원), 기간 프리셋, 필드 범위, 5종 형식 내보내기 및 사전 통합캐시 다운로드를 제공한다.
+ */
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   AlertTriangle,

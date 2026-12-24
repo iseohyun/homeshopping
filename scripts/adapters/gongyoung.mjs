@@ -1,3 +1,7 @@
+/**
+ * @file gongyoung.mjs
+ * @description 공영홈쇼핑(GONGYOUNG) TV편성표 API 크롤러 어댑터 (연관 상품 정식 추출 + raw 정리 포함).
+ */
 import { JSON_HEADERS, cleanRawObject, decodeHtml, extractBroadcaster, formatCompactTime, parsePrice } from './base.mjs';
 
 export const gongyoungAdapter = {

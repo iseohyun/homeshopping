@@ -181,6 +181,154 @@ function encodeCellXml(colLetter: string, rowNum: number, val: XlsxCellValue, co
   return `<c r="${ref}" t="inlineStr"><is><t${preserve}>${escaped}</t></is></c>`;
 }
 
+export interface BuildXlsxAsyncOptions {
+  signal?: AbortSignal;
+  onProgress?: (writtenRows: number, totalRows: number) => void;
+}
+
+function yieldFrame(): Promise<void> {
+  return new Promise((resolve) => window.setTimeout(resolve, 0));
+}
+
+/**
+ * 시트 XML을 청크 단위로 스트리밍 인코딩해 ZipDeflate 엔트리에 기록한다 (비동기 메인 스레드 양보 지원).
+ */
+async function writeWorksheetToZipAsync(
+  zip: Zip,
+  sheetIndex1Based: number,
+  sheet: XlsxSheetInput,
+  progressState: { written: number; total: number },
+  opts?: BuildXlsxAsyncOptions
+): Promise<void> {
+  const entry = new ZipDeflate(`xl/worksheets/sheet${sheetIndex1Based}.xml`, { level: 6 });
+  zip.add(entry);
+
+  const colCount = sheet.columns.length;
+  const colLetters = sheet.columns.map((_, idx) => colIndexToLetter(idx));
+  const rowCount = Math.min(sheet.rows.length, MAX_EXCEL_ROWS);
+  const lastCol = colLetters[Math.max(0, colCount - 1)] || 'A';
+
+  const colsXml = sheet.columns
+    .map((col, idx) => {
+      const w = col.width ?? 16;
+      return `<col min="${idx + 1}" max="${idx + 1}" width="${w}" customWidth="1"/>`;
+    })
+    .join('');
+
+  const headerCells = sheet.columns
+    .map((col, idx) => {
+      const ref = `${colLetters[idx]}1`;
+      return `<c r="${ref}" s="1" t="inlineStr"><is><t>${escapeXmlText(col.header)}</t></is></c>`;
+    })
+    .join('');
+
+  const headXml =
+    '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+    '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">' +
+    '<sheetViews><sheetView workbookViewId="0">' +
+    '<pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/>' +
+    '</sheetView></sheetViews>' +
+    '<sheetFormatPr defaultRowHeight="18"/>' +
+    `<cols>${colsXml}</cols>` +
+    '<sheetData>' +
+    `<row r="1" ht="22" customHeight="1">${headerCells}</row>`;
+
+  entry.push(strToU8(headXml), false);
+
+  // 400행 단위로 압축 스트림에 push하고 2,000행마다 메인 스레드에 양보해 UI 프리즈 방지
+  const CHUNK_ROWS = 400;
+  const YIELD_EVERY_CHUNKS = 5;
+  let chunkIdx = 0;
+  for (let start = 0; start < rowCount; start += CHUNK_ROWS) {
+    if (opts?.signal?.aborted) {
+      throw new DOMException('사용자가 다운로드를 취소했습니다.', 'AbortError');
+    }
+    const end = Math.min(start + CHUNK_ROWS, rowCount);
+    const parts: string[] = [];
+    for (let r = start; r < end; r++) {
+      const row = sheet.rows[r];
+      const rowNum = r + 2;
+      let cellsXml = '';
+      for (let c = 0; c < colCount; c++) {
+        cellsXml += encodeCellXml(colLetters[c], rowNum, row[c], sheet.columns[c].type);
+      }
+      parts.push(`<row r="${rowNum}">${cellsXml}</row>`);
+    }
+    entry.push(strToU8(parts.join('')), false);
+    progressState.written += end - start;
+    chunkIdx++;
+    if (chunkIdx % YIELD_EVERY_CHUNKS === 0) {
+      opts?.onProgress?.(progressState.written, progressState.total);
+      await yieldFrame();
+    }
+  }
+
+  const totalExcelRows = rowCount + 1;
+  const tailXml =
+    '</sheetData>' +
+    `<autoFilter ref="A1:${lastCol}${totalExcelRows}"/>` +
+    '</worksheet>';
+
+  entry.push(strToU8(tailXml), true);
+  opts?.onProgress?.(progressState.written, progressState.total);
+}
+
+/**
+ * 하나 이상의 시트를 담은 표준 .xlsx Blob을 비동기 청크 양보 방식으로 생성한다.
+ * 대용량(15만 행+) 내보내기 시 브라우저 메인 스레드 블로킹을 방지하고 중단(AbortSignal)을 지원한다.
+ */
+export async function buildXlsxBlobAsync(
+  sheets: XlsxSheetInput[],
+  opts?: BuildXlsxAsyncOptions
+): Promise<Blob> {
+  if (sheets.length === 0) {
+    throw new Error('생성할 엑셀 시트가 없습니다.');
+  }
+
+  const safeNames = sanitizeSheetNames(sheets.map((s) => s.name));
+  const outChunks: BlobPart[] = [];
+  let zipError: Error | null = null;
+
+  const zip = new Zip((err, data) => {
+    if (err) {
+      zipError = err;
+      return;
+    }
+    if (data && data.length > 0) {
+      outChunks.push(new Uint8Array(data));
+    }
+  });
+
+  const addXml = (path: string, xml: string) => {
+    const entry = new ZipDeflate(path, { level: 6 });
+    zip.add(entry);
+    entry.push(strToU8(xml), true);
+  };
+
+  addXml('[Content_Types].xml', buildContentTypesXml(sheets.length));
+  addXml('_rels/.rels', ROOT_RELS_XML);
+  addXml('xl/workbook.xml', buildWorkbookXml(safeNames));
+  addXml('xl/_rels/workbook.xml.rels', buildWorkbookRelsXml(sheets.length));
+  addXml('xl/styles.xml', STYLES_XML);
+
+  const totalRows = sheets.reduce((sum, s) => sum + Math.min(s.rows.length, MAX_EXCEL_ROWS), 0);
+  const progressState = { written: 0, total: totalRows };
+
+  for (let idx = 0; idx < sheets.length; idx++) {
+    await writeWorksheetToZipAsync(zip, idx + 1, sheets[idx], progressState, opts);
+  }
+
+  zip.end();
+
+  if (zipError) {
+    throw zipError;
+  }
+
+  return new Blob(outChunks, {
+    type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+  });
+}
+
 /**
  * 시트 XML을 청크 단위로 스트리밍 인코딩해 ZipDeflate 엔트리에 기록한다.
  */

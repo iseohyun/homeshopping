@@ -1,3 +1,7 @@
+/**
+ * @file AnalysisSidebar.tsx
+ * @description 키워드 분석 좌측 사이드바: 분류별 키워드 순위 접기/펼치기 목록, 복수 선택 및 사용자 키워드 직접 입력을 제공한다.
+ */
 import { useState } from 'react';
 import { ChevronDown, ChevronRight, Plus } from 'lucide-react';
 import {

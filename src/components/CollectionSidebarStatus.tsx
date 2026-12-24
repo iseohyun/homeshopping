@@ -1,3 +1,7 @@
+/**
+ * @file CollectionSidebarStatus.tsx
+ * @description 수집데이터 사이드바의 7개 쇼핑몰별 접기/펼치기 수집기록(Final 날짜 범위, Partial·Preview 일자 목록)을 렌더링한다.
+ */
 import { useMemo } from 'react';
 import { CHANNELS } from '../data/channels';
 import type { ScheduleIndex } from '../types/schedule';

@@ -1,3 +1,7 @@
+/**
+ * @file SettingsView.tsx
+ * @description 전체 설정 페이지: 테마 12종 + 사용자 3색, 글자크기/글꼴/레일 위치/강조색, 잔디·편성표 설정, 키워드 분류 오버라이드를 관리한다.
+ */
 import { useMemo, useState } from 'react';
 import {
   ALL_KEYWORD_CATEGORIES,

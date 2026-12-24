@@ -1,3 +1,7 @@
+/**
+ * @file ns.mjs
+ * @description NS홈쇼핑(NS) TV편성표 API 크롤러 어댑터 (연관 상품 정식 추출 + raw 정리 포함).
+ */
 import {
   JSON_HEADERS,
   cleanRawObject,

@@ -1,3 +1,7 @@
+/**
+ * @file ScheduleDbView.tsx
+ * @description 홈쇼핑 편성표 DB 뷰: 선택 채널·일자의 방송 상품 표, 정렬, 활성 필터 칩 및 확장 열 표시를 렌더링한다.
+ */
 import { useMemo } from 'react';
 import { ArrowUpDown, ExternalLink, X } from 'lucide-react';
 import type { HomeShoppingChannel } from '../data/channels';

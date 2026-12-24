@@ -1,3 +1,7 @@
+/**
+ * @file CollectionCompletenessMatrix.tsx
+ * @description 쇼핑몰별 수집 완성도(Final 100% · Partial 66% · Preview 33%) 잔디 매트릭스 그래프와 수동 최신화 버튼을 렌더링한다.
+ */
 import { useMemo, useState } from 'react';
 import { RefreshCw } from 'lucide-react';
 import { CHANNELS } from '../data/channels';

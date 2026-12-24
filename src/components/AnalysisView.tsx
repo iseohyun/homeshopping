@@ -1,3 +1,7 @@
+/**
+ * @file AnalysisView.tsx
+ * @description 키워드 잔디 그래프 메인 뷰: 채널 필터, 다중 1년 잔디 히트맵, 선택 일자 매칭 방송 목록과 튜토리얼 모달을 렌더링한다.
+ */
 import { useEffect, useMemo, useState } from 'react';
 import { ExternalLink, HelpCircle, Plus, X } from 'lucide-react';
 import { CHANNELS } from '../data/channels';

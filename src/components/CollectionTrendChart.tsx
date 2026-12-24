@@ -1,3 +1,7 @@
+/**
+ * @file CollectionTrendChart.tsx
+ * @description 일자별 실제 수집량(수집일/방송일, 건수/파일수/용량, 합산/쇼핑몰 누적)을 인터랙티브 막대 그래프로 시각화한다.
+ */
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { BarChart3, ChevronLeft, ChevronRight, Layers, Loader2, Search, X } from 'lucide-react';
 import { CHANNELS } from '../data/channels';

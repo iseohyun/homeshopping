@@ -1,3 +1,7 @@
+/**
+ * @file hns.mjs
+ * @description 홈앤쇼핑(HNS) TV편성표 HTML 파싱 크롤러 어댑터.
+ */
 import { HTML_HEADERS, absUrl, decodeHtml, extractBroadcaster, parsePrice } from './base.mjs';
 
 export const hnsAdapter = {

@@ -15,7 +15,12 @@ import {
   fetchChannelScheduleBytes,
   getAnalysisCacheUrl,
 } from './dataSource';
-import { type XlsxCellValue, type XlsxColumnDef, type XlsxSheetInput, buildXlsxBlob } from './xlsxBuilder';
+import {
+  type XlsxCellValue,
+  type XlsxColumnDef,
+  type XlsxSheetInput,
+  buildXlsxBlobAsync,
+} from './xlsxBuilder';
 
 export type ExportFormat = 'csv' | 'json' | 'zip' | 'xlsx_single' | 'xlsx_by_channel';
 export type ExportFieldScope = 'standard' | 'full';
@@ -596,7 +601,14 @@ export async function exportCollectedData(req: ExportRequest): Promise<ExportRes
       ? [...STANDARD_FIELD_COLUMNS, RAW_JSON_COLUMN]
       : STANDARD_FIELD_COLUMNS;
     const rows = allItems.map((it) => flatItemToRow(it, includeRaw));
-    blob = buildXlsxBlob([{ name: '전체편성표', columns, rows }]);
+    blob = await buildXlsxBlobAsync([{ name: '전체편성표', columns, rows }], {
+      signal: req.signal,
+      onProgress: (written, total) =>
+        notify(
+          'building',
+          `엑셀(통합 1시트) 생성 중 (${written.toLocaleString()} / ${total.toLocaleString()}행)…`
+        ),
+    });
   } else {
     notify('building', `엑셀(쇼핑몰별 시트) 생성 중 (${allItems.length.toLocaleString()}건)…`);
     await yieldToMain();
@@ -624,7 +636,14 @@ export async function exportCollectedData(req: ExportRequest): Promise<ExportRes
       }
     }
 
-    blob = buildXlsxBlob(sheets);
+    blob = await buildXlsxBlobAsync(sheets, {
+      signal: req.signal,
+      onProgress: (written, total) =>
+        notify(
+          'building',
+          `엑셀(쇼핑몰별 시트) 생성 중 (${written.toLocaleString()} / ${total.toLocaleString()}행)…`
+        ),
+    });
   }
 
   triggerBlobDownload(blob, fileName);

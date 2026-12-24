@@ -1,3 +1,7 @@
+/**
+ * @file YearNavigator.tsx
+ * @description 잔디 그래프의 연도 이동(이전/다음 연도 및 직접 선택 드롭다운) 네비게이터 컴포넌트.
+ */
 import { useEffect, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 

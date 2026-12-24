@@ -1,3 +1,7 @@
+/**
+ * @file InfoView.tsx
+ * @description 서비스 정보 페이지: QnA(실시간 검색), 사이트 소개(7개 홈쇼핑·수집 항목·변경이력), 사용된 오픈소스, 도움말/단축키를 렌더링한다.
+ */
 import { useEffect, useMemo, useState } from 'react';
 import { ExternalLink, RefreshCw, Search, X } from 'lucide-react';
 import { CHANNELS, COMMON_CRAWL_FIELDS } from '../data/channels';

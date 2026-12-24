@@ -1,3 +1,7 @@
+/**
+ * @file CollectionDataView.tsx
+ * @description 수집데이터 탭 메인 뷰: 일자별 수집량 추이 그래프, 수집 완성도 매트릭스, 채널별 현황 대시보드 및 파일별 상세 목록을 제공한다.
+ */
 import { useMemo, useState } from 'react';
 import { ArrowUpDown, Download, ExternalLink, FileJson, Loader2, Search, X } from 'lucide-react';
 import { CHANNELS } from '../data/channels';

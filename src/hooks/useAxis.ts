@@ -1,3 +1,7 @@
+/**
+ * @file useAxis.ts
+ * @description Common GUI 세 칸 반응형 축(mobile ≤600px / half 601~1279px / full ≥1280px)을 matchMedia로 구독하는 훅.
+ */
 import { useEffect, useState } from 'react';
 
 /**
