@@ -1,8 +1,12 @@
+/**
+ * @file App.tsx
+ * @description 홈쇼핑 편성표 DB · 키워드 분석 · 수집데이터 · 다운로드 · 설정을 통합하는 최상위 셸 컴포넌트.
+ *              Common GUI v0.8.0 레이아웃(아이콘 레일, 펼침 패널, 헤더 서랍, 본문)을 조율한다.
+ */
 import {
   Component,
   type CSSProperties,
   type ErrorInfo,
-  type PointerEvent as ReactPointerEvent,
   type ReactNode,
   useCallback,
   useEffect,
@@ -12,23 +16,12 @@ import {
 } from 'react';
 import {
   BarChart3,
-  BookOpen,
-  Calendar,
   Database,
-  Download,
-  ExternalLink,
-  FileSpreadsheet,
   Filter,
-  HelpCircle,
   Info,
-  LayoutDashboard,
-  Mail,
   Menu,
-  MessageCircleQuestion,
   Pin,
   RefreshCw,
-  Scale,
-  Search,
   Settings,
   Share2,
   Tv,
@@ -37,20 +30,28 @@ import {
   X,
 } from 'lucide-react';
 import { CHANNELS } from './data/channels';
-import { AnalysisSidebar } from './components/AnalysisSidebar';
 import { AnalysisView } from './components/AnalysisView';
+import { AppSidebarContent } from './components/AppSidebarContent';
 import {
   CollectionDataView,
   type CollectionSubView,
 } from './components/CollectionDataView';
-import { CollectionSidebarStatus } from './components/CollectionSidebarStatus';
 import { DownloadDataView, type DownloadSidebarSummary } from './components/DownloadDataView';
+import { HeaderDrawers } from './components/HeaderDrawers';
 import { type InfoSubView, InfoView } from './components/InfoView';
-import { PriceRangeSlider } from './components/PriceRangeSlider';
 import { ScheduleDbView } from './components/ScheduleDbView';
 import { SettingsView } from './components/SettingsView';
 import { useAnalysisData } from './hooks/useAnalysisData';
 import { useAxis } from './hooks/useAxis';
+import {
+  type ActivePage,
+  type AnalysisTab,
+  type HeaderDrawer,
+  PANEL_PINS_KEY,
+  PANEL_WIDTHS_KEY,
+  type RailPanelMode,
+  useShellControls,
+} from './hooks/useShellControls';
 import {
   type KeywordCategory,
   VISIBLE_KEYWORD_CATEGORIES,
@@ -61,7 +62,6 @@ import {
   ACCENT_OPTIONS,
   type AccentId,
   type AppSettings,
-  COLUMN_OPTIONS,
   type CustomThemeColors,
   DEFAULT_CUSTOM_THEME,
   DEFAULT_FILTER,
@@ -85,10 +85,11 @@ import {
   getDataBaseUrl,
   getPollIntervalMs,
 } from './utils/dataSource';
-import { formatBytes } from './utils/collectionFormat';
 import { downloadUrlAsFile } from './utils/exportData';
-import { applyAppThemeSettings, isDarkHex } from './utils/themeCore';
+import { applyAppThemeSettings } from './utils/themeCore';
 import { createVersionChecker } from './utils/versionSync';
+
+const SETTINGS_STORAGE_KEY = 'homeshopping_settings_v1';
 
 function countTotalDates(idx: ScheduleIndex | null): number {
   if (!idx?.channels) return 0;
@@ -96,32 +97,6 @@ function countTotalDates(idx: ScheduleIndex | null): number {
     (sum, dates) => sum + (Array.isArray(dates) ? dates.length : 0),
     0
   );
-}
-
-type ActivePage = 'db' | 'analysis' | 'info' | 'settings';
-type AnalysisTab = 'collection' | 'grass' | 'download';
-type HeaderDrawer = 'none' | 'filter' | 'settings';
-type RailPanelMode = 'default' | 'account';
-
-const SETTINGS_STORAGE_KEY = 'homeshopping_settings_v1';
-const PANEL_WIDTHS_KEY = 'homeshopping_panel_widths_v1';
-const PANEL_PINS_KEY = 'homeshopping_panel_pins_v1';
-
-function readJsonRecord<T>(key: string): Record<string, T> {
-  try {
-    const raw = JSON.parse(localStorage.getItem(key) || '{}');
-    return raw && typeof raw === 'object' && !Array.isArray(raw) ? (raw as Record<string, T>) : {};
-  } catch {
-    return {};
-  }
-}
-
-function writeJsonRecord<T>(key: string, value: Record<string, T>): void {
-  try {
-    localStorage.setItem(key, JSON.stringify(value));
-  } catch (err) {
-    console.warn(`[storage] ${key} 저장 실패:`, err);
-  }
 }
 
 /**
@@ -178,7 +153,11 @@ class ErrorBoundary extends Component<
         </div>
       );
     }
-    return <div key={this.state.resetKey} style={{ display: 'contents' }}>{this.props.children}</div>;
+    return (
+      <div key={this.state.resetKey} style={{ display: 'contents' }}>
+        {this.props.children}
+      </div>
+    );
   }
 }
 
@@ -291,7 +270,8 @@ function loadFilterFromUrl(): FilterState {
       priceMin,
       priceMax,
     };
-  } catch {
+  } catch (err) {
+    console.warn('URL 필터 파싱 실패, 기본값 사용:', err);
     return DEFAULT_FILTER;
   }
 }
@@ -306,49 +286,6 @@ export function App() {
   const [activeChannelCode, setActiveChannelCode] = useState<string>(CHANNELS[0].code);
 
   const axis = useAxis();
-  const [panelOpenWide, setPanelOpenWide] = useState<boolean>(false);
-  const [drawerOpen, setDrawerOpen] = useState<boolean>(false);
-  const [panelWidths, setPanelWidths] = useState<Record<string, number>>(() =>
-    readJsonRecord<number>(PANEL_WIDTHS_KEY)
-  );
-  const [panelPins, setPanelPins] = useState<Record<string, boolean>>(() =>
-    readJsonRecord<boolean>(PANEL_PINS_KEY)
-  );
-  const [resizingPanel, setResizingPanel] = useState<boolean>(false);
-
-  const panelOpen = axis === 'mobile' ? drawerOpen : panelOpenWide;
-  const setPanelOpen = useCallback(
-    (v: boolean | ((prev: boolean) => boolean)) => {
-      if (axis === 'mobile') {
-        setDrawerOpen((prev) => (typeof v === 'function' ? v(prev) : v));
-      } else {
-        setPanelOpenWide((prev) => (typeof v === 'function' ? v(prev) : v));
-      }
-    },
-    [axis]
-  );
-
-  // 레일 아이콘별 패널 키 (폭 · 고정 여부를 레일 아이콘마다 별도 기억)
-  const panelKey =
-    railPanelMode === 'account'
-      ? 'account'
-      : activePage === 'analysis'
-        ? `analysis_${analysisTab}`
-        : activePage;
-  const isPanelPinned = Boolean(panelPins[panelKey]);
-  const currentPanelWidth = panelWidths[panelKey];
-
-  // 고정된 패널이 있는 레일로 진입 시 자동으로 펼침
-  useEffect(() => {
-    if (axis !== 'mobile' && isPanelPinned) {
-      setPanelOpenWide(true);
-    }
-  }, [axis, panelKey, isPanelPinned]);
-
-  useEffect(() => {
-    setDrawerOpen(false);
-  }, [axis]);
-
   const [headerDrawer, setHeaderDrawer] = useState<HeaderDrawer>('none');
   const [settings, setSettings] = useState<AppSettings>(loadSettings);
   const [filter, setFilter] = useState<FilterState>(loadFilterFromUrl);
@@ -376,12 +313,24 @@ export function App() {
   const [loadError, setLoadError] = useState<string | null>(null);
 
   const prevIndexRef = useRef<ScheduleIndex | null>(null);
-  const shellRef = useRef<HTMLDivElement | null>(null);
-  const panelRef = useRef<HTMLElement | null>(null);
   const dbSearchInputRef = useRef<HTMLInputElement | null>(null);
   const grassSearchInputRef = useRef<HTMLInputElement | null>(null);
-  const dragRef = useRef<{ x0: number; w0: number; right: boolean } | null>(null);
   const versionCheckerRef = useRef<ReturnType<typeof createVersionChecker> | null>(null);
+
+  const showToast = useCallback((msg: string) => setToast(msg), []);
+
+  const shell = useShellControls({
+    axis,
+    railSide: settings.railSide,
+    activePage,
+    analysisTab,
+    railPanelMode,
+    headerDrawer,
+    setHeaderDrawer,
+    dbSearchInputRef,
+    grassSearchInputRef,
+    onToast: showToast,
+  });
 
   const activeChannel = CHANNELS.find((c) => c.code === activeChannelCode) || CHANNELS[0];
   const hasActiveFilter =
@@ -399,14 +348,13 @@ export function App() {
           )
         : false;
 
-  const showToast = useCallback((msg: string) => setToast(msg), []);
-
   // 키워드 분석 / 수집데이터 검색 그래프 / 설정 페이지 공용 누적 데이터 및 다중 잔디그래프 상태
   const analysis = useAnalysisData({
     enabled:
       (activePage === 'analysis' && (analysisTab === 'grass' || analysisTab === 'collection')) ||
       activePage === 'settings',
-    computeKeywords: (activePage === 'analysis' && analysisTab === 'grass') || activePage === 'settings',
+    computeKeywords:
+      (activePage === 'analysis' && analysisTab === 'grass') || activePage === 'settings',
     scheduleIndex,
     dataSourceMode,
     keywordOverrides: settings.keywordOverrides,
@@ -500,108 +448,6 @@ export function App() {
       console.warn('필터 주소 반영 실패:', err);
     }
   }, [filter]);
-
-  // 전역 키보드 단축키 (M, F, /, ,, Esc LIFO 닫기)
-  useEffect(() => {
-    const onKeyDown = (e: KeyboardEvent) => {
-      const target = e.target as HTMLElement | null;
-      const inInput = Boolean(
-        target &&
-          (target.tagName === 'INPUT' ||
-            target.tagName === 'TEXTAREA' ||
-            target.tagName === 'SELECT' ||
-            target.isContentEditable)
-      );
-
-      if (e.key === 'Escape') {
-        // LIFO 순서: 헤더 서랍 -> 고정해제 패널 / 모바일 서랍
-        if (headerDrawer !== 'none') {
-          e.preventDefault();
-          setHeaderDrawer('none');
-          return;
-        }
-        if (axis === 'mobile' && drawerOpen) {
-          e.preventDefault();
-          setDrawerOpen(false);
-          return;
-        }
-        if (axis !== 'mobile' && panelOpenWide && !isPanelPinned) {
-          e.preventDefault();
-          setPanelOpenWide(false);
-        }
-        return;
-      }
-
-      if (inInput || e.ctrlKey || e.metaKey || e.altKey) return;
-
-      const k = e.key.toLowerCase();
-      if (k === 'm') {
-        e.preventDefault();
-        setPanelOpen((prev) => !prev);
-      } else if (k === 'f') {
-        if (activePage === 'db' || (activePage === 'analysis' && analysisTab === 'grass')) {
-          e.preventDefault();
-          setHeaderDrawer((prev) => (prev === 'filter' ? 'none' : 'filter'));
-        }
-      } else if (e.key === '/') {
-        if (activePage === 'db' || (activePage === 'analysis' && analysisTab === 'grass')) {
-          e.preventDefault();
-          setHeaderDrawer('filter');
-          window.setTimeout(() => {
-            if (activePage === 'db') dbSearchInputRef.current?.focus();
-            else grassSearchInputRef.current?.focus();
-          }, 20);
-        }
-      } else if (e.key === ',') {
-        if (activePage !== 'settings') {
-          e.preventDefault();
-          setHeaderDrawer((prev) => (prev === 'settings' ? 'none' : 'settings'));
-        }
-      }
-    };
-    window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
-  }, [headerDrawer, axis, drawerOpen, panelOpenWide, isPanelPinned, activePage, analysisTab, setPanelOpen]);
-
-  // 모바일 좌·우 가장자리 스와이프로 서랍 여닫기 (cg-shell.js bindEdgeSwipe 표준)
-  useEffect(() => {
-    let sw: { x0: number; y0: number; open: boolean; right: boolean } | null = null;
-    const onStart = (e: TouchEvent) => {
-      if (document.documentElement.clientWidth > 600 || e.touches.length !== 1) return;
-      const el = e.target instanceof Element ? e.target : null;
-      if (el?.closest("input,textarea,select,[contenteditable='true']")) return;
-      const t = e.touches[0];
-      const right = settings.railSide === 'right';
-      const open = drawerOpen;
-      const vw = document.documentElement.clientWidth;
-      const atEdge = right ? vw - t.clientX <= 24 : t.clientX <= 24;
-      if (!open && !atEdge) return;
-      sw = { x0: t.clientX, y0: t.clientY, open, right };
-    };
-    const onEnd = (e: TouchEvent) => {
-      if (!sw) return;
-      const t = e.changedTouches[0];
-      const dx = t.clientX - sw.x0;
-      const dy = Math.abs(t.clientY - sw.y0);
-      const { open, right } = sw;
-      sw = null;
-      if (Math.abs(dx) < 48 || Math.abs(dx) < dy * 1.4) return;
-      const inward = right ? dx < 0 : dx > 0;
-      if (!open && inward) setDrawerOpen(true);
-      else if (open && !inward) setDrawerOpen(false);
-    };
-    const onCancel = () => {
-      sw = null;
-    };
-    document.addEventListener('touchstart', onStart, { passive: true });
-    document.addEventListener('touchend', onEnd, { passive: true });
-    document.addEventListener('touchcancel', onCancel, { passive: true });
-    return () => {
-      document.removeEventListener('touchstart', onStart);
-      document.removeEventListener('touchend', onEnd);
-      document.removeEventListener('touchcancel', onCancel);
-    };
-  }, [settings.railSide, drawerOpen]);
 
   useEffect(() => {
     if (!toast) return;
@@ -719,67 +565,6 @@ export function App() {
       cancelled = true;
     };
   }, [activePage, activeChannel.code, selectedDate, dataSourceMode, selectedDateCount]);
-
-  // 패널 고정 토글 (레일별 기억)
-  const togglePanelPin = () => {
-    setPanelPins((prev) => {
-      const nextPin = !prev[panelKey];
-      const next = { ...prev, [panelKey]: nextPin };
-      writeJsonRecord(PANEL_PINS_KEY, next);
-      showToast(nextPin ? '서랍을 고정했습니다 (본문 밀어내기)' : '서랍 고정을 해제했습니다 (본문 덮기)');
-      return next;
-    });
-    window.setTimeout(() => window.dispatchEvent(new Event('resize')), 50);
-  };
-
-  // 패널 드래그 리사이저 (.cg-resizer)
-  const handleResizerPointerDown = (e: ReactPointerEvent<HTMLDivElement>) => {
-    const panel = panelRef.current;
-    if (!panel) return;
-    dragRef.current = {
-      x0: e.clientX,
-      w0: panel.getBoundingClientRect().width,
-      right: settings.railSide === 'right',
-    };
-    setResizingPanel(true);
-    e.currentTarget.setPointerCapture(e.pointerId);
-    e.preventDefault();
-  };
-
-  const handleResizerPointerMove = (e: ReactPointerEvent<HTMLDivElement>) => {
-    const drag = dragRef.current;
-    if (!drag || !shellRef.current) return;
-    const dx = e.clientX - drag.x0;
-    const nextW = Math.max(180, Math.min(560, Math.round(drag.w0 + (drag.right ? -dx : dx))));
-    shellRef.current.style.setProperty('--panel-w', `${nextW}px`);
-  };
-
-  const handleResizerPointerEnd = () => {
-    if (!dragRef.current || !shellRef.current) return;
-    dragRef.current = null;
-    setResizingPanel(false);
-    const w = parseInt(getComputedStyle(shellRef.current).getPropertyValue('--panel-w'), 10);
-    if (w >= 180 && w <= 560) {
-      setPanelWidths((prev) => {
-        const next = { ...prev, [panelKey]: w };
-        writeJsonRecord(PANEL_WIDTHS_KEY, next);
-        return next;
-      });
-    }
-    window.dispatchEvent(new Event('resize'));
-  };
-
-  const handleResizerDoubleClick = () => {
-    setPanelWidths((prev) => {
-      const next = { ...prev };
-      delete next[panelKey];
-      writeJsonRecord(PANEL_WIDTHS_KEY, next);
-      return next;
-    });
-    shellRef.current?.style.removeProperty('--panel-w');
-    showToast('패널 너비를 기본값으로 되돌렸습니다');
-    window.dispatchEvent(new Event('resize'));
-  };
 
   const handleChangeTheme = (themeId: ThemeId) => {
     setSettings((prev) => ({ ...prev, theme: themeId }));
@@ -933,41 +718,35 @@ export function App() {
   const handleRailMenuClick = (target: 'db' | 'analysis') => {
     setHeaderDrawer('none');
     if (railPanelMode === 'default' && activePage === target) {
-      setPanelOpen((prev) => !prev);
+      shell.setPanelOpen((prev) => !prev);
       return;
     }
     setRailPanelMode('default');
     setActivePage(target);
-    setPanelOpen(true);
+    shell.setPanelOpen(true);
   };
 
   const handleRailInfoClick = () => {
     setHeaderDrawer('none');
     if (railPanelMode === 'default' && activePage === 'info') {
-      setPanelOpen((prev) => !prev);
+      shell.setPanelOpen((prev) => !prev);
       return;
     }
     setRailPanelMode('default');
     setInfoSubView('qna');
     setActivePage('info');
-    setPanelOpen(true);
+    shell.setPanelOpen(true);
   };
 
   const handleRailAccountClick = () => {
     setHeaderDrawer('none');
-    if (railPanelMode === 'account' && panelOpen) {
-      setPanelOpen(false);
+    if (railPanelMode === 'account' && shell.panelOpen) {
+      shell.setPanelOpen(false);
       setRailPanelMode('default');
       return;
     }
     setRailPanelMode('account');
-    setPanelOpen(true);
-  };
-
-  const handleMainClick = () => {
-    if (axis !== 'mobile' && panelOpenWide && !isPanelPinned) {
-      setPanelOpenWide(false);
-    }
+    shell.setPanelOpen(true);
   };
 
   const panelTitle =
@@ -998,21 +777,20 @@ export function App() {
               : '사이트 소개'
         : '홈쇼핑 DB';
 
-  const customRing = isDarkHex(settings.customTheme.bg) ? '#141615' : '#ffffff';
-  const shellStyle = currentPanelWidth
-    ? ({ '--panel-w': `${currentPanelWidth}px` } as CSSProperties)
+  const shellStyle = shell.currentPanelWidth
+    ? ({ '--panel-w': `${shell.currentPanelWidth}px` } as CSSProperties)
     : undefined;
 
   return (
     <ErrorBoundary>
       <div
-        ref={shellRef}
+        ref={shell.shellRef}
         className="app-shell cg-shell"
         style={shellStyle}
         data-side={settings.railSide}
-        data-panel={axis === 'mobile' || panelOpen ? 'open' : undefined}
-        data-panel-pin={isPanelPinned ? 'true' : undefined}
-        data-drawer={axis === 'mobile' && drawerOpen ? 'open' : undefined}
+        data-panel={axis === 'mobile' || shell.panelOpen ? 'open' : undefined}
+        data-panel-pin={shell.isPanelPinned ? 'true' : undefined}
+        data-drawer={axis === 'mobile' && shell.drawerOpen ? 'open' : undefined}
       >
         <aside className="cg-sidebar">
           {/* 아이콘 레일: 위쪽(홈 · DB · 분석) / 아래쪽(설정 · 계정/문의 · 정보) */}
@@ -1085,19 +863,25 @@ export function App() {
           </nav>
 
           {/* 펼침 패널 (기본 폭 240px · 레일별 드래그 조절 & 고정 기억) */}
-          <section ref={panelRef} className="app-panel cg-panel" aria-label="사이드바 패널">
+          <section ref={shell.panelRef} className="app-panel cg-panel" aria-label="사이드바 패널">
             <div className="panel-head cg-panel-head">
               <h2 className="panel-title">{panelTitle}</h2>
               <div className="cg-panel-actions">
                 <button
                   type="button"
                   className="cg-icon-btn cg-panel-pin"
-                  aria-pressed={isPanelPinned}
-                  title={isPanelPinned ? '서랍 고정 해제 (본문 덮기)' : '서랍 고정 (본문 밀어내기)'}
-                  aria-label={
-                    isPanelPinned ? '서랍 고정 해제 (본문 덮기)' : '서랍 고정 (본문 밀어내기)'
+                  aria-pressed={shell.isPanelPinned}
+                  title={
+                    shell.isPanelPinned
+                      ? '서랍 고정 해제 (본문 덮기)'
+                      : '서랍 고정 (본문 밀어내기)'
                   }
-                  onClick={togglePanelPin}
+                  aria-label={
+                    shell.isPanelPinned
+                      ? '서랍 고정 해제 (본문 덮기)'
+                      : '서랍 고정 (본문 밀어내기)'
+                  }
+                  onClick={shell.togglePanelPin}
                 >
                   <Pin size={15} />
                 </button>
@@ -1106,7 +890,7 @@ export function App() {
                   className="cg-icon-btn"
                   aria-label="패널 닫기"
                   title="패널 닫기"
-                  onClick={() => setPanelOpen(false)}
+                  onClick={() => shell.setPanelOpen(false)}
                 >
                   <X size={16} />
                 </button>
@@ -1114,347 +898,37 @@ export function App() {
             </div>
 
             <div className="panel-body cg-panel-body">
-              {railPanelMode === 'account' ? (
-                <>
-                  <div className="panel-notice">
-                    <strong>공개 조회 서비스</strong>
-                    <br />
-                    홈쇼핑 DB는 별도 로그인 없이 모든 편성표·분석·다운로드 기능을 바로 이용할 수 있습니다. 개인 설정은 현재 브라우저에 저장됩니다.
-                  </div>
-                  <hr className="panel-divider" />
-                  <p className="panel-section-title">추가 서비스 · 문의</p>
-                  <ul className="panel-list">
-                    <li>
-                      <a
-                        className="panel-item-btn"
-                        href="https://github.com/iseohyun/homeshopping/issues"
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <span className="date-label">
-                          <ExternalLink size={14} aria-hidden="true" />
-                          GitHub 이슈 제보
-                        </span>
-                      </a>
-                    </li>
-                    <li>
-                      <a className="panel-item-btn" href="mailto:iseohyun@hanmail.net">
-                        <span className="date-label">
-                          <Mail size={14} aria-hidden="true" />
-                          메일 문의
-                        </span>
-                      </a>
-                    </li>
-                  </ul>
-                </>
-              ) : activePage === 'db' ? (
-                <>
-                  <div className="panel-section-row">
-                    <p className="panel-section-title">
-                      수집 일자 (최신순 · {channelDates.length}일)
-                    </p>
-                    <button
-                      type="button"
-                      className={`panel-refresh-btn ${refreshingIndex ? 'is-spinning' : ''}`}
-                      aria-label="수집 데이터 새로고침"
-                      title={
-                        dataSourceMode === 'remote'
-                          ? '원격 data 브랜치 실시간 동기화 (30초 간격 · 클릭 시 즉시 갱신)'
-                          : '로컬 수집 폴더 실시간 동기화 (5초 간격 · 클릭 시 즉시 갱신)'
-                      }
-                      onClick={() => void syncIndex({ manual: true })}
-                    >
-                      <RefreshCw size={13} />
-                    </button>
-                  </div>
-                  {channelDates.length === 0 ? (
-                    <p className="panel-empty">수집된 날짜가 없습니다.</p>
-                  ) : (
-                    <ul className="panel-list">
-                      {channelDates.map((dateStr) => {
-                        const cnt = scheduleIndex?.counts?.[activeChannel.code]?.[dateStr] ?? 0;
-                        return (
-                          <li key={dateStr}>
-                            <button
-                              type="button"
-                              className={`panel-item-btn ${selectedDate === dateStr ? 'is-active' : ''}`}
-                              onClick={() => {
-                                setSelectedDate(dateStr);
-                                if (axis === 'mobile') setDrawerOpen(false);
-                              }}
-                            >
-                              <span className="date-label">
-                                <Calendar size={14} aria-hidden="true" />
-                                {dateStr}
-                              </span>
-                              <span className="badge">{cnt}건</span>
-                            </button>
-                          </li>
-                        );
-                      })}
-                    </ul>
-                  )}
-                </>
-              ) : activePage === 'analysis' && analysisTab === 'collection' ? (
-                <>
-                  <div className="panel-section-row">
-                    <p className="panel-section-title">수집 데이터 메뉴</p>
-                    <button
-                      type="button"
-                      className={`panel-refresh-btn ${refreshingIndex ? 'is-spinning' : ''}`}
-                      aria-label="수집 데이터 새로고침"
-                      title="인덱스 즉시 새로고침"
-                      onClick={() => void syncIndex({ manual: true })}
-                    >
-                      <RefreshCw size={13} />
-                    </button>
-                  </div>
-                  <ul className="panel-list">
-                    <li>
-                      <button
-                        type="button"
-                        className={`panel-item-btn ${collectionSubView === 'dashboard' ? 'is-active' : ''}`}
-                        onClick={() => {
-                          setCollectionSubView('dashboard');
-                          if (axis === 'mobile') setDrawerOpen(false);
-                        }}
-                      >
-                        <span className="date-label">
-                          <LayoutDashboard size={14} aria-hidden="true" />
-                          대시보드
-                        </span>
-                      </button>
-                    </li>
-                    <li>
-                      <button
-                        type="button"
-                        className={`panel-item-btn ${collectionSubView === 'details' ? 'is-active' : ''}`}
-                        onClick={() => {
-                          setCollectionSubView('details');
-                          if (axis === 'mobile') setDrawerOpen(false);
-                        }}
-                      >
-                        <span className="date-label">
-                          <FileSpreadsheet size={14} aria-hidden="true" />
-                          수집상세
-                        </span>
-                        <span className="badge">{collectionOverview.totalFiles}</span>
-                      </button>
-                    </li>
-                  </ul>
-
-                  <div className="panel-notice collection-sidebar-summary">
-                    <div className="collection-sidebar-stat">
-                      <span>총 파일</span>
-                      <strong>{collectionOverview.totalFiles.toLocaleString()}개</strong>
-                    </div>
-                    <div className="collection-sidebar-stat">
-                      <span>누적 상품</span>
-                      <strong>{collectionOverview.totalItems.toLocaleString()}건</strong>
-                    </div>
-                    <div className="collection-sidebar-stat">
-                      <span>총 크기</span>
-                      <strong>{formatBytes(collectionOverview.totalBytes)}</strong>
-                    </div>
-                  </div>
-
-                  <CollectionSidebarStatus
-                    scheduleIndex={scheduleIndex}
-                    onOpenSchedule={(chCode, dStr) => {
-                      handleOpenScheduleFromCollection(chCode, dStr);
-                      if (axis === 'mobile') setDrawerOpen(false);
-                    }}
-                  />
-                </>
-              ) : activePage === 'analysis' && analysisTab === 'download' ? (
-                <>
-                  <div className="panel-section-row">
-                    <p className="panel-section-title">다운로드 바로가기</p>
-                    <button
-                      type="button"
-                      className={`panel-refresh-btn ${refreshingIndex ? 'is-spinning' : ''}`}
-                      aria-label="수집 데이터 새로고침"
-                      title="인덱스 즉시 새로고침"
-                      onClick={() => void syncIndex({ manual: true })}
-                    >
-                      <RefreshCw size={13} />
-                    </button>
-                  </div>
-                  <ul className="panel-list">
-                    <li>
-                      <a className="panel-item-btn" href="#download-custom">
-                        맞춤 데이터 다운로드
-                      </a>
-                    </li>
-                    <li>
-                      <a className="panel-item-btn" href="#download-cache">
-                        사전 통합캐시 다운로드
-                      </a>
-                    </li>
-                  </ul>
-
-                  {downloadSummary && (
-                    <div className="panel-notice collection-sidebar-summary">
-                      <div className="collection-sidebar-stat">
-                        <span>선택 사이트</span>
-                        <strong>
-                          {downloadSummary.channelCount} / {CHANNELS.length}개사
-                        </strong>
-                      </div>
-                      <div className="collection-sidebar-stat">
-                        <span>대상 파일</span>
-                        <strong>{downloadSummary.fileCount.toLocaleString()}개</strong>
-                      </div>
-                      <div className="collection-sidebar-stat">
-                        <span>예상 상품</span>
-                        <strong>{downloadSummary.itemCount.toLocaleString()}건</strong>
-                      </div>
-                      <div className="collection-sidebar-stat">
-                        <span>원본 크기</span>
-                        <strong>{formatBytes(downloadSummary.rawSizeBytes)}</strong>
-                      </div>
-                      <div className="collection-sidebar-stat">
-                        <span>형식</span>
-                        <strong>{downloadSummary.formatLabel}</strong>
-                      </div>
-                    </div>
-                  )}
-
-                  <p className="panel-section-title">메타데이터 다운로드</p>
-                  <ul className="panel-list">
-                    <li>
-                      <button
-                        type="button"
-                        className="panel-item-btn"
-                        disabled={downloadingMeta === 'index.json'}
-                        onClick={() => void handleDownloadMetaFile('index.json')}
-                      >
-                        <span className="date-label">
-                          <Download size={14} aria-hidden="true" />
-                          {downloadingMeta === 'index.json' ? 'index.json 받는 중…' : 'index.json'}
-                        </span>
-                      </button>
-                    </li>
-                    <li>
-                      <button
-                        type="button"
-                        className="panel-item-btn"
-                        disabled={downloadingMeta === 'crawl-history.json'}
-                        onClick={() => void handleDownloadMetaFile('crawl-history.json')}
-                      >
-                        <span className="date-label">
-                          <Download size={14} aria-hidden="true" />
-                          {downloadingMeta === 'crawl-history.json'
-                            ? 'crawl-history.json 받는 중…'
-                            : 'crawl-history.json'}
-                        </span>
-                      </button>
-                    </li>
-                  </ul>
-                </>
-              ) : activePage === 'analysis' && analysisTab === 'grass' ? (
-                <AnalysisSidebar
-                  loading={analysis.loading}
-                  selectedCategories={analysisCategories}
-                  keywordQuery={analysisKeywordQuery}
-                  rankingsByCategory={analysis.rankingsByCategory}
-                  activeGraph={analysis.activeGraph}
-                  onKeywordClick={analysis.handleKeywordClick}
-                  onAddCustomKeyword={analysis.handleAddCustomKeyword}
-                />
-              ) : activePage === 'info' ? (
-                <>
-                  <p className="panel-section-title">정보 메뉴</p>
-                  <ul className="panel-list">
-                    <li>
-                      <button
-                        type="button"
-                        className={`panel-item-btn ${infoSubView === 'qna' ? 'is-active' : ''}`}
-                        onClick={() => {
-                          setInfoSubView('qna');
-                          if (axis === 'mobile') setDrawerOpen(false);
-                        }}
-                      >
-                        <span className="date-label">
-                          <MessageCircleQuestion size={14} aria-hidden="true" />
-                          QnA
-                        </span>
-                      </button>
-                    </li>
-                    <li>
-                      <button
-                        type="button"
-                        className={`panel-item-btn ${infoSubView === 'about' ? 'is-active' : ''}`}
-                        onClick={() => {
-                          setInfoSubView('about');
-                          if (axis === 'mobile') setDrawerOpen(false);
-                        }}
-                      >
-                        <span className="date-label">
-                          <BookOpen size={14} aria-hidden="true" />
-                          사이트 소개
-                        </span>
-                      </button>
-                    </li>
-                    <li>
-                      <button
-                        type="button"
-                        className={`panel-item-btn ${infoSubView === 'opensource' ? 'is-active' : ''}`}
-                        onClick={() => {
-                          setInfoSubView('opensource');
-                          if (axis === 'mobile') setDrawerOpen(false);
-                        }}
-                      >
-                        <span className="date-label">
-                          <Scale size={14} aria-hidden="true" />
-                          사용된 오픈소스
-                        </span>
-                      </button>
-                    </li>
-                    <li>
-                      <button
-                        type="button"
-                        className={`panel-item-btn ${infoSubView === 'help' ? 'is-active' : ''}`}
-                        onClick={() => {
-                          setInfoSubView('help');
-                          if (axis === 'mobile') setDrawerOpen(false);
-                        }}
-                      >
-                        <span className="date-label">
-                          <HelpCircle size={14} aria-hidden="true" />
-                          도움말 · 단축키
-                        </span>
-                      </button>
-                    </li>
-                  </ul>
-                </>
-              ) : (
-                <>
-                  <p className="panel-section-title">전체 설정 목차</p>
-                  <ul className="panel-list">
-                    <li>
-                      <a className="panel-item-btn" href="#settings-basic">
-                        기본세팅
-                      </a>
-                    </li>
-                    <li>
-                      <a className="panel-item-btn" href="#settings-view">
-                        잔디 · 편성표 세팅
-                      </a>
-                    </li>
-                    <li>
-                      <a className="panel-item-btn" href="#settings-keywords">
-                        키워드 분류 설정
-                      </a>
-                    </li>
-                    <li>
-                      <a className="panel-item-btn" href="#settings-reset">
-                        기타
-                      </a>
-                    </li>
-                  </ul>
-                </>
-              )}
+              <AppSidebarContent
+                railPanelMode={railPanelMode}
+                activePage={activePage}
+                analysisTab={analysisTab}
+                axis={axis}
+                onCloseMobileDrawer={() => shell.setDrawerOpen(false)}
+                activeChannelCode={activeChannel.code}
+                channelDates={channelDates}
+                selectedDate={selectedDate}
+                onSelectDate={setSelectedDate}
+                scheduleIndex={scheduleIndex}
+                dataSourceMode={dataSourceMode}
+                refreshingIndex={refreshingIndex}
+                onManualRefresh={() => void syncIndex({ manual: true })}
+                collectionSubView={collectionSubView}
+                onSelectCollectionSubView={setCollectionSubView}
+                collectionOverview={collectionOverview}
+                onOpenScheduleFromCollection={handleOpenScheduleFromCollection}
+                downloadSummary={downloadSummary}
+                downloadingMeta={downloadingMeta}
+                onDownloadMetaFile={(fileName) => void handleDownloadMetaFile(fileName)}
+                analysisLoading={analysis.loading}
+                analysisCategories={analysisCategories}
+                analysisKeywordQuery={analysisKeywordQuery}
+                rankingsByCategory={analysis.rankingsByCategory}
+                activeGraph={analysis.activeGraph}
+                onKeywordClick={analysis.handleKeywordClick}
+                onAddCustomKeyword={analysis.handleAddCustomKeyword}
+                infoSubView={infoSubView}
+                onSelectInfoSubView={setInfoSubView}
+              />
             </div>
 
             {/* 패널 하단 버전 표시: 클릭 시 수동 최신 버전 확인 + 캐시 정리 */}
@@ -1472,22 +946,26 @@ export function App() {
 
             {/* 드래그 패널 리사이저 (.cg-resizer) */}
             <div
-              className={`cg-resizer ${resizingPanel ? 'is-dragging' : ''}`}
+              className={`cg-resizer ${shell.resizingPanel ? 'is-dragging' : ''}`}
               role="separator"
               aria-orientation="vertical"
               aria-label="패널 너비 조절 (더블클릭 시 기본값 복원)"
               title="드래그해 너비 조절 · 더블클릭 기본값"
-              onPointerDown={handleResizerPointerDown}
-              onPointerMove={handleResizerPointerMove}
-              onPointerUp={handleResizerPointerEnd}
-              onPointerCancel={handleResizerPointerEnd}
-              onDoubleClick={handleResizerDoubleClick}
+              onPointerDown={shell.handleResizerPointerDown}
+              onPointerMove={shell.handleResizerPointerMove}
+              onPointerUp={shell.handleResizerPointerEnd}
+              onPointerCancel={shell.handleResizerPointerEnd}
+              onDoubleClick={shell.handleResizerDoubleClick}
             />
           </section>
         </aside>
 
         {/* 모바일 서랍 덮개 */}
-        <div className="cg-backdrop" onClick={() => setDrawerOpen(false)} aria-hidden="true" />
+        <div
+          className="cg-backdrop"
+          onClick={() => shell.setDrawerOpen(false)}
+          aria-hidden="true"
+        />
 
         {/* 우측 헤더 + 헤더 서랍(필터/설정) + 본문 */}
         <div className="app-body cg-column">
@@ -1497,7 +975,7 @@ export function App() {
               className="cg-icon-btn cg-menu-btn"
               aria-label="메뉴 서랍 열기"
               title="메뉴 서랍 열기"
-              onClick={() => setPanelOpen((prev) => !prev)}
+              onClick={() => shell.setPanelOpen((prev) => !prev)}
             >
               <Menu size={18} />
             </button>
@@ -1595,7 +1073,9 @@ export function App() {
                       onClick={() => toggleDrawer('filter')}
                     >
                       <Filter size={17} />
-                      {hasActiveFilter && <span className="filter-dot" aria-label="필터 적용 중" />}
+                      {hasActiveFilter && (
+                        <span className="filter-dot" aria-label="필터 적용 중" />
+                      )}
                     </button>
                   )}
                   {/* share-opt-in: 필터 URL 쿼리를 공유할 수 있는 DB 화면에서만 노출 */}
@@ -1627,325 +1107,41 @@ export function App() {
             </div>
           </header>
 
-          {/* 헤더 아래 필터 패널 — DB 화면 (2단계 Esc 지원) */}
-          {headerDrawer === 'filter' && activePage === 'db' && (
-            <div className="header-drawer" role="region" aria-label="검색 및 필터 패널">
-              <div className="header-drawer-inner">
-                <div className="topic-row">
-                  <div className="topic-label">검색</div>
-                  <div className="controls-line">
-                    <div className="filter-search">
-                      <Search size={14} className="filter-search-icon" aria-hidden="true" />
-                      <input
-                        ref={dbSearchInputRef}
-                        type="text"
-                        value={filter.query}
-                        onChange={(e) => setFilter((prev) => ({ ...prev, query: e.target.value }))}
-                        onKeyDown={(e) => {
-                          if (e.key === 'Escape' && filter.query) {
-                            e.stopPropagation();
-                            setFilter((prev) => ({ ...prev, query: '' }));
-                          }
-                        }}
-                        placeholder="상품명 · 방송인 · 브랜드 · 카테고리 검색"
-                        aria-label="상품명 또는 방송인 검색"
-                        autoFocus
-                      />
-                      {filter.query && (
-                        <button
-                          type="button"
-                          className="filter-search-clear"
-                          aria-label="검색어 지우기"
-                          onClick={() => setFilter((prev) => ({ ...prev, query: '' }))}
-                        >
-                          <X size={13} />
-                        </button>
-                      )}
-                    </div>
-                  </div>
-                </div>
-
-                <div className="topic-row">
-                  <div className="topic-label">가격 범위</div>
-                  <div className="controls-line">
-                    <PriceRangeSlider
-                      dataMin={dataMinPrice}
-                      dataMax={dataMaxPrice}
-                      priceMin={filter.priceMin}
-                      priceMax={filter.priceMax}
-                      onChange={(nextMin, nextMax) =>
-                        setFilter((prev) => ({ ...prev, priceMin: nextMin, priceMax: nextMax }))
-                      }
-                    />
-                  </div>
-                </div>
-
-                <div className="topic-row">
-                  <div className="topic-label">상품 범위</div>
-                  <div className="controls-line controls-between">
-                    <div className="controls-group">
-                      <button
-                        type="button"
-                        className={`ctrl-btn ${!filter.onlyRepresentative ? 'is-active' : ''}`}
-                        aria-pressed={!filter.onlyRepresentative}
-                        onClick={() =>
-                          setFilter((prev) => ({ ...prev, onlyRepresentative: false }))
-                        }
-                      >
-                        전체
-                      </button>
-                      <button
-                        type="button"
-                        className={`ctrl-btn ${filter.onlyRepresentative ? 'is-active' : ''}`}
-                        aria-pressed={filter.onlyRepresentative}
-                        onClick={() =>
-                          setFilter((prev) => ({ ...prev, onlyRepresentative: true }))
-                        }
-                      >
-                        대표 상품만
-                      </button>
-                    </div>
-                    <button
-                      type="button"
-                      className="ctrl-btn"
-                      onClick={() => setFilter(DEFAULT_FILTER)}
-                    >
-                      초기화
-                    </button>
-                  </div>
-                </div>
-              </div>
-            </div>
-          )}
-
-          {/* 헤더 아래 필터 패널 — 잔디 그래프 (2단계 Esc 지원) */}
-          {headerDrawer === 'filter' && activePage === 'analysis' && analysisTab === 'grass' && (
-            <div className="header-drawer" role="region" aria-label="키워드 분류 및 검색 필터">
-              <div className="header-drawer-inner">
-                <div className="topic-row">
-                  <div className="topic-label">키워드 분류</div>
-                  <div className="controls-line controls-between">
-                    <div className="controls-group">
-                      {VISIBLE_KEYWORD_CATEGORIES.map((cat) => {
-                        const active = analysisCategories.includes(cat.id);
-                        return (
-                          <button
-                            key={cat.id}
-                            type="button"
-                            className={`ctrl-btn ${active ? 'is-active' : ''}`}
-                            aria-pressed={active}
-                            onClick={() => toggleAnalysisCategory(cat.id)}
-                          >
-                            {cat.label}
-                          </button>
-                        );
-                      })}
-                    </div>
-                    <button
-                      type="button"
-                      className="ctrl-btn"
-                      onClick={() => {
-                        setAnalysisCategories(['product', 'brand', 'general']);
-                        setAnalysisKeywordQuery('');
-                      }}
-                    >
-                      전체 선택
-                    </button>
-                  </div>
-                </div>
-
-                <div className="topic-row">
-                  <div className="topic-label">키워드 검색</div>
-                  <div className="controls-line">
-                    <div className="filter-search">
-                      <Search size={14} className="filter-search-icon" aria-hidden="true" />
-                      <input
-                        ref={grassSearchInputRef}
-                        type="text"
-                        value={analysisKeywordQuery}
-                        onChange={(e) => setAnalysisKeywordQuery(e.target.value)}
-                        onKeyDown={(e) => {
-                          if (e.key === 'Escape' && analysisKeywordQuery) {
-                            e.stopPropagation();
-                            setAnalysisKeywordQuery('');
-                          }
-                        }}
-                        placeholder="사이드바 키워드 목록 필터링"
-                        aria-label="사이드바 키워드 검색"
-                      />
-                      {analysisKeywordQuery && (
-                        <button
-                          type="button"
-                          className="filter-search-clear"
-                          aria-label="검색어 지우기"
-                          onClick={() => setAnalysisKeywordQuery('')}
-                        >
-                          <X size={13} />
-                        </button>
-                      )}
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          )}
-
-          {/* 헤더 아래 화면별 설정 서랍 (#settings-pop · .cg-settings-panel, 한 화면 제약 + 12종 테마 + 하단 단독 상세 설정 링크) */}
-          {headerDrawer === 'settings' && activePage !== 'settings' && (
-            <div
-              id="settings-pop"
-              className="header-drawer cg-settings-panel"
-              role="region"
-              aria-label="화면별 설정 서랍"
-            >
-              <div className="header-drawer-inner">
-                {activePage === 'db' ? (
-                  <>
-                    <div className="topic-row">
-                      <div className="topic-label">정렬</div>
-                      <div className="controls-line">
-                        <button
-                          type="button"
-                          className={`ctrl-btn ${settings.sortOrder === 'asc' ? 'is-active' : ''}`}
-                          aria-pressed={settings.sortOrder === 'asc'}
-                          onClick={() => setSettings((prev) => ({ ...prev, sortOrder: 'asc' }))}
-                        >
-                          시간순 (오래된순)
-                        </button>
-                        <button
-                          type="button"
-                          className={`ctrl-btn ${settings.sortOrder === 'desc' ? 'is-active' : ''}`}
-                          aria-pressed={settings.sortOrder === 'desc'}
-                          onClick={() => setSettings((prev) => ({ ...prev, sortOrder: 'desc' }))}
-                        >
-                          역순 (최신순)
-                        </button>
-                      </div>
-                    </div>
-
-                    <div className="topic-row">
-                      <div className="topic-label">표시 열</div>
-                      <div className="controls-line">
-                        {COLUMN_OPTIONS.map((col) => (
-                          <button
-                            key={col.key}
-                            type="button"
-                            className={`ctrl-btn ${settings.visibleColumns[col.key] ? 'is-active' : ''}`}
-                            aria-pressed={settings.visibleColumns[col.key]}
-                            onClick={() => toggleColumn(col.key)}
-                          >
-                            {col.label}
-                          </button>
-                        ))}
-                      </div>
-                    </div>
-                  </>
-                ) : activePage === 'analysis' && analysisTab === 'grass' ? (
-                  <div className="topic-row">
-                    <div className="topic-label">잔디 표시</div>
-                    <div className="controls-line">
-                      <button
-                        type="button"
-                        className={`ctrl-btn ${settings.grassDisplay.showDow ? 'is-active' : ''}`}
-                        aria-pressed={settings.grassDisplay.showDow}
-                        onClick={() =>
-                          handleChangeGrassDisplay({ showDow: !settings.grassDisplay.showDow })
-                        }
-                      >
-                        요일표시
-                      </button>
-                      <button
-                        type="button"
-                        className={`ctrl-btn ${settings.grassDisplay.showMonthUnit ? 'is-active' : ''}`}
-                        aria-pressed={settings.grassDisplay.showMonthUnit}
-                        title="체크 해제 시 월 라벨을 숫자만(6월 → 6) 표시"
-                        onClick={() =>
-                          handleChangeGrassDisplay({
-                            showMonthUnit: !settings.grassDisplay.showMonthUnit,
-                          })
-                        }
-                      >
-                        월 표시
-                      </button>
-                      <button
-                        type="button"
-                        className={`ctrl-btn ${settings.grassDisplay.showHolidays ? 'is-active' : ''}`}
-                        aria-pressed={settings.grassDisplay.showHolidays}
-                        onClick={() =>
-                          handleChangeGrassDisplay({
-                            showHolidays: !settings.grassDisplay.showHolidays,
-                          })
-                        }
-                      >
-                        휴일표시
-                      </button>
-                    </div>
-                  </div>
-                ) : (
-                  <div className="topic-row">
-                    <div className="topic-label">화면 설정</div>
-                    <div className="controls-line">
-                      <span className="drawer-muted">이 화면에만 해당하는 설정은 없습니다</span>
-                    </div>
-                  </div>
-                )}
-
-                {/* 공통 「테마」 줄 — 12종 아이콘 전용 (상세설정 이동 버튼 금지) */}
-                <div className="topic-row">
-                  <div className="topic-label">테마</div>
-                  <div className="controls-line theme-grid">
-                    {THEME_OPTIONS.map((opt) => (
-                      <button
-                        key={opt.id}
-                        type="button"
-                        data-theme={opt.id}
-                        className="theme-choice"
-                        aria-pressed={settings.theme === opt.id}
-                        title={opt.label}
-                        onClick={() => handleChangeTheme(opt.id)}
-                      >
-                        <span
-                          className="theme-icon"
-                          data-theme-icon={opt.id}
-                          style={
-                            opt.id === 'custom'
-                              ? ({
-                                  '--theme-ring': customRing,
-                                  '--theme-core': settings.customTheme.accent,
-                                } as CSSProperties)
-                              : undefined
-                          }
-                          aria-hidden="true"
-                        />
-                        <span className="theme-name">{opt.label}</span>
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              </div>
-
-              {/* 가장 아래 단독 행 (필수): 「상세 설정으로 →」 */}
-              <div className="settings-drawer-footer">
-                <a
-                  href="#settings"
-                  className="settings-footer-link"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    openFullSettings();
-                  }}
-                >
-                  상세 설정으로 →
-                </a>
-              </div>
-            </div>
-          )}
+          {/* 헤더 서랍 (DB 필터 · 잔디 필터 · 화면별 설정) */}
+          <HeaderDrawers
+            headerDrawer={headerDrawer}
+            activePage={activePage}
+            analysisTab={analysisTab}
+            filter={filter}
+            setFilter={setFilter}
+            dataMinPrice={dataMinPrice}
+            dataMaxPrice={dataMaxPrice}
+            dbSearchInputRef={dbSearchInputRef}
+            analysisCategories={analysisCategories}
+            setAnalysisCategories={setAnalysisCategories}
+            toggleAnalysisCategory={toggleAnalysisCategory}
+            analysisKeywordQuery={analysisKeywordQuery}
+            setAnalysisKeywordQuery={setAnalysisKeywordQuery}
+            grassSearchInputRef={grassSearchInputRef}
+            settings={settings}
+            onChangeSortOrder={(sortOrder) => setSettings((prev) => ({ ...prev, sortOrder }))}
+            onToggleColumn={toggleColumn}
+            onChangeGrassDisplay={handleChangeGrassDisplay}
+            onChangeTheme={handleChangeTheme}
+            onOpenFullSettings={openFullSettings}
+          />
 
           {/* 표준 토스트 (.cg-toast) */}
-          <div className="cg-toast" role="status" aria-live="polite" data-show={toast ? '' : undefined}>
+          <div
+            className="cg-toast"
+            role="status"
+            aria-live="polite"
+            data-show={toast ? '' : undefined}
+          >
             {toast}
           </div>
 
-          <main className="app-main cg-main" onClick={handleMainClick}>
+          <main className="app-main cg-main" onClick={shell.handleMainClick}>
             <ErrorBoundary>
               {activePage === 'db' && (
                 <ScheduleDbView
