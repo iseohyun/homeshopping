@@ -495,9 +495,9 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0500_6_0",
-      "start_time": "05:00",
-      "end_time": "06:00",
+      "broadcast_id": "HNS_20261225__6_0",
+      "start_time": "",
+      "end_time": "",
       "program_name": "",
       "broadcaster": null,
       "product_id": "86091912",
@@ -517,8 +517,8 @@
       "thumbnail_url": "https://image.hnsmall.com/images/goods/912/86091912_wide.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86091912",
       "raw": {
-        "startTime": "05:00",
-        "endTime": "06:00",
+        "startTime": "",
+        "endTime": "",
         "slotLabel": "라디에스헤어에센스",
         "goodsCode": "86091912",
         "title": "[라디에스] 퍼펙트 컬&볼륨 헤어에센스 크림 100ml x 8개 완벽더블패키지",
@@ -530,9 +530,9 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_0500_6_1",
-      "start_time": "05:00",
-      "end_time": "06:00",
+      "broadcast_id": "HNS_20261225__6_1",
+      "start_time": "",
+      "end_time": "",
       "program_name": "",
       "broadcaster": null,
       "product_id": "86091915",
@@ -552,8 +552,8 @@
       "thumbnail_url": "https://image.hnsmall.com/images/goods/915/86091915_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86091915",
       "raw": {
-        "startTime": "05:00",
-        "endTime": "06:00",
+        "startTime": "",
+        "endTime": "",
         "slotLabel": "라디에스헤어에센스",
         "goodsCode": "86091915",
         "title": "[라디에스] 퍼펙트 컬&볼륨 헤어에센스 크림 100ml x 4개 기본패키지",
@@ -612,9 +612,7 @@
       "benefit_price": 279000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/406/88959406_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88959406",
       "raw": {
@@ -624,9 +622,7 @@
         "goodsCode": "88959406",
         "title": "[방송에서만] 바엘 파로쌀 광채 앰플 점보 완벽더블패키지(앰플 50mlX12병+광채크림 70mlX4+점보앰플 150mlX2)",
         "salePrice": 279000,
-        "benefitMatches": [
-          "5%적립"
-        ],
+        "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/406/88959406_g.jpg"
       }
     },
@@ -766,9 +762,9 @@
       "category": null,
       "is_representative": true,
       "is_consultation": false,
-      "normal_price": 399000,
-      "sale_price": 399000,
-      "benefit_price": 399000,
+      "normal_price": 369000,
+      "sale_price": 369000,
+      "benefit_price": 369000,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [],
@@ -780,7 +776,7 @@
         "slotLabel": "크레송다운코트FW",
         "goodsCode": "87092344",
         "title": "[백화점 매장 동일][10% 할인][CRESSON] 크레송 26FW 시그니처 듀얼 풀스킨 다운코트",
-        "salePrice": 399000,
+        "salePrice": 369000,
         "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/344/87092344_wide.jpg"
       }
@@ -2420,9 +2416,9 @@
       "category": null,
       "is_representative": true,
       "is_consultation": false,
-      "normal_price": 77000,
-      "sale_price": 77000,
-      "benefit_price": 77000,
+      "normal_price": 66000,
+      "sale_price": 66000,
+      "benefit_price": 66000,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [],
@@ -2434,7 +2430,7 @@
         "slotLabel": "데미안(가디건FW(울)+롱코트FW(울))",
         "goodsCode": "85899980",
         "title": "[데미안(DEMIAN)] 26FW 호주산 울 블렌디드 3-WAY 하이넥 가디건 3종",
-        "salePrice": 77000,
+        "salePrice": 66000,
         "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/980/85899980_wide.jpg"
       }
@@ -2720,6 +2716,6 @@
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-24T20:11:30.268+09:00",
+  "crawled_at": "2026-12-25T05:29:55.486+09:00",
   "total_items": 83
 }

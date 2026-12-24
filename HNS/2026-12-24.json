@@ -2013,9 +2013,9 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 35500,
-      "sale_price": 35500,
-      "benefit_price": 35500,
+      "normal_price": 37900,
+      "sale_price": 37900,
+      "benefit_price": 37900,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
@@ -2029,7 +2029,7 @@
         "slotLabel": "수산대로오징어",
         "goodsCode": "88449987",
         "title": "[올바른가] 국내산 명품 뼈없는 순살 갈비탕 500g x 7팩",
-        "salePrice": 35500,
+        "salePrice": 37900,
         "benefitMatches": [
           "5%적립"
         ],
@@ -2107,9 +2107,9 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224__19_0",
-      "start_time": "",
-      "end_time": "",
+      "broadcast_id": "HNS_20261224_1935_19_0",
+      "start_time": "19:35",
+      "end_time": "20:45",
       "program_name": "",
       "broadcaster": null,
       "product_id": "88959466",
@@ -2127,8 +2127,8 @@
       "thumbnail_url": "https://image.hnsmall.com/images/goods/466/88959466_wide.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88959466",
       "raw": {
-        "startTime": "",
-        "endTime": "",
+        "startTime": "19:35",
+        "endTime": "20:45",
         "slotLabel": "바엘앰플",
         "goodsCode": "88959466",
         "title": "[방송에서만] 바엘 파로쌀 광채 앰플 항산화점보패키지(앰플 50mlX6병+광채크림 70mlX2+점보앰플 150mlX1)",
@@ -2138,9 +2138,9 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261224__19_1",
-      "start_time": "",
-      "end_time": "",
+      "broadcast_id": "HNS_20261224_1935_19_1",
+      "start_time": "19:35",
+      "end_time": "20:45",
       "program_name": "",
       "broadcaster": null,
       "product_id": "88959406",
@@ -2154,21 +2154,17 @@
       "benefit_price": 279000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/406/88959406_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88959406",
       "raw": {
-        "startTime": "",
-        "endTime": "",
+        "startTime": "19:35",
+        "endTime": "20:45",
         "slotLabel": "바엘앰플",
         "goodsCode": "88959406",
         "title": "[방송에서만] 바엘 파로쌀 광채 앰플 점보 완벽더블패키지(앰플 50mlX12병+광채크림 70mlX4+점보앰플 150mlX2)",
         "salePrice": 279000,
-        "benefitMatches": [
-          "5%적립"
-        ],
+        "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/406/88959406_g.jpg"
       }
     },
@@ -2298,6 +2294,6 @@
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-24T20:10:55.239+09:00",
+  "crawled_at": "2026-12-25T05:29:11.406+09:00",
   "total_items": 69
 }
