@@ -28,7 +28,11 @@ async function writeMinifiedAtomic(targetPath, data) {
   } catch {
     try {
       await fs.unlink(tmpPath);
-    } catch {}
+    } catch (unlinkErr) {
+      if (unlinkErr?.code !== 'ENOENT') {
+        console.warn(`[build-analysis-cache] 임시 파일 삭제 실패 (${tmpPath}):`, unlinkErr.message);
+      }
+    }
     await fs.writeFile(targetPath, text, 'utf-8');
   }
   return Buffer.byteLength(text, 'utf-8');

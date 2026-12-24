@@ -123,7 +123,11 @@ async function main() {
       try {
         await fs.access(outPath);
         fileExists = true;
-      } catch {}
+      } catch (err) {
+        if (err?.code !== 'ENOENT') {
+          console.warn(`[Crawler] 출력 파일 접근 확인 실패 (${outPath}):`, err.message);
+        }
+      }
       if (fileExists) {
         const prevComp = prev.completeness || computeCompleteness(dateStr, prev.scanned_at);
         const shouldRefresh =

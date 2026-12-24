@@ -78,7 +78,11 @@ export async function writeJsonAtomic(targetPath, data) {
   // rename이 반복 실패하면 임시 파일 정리 후 직접 쓰기 폴백
   try {
     await fs.unlink(tmpPath);
-  } catch {}
+  } catch (unlinkErr) {
+    if (unlinkErr?.code !== 'ENOENT') {
+      console.warn(`[data-store] 임시 파일 삭제 실패 (${tmpPath}):`, unlinkErr.message);
+    }
+  }
   if (lastErr) {
     await fs.writeFile(targetPath, text, 'utf-8');
   }

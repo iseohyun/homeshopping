@@ -134,7 +134,11 @@ async function loadFingerprintIfExists(channelCode, dateStr) {
     if (Array.isArray(raw.items) && raw.items.length > 0) {
       return computeFingerprint(raw.items);
     }
-  } catch {}
+  } catch (err) {
+    if (err?.code !== 'ENOENT') {
+      console.warn(`[Backfill] 기존 파일 fingerprint 읽기 실패 (${filePath}):`, err.message);
+    }
+  }
   return '';
 }
 

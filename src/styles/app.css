@@ -466,22 +466,6 @@ a:hover {
   color: var(--tab-color2-active-fg);
 }
 
-/* 토스트 (헤더 오른쪽 끝 바로 아래 6px) */
-.app-toast {
-  position: absolute;
-  top: 54px;
-  right: 12px;
-  background: var(--fg);
-  color: var(--bg);
-  font-size: 12px;
-  font-weight: 700;
-  padding: 4px 10px;
-  border-radius: var(--r-md);
-  pointer-events: none;
-  z-index: 30;
-  white-space: nowrap;
-}
-
 /* 본문 영역 (최대 1640px, 세로 스크롤 — sticky th 기준 스크롤 컨테이너) */
 .app-main {
   padding: 0 20px 48px;
@@ -2092,41 +2076,6 @@ button.grass-cell {
   font-variant-numeric: tabular-nums;
 }
 
-.download-channel-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
-  gap: 8px;
-}
-
-.download-channel-card {
-  text-align: left;
-  padding: 10px 12px;
-  border: 1px solid var(--border);
-  border-radius: var(--r-md);
-  background: var(--bg);
-  color: var(--fg);
-  cursor: pointer;
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-  transition: border-color 0.15s ease, background 0.15s ease;
-}
-
-.download-channel-card:hover {
-  background: var(--hover);
-}
-
-.download-channel-card.is-selected {
-  border-color: var(--fg);
-  background: var(--active);
-}
-
-.download-channel-top {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-}
-
 .download-col-toggle-row {
   display: flex;
   align-items: center;
@@ -2184,25 +2133,6 @@ button.grass-cell {
 .download-check-box.is-checked {
   border-color: var(--fg);
   background: var(--fg);
-}
-
-.download-channel-name {
-  font-size: 0.86rem;
-  flex: 1 1 auto;
-  min-width: 0;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.download-channel-meta {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-  font-size: 0.75rem;
-  color: var(--muted);
-  font-variant-numeric: tabular-nums;
-  padding-left: 24px;
 }
 
 .download-date-row {

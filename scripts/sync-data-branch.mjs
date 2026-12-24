@@ -63,7 +63,11 @@ async function cleanupWorktree() {
   await gitOk(['worktree', 'remove', '--force', WORKTREE_DIR]);
   try {
     await fs.rm(WORKTREE_DIR, { recursive: true, force: true });
-  } catch {}
+  } catch (rmErr) {
+    if (rmErr?.code !== 'ENOENT') {
+      console.warn(`[sync-data-branch] 임시 worktree 정리 실패 (${WORKTREE_DIR}):`, rmErr.message);
+    }
+  }
 }
 
 async function prepareWorktree() {

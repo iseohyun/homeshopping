@@ -16,6 +16,7 @@ import {
   RefreshCw,
   Scale,
 } from 'lucide-react';
+import { APP_LINKS } from '../config/appConfig';
 import { CHANNELS } from '../data/channels';
 import type { Axis } from '../hooks/useAxis';
 import type { ActivePage, AnalysisTab, RailPanelMode } from '../hooks/useShellControls';
@@ -121,7 +122,7 @@ export function AppSidebarContent({
           <li>
             <a
               className="panel-item-btn"
-              href="https://github.com/iseohyun/homeshopping/issues"
+              href={APP_LINKS.GITHUB_ISSUES_URL}
               target="_blank"
               rel="noreferrer"
             >
@@ -132,7 +133,7 @@ export function AppSidebarContent({
             </a>
           </li>
           <li>
-            <a className="panel-item-btn" href="mailto:iseohyun@hanmail.net">
+            <a className="panel-item-btn" href={APP_LINKS.CONTACT_MAILTO}>
               <span className="date-label">
                 <Mail size={14} aria-hidden="true" />
                 메일 문의
