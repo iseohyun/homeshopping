@@ -1,8 +1,11 @@
 import { useMemo, useState } from 'react';
-import { ArrowUpDown, Download, ExternalLink, FileJson, Search, X } from 'lucide-react';
+import { ArrowUpDown, Download, ExternalLink, FileJson, Loader2, Search, X } from 'lucide-react';
 import { CHANNELS } from '../data/channels';
+import type { FlatAnalysisRecord } from '../hooks/useAnalysisData';
 import type { ScheduleIndex } from '../types/schedule';
 import { type DataSourceMode, getChannelScheduleUrl } from '../utils/dataSource';
+import { downloadUrlAsFile } from '../utils/exportData';
+import { CollectionTrendChart } from './CollectionTrendChart';
 import { YearNavigator, getLogHeatLevel } from './YearNavigator';
 
 export type CollectionSubView = 'dashboard' | 'details';
@@ -11,7 +14,10 @@ interface CollectionDataViewProps {
   subView: CollectionSubView;
   scheduleIndex: ScheduleIndex | null;
   dataSourceMode: DataSourceMode;
+  analysisRecords: FlatAnalysisRecord[];
+  analysisLoading: boolean;
   onOpenScheduleInDb: (channelCode: string, dateStr: string) => void;
+  onToast?: (message: string) => void;
 }
 
 interface CollectedFileEntry {
@@ -90,7 +96,10 @@ export function CollectionDataView({
   subView,
   scheduleIndex,
   dataSourceMode,
+  analysisRecords,
+  analysisLoading,
   onOpenScheduleInDb,
+  onToast,
 }: CollectionDataViewProps) {
   const [channelFilter, setChannelFilter] = useState<string>('ALL');
   const [selectedYear, setSelectedYear] = useState<number | null>(null);
@@ -98,6 +107,23 @@ export function CollectionDataView({
   const [detailQuery, setDetailQuery] = useState<string>('');
   const [detailSort, setDetailSort] = useState<DetailSortKey>('date_desc');
   const [detailLimit, setDetailLimit] = useState<number>(DETAIL_PAGE_SIZE);
+  const [downloadingKey, setDownloadingKey] = useState<string | null>(null);
+
+  const handleDownloadEntry = async (entry: CollectedFileEntry) => {
+    const key = `${entry.channelCode}_${entry.date}`;
+    if (downloadingKey === key) return;
+    setDownloadingKey(key);
+    try {
+      const fileName = `${entry.channelCode}_${entry.date}.json`;
+      await downloadUrlAsFile(entry.downloadUrl, fileName);
+      onToast?.(`다운로드 완료: ${fileName}`);
+    } catch (err) {
+      console.error('개별 JSON 다운로드 오류:', err);
+      onToast?.('JSON 파일 다운로드에 실패했습니다');
+    } finally {
+      setDownloadingKey((curr) => (curr === key ? null : curr));
+    }
+  };
 
   // 전체 파일 엔트리 생성 (index.json 기반, 0ms 즉시 연산)
   const allEntries = useMemo<CollectedFileEntry[]>(() => {
@@ -388,10 +414,31 @@ export function CollectionDataView({
                 <tr>
                   <th>이름</th>
                   <th style={{ width: '110px' }}>쇼핑몰</th>
-                  <th style={{ width: '108px' }}>방송일</th>
+                  <th
+                    style={{ width: '108px' }}
+                    aria-sort={
+                      detailSort === 'date_asc'
+                        ? 'ascending'
+                        : detailSort === 'date_desc'
+                          ? 'descending'
+                          : 'none'
+                    }
+                  >
+                    방송일
+                  </th>
                   <th style={{ width: '140px' }}>수집일</th>
-                  <th style={{ width: '92px', textAlign: 'right' }}>상품 수</th>
-                  <th style={{ width: '96px', textAlign: 'right' }}>크기</th>
+                  <th
+                    style={{ width: '92px', textAlign: 'right' }}
+                    aria-sort={detailSort === 'count_desc' ? 'descending' : 'none'}
+                  >
+                    상품 수
+                  </th>
+                  <th
+                    style={{ width: '96px', textAlign: 'right' }}
+                    aria-sort={detailSort === 'size_desc' ? 'descending' : 'none'}
+                  >
+                    크기
+                  </th>
                   <th style={{ width: '150px', textAlign: 'right' }}>다운로드</th>
                 </tr>
               </thead>
@@ -424,15 +471,20 @@ export function CollectionDataView({
                       </td>
                       <td style={{ textAlign: 'right' }}>
                         <span className="collection-row-actions">
-                          <a
-                            href={entry.downloadUrl}
-                            download={`${entry.channelCode}_${entry.date}.json`}
+                          <button
+                            type="button"
                             className="ctrl-btn collection-action-btn"
                             title={`${entry.fileName} 다운로드`}
+                            disabled={downloadingKey === `${entry.channelCode}_${entry.date}`}
+                            onClick={() => void handleDownloadEntry(entry)}
                           >
-                            <Download size={12} />
+                            {downloadingKey === `${entry.channelCode}_${entry.date}` ? (
+                              <Loader2 size={12} className="hs-spin-icon" />
+                            ) : (
+                              <Download size={12} />
+                            )}
                             <span>JSON</span>
-                          </a>
+                          </button>
                           <button
                             type="button"
                             className="ctrl-btn collection-action-btn"
@@ -483,6 +535,13 @@ export function CollectionDataView({
 
   return (
     <div className="main-inner">
+      {/* 최상단: 수집 데이터 추이 그래프 (쇼핑몰·검색어 필터 / 일·주·월 / 7일·한달·1년·전체) */}
+      <CollectionTrendChart
+        scheduleIndex={scheduleIndex}
+        analysisRecords={analysisRecords}
+        analysisLoading={analysisLoading}
+      />
+
       {/* 상단 핵심 요약 지표 */}
       <div className="collection-kpi-grid">
         <div className="card-box collection-kpi-card">
@@ -757,14 +816,19 @@ export function CollectionDataView({
                       </td>
                       <td style={{ textAlign: 'right' }}>
                         <span className="collection-row-actions">
-                          <a
-                            href={entry.downloadUrl}
-                            download={`${entry.channelCode}_${entry.date}.json`}
+                          <button
+                            type="button"
                             className="ctrl-btn collection-action-btn"
+                            disabled={downloadingKey === `${entry.channelCode}_${entry.date}`}
+                            onClick={() => void handleDownloadEntry(entry)}
                           >
-                            <Download size={12} />
+                            {downloadingKey === `${entry.channelCode}_${entry.date}` ? (
+                              <Loader2 size={12} className="hs-spin-icon" />
+                            ) : (
+                              <Download size={12} />
+                            )}
                             <span>JSON</span>
-                          </a>
+                          </button>
                           <button
                             type="button"
                             className="ctrl-btn collection-action-btn"

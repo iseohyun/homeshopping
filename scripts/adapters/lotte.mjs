@@ -1,9 +1,9 @@
-import { JSON_HEADERS, absUrl, decodeHtml, extractBroadcaster, parsePrice } from './base.mjs';
+import { JSON_HEADERS, absUrl, cleanRawObject, decodeHtml, extractBroadcaster, parsePrice } from './base.mjs';
 
 export const lotteAdapter = {
   code: 'LOTTE',
   name: '롯데홈쇼핑',
-  version: '1.1.0',
+  version: '1.2.0',
   enabled: true,
 
   async crawl(dateStr) {
@@ -48,7 +48,7 @@ export const lotteAdapter = {
         benefit_tags: benefits,
         thumbnail_url: absUrl(p.img_url || '', 'https://image2.lotteimall.com'),
         product_url: p.linkInfo ? absUrl(p.linkInfo, 'https://www.lotteimall.com') : '',
-        raw: p,
+        raw: cleanRawObject(p, ['related', 'relatedAdd']),
       });
 
       const related = [
@@ -80,7 +80,7 @@ export const lotteAdapter = {
           benefit_tags: benefits,
           thumbnail_url: absUrl(r.img_url || '', 'https://image2.lotteimall.com'),
           product_url: r.linkInfo ? absUrl(r.linkInfo, 'https://www.lotteimall.com') : '',
-          raw: r,
+          raw: cleanRawObject(r),
         });
       });
     }

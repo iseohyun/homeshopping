@@ -1,6 +1,6 @@
 /**
- * SPEC 3.2 — WebApp Common GUI v0.6.6 설정 및 필터 상태 타입
- * tokens.css / theme-icon.css 의 [data-skin] 값과 1:1 일치시킨다.
+ * SPEC 3.2 — WebApp Common GUI v0.8.0 설정 및 필터 상태 타입
+ * tokens.css / theme-icon.css 의 [data-skin] 값(12종)과 1:1 일치시킨다.
  */
 
 import type { KeywordCategory } from './keyword';
@@ -16,10 +16,25 @@ export type ThemeId =
   | 'purple'
   | 'ivory'
   | 'pink'
+  | 'custom'
   | 'system';
 
-export type FontSizeId = 'small' | 'normal' | 'large';
+export type FontFamilyId = 'default' | 'gothic' | 'serif';
+export type RailSide = 'left' | 'right';
+export type AccentId = 'base' | 'blue' | 'orange' | 'purple' | 'red';
 export type SortOrder = 'asc' | 'desc';
+
+export interface CustomThemeColors {
+  bg: string;
+  fg: string;
+  accent: string;
+}
+
+export interface GrassDisplaySettings {
+  showDow: boolean;
+  showMonthUnit: boolean;
+  showHolidays: boolean;
+}
 
 export interface VisibleColumns {
   time: boolean;
@@ -35,9 +50,14 @@ export interface VisibleColumns {
 
 export interface AppSettings {
   theme: ThemeId;
-  fontSize: FontSizeId;
+  customTheme: CustomThemeColors;
+  fontScale: number; // 0.7 ~ 1.6 (기본 1)
+  fontFamily: FontFamilyId;
+  railSide: RailSide;
+  accent: AccentId;
   sortOrder: SortOrder;
   visibleColumns: VisibleColumns;
+  grassDisplay: GrassDisplaySettings;
   keywordOverrides: Record<string, KeywordCategory>;
 }
 
@@ -59,7 +79,22 @@ export const THEME_OPTIONS: Array<{ id: ThemeId; label: string }> = [
   { id: 'purple', label: '퍼플' },
   { id: 'ivory', label: '아이보리' },
   { id: 'pink', label: '핑크' },
+  { id: 'custom', label: '사용자' },
   { id: 'system', label: '시스템' },
+];
+
+export const FONT_FAMILY_OPTIONS: Array<{ id: FontFamilyId; label: string }> = [
+  { id: 'default', label: '기본' },
+  { id: 'gothic', label: '고딕' },
+  { id: 'serif', label: '명조' },
+];
+
+export const ACCENT_OPTIONS: Array<{ id: AccentId; label: string; hex: string }> = [
+  { id: 'base', label: '자동', hex: '' },
+  { id: 'blue', label: '파랑', hex: '#2456a6' },
+  { id: 'orange', label: '주황', hex: '#c4621a' },
+  { id: 'purple', label: '보라', hex: '#6b3fa0' },
+  { id: 'red', label: '빨강', hex: '#b3261e' },
 ];
 
 export const COLUMN_OPTIONS: Array<{ key: keyof VisibleColumns; label: string }> = [
@@ -73,9 +108,25 @@ export const COLUMN_OPTIONS: Array<{ key: keyof VisibleColumns; label: string }>
   { key: 'productId', label: '상품코드' },
 ];
 
+export const DEFAULT_CUSTOM_THEME: CustomThemeColors = {
+  bg: '#edf5f2',
+  fg: '#14302a',
+  accent: '#0d7a6b',
+};
+
+export const DEFAULT_GRASS_DISPLAY: GrassDisplaySettings = {
+  showDow: true,
+  showMonthUnit: true,
+  showHolidays: true,
+};
+
 export const DEFAULT_SETTINGS: AppSettings = {
   theme: 'light',
-  fontSize: 'normal',
+  customTheme: { ...DEFAULT_CUSTOM_THEME },
+  fontScale: 1,
+  fontFamily: 'default',
+  railSide: 'left',
+  accent: 'base',
   sortOrder: 'asc',
   visibleColumns: {
     time: true,
@@ -87,6 +138,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
     benefits: false,
     productId: false,
   },
+  grassDisplay: { ...DEFAULT_GRASS_DISPLAY },
   keywordOverrides: {},
 };
 

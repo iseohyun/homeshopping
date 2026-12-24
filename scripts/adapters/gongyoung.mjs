@@ -1,9 +1,9 @@
-import { JSON_HEADERS, decodeHtml, extractBroadcaster, formatCompactTime, parsePrice } from './base.mjs';
+import { JSON_HEADERS, cleanRawObject, decodeHtml, extractBroadcaster, formatCompactTime, parsePrice } from './base.mjs';
 
 export const gongyoungAdapter = {
   code: 'GONGYOUNG',
   name: '공영홈쇼핑',
-  version: '1.0.0',
+  version: '1.1.0',
   enabled: true,
 
   async crawl(dateStr) {
@@ -26,8 +26,8 @@ export const gongyoungAdapter = {
     const items = list.map((row, idx) => {
       const startTime = formatCompactTime(row.brcBgnDtm);
       const endTime = formatCompactTime(row.brcEndDtm);
-      const programName = decodeHtml(row.brcPgmNm || '');
-      const itemName = decodeHtml(row.prdNm || '');
+      const programName = decodeHtml(row.brcPgmNm || row.brcTit || '');
+      const itemName = decodeHtml(row.prdNm || row.goodsNm || programName);
       const normalPrice = parsePrice(row.cnmerUprc || row.prdPrc);
       const salePrice = parsePrice(row.prdPrc);
       const benefitPrice = parsePrice(row.salePrc) || salePrice;
@@ -61,7 +61,7 @@ export const gongyoungAdapter = {
         benefit_tags: benefits,
         thumbnail_url: row.imgUrl ? `https://img.publichs.com${row.imgUrl}` : '',
         product_url: row.prdId ? `https://www.gongyoungshop.kr/goods/selectGoodsDetail.do?prdId=${row.prdId}` : '',
-        raw: row,
+        raw: cleanRawObject(row),
       };
     });
 

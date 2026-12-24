@@ -2,11 +2,19 @@ import { useEffect, useMemo, useState } from 'react';
 import { ExternalLink, HelpCircle, Plus, X } from 'lucide-react';
 import { CHANNELS } from '../data/channels';
 import type { FlatAnalysisRecord } from '../hooks/useAnalysisData';
-import type { GrassGraphState } from '../types/keyword';
+import type { Axis } from '../hooks/useAxis';
+import {
+  type GrassGraphState,
+  VISIBLE_KEYWORD_CATEGORIES,
+  type VisibleKeywordCategory,
+} from '../types/keyword';
+import type { GrassDisplaySettings } from '../types/settings';
+import { getKoreanHoliday, isSundayIso } from '../utils/koreanHolidays';
 import { GRASS_TUTORIAL_SEEN_KEY, GrassTutorialModal } from './GrassTutorialModal';
 import { YearNavigator, getLogHeatLevel } from './YearNavigator';
 
 interface AnalysisViewProps {
+  axis: Axis;
   totalRecordCount: number;
   scopedRecords: FlatAnalysisRecord[];
   loading: boolean;
@@ -14,6 +22,12 @@ interface AnalysisViewProps {
   onChangeChannelFilter: (code: string) => void;
   graphs: GrassGraphState[];
   activeGraphId: string;
+  grassDisplay: GrassDisplaySettings;
+  selectedCategories: VisibleKeywordCategory[];
+  keywordQuery: string;
+  onToggleCategory: (cat: VisibleKeywordCategory) => void;
+  onClearKeywordQuery: () => void;
+  onResetAnalysisFilter: () => void;
   onSelectGraph: (graphId: string) => void;
   onAddGraph: () => void;
   onRemoveGraph: (graphId: string) => void;
@@ -24,16 +38,21 @@ interface AnalysisViewProps {
 
 const DOW_LABELS = ['일', '월', '화', '수', '목', '금', '토'];
 
-function buildYearGrid(year: number) {
-  const jan1 = new Date(Date.UTC(year, 0, 1));
-  const dec31 = new Date(Date.UTC(year, 11, 31));
-  const startDow = jan1.getUTCDay(); // 0=Sun
-  const cells: Array<{ date: string | null; month: number }> = [];
+interface GrassGridCell {
+  date: string | null;
+  month: number;
+}
+
+function buildRangeGrid(year: number, startMonth0: number, endMonth0: number) {
+  const startDt = new Date(Date.UTC(year, startMonth0, 1));
+  const endDt = new Date(Date.UTC(year, endMonth0 + 1, 0));
+  const startDow = startDt.getUTCDay();
+  const cells: GrassGridCell[] = [];
 
   for (let i = 0; i < startDow; i++) {
     cells.push({ date: null, month: -1 });
   }
-  for (let d = new Date(jan1); d <= dec31; d.setUTCDate(d.getUTCDate() + 1)) {
+  for (let d = new Date(startDt); d <= endDt; d.setUTCDate(d.getUTCDate() + 1)) {
     const iso = d.toISOString().slice(0, 10);
     cells.push({ date: iso, month: d.getUTCMonth() });
   }
@@ -41,17 +60,17 @@ function buildYearGrid(year: number) {
     cells.push({ date: null, month: -1 });
   }
 
-  const weeks: Array<Array<{ date: string | null; month: number }>> = [];
+  const weeks: GrassGridCell[][] = [];
   for (let i = 0; i < cells.length; i += 7) {
     weeks.push(cells.slice(i, i + 7));
   }
 
-  const monthStarts: Array<{ weekIdx: number; label: string }> = [];
+  const monthStarts: Array<{ weekIdx: number; monthNum: number }> = [];
   let prevMonth = -1;
   weeks.forEach((week, wIdx) => {
     const firstValid = week.find((c) => c.date !== null);
     if (firstValid && firstValid.month !== prevMonth) {
-      monthStarts.push({ weekIdx: wIdx, label: `${firstValid.month + 1}월` });
+      monthStarts.push({ weekIdx: wIdx, monthNum: firstValid.month + 1 });
       prevMonth = firstValid.month;
     }
   });
@@ -68,13 +87,109 @@ function recordMatchesKeywords(rec: FlatAnalysisRecord, keywords: string[]): boo
   return false;
 }
 
+interface GrassSectionGridProps {
+  weeks: GrassGridCell[][];
+  monthStarts: Array<{ weekIdx: number; monthNum: number }>;
+  dayCountMap: Map<string, FlatAnalysisRecord[]>;
+  maxDayCount: number;
+  selectedDay: string | null;
+  kwSummary: string;
+  grassDisplay: GrassDisplaySettings;
+  onPickDay: (date: string) => void;
+}
+
+function GrassSectionGrid({
+  weeks,
+  monthStarts,
+  dayCountMap,
+  maxDayCount,
+  selectedDay,
+  kwSummary,
+  grassDisplay,
+  onPickDay,
+}: GrassSectionGridProps) {
+  const dowWidth = grassDisplay.showDow ? '24px ' : '';
+  const gridCols = `${dowWidth}repeat(${weeks.length}, minmax(0, 1fr))`;
+
+  return (
+    <div className="grass-responsive-block">
+      <div className="grass-months grass-months-fit" style={{ gridTemplateColumns: gridCols }}>
+        {grassDisplay.showDow && <span />}
+        {weeks.map((_, wIdx) => {
+          const found = monthStarts.find((m) => m.weekIdx === wIdx);
+          return (
+            <span key={wIdx} className="grass-month-label">
+              {found ? (grassDisplay.showMonthUnit ? `${found.monthNum}월` : String(found.monthNum)) : ''}
+            </span>
+          );
+        })}
+      </div>
+
+      <div className="grass-grid-fit" style={{ gridTemplateColumns: gridCols }}>
+        {grassDisplay.showDow && (
+          <div className="grass-dows-fit">
+            {DOW_LABELS.map((d, i) => (
+              <span
+                key={d}
+                className={`grass-dow-label ${i === 0 ? 'is-sun' : i === 6 ? 'is-sat' : ''}`}
+              >
+                {d}
+              </span>
+            ))}
+          </div>
+        )}
+
+        {weeks.map((week, wIdx) => (
+          <div key={wIdx} className="grass-week-col-fit">
+            {week.map((cell, dIdx) => {
+              if (!cell.date) {
+                return <span key={dIdx} className="grass-cell-fit is-empty" />;
+              }
+              const cnt = dayCountMap.get(cell.date)?.length || 0;
+              const lv = getLogHeatLevel(cnt, maxDayCount);
+              const isPicked = selectedDay === cell.date;
+              const holiday = grassDisplay.showHolidays ? getKoreanHoliday(cell.date) : null;
+              const isSun = grassDisplay.showHolidays && isSundayIso(cell.date);
+              const holTag = holiday ? ` · ${holiday.name}` : '';
+              return (
+                <button
+                  key={cell.date}
+                  type="button"
+                  className={`grass-cell-fit heat-${lv} ${isPicked ? 'is-picked' : ''} ${
+                    holiday ? 'is-holiday' : isSun ? 'is-sunday' : ''
+                  }`}
+                  title={`${cell.date}${holTag} · ${kwSummary} · ${cnt}건`}
+                  aria-label={`${cell.date}${holTag} ${cnt}건`}
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    onPickDay(cell.date!);
+                  }}
+                />
+              );
+            })}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 interface SingleGrassGraphProps {
   graph: GrassGraphState;
   isSelected: boolean;
   canRemove: boolean;
+  isMobile: boolean;
   targetYear: number;
-  weeks: Array<Array<{ date: string | null; month: number }>>;
-  monthStarts: Array<{ weekIdx: number; label: string }>;
+  fullGrid: { weeks: GrassGridCell[][]; monthStarts: Array<{ weekIdx: number; monthNum: number }> };
+  firstHalfGrid: {
+    weeks: GrassGridCell[][];
+    monthStarts: Array<{ weekIdx: number; monthNum: number }>;
+  };
+  secondHalfGrid: {
+    weeks: GrassGridCell[][];
+    monthStarts: Array<{ weekIdx: number; monthNum: number }>;
+  };
+  grassDisplay: GrassDisplaySettings;
   scopedRecords: FlatAnalysisRecord[];
   onSelect: () => void;
   onRemove: () => void;
@@ -87,9 +202,12 @@ function SingleGrassGraph({
   graph,
   isSelected,
   canRemove,
+  isMobile,
   targetYear,
-  weeks,
-  monthStarts,
+  fullGrid,
+  firstHalfGrid,
+  secondHalfGrid,
+  grassDisplay,
   scopedRecords,
   onSelect,
   onRemove,
@@ -121,8 +239,14 @@ function SingleGrassGraph({
   }, [dayCountMap, targetYear]);
 
   const dayItems = graph.selectedDay ? dayCountMap.get(graph.selectedDay) || [] : [];
+  const selectedHoliday = graph.selectedDay ? getKoreanHoliday(graph.selectedDay) : null;
   const kwSummary =
     graph.keywords.length > 0 ? graph.keywords.map((k) => `#${k}`).join(', ') : '전체 상품';
+
+  const handlePickDay = (date: string) => {
+    onSelect();
+    onSelectDay(date);
+  };
 
   return (
     <section
@@ -193,70 +317,49 @@ function SingleGrassGraph({
         </div>
       </div>
 
-      <div className="grass-scroll">
-        <div
-          className="grass-months"
-          style={{ gridTemplateColumns: `28px repeat(${weeks.length}, 13px)` }}
-        >
-          <span />
-          {weeks.map((_, wIdx) => {
-            const found = monthStarts.find((m) => m.weekIdx === wIdx);
-            return (
-              <span key={wIdx} className="grass-month-label">
-                {found ? found.label : ''}
-              </span>
-            );
-          })}
+      {/* ≥601px: 1~12월 스크롤 없이 한 줄 / ≤600px: 1~6월 · 7~12월 반년 2줄 분할 */}
+      {isMobile ? (
+        <div className="grass-half-stack">
+          <GrassSectionGrid
+            weeks={firstHalfGrid.weeks}
+            monthStarts={firstHalfGrid.monthStarts}
+            dayCountMap={dayCountMap}
+            maxDayCount={maxDayCount}
+            selectedDay={graph.selectedDay}
+            kwSummary={kwSummary}
+            grassDisplay={grassDisplay}
+            onPickDay={handlePickDay}
+          />
+          <GrassSectionGrid
+            weeks={secondHalfGrid.weeks}
+            monthStarts={secondHalfGrid.monthStarts}
+            dayCountMap={dayCountMap}
+            maxDayCount={maxDayCount}
+            selectedDay={graph.selectedDay}
+            kwSummary={kwSummary}
+            grassDisplay={grassDisplay}
+            onPickDay={handlePickDay}
+          />
         </div>
-
-        <div className="grass-grid-wrap">
-          <div className="grass-dows">
-            {DOW_LABELS.map((d) => (
-              <span key={d} className="grass-dow-label">
-                {d}
-              </span>
-            ))}
-          </div>
-
-          <div
-            className="grass-weeks"
-            style={{ gridTemplateColumns: `repeat(${weeks.length}, 13px)` }}
-          >
-            {weeks.map((week, wIdx) => (
-              <div key={wIdx} className="grass-week-col">
-                {week.map((cell, dIdx) => {
-                  if (!cell.date) {
-                    return <span key={dIdx} className="grass-cell is-empty" />;
-                  }
-                  const cnt = dayCountMap.get(cell.date)?.length || 0;
-                  const lv = getLogHeatLevel(cnt, maxDayCount);
-                  const isPicked = graph.selectedDay === cell.date;
-                  return (
-                    <button
-                      key={cell.date}
-                      type="button"
-                      className={`grass-cell heat-${lv} ${isPicked ? 'is-picked' : ''}`}
-                      title={`${cell.date} · ${kwSummary} · ${cnt}건`}
-                      aria-label={`${cell.date} ${cnt}건`}
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        onSelect();
-                        onSelectDay(cell.date);
-                      }}
-                    />
-                  );
-                })}
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
+      ) : (
+        <GrassSectionGrid
+          weeks={fullGrid.weeks}
+          monthStarts={fullGrid.monthStarts}
+          dayCountMap={dayCountMap}
+          maxDayCount={maxDayCount}
+          selectedDay={graph.selectedDay}
+          kwSummary={kwSummary}
+          grassDisplay={grassDisplay}
+          onPickDay={handlePickDay}
+        />
+      )}
 
       {graph.selectedDay && (
         <div className="grass-day-detail" onClick={(e) => e.stopPropagation()}>
           <div className="section-head-inline" style={{ marginBottom: '8px' }}>
             <strong>
-              {graph.selectedDay} · {kwSummary} · {dayItems.length}건
+              {graph.selectedDay}
+              {selectedHoliday ? ` (${selectedHoliday.name})` : ''} · {kwSummary} · {dayItems.length}건
             </strong>
             <button type="button" className="ctrl-btn" onClick={() => onSelectDay(null)}>
               닫기
@@ -319,12 +422,10 @@ function SingleGrassGraph({
 }
 
 /**
- * SPEC 3.4 — 레일 '분석' 페이지
- * - 좌측 사이드바에서 분류별 키워드 순위를 선택/복수 선택(Ctrl+클릭)하면
- *   현재 하이라이트된 잔디그래프에 즉시 반영된다.
- * - '그래프 추가' 버튼으로 여러 잔디그래프를 나란히 비교할 수 있다.
+ * SPEC 3.4 — 레일 '분석' > 잔디 그래프 (Common GUI v0.8.0 1년 보기 표준 적용)
  */
 export function AnalysisView({
+  axis,
   totalRecordCount,
   scopedRecords,
   loading,
@@ -332,6 +433,12 @@ export function AnalysisView({
   onChangeChannelFilter,
   graphs,
   activeGraphId,
+  grassDisplay,
+  selectedCategories,
+  keywordQuery,
+  onToggleCategory,
+  onClearKeywordQuery,
+  onResetAnalysisFilter,
   onSelectGraph,
   onAddGraph,
   onRemoveGraph,
@@ -342,7 +449,6 @@ export function AnalysisView({
   const [pickedYear, setPickedYear] = useState<number | null>(null);
   const [tutorialOpen, setTutorialOpen] = useState<boolean>(false);
 
-  // 잔디 그래프 탭 최초 진입 시 1회 자동 재생
   useEffect(() => {
     try {
       const seen = localStorage.getItem(GRASS_TUTORIAL_SEEN_KEY);
@@ -376,10 +482,43 @@ export function AnalysisView({
 
   const targetYear = pickedYear ?? currentYear;
 
-  const { weeks, monthStarts } = useMemo(() => buildYearGrid(targetYear), [targetYear]);
+  const fullGrid = useMemo(() => buildRangeGrid(targetYear, 0, 11), [targetYear]);
+  const firstHalfGrid = useMemo(() => buildRangeGrid(targetYear, 0, 5), [targetYear]);
+  const secondHalfGrid = useMemo(() => buildRangeGrid(targetYear, 6, 11), [targetYear]);
+
+  const hasFilterChips =
+    Boolean(keywordQuery.trim()) || selectedCategories.length < VISIBLE_KEYWORD_CATEGORIES.length;
 
   return (
     <div className="main-inner">
+      {hasFilterChips && (
+        <div className="active-filter-chips" role="region" aria-label="적용된 키워드 필터">
+          {selectedCategories.length < VISIBLE_KEYWORD_CATEGORIES.length &&
+            VISIBLE_KEYWORD_CATEGORIES.filter((c) => !selectedCategories.includes(c.id)).map(
+              (c) => (
+                <button
+                  key={c.id}
+                  type="button"
+                  className="filter-chip"
+                  onClick={() => onToggleCategory(c.id)}
+                >
+                  <span>#{c.label} 제외됨</span>
+                  <X size={11} aria-hidden="true" />
+                </button>
+              )
+            )}
+          {keywordQuery.trim() && (
+            <button type="button" className="filter-chip" onClick={onClearKeywordQuery}>
+              <span>#검색: {keywordQuery.trim()}</span>
+              <X size={11} aria-hidden="true" />
+            </button>
+          )}
+          <button type="button" className="ctrl-btn" onClick={onResetAnalysisFilter}>
+            필터 초기화
+          </button>
+        </div>
+      )}
+
       <div className="analysis-scope-bar analysis-toolbar">
         <div className="controls-group">
           <YearNavigator
@@ -439,9 +578,12 @@ export function AnalysisView({
               graph={graph}
               isSelected={graph.id === activeGraphId}
               canRemove={graphs.length > 1}
+              isMobile={axis === 'mobile'}
               targetYear={targetYear}
-              weeks={weeks}
-              monthStarts={monthStarts}
+              fullGrid={fullGrid}
+              firstHalfGrid={firstHalfGrid}
+              secondHalfGrid={secondHalfGrid}
+              grassDisplay={grassDisplay}
               scopedRecords={scopedRecords}
               onSelect={() => onSelectGraph(graph.id)}
               onRemove={() => onRemoveGraph(graph.id)}

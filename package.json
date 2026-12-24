@@ -14,6 +14,7 @@
     "data:watch": "node scripts/sync-data-branch.mjs --watch --interval=60 --push"
   },
   "dependencies": {
+    "fflate": "^0.8.4",
     "lucide-react": "^0.460.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"

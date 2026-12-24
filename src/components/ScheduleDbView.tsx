@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import { ExternalLink } from 'lucide-react';
+import { ArrowUpDown, ExternalLink, X } from 'lucide-react';
 import type { HomeShoppingChannel } from '../data/channels';
 import type { ChannelDailySchedule } from '../types/schedule';
 import type { FilterState, SortOrder, VisibleColumns } from '../types/settings';
@@ -12,6 +12,8 @@ interface ScheduleDbViewProps {
   filter: FilterState;
   sortOrder: SortOrder;
   visibleColumns: VisibleColumns;
+  onChangeFilter: (patch: Partial<FilterState>) => void;
+  onToggleSortOrder: () => void;
   onResetFilter: () => void;
 }
 
@@ -35,6 +37,8 @@ export function ScheduleDbView({
   filter,
   sortOrder,
   visibleColumns,
+  onChangeFilter,
+  onToggleSortOrder,
   onResetFilter,
 }: ScheduleDbViewProps) {
   const isFiltered = Boolean(
@@ -109,11 +113,68 @@ export function ScheduleDbView({
 
   return (
     <div className="main-inner main-inner-flush">
+      {isFiltered && (
+        <div className="active-filter-chips active-filter-chips-flush" role="region" aria-label="적용된 필터">
+          {filter.query.trim() && (
+            <button
+              type="button"
+              className="filter-chip"
+              onClick={() => onChangeFilter({ query: '' })}
+            >
+              <span>#검색: {filter.query.trim()}</span>
+              <X size={11} aria-hidden="true" />
+            </button>
+          )}
+          {filter.onlyRepresentative && (
+            <button
+              type="button"
+              className="filter-chip"
+              onClick={() => onChangeFilter({ onlyRepresentative: false })}
+            >
+              <span>#대표 상품만</span>
+              <X size={11} aria-hidden="true" />
+            </button>
+          )}
+          {(filter.priceMin !== null || filter.priceMax !== null) && (
+            <button
+              type="button"
+              className="filter-chip"
+              onClick={() => onChangeFilter({ priceMin: null, priceMax: null })}
+            >
+              <span>
+                #가격: {filter.priceMin !== null ? `${filter.priceMin.toLocaleString()}원` : '0원'} ~{' '}
+                {filter.priceMax !== null ? `${filter.priceMax.toLocaleString()}원` : '제한 없음'}
+              </span>
+              <X size={11} aria-hidden="true" />
+            </button>
+          )}
+          <span className="badge">{filteredItems.length}건 표시</span>
+          <button type="button" className="ctrl-btn" onClick={onResetFilter}>
+            모두 해제
+          </button>
+        </div>
+      )}
+
       <section className="table-card">
         <table className="data-table schedule-table sticky-table">
           <thead>
             <tr>
-              {visibleColumns.time && <th style={{ width: '112px' }}>방송시간</th>}
+              {visibleColumns.time && (
+                <th
+                  style={{ width: '112px' }}
+                  aria-sort={sortOrder === 'asc' ? 'ascending' : 'descending'}
+                >
+                  <button
+                    type="button"
+                    className="th-sort-btn"
+                    title="방송시간 정렬 전환"
+                    onClick={onToggleSortOrder}
+                  >
+                    <span>방송시간</span>
+                    <ArrowUpDown size={12} aria-hidden="true" />
+                  </button>
+                </th>
+              )}
               {visibleColumns.brand && <th style={{ width: '110px' }}>브랜드</th>}
               <th>상품명</th>
               {visibleColumns.category && <th style={{ width: '96px' }}>카테고리</th>}

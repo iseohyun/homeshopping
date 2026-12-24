@@ -4,14 +4,36 @@ import {
   type KeywordCategory,
   type KeywordRankItem,
 } from '../types/keyword';
-import { type AppSettings, type FontSizeId, THEME_OPTIONS, type ThemeId } from '../types/settings';
+import {
+  ACCENT_OPTIONS,
+  type AccentId,
+  type AppSettings,
+  COLUMN_OPTIONS,
+  type CustomThemeColors,
+  FONT_FAMILY_OPTIONS,
+  type FontFamilyId,
+  type GrassDisplaySettings,
+  type RailSide,
+  type SortOrder,
+  THEME_OPTIONS,
+  type ThemeId,
+  type VisibleColumns,
+} from '../types/settings';
+import { contrastRatio, fixCustomThemeContrast, isDarkHex } from '../utils/themeCore';
 
 interface SettingsViewProps {
   settings: AppSettings;
   rankedKeywords: KeywordRankItem[];
   keywordsLoading: boolean;
   onChangeTheme: (theme: ThemeId) => void;
-  onChangeFontSize: (fontSize: FontSizeId) => void;
+  onChangeCustomTheme: (next: CustomThemeColors) => void;
+  onChangeFontScale: (nextScale: number) => void;
+  onChangeFontFamily: (fontFamily: FontFamilyId) => void;
+  onChangeRailSide: (railSide: RailSide) => void;
+  onChangeAccent: (accent: AccentId) => void;
+  onChangeGrassDisplay: (patch: Partial<GrassDisplaySettings>) => void;
+  onChangeSortOrder: (sortOrder: SortOrder) => void;
+  onToggleColumn: (key: keyof VisibleColumns) => void;
   onChangeKeywordCategory: (word: string, category: KeywordCategory) => void;
   onResetKeywordOverrides: () => void;
   onResetSettings: () => void;
@@ -20,15 +42,24 @@ interface SettingsViewProps {
 type FilterTab = 'all' | KeywordCategory | 'overridden';
 
 /**
- * SPEC 3.2 — WebApp Common GUI 전체 설정 페이지
- * 헤더 탭에는 올리지 않고, 화면별 설정 맨 아래 줄의 「상세」 링크로만 진입한다.
+ * SPEC 3.2 — WebApp Common GUI v0.8.0 전체 설정 페이지
+ * - 보조 페이지 중복 <h1> 금지 (헤더 제목으로 표시)
+ * - 번호·border 없는 접기/펼치기 섹션(<details class="set-group" open>)
+ * - 기본세팅(테마 12종·글자 크기 중첩·글꼴·레일 위치·강조색) -> 잔디·편성표 세팅 -> 키워드 분류 -> 기타
  */
 export function SettingsView({
   settings,
   rankedKeywords,
   keywordsLoading,
   onChangeTheme,
-  onChangeFontSize,
+  onChangeCustomTheme,
+  onChangeFontScale,
+  onChangeFontFamily,
+  onChangeRailSide,
+  onChangeAccent,
+  onChangeGrassDisplay,
+  onChangeSortOrder,
+  onToggleColumn,
   onChangeKeywordCategory,
   onResetKeywordOverrides,
   onResetSettings,
@@ -60,223 +91,446 @@ export function SettingsView({
     setNewWord('');
   };
 
+  const ct = settings.customTheme;
+  const crText = contrastRatio(ct.bg, ct.fg);
+  const crAccent = contrastRatio(ct.bg, ct.accent);
+  const lowContrast = crText < 4.5 || crAccent < 3;
+  const customRing = isDarkHex(ct.bg) ? '#141615' : '#ffffff';
+  const fontPct = Math.round((settings.fontScale || 1) * 100);
+
   return (
-    <div className="prose-container">
-      <h1 className="page-heading">전체 설정</h1>
-      <p className="page-lead">
-        어느 화면에서나 똑같이 적용되는 앱 전역 설정입니다. 변경한 값은 이 브라우저에 자동 저장됩니다.
-      </p>
+    <div className="prose-container settings-page">
+      {/* 1. 기본세팅 */}
+      <details className="set-group" id="settings-basic" open>
+        <summary className="set-group-title">기본세팅</summary>
+        <div className="set-group-body">
+          <div className="topic-row">
+            <div className="topic-label">테마세팅</div>
+            <div className="controls-line theme-grid">
+              {THEME_OPTIONS.map((opt) => (
+                <button
+                  key={opt.id}
+                  type="button"
+                  data-theme={opt.id}
+                  className="theme-choice"
+                  aria-pressed={settings.theme === opt.id}
+                  title={opt.label}
+                  onClick={() => onChangeTheme(opt.id)}
+                >
+                  <span
+                    className="theme-icon"
+                    data-theme-icon={opt.id}
+                    style={
+                      opt.id === 'custom'
+                        ? ({
+                            '--theme-ring': customRing,
+                            '--theme-core': ct.accent,
+                          } as React.CSSProperties)
+                        : undefined
+                    }
+                    aria-hidden="true"
+                  />
+                  <span className="theme-name">{opt.label}</span>
+                </button>
+              ))}
+            </div>
+          </div>
 
-      <section className="card-box" id="settings-theme">
-        <h2>테마</h2>
-        <div className="topic-row">
-          <div className="topic-label">테마</div>
-          <div className="controls-line">
-            {THEME_OPTIONS.map((opt) => (
+          {settings.theme === 'custom' && (
+            <div className="custom-theme-box">
+              <div className="ct-pickers">
+                <label>
+                  <span>바탕</span>
+                  <input
+                    type="color"
+                    value={ct.bg}
+                    onChange={(e) => onChangeCustomTheme({ ...ct, bg: e.target.value })}
+                  />
+                </label>
+                <label>
+                  <span>글자</span>
+                  <input
+                    type="color"
+                    value={ct.fg}
+                    onChange={(e) => onChangeCustomTheme({ ...ct, fg: e.target.value })}
+                  />
+                </label>
+                <label>
+                  <span>강조</span>
+                  <input
+                    type="color"
+                    value={ct.accent}
+                    onChange={(e) => onChangeCustomTheme({ ...ct, accent: e.target.value })}
+                  />
+                </label>
+              </div>
+              {lowContrast ? (
+                <div className="ct-warn">
+                  <span>
+                    대비가 낮습니다 (글자 {crText.toFixed(1)}:1 · 강조 {crAccent.toFixed(1)}:1)
+                  </span>
+                  <button
+                    type="button"
+                    className="ctrl-btn"
+                    onClick={() => onChangeCustomTheme(fixCustomThemeContrast(ct))}
+                  >
+                    대비 맞추기
+                  </button>
+                </div>
+              ) : (
+                <div className="ct-ok">
+                  대비 양호 (글자 {crText.toFixed(1)}:1 · 강조 {crAccent.toFixed(1)}:1)
+                </div>
+              )}
+            </div>
+          )}
+
+          <div className="topic-row">
+            <div className="topic-label">글자 크기</div>
+            <div className="controls-line">
               <button
-                key={opt.id}
                 type="button"
-                className="theme-choice"
-                aria-pressed={settings.theme === opt.id}
-                title={opt.label}
-                onClick={() => onChangeTheme(opt.id)}
+                className="ctrl-btn"
+                disabled={settings.fontScale <= 0.71}
+                onClick={() =>
+                  onChangeFontScale(Math.max(0.7, Math.round((settings.fontScale - 0.1) * 10) / 10))
+                }
               >
-                <span className="theme-icon" data-theme-icon={opt.id} aria-hidden="true" />
-                <span className="theme-name">{opt.label}</span>
+                더 작게
               </button>
-            ))}
+              <button
+                type="button"
+                className={`ctrl-btn ${fontPct === 100 ? 'is-active' : ''}`}
+                aria-pressed={fontPct === 100}
+                onClick={() => onChangeFontScale(1)}
+              >
+                기본크기
+              </button>
+              <button
+                type="button"
+                className="ctrl-btn"
+                disabled={settings.fontScale >= 1.59}
+                onClick={() =>
+                  onChangeFontScale(Math.min(1.6, Math.round((settings.fontScale + 0.1) * 10) / 10))
+                }
+              >
+                더 크게
+              </button>
+              <span className="badge font-scale-badge">{fontPct}%</span>
+            </div>
+          </div>
+
+          <div className="topic-row">
+            <div className="topic-label">글꼴 세팅</div>
+            <div className="controls-line">
+              {FONT_FAMILY_OPTIONS.map((opt) => (
+                <button
+                  key={opt.id}
+                  type="button"
+                  className={`ctrl-btn ${settings.fontFamily === opt.id ? 'is-active' : ''}`}
+                  aria-pressed={settings.fontFamily === opt.id}
+                  onClick={() => onChangeFontFamily(opt.id)}
+                >
+                  {opt.label}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="topic-row">
+            <div className="topic-label">레일 위치</div>
+            <div className="controls-line">
+              {(
+                [
+                  ['left', '왼쪽'],
+                  ['right', '오른쪽'],
+                ] as Array<[RailSide, string]>
+              ).map(([side, label]) => (
+                <button
+                  key={side}
+                  type="button"
+                  data-railside={side}
+                  className={`ctrl-btn ${settings.railSide === side ? 'is-active' : ''}`}
+                  aria-pressed={settings.railSide === side}
+                  onClick={() => onChangeRailSide(side)}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="topic-row">
+            <div className="topic-label">강조색</div>
+            <div className="controls-line">
+              {ACCENT_OPTIONS.map((opt) => (
+                <button
+                  key={opt.id}
+                  type="button"
+                  className={`ctrl-btn accent-choice-btn ${settings.accent === opt.id ? 'is-active' : ''}`}
+                  aria-pressed={settings.accent === opt.id}
+                  onClick={() => onChangeAccent(opt.id)}
+                >
+                  {opt.hex && (
+                    <span
+                      className="accent-dot"
+                      style={{ backgroundColor: opt.hex }}
+                      aria-hidden="true"
+                    />
+                  )}
+                  <span>{opt.label}</span>
+                </button>
+              ))}
+            </div>
           </div>
         </div>
-      </section>
+      </details>
 
-      <section className="card-box" id="settings-font">
-        <h2>글자 크기</h2>
-        <div className="topic-row">
-          <div className="topic-label">크기</div>
-          <div className="controls-line">
-            {(
-              [
-                ['small', '작게'],
-                ['normal', '보통'],
-                ['large', '크게'],
-              ] as Array<[FontSizeId, string]>
-            ).map(([id, label]) => (
+      {/* 2. 잔디 · 편성표 세팅 (상단 화면별 설정과 양방향 동기화) */}
+      <details className="set-group" id="settings-view" open>
+        <summary className="set-group-title">잔디 · 편성표 세팅</summary>
+        <div className="set-group-body">
+          <div className="topic-row">
+            <div className="topic-label">잔디 표시</div>
+            <div className="controls-line">
               <button
-                key={id}
                 type="button"
-                className={`ctrl-btn ${settings.fontSize === id ? 'is-active' : ''}`}
-                aria-pressed={settings.fontSize === id}
-                onClick={() => onChangeFontSize(id)}
+                className={`ctrl-btn ${settings.grassDisplay.showDow ? 'is-active' : ''}`}
+                aria-pressed={settings.grassDisplay.showDow}
+                onClick={() => onChangeGrassDisplay({ showDow: !settings.grassDisplay.showDow })}
               >
-                {label}
+                요일표시
               </button>
-            ))}
+              <button
+                type="button"
+                className={`ctrl-btn ${settings.grassDisplay.showMonthUnit ? 'is-active' : ''}`}
+                aria-pressed={settings.grassDisplay.showMonthUnit}
+                title="체크 해제 시 월 라벨을 숫자만(6월 → 6) 표시합니다"
+                onClick={() =>
+                  onChangeGrassDisplay({ showMonthUnit: !settings.grassDisplay.showMonthUnit })
+                }
+              >
+                월 표시
+              </button>
+              <button
+                type="button"
+                className={`ctrl-btn ${settings.grassDisplay.showHolidays ? 'is-active' : ''}`}
+                aria-pressed={settings.grassDisplay.showHolidays}
+                onClick={() =>
+                  onChangeGrassDisplay({ showHolidays: !settings.grassDisplay.showHolidays })
+                }
+              >
+                휴일표시
+              </button>
+            </div>
+          </div>
+
+          <div className="topic-row">
+            <div className="topic-label">편성표 정렬</div>
+            <div className="controls-line">
+              {(
+                [
+                  ['asc', '시간순 (오래된순)'],
+                  ['desc', '역순 (최신순)'],
+                ] as Array<[SortOrder, string]>
+              ).map(([id, label]) => (
+                <button
+                  key={id}
+                  type="button"
+                  className={`ctrl-btn ${settings.sortOrder === id ? 'is-active' : ''}`}
+                  aria-pressed={settings.sortOrder === id}
+                  onClick={() => onChangeSortOrder(id)}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="topic-row">
+            <div className="topic-label">표시 열</div>
+            <div className="controls-line">
+              {COLUMN_OPTIONS.map((col) => (
+                <button
+                  key={col.key}
+                  type="button"
+                  className={`ctrl-btn ${settings.visibleColumns[col.key] ? 'is-active' : ''}`}
+                  aria-pressed={settings.visibleColumns[col.key]}
+                  onClick={() => onToggleColumn(col.key)}
+                >
+                  {col.label}
+                </button>
+              ))}
+            </div>
           </div>
         </div>
-      </section>
+      </details>
 
-      <section className="card-box" id="settings-keywords">
-        <div className="section-head-inline" style={{ marginBottom: '8px' }}>
-          <h2>키워드 분류 설정 (AI 초기 분류 · 사용자 변경)</h2>
-          {overrideCount > 0 && (
-            <button type="button" className="ctrl-btn" onClick={onResetKeywordOverrides}>
-              AI 기본값으로 복원 ({overrideCount}건)
+      {/* 3. 키워드 분류 설정 */}
+      <details className="set-group" id="settings-keywords" open>
+        <summary className="set-group-title">키워드 분류 설정</summary>
+        <div className="set-group-body">
+          <div className="section-head-inline" style={{ marginBottom: '8px' }}>
+            <p style={{ margin: 0, fontSize: '0.84rem', color: 'var(--muted)' }}>
+              기본적으로 AI 규칙이 키워드를 <strong>상품 · 브랜드 · 일반 단어 · 제외</strong>로 분류합니다.
+            </p>
+            {overrideCount > 0 && (
+              <button type="button" className="ctrl-btn" onClick={onResetKeywordOverrides}>
+                AI 기본값으로 복원 ({overrideCount}건)
+              </button>
+            )}
+          </div>
+
+          <div className="kw-settings-add">
+            <input
+              type="text"
+              className="kw-custom-input"
+              value={newWord}
+              onChange={(e) => setNewWord(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter') {
+                  e.preventDefault();
+                  handleAddCustomRule();
+                }
+              }}
+              placeholder="단어 직접 입력 (예: 캐시미어, 900원, 달바)"
+            />
+            <select
+              className="kw-settings-select"
+              value={newCategory}
+              onChange={(e) => setNewCategory(e.target.value as KeywordCategory)}
+              aria-label="분류 선택"
+            >
+              {ALL_KEYWORD_CATEGORIES.map((c) => (
+                <option key={c.id} value={c.id}>
+                  {c.label}
+                </option>
+              ))}
+            </select>
+            <button type="button" className="ctrl-btn is-active" onClick={handleAddCustomRule}>
+              분류 지정
             </button>
+          </div>
+
+          <div className="kw-settings-controls">
+            <input
+              type="text"
+              className="kw-custom-input"
+              value={kwSearch}
+              onChange={(e) => {
+                setKwSearch(e.target.value);
+                setKwLimit(40);
+              }}
+              placeholder="추출된 키워드 검색…"
+            />
+            <div className="controls-group">
+              {(
+                [
+                  ['all', '전체'],
+                  ['product', '상품'],
+                  ['brand', '브랜드'],
+                  ['general', '일반 단어'],
+                  ['excluded', '제외'],
+                  ['overridden', `변경됨 (${overrideCount})`],
+                ] as Array<[FilterTab, string]>
+              ).map(([id, label]) => (
+                <button
+                  key={id}
+                  type="button"
+                  className={`ctrl-btn ${kwTab === id ? 'is-active' : ''}`}
+                  onClick={() => {
+                    setKwTab(id);
+                    setKwLimit(40);
+                  }}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {keywordsLoading ? (
+            <p style={{ margin: '12px 0 0', color: 'var(--muted)', fontSize: '0.84rem' }}>
+              키워드 목록을 불러오는 중입니다…
+            </p>
+          ) : visibleKeywords.length === 0 ? (
+            <p style={{ margin: '12px 0 0', color: 'var(--muted)', fontSize: '0.84rem' }}>
+              조건에 맞는 키워드가 없습니다.
+            </p>
+          ) : (
+            <>
+              <div className="kw-settings-table-wrap">
+                <table className="data-table sticky-table">
+                  <thead>
+                    <tr>
+                      <th>키워드</th>
+                      <th style={{ width: '68px', textAlign: 'right' }}>빈도</th>
+                      <th style={{ width: '260px' }}>분류 선택</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {visibleKeywords.map((item) => (
+                      <tr key={item.word}>
+                        <td>
+                          <strong>{item.word}</strong>
+                          {item.isOverridden && (
+                            <span className="badge" style={{ marginLeft: '6px' }}>
+                              사용자 지정
+                            </span>
+                          )}
+                        </td>
+                        <td style={{ textAlign: 'right', color: 'var(--muted)' }}>{item.count}</td>
+                        <td>
+                          <div className="kw-cat-btn-group">
+                            {ALL_KEYWORD_CATEGORIES.map((cat) => (
+                              <button
+                                key={cat.id}
+                                type="button"
+                                className={`ctrl-btn kw-cat-mini-btn ${item.category === cat.id ? 'is-active' : ''}`}
+                                aria-pressed={item.category === cat.id}
+                                onClick={() => onChangeKeywordCategory(item.word, cat.id)}
+                              >
+                                {cat.label}
+                              </button>
+                            ))}
+                          </div>
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+
+              {filteredKeywords.length > visibleKeywords.length && (
+                <div style={{ marginTop: '10px', textAlign: 'center' }}>
+                  <button
+                    type="button"
+                    className="ctrl-btn"
+                    onClick={() => setKwLimit((prev) => prev + 40)}
+                  >
+                    + 40개 더 보기 (남은 {filteredKeywords.length - visibleKeywords.length}개)
+                  </button>
+                </div>
+              )}
+            </>
           )}
         </div>
-        <p style={{ marginTop: 0, fontSize: '0.84rem', color: 'var(--muted)' }}>
-          기본적으로 AI 규칙이 키워드를 <strong>상품 · 브랜드 · 일반 단어 · 제외</strong>로 분류합니다.
-          아래에서 원하는 단어의 분류를 직접 바꿀 수 있습니다.
-        </p>
+      </details>
 
-        {/* 직접 단어 추가·분류 지정 */}
-        <div className="kw-settings-add">
-          <input
-            type="text"
-            className="kw-custom-input"
-            value={newWord}
-            onChange={(e) => setNewWord(e.target.value)}
-            onKeyDown={(e) => {
-              if (e.key === 'Enter') {
-                e.preventDefault();
-                handleAddCustomRule();
-              }
-            }}
-            placeholder="단어 직접 입력 (예: 캐시미어, 900원, 달바)"
-          />
-          <select
-            className="kw-settings-select"
-            value={newCategory}
-            onChange={(e) => setNewCategory(e.target.value as KeywordCategory)}
-            aria-label="분류 선택"
-          >
-            {ALL_KEYWORD_CATEGORIES.map((c) => (
-              <option key={c.id} value={c.id}>
-                {c.label}
-              </option>
-            ))}
-          </select>
-          <button type="button" className="ctrl-btn is-active" onClick={handleAddCustomRule}>
-            분류 지정
-          </button>
-        </div>
-
-        {/* 검색 및 분류 탭 */}
-        <div className="kw-settings-controls">
-          <input
-            type="text"
-            className="kw-custom-input"
-            value={kwSearch}
-            onChange={(e) => {
-              setKwSearch(e.target.value);
-              setKwLimit(40);
-            }}
-            placeholder="추출된 키워드 검색…"
-          />
-          <div className="controls-group">
-            {(
-              [
-                ['all', '전체'],
-                ['product', '상품'],
-                ['brand', '브랜드'],
-                ['general', '일반 단어'],
-                ['excluded', '제외'],
-                ['overridden', `변경됨 (${overrideCount})`],
-              ] as Array<[FilterTab, string]>
-            ).map(([id, label]) => (
-              <button
-                key={id}
-                type="button"
-                className={`ctrl-btn ${kwTab === id ? 'is-active' : ''}`}
-                onClick={() => {
-                  setKwTab(id);
-                  setKwLimit(40);
-                }}
-              >
-                {label}
+      {/* 4. 기타 */}
+      <details className="set-group" id="settings-reset" open>
+        <summary className="set-group-title">기타</summary>
+        <div className="set-group-body">
+          <div className="topic-row">
+            <div className="topic-label">되돌리기</div>
+            <div className="controls-line">
+              <button type="button" className="ctrl-btn" onClick={onResetSettings}>
+                설정 기본값으로
               </button>
-            ))}
-          </div>
-        </div>
-
-        {keywordsLoading ? (
-          <p style={{ margin: '12px 0 0', color: 'var(--muted)', fontSize: '0.84rem' }}>
-            키워드 목록을 불러오는 중입니다…
-          </p>
-        ) : visibleKeywords.length === 0 ? (
-          <p style={{ margin: '12px 0 0', color: 'var(--muted)', fontSize: '0.84rem' }}>
-            조건에 맞는 키워드가 없습니다.
-          </p>
-        ) : (
-          <>
-            <div className="kw-settings-table-wrap">
-              <table className="data-table sticky-table">
-                <thead>
-                  <tr>
-                    <th>키워드</th>
-                    <th style={{ width: '68px', textAlign: 'right' }}>빈도</th>
-                    <th style={{ width: '260px' }}>분류 선택</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {visibleKeywords.map((item) => (
-                    <tr key={item.word}>
-                      <td>
-                        <strong>{item.word}</strong>
-                        {item.isOverridden && (
-                          <span className="badge" style={{ marginLeft: '6px' }}>
-                            사용자 지정
-                          </span>
-                        )}
-                      </td>
-                      <td style={{ textAlign: 'right', color: 'var(--muted)' }}>{item.count}</td>
-                      <td>
-                        <div className="kw-cat-btn-group">
-                          {ALL_KEYWORD_CATEGORIES.map((cat) => (
-                            <button
-                              key={cat.id}
-                              type="button"
-                              className={`ctrl-btn kw-cat-mini-btn ${item.category === cat.id ? 'is-active' : ''}`}
-                              aria-pressed={item.category === cat.id}
-                              onClick={() => onChangeKeywordCategory(item.word, cat.id)}
-                            >
-                              {cat.label}
-                            </button>
-                          ))}
-                        </div>
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
             </div>
-
-            {filteredKeywords.length > visibleKeywords.length && (
-              <div style={{ marginTop: '10px', textAlign: 'center' }}>
-                <button
-                  type="button"
-                  className="ctrl-btn"
-                  onClick={() => setKwLimit((prev) => prev + 40)}
-                >
-                  + 40개 더 보기 (남은 {filteredKeywords.length - visibleKeywords.length}개)
-                </button>
-              </div>
-            )}
-          </>
-        )}
-      </section>
-
-      <section className="card-box" id="settings-reset">
-        <h2>되돌리기</h2>
-        <div className="topic-row">
-          <div className="topic-label">초기화</div>
-          <div className="controls-line">
-            <button type="button" className="ctrl-btn" onClick={onResetSettings}>
-              모든 설정 기본값으로 되돌리기
-            </button>
           </div>
         </div>
-      </section>
+      </details>
     </div>
   );
 }

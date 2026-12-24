@@ -1,6 +1,6 @@
 # HomeShopping 구현 현황
 
-> 최종 수정: 2026-12-19 · 기준 설계서: [SPEC v0.1](spec/README.md)
+> 최종 수정: 2026-12-24 · 기준 설계서: [SPEC v0.1](spec/README.md)
 
 | 설계 절 | 기능 / 작업 | 상태 | 관련 파일 | 비고 |
 | :---: | --- | :---: | --- | --- |
@@ -13,3 +13,7 @@
 | SPEC 3.2 · 3.3 | Common GUI 헤더 필터(로그 자석 가격 범위)/설정(11종 `data-skin` 테마 · 확장 표시열 8종) · Sticky 표 헤더 | 완료 | `src/App.tsx`, `src/components/ScheduleDbView.tsx`, `src/components/PriceRangeSlider.tsx`, `src/components/SettingsView.tsx` | 상단 요약 지면 제거, `data-skin` 테마 수정, 생략 열 추가 토글, 로그 스케일 5단위 자석 가격 바 |
 | SPEC 3.4 | 레일 `분석` 페이지 (AI 키워드 3분류 · 사이드바 접기/펼치기 순위 · `Ctrl` 복수 선택 · 다중 잔디그래프) | 완료 | `src/utils/keywordClassifier.ts`, `src/hooks/useAnalysisData.ts`, `src/components/AnalysisSidebar.tsx`, `src/components/AnalysisView.tsx`, `src/components/SettingsView.tsx` | 노이즈(가격·성별·홍보어) 자동 제외, `상품`/`브랜드`/`일반 단어` AI 분류 + 설정 편집, 필터 복수 선택, 사이드바 20+10개 페이징·직접 입력, 다중 잔디그래프 하이라이트 |
 | SPEC 2.5 · 4.2 | 수집 중 실시간 반영 파이프라인 (로컬 폴링 · 채널별 원자적 체크포인트 · 독립 `data` 브랜치 증분 동기화) | 완료 | `src/utils/dataSource.ts`, `src/App.tsx`, `src/components/AnalysisView.tsx`, `src/components/InfoView.tsx`, `scripts/lib/data-store.mjs`, `scripts/sync-data-branch.mjs` | 로컬 5초/원격 30초 폴링 + `AnalysisView` 증분 캐시 + GitHub Raw `data` 브랜치 우선 조회 및 `./data` 자동 폴백 |
+| SPEC 3.4 | 분석 > `다운로드` 탭 (쇼핑몰 복수선택 · 기간 · 표준/전체 필드 · CSV/JSON/ZIP/엑셀 2종 · 사전 통합캐시) 및 수집데이터 Cross-Origin 다운로드 수정 | 완료 | `src/components/DownloadDataView.tsx`, `src/utils/exportData.ts`, `src/utils/xlsxBuilder.ts`, `src/components/CollectionDataView.tsx`, `src/App.tsx`, `src/styles/app.css` | `fflate` 스트리밍 ZIP 및 경량 OOXML `.xlsx`(통합 1시트 / 쇼핑몰별 시트), 진행률·취소, `analysis-cache.json` 스트리밍 다운로드, 기존 `JSON`/`index.json`/`crawl-history.json` Blob 저장 수정 |
+| SPEC 3.4 | 분석 > `수집데이터` 최상단 수집량 추이 그래프 (`CollectionTrendChart`) | 완료 | `src/components/CollectionTrendChart.tsx`, `src/components/CollectionDataView.tsx`, `src/App.tsx`, `src/styles/app.css` | 기본 가로축 **수집일(`scanned_at`) 기준**(+ `방송일 기준` 전환), 세로축(`상품 건수`·`파일 수`·`용량`), 합산/쇼핑몰별 누적 막대, 쇼핑몰 복수선택(기본 전체)·검색어 필터, 기간 길이(7일·한달=`일` / 1년·전체=`월·주·일`) 및 `◀ ▶` 기간 이동 |
+| SPEC 3.2 | WebApp Common GUI `v0.8.0` 전체 동기화 (2안) | 완료 | `.agents/rules/common-gui.md`, `src/styles/tokens.css`, `src/styles/shell.css`, `src/styles/theme-icon.css`, `src/App.tsx`, `src/components/SettingsView.tsx`, `src/components/InfoView.tsx`, `src/components/AnalysisView.tsx`, `src/utils/themeCore.ts`, `src/utils/versionSync.ts`, `src/utils/koreanHolidays.ts`, `index.html` | 공유 파일 최신화, 레일 홈/하단 3종/좌우 위치, 레일별 서랍 고정(`Pin`)·드래그 리사이저·모바일 스와이프, 테마 12종(사용자 3색+대비), 글자크기 중첩·글꼴·강조색, 잔디 표시 3종+반년 분할, QnA 기본/오픈소스 2열 표, Anti-FOUC/자가치유 오류 경계/자동·수동 버전 동기화, `check-app.mjs` 오류 0·주의 0, `cg-contract.mjs` 15/15 통과 |
+| SPEC 2.5 | 어댑터 4종 연관상품 정식 추출·`raw` 정리 + 일일 자동 수집 수정 | 완료 | `scripts/adapters/base.mjs`, `scripts/adapters/hmall.mjs`, `scripts/adapters/ns.mjs`, `scripts/adapters/lotte.mjs`, `scripts/adapters/gongyoung.mjs`, `scripts/migrate-clean-raw.mjs`, `scripts/crawl-schedules.mjs`, `.github/workflows/daily-crawl.yml` | HMALL·NS 연관상품 +63,176건 추출, 중복·빈 키 정리(`>32k` 0건 · 빈 상품명 0건), 사전 수집 미래 편성표 당일 자동 갱신, 매일 어제/오늘/내일 `--force` + `+2~+7일` 신규 수집 + 캐시 일체 빌드 |

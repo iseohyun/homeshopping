@@ -7,9 +7,14 @@ on:
   workflow_dispatch:
     inputs:
       target_date:
-        description: '수집 기준일 (YYYY-MM-DD, 비우면 오늘 KST)'
+        description: '수집 기준일 (YYYY-MM-DD, 비우면 어제·오늘·내일 강제 갱신 + 향후 7일 신규 수집)'
         required: false
         default: ''
+      force:
+        description: '지정 기준일 강제 재수집 여부'
+        type: boolean
+        required: false
+        default: true
 
 permissions:
   contents: write
@@ -46,14 +51,39 @@ jobs:
       - name: Run daily schedule crawler (KST)
         env:
           TARGET_DATE: ${{ github.event.inputs.target_date }}
+          FORCE_INPUT: ${{ github.event.inputs.force }}
         run: |
           if [ -n "$TARGET_DATE" ]; then
-            node scripts/crawl-schedules.mjs "$TARGET_DATE"
+            if [ "$FORCE_INPUT" = "true" ]; then
+              node scripts/crawl-schedules.mjs "$TARGET_DATE" --force
+            else
+              node scripts/crawl-schedules.mjs "$TARGET_DATE"
+            fi
           else
+            YESTERDAY=$(TZ=Asia/Seoul date -d "-1 day" +%Y-%m-%d)
             TODAY=$(TZ=Asia/Seoul date +%Y-%m-%d)
             TOMORROW=$(TZ=Asia/Seoul date -d "+1 day" +%Y-%m-%d)
-            node scripts/crawl-schedules.mjs "$TODAY"
-            node scripts/crawl-schedules.mjs "$TOMORROW"
+
+            # 어제(최종 확정본 보정) · 오늘(당일 확정본) · 내일(최신 편성)은 강제 갱신
+            node scripts/crawl-schedules.mjs "$YESTERDAY" --force
+            node scripts/crawl-schedules.mjs "$TODAY" --force
+            node scripts/crawl-schedules.mjs "$TOMORROW" --force
+
+            # +2일 ~ +7일은 미수집 미래 편성표만 신규 수집 (당일이 되면 위에서 확정본으로 자동 갱신)
+            for offset in 2 3 4 5 6 7; do
+              FUTURE_DATE=$(TZ=Asia/Seoul date -d "+${offset} day" +%Y-%m-%d)
+              node scripts/crawl-schedules.mjs "$FUTURE_DATE"
+            done
+          fi
+
+      - name: Rebuild analysis-cache.json when data changed
+        run: |
+          cd .data-branch
+          if [ -n "$(git status --porcelain)" ] || [ ! -f analysis-cache.json ]; then
+            cd ..
+            node scripts/build-analysis-cache.mjs
+          else
+            echo "수집 데이터 변경이 없어 analysis-cache.json 빌드를 건너뜁니다."
           fi
 
       - name: Commit and push to data branch
@@ -66,6 +96,6 @@ jobs:
             echo "변경된 수집 데이터가 없습니다."
           else
             TODAY=$(TZ=Asia/Seoul date +%Y-%m-%d)
-            git commit -m "chore(data): daily schedule crawl ($TODAY 00:05 KST)"
+            git commit -m "chore(data): daily schedule crawl + cache ($TODAY KST)"
             git push origin data
           fi

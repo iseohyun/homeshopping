@@ -1,4 +1,4 @@
-/* WebApp Common GUI 토큰 · v0.6.4
+/* WebApp Common GUI 토큰 · v0.6.5
    컴포넌트는 색 값을 직접 쓰지 않고 아래 역할 이름만 쓴다. 뜻과 쓰이는 곳은 rules/screen.md 의 「색과 테마」「토큰 목록」.
    - 맨 위 :root            밝은 값이자 기본값
    - prefers-color-scheme   기기 설정이 어두울 때 (테마를 「시스템」으로 두었을 때)
@@ -11,6 +11,7 @@
 :root {
   --bg: #f5f6f5;
   --surface: #ffffff;
+  --paper: var(--surface);
   --sunken: #e9eceb;
   --line: #d5dad7;
   --fg: #1b1e1d;
@@ -25,6 +26,7 @@
 
   --font-body: 'IBM Plex Sans KR', 'Malgun Gothic', '맑은 고딕', system-ui, sans-serif;
   --font-mono: 'IBM Plex Mono', 'D2Coding', Consolas, monospace;
+  --font-scale: 1;
 
   --rail-w: 60px;
   --panel-w: 240px;
@@ -44,8 +46,11 @@
   --z-backdrop: 90;
   --z-drawer: 95;
 }
+@media (prefers-reduced-motion: reduce) {
+  :root { --t-fast: 0s; --t-base: 0s; --t-slow: 0s; }
+}
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
+  :root:not([data-theme="light"]):not([data-skin]) {
     --bg: #141615; --surface: #1c1f1e; --sunken: #0f1110; --line: #303533;
     --fg: #e8ebe9; --muted: #9aa39f; --active: #2c312f; --scrim: rgba(0, 0, 0, 0.6);
     --day-sun: #f0958d; --day-sat: #8fb4ef;

@@ -42,8 +42,22 @@ function parseCliArgs(argv) {
   return { dateStr: getKstDateString(dateArg), force, only };
 }
 
+function extractKstDate(iso) {
+  if (!iso) return null;
+  if (iso.endsWith('+09:00') && /^\d{4}-\d{2}-\d{2}/.test(iso)) {
+    return iso.slice(0, 10);
+  }
+  const ms = Date.parse(iso);
+  if (Number.isFinite(ms)) {
+    return new Date(ms + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+  }
+  const m = String(iso).match(/^(\d{4}-\d{2}-\d{2})/);
+  return m ? m[1] : null;
+}
+
 async function main() {
   const { dateStr, force, only } = parseCliArgs(process.argv.slice(2));
+  const todayKst = getKstDateString();
   const history = await loadHistory();
   const runSummary = {
     run_at: getKstIsoNow(),
@@ -74,11 +88,19 @@ async function main() {
         fileExists = true;
       } catch {}
       if (fileExists) {
-        console.log(
-          `  ↷ ${adapter.code.padEnd(10)} | 이미 스캔 완료 (${prev.scanned_at}, 방송 ${prev.total_broadcasts}건 / 상품 ${prev.total_items}건) — 건너뜀`
-        );
-        runSummary.skipped.push(adapter.code);
-        continue;
+        const scannedDate = extractKstDate(prev.scanned_at);
+        const isStalePreCollection = Boolean(scannedDate && scannedDate < dateStr && todayKst >= dateStr);
+        if (isStalePreCollection) {
+          console.log(
+            `  ↻ ${adapter.code.padEnd(10)} | 사전 수집본(${scannedDate}) → 확정 편성표 자동 갱신`
+          );
+        } else {
+          console.log(
+            `  ↷ ${adapter.code.padEnd(10)} | 이미 스캔 완료 (${prev.scanned_at}, 방송 ${prev.total_broadcasts}건 / 상품 ${prev.total_items}건) — 건너뜀`
+          );
+          runSummary.skipped.push(adapter.code);
+          continue;
+        }
       }
     }
 
@@ -135,9 +157,9 @@ async function main() {
 
   if (runSummary.scanned.length > 0 || runSummary.failed.length > 0) {
     history.runs.unshift(runSummary);
+    await saveHistory(history);
+    await rebuildIndex(ADAPTERS);
   }
-  await saveHistory(history);
-  await rebuildIndex(ADAPTERS);
   console.log(
     `[Done] 스캔 ${runSummary.scanned.length}건 · 스킵 ${runSummary.skipped.length}건 · 실패 ${runSummary.failed.length}건 (기록: public/data/crawl-history.json)`
   );

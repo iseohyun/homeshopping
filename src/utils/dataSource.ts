@@ -39,6 +39,10 @@ export function getChannelScheduleUrl(
   return `${base}/${channelCode}/${dateStr}.json`;
 }
 
+export function getAnalysisCacheUrl(mode: DataSourceMode): string {
+  return `${getDataBaseUrl(mode)}/analysis-cache.json`;
+}
+
 export function getPollIntervalMs(mode: DataSourceMode): number {
   return mode === 'local' ? 5000 : 30000;
 }
@@ -91,17 +95,42 @@ export async function fetchChannelSchedule(
   channelCode: string,
   dateStr: string,
   mode: DataSourceMode,
-  cacheKey?: string
+  cacheKey?: string,
+  signal?: AbortSignal
 ): Promise<ChannelDailySchedule> {
   const base = getDataBaseUrl(mode);
   const v = encodeURIComponent(cacheKey || BUILD_TAG);
   const res = await fetch(`${base}/${channelCode}/${dateStr}.json?v=${v}`, {
     cache: mode === 'local' ? 'no-store' : 'default',
+    signal,
   });
   if (!res.ok) {
     throw new Error(`데이터 로드 실패 (HTTP ${res.status})`);
   }
   return (await res.json()) as ChannelDailySchedule;
+}
+
+/**
+ * 특정 채널 + 날짜의 원본 JSON 바이트(Uint8Array)를 그대로 조회한다. (ZIP 원본 묶음용)
+ */
+export async function fetchChannelScheduleBytes(
+  channelCode: string,
+  dateStr: string,
+  mode: DataSourceMode,
+  cacheKey?: string,
+  signal?: AbortSignal
+): Promise<Uint8Array> {
+  const base = getDataBaseUrl(mode);
+  const v = encodeURIComponent(cacheKey || BUILD_TAG);
+  const res = await fetch(`${base}/${channelCode}/${dateStr}.json?v=${v}`, {
+    cache: mode === 'local' ? 'no-store' : 'default',
+    signal,
+  });
+  if (!res.ok) {
+    throw new Error(`원본 파일 로드 실패 (HTTP ${res.status})`);
+  }
+  const buf = await res.arrayBuffer();
+  return new Uint8Array(buf);
 }
 
 /**

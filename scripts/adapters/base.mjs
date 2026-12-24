@@ -65,3 +65,35 @@ export function absUrl(url, base) {
   if (/^https?:\/\//i.test(url)) return url;
   return base.replace(/\/$/, '') + (url.startsWith('/') ? url : '/' + url);
 }
+
+/**
+ * raw 객체에서 지정한 중복 중첩 키(omitKeys)와 null/빈 문자열 키를 재귀 정리한다.
+ * - 숫자 0, boolean false 등 의미 있는 원시값은 보존한다.
+ */
+export function cleanRawObject(obj, omitKeys = []) {
+  if (obj === null || obj === undefined) return null;
+  if (typeof obj !== 'object') return obj;
+  if (Array.isArray(obj)) {
+    return obj.map((v) => cleanRawObject(v, []));
+  }
+  const omitSet = omitKeys.length > 0 ? new Set(omitKeys) : null;
+  const out = {};
+  for (const [k, v] of Object.entries(obj)) {
+    if (omitSet && omitSet.has(k)) continue;
+    if (v === null || v === undefined || v === '') continue;
+    if (typeof v === 'object') {
+      if (Array.isArray(v)) {
+        if (v.length === 0) continue;
+        out[k] = v.map((el) => cleanRawObject(el, []));
+      } else {
+        const cleaned = cleanRawObject(v, []);
+        if (cleaned && Object.keys(cleaned).length > 0) {
+          out[k] = cleaned;
+        }
+      }
+    } else {
+      out[k] = v;
+    }
+  }
+  return out;
+}

@@ -3,14 +3,31 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="build" content="20261219v11" />
+    <meta name="build" content="20261224v5" />
     <meta
       name="description"
       content="국내 빅4(CJ온스타일·현대홈쇼핑·GS샵·롯데홈쇼핑)와 특화 홈쇼핑 3사(NS홈쇼핑·홈앤쇼핑·공영홈쇼핑)의 매일 방송 편성표·상품 정보 통합 크롤링 서비스"
     />
-    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#eceae4" />
-    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#161616" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1e2020" />
     <title>홈쇼핑 편성표 · HomeShopping</title>
+    <!-- Common GUI v0.8.0 Anti-FOUC: 첫 페인트 전 저장된 테마·글자크기 즉시 적용 -->
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('homeshopping_settings_v1');
+          if (!raw) return;
+          var s = JSON.parse(raw);
+          var r = document.documentElement;
+          var th = s && s.theme === 'stone' ? 'gray' : s && s.theme;
+          if (th && th !== 'system') r.setAttribute('data-skin', th);
+          if (s && typeof s.fontScale === 'number' && s.fontScale >= 0.7 && s.fontScale <= 1.6) {
+            r.style.setProperty('--font-scale', String(s.fontScale));
+            r.style.fontSize = Math.round(s.fontScale * 150) / 10 + 'px';
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
