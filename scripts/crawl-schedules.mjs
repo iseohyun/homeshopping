@@ -1,16 +1,17 @@
 /**
  * SPEC 2.5 — 탈부착형 어댑터 기반 홈쇼핑 일일 편성표 크롤러 오케스트레이터
  *
- * 사용법:
- *   node scripts/crawl-schedules.mjs                         # 오늘(KST) 기준 미스캔 채널만 수집
- *   node scripts/crawl-schedules.mjs 2026-12-19              # 지정 일자 미스캔 채널만 수집
- *   node scripts/crawl-schedules.mjs 2026-12-19 --force      # 이미 스캔한 기록이 있어도 강제 재수집
- *   node scripts/crawl-schedules.mjs --only=CJ,GS            # 특정 채널만 선택 수집
+ * 특징:
+ * - 수집 완성도 3단계(preview / partial / final) 자동 판정 및 기록
+ * - 미확정(preview / partial) 날짜는 방송일 당일·익일 실행 시 자동 재수집
+ * - 기존 파일이 있을 때 (start_time + product_id/product_name) 키 기반 Upsert 병합으로
+ *   중복은 제거하고 사라진 이전 시간대 방송은 보존
  *
- * 저장 위치:
- *   public/data/<CHANNEL_CODE>/<YYYY-MM-DD>.json  (누적 보관, 원본 raw 필드 포함)
- *   public/data/index.json                        (채널별 누적 날짜 역순 인덱스)
- *   public/data/crawl-history.json                (채널×일자별 스캔 시각·건수·어댑터 버전 기록)
+ * 사용법:
+ *   node scripts/crawl-schedules.mjs                         # 오늘(KST) 기준 미확정 채널 수집
+ *   node scripts/crawl-schedules.mjs 2026-12-24              # 지정 일자 미확정 채널 수집
+ *   node scripts/crawl-schedules.mjs 2026-12-24 --force      # final이어도 강제 재수집·병합
+ *   node scripts/crawl-schedules.mjs --only=CJ,GS            # 특정 채널만 선택 수집
  */
 
 import fs from 'node:fs/promises';
@@ -18,6 +19,7 @@ import path from 'node:path';
 import { ADAPTERS } from './adapters/index.mjs';
 import {
   DATA_DIR,
+  computeCompleteness,
   getKstDateString,
   getKstIsoNow,
   loadHistory,
@@ -42,17 +44,52 @@ function parseCliArgs(argv) {
   return { dateStr: getKstDateString(dateArg), force, only };
 }
 
-function extractKstDate(iso) {
-  if (!iso) return null;
-  if (iso.endsWith('+09:00') && /^\d{4}-\d{2}-\d{2}/.test(iso)) {
-    return iso.slice(0, 10);
+function itemMergeKey(item) {
+  const time = String(item.start_time || '').trim();
+  const pid = String(item.product_id || '').trim();
+  if (pid) return `${time}|id:${pid}`;
+  const pname = String(item.product_name || '').trim().toLowerCase();
+  return `${time}|nm:${pname}`;
+}
+
+/**
+ * 기존 수집 항목과 새로 수집한 항목을 키 기준으로 Upsert 병합(중복 제거 + 이전 시간대 보존)한다.
+ */
+function mergeScheduleItems(existingItems, incomingItems) {
+  if (!Array.isArray(existingItems) || existingItems.length === 0) {
+    return incomingItems;
   }
-  const ms = Date.parse(iso);
-  if (Number.isFinite(ms)) {
-    return new Date(ms + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+  const merged = new Map();
+  for (const it of existingItems) {
+    merged.set(itemMergeKey(it), it);
   }
-  const m = String(iso).match(/^(\d{4}-\d{2}-\d{2})/);
-  return m ? m[1] : null;
+  let added = 0;
+  let updated = 0;
+  for (const it of incomingItems) {
+    const k = itemMergeKey(it);
+    if (merged.has(k)) updated++;
+    else added++;
+    merged.set(k, it);
+  }
+  const list = [...merged.values()];
+  list.sort((a, b) => {
+    const t = String(a.start_time || '').localeCompare(String(b.start_time || ''));
+    if (t !== 0) return t;
+    const rep = Number(Boolean(b.is_representative)) - Number(Boolean(a.is_representative));
+    if (rep !== 0) return rep;
+    return String(a.broadcast_id || '').localeCompare(String(b.broadcast_id || ''));
+  });
+  return { items: list, added, updated, preserved: existingItems.length - updated };
+}
+
+async function readExistingItems(filePath) {
+  try {
+    const raw = await fs.readFile(filePath, 'utf-8');
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed.items) ? parsed.items : [];
+  } catch {
+    return [];
+  }
 }
 
 async function main() {
@@ -88,15 +125,17 @@ async function main() {
         fileExists = true;
       } catch {}
       if (fileExists) {
-        const scannedDate = extractKstDate(prev.scanned_at);
-        const isStalePreCollection = Boolean(scannedDate && scannedDate < dateStr && todayKst >= dateStr);
-        if (isStalePreCollection) {
+        const prevComp = prev.completeness || computeCompleteness(dateStr, prev.scanned_at);
+        const shouldRefresh =
+          prevComp !== 'final' &&
+          (todayKst > dateStr || (todayKst === dateStr && prevComp === 'preview'));
+        if (shouldRefresh) {
           console.log(
-            `  ↻ ${adapter.code.padEnd(10)} | 사전 수집본(${scannedDate}) → 확정 편성표 자동 갱신`
+            `  ↻ ${adapter.code.padEnd(10)} | 미확정(${prevComp}) → 재수집 및 중복 제거 병합`
           );
         } else {
           console.log(
-            `  ↷ ${adapter.code.padEnd(10)} | 이미 스캔 완료 (${prev.scanned_at}, 방송 ${prev.total_broadcasts}건 / 상품 ${prev.total_items}건) — 건너뜀`
+            `  ↷ ${adapter.code.padEnd(10)} | 이미 스캔 완료 [${prevComp}] (${prev.scanned_at}, 방송 ${prev.total_broadcasts}건 / 상품 ${prev.total_items}건) — 건너뜀`
           );
           runSummary.skipped.push(adapter.code);
           continue;
@@ -106,14 +145,33 @@ async function main() {
 
     const started = Date.now();
     try {
+      const existingItems = await readExistingItems(outPath);
       const result = await adapter.crawl(dateStr);
       const durationMs = Date.now() - started;
       const crawledAt = getKstIsoNow();
+      const completeness = computeCompleteness(dateStr, crawledAt);
+
+      let finalItems = result.items;
+      let mergeNote = '';
+      if (existingItems.length > 0) {
+        const merged = mergeScheduleItems(existingItems, result.items);
+        finalItems = merged.items;
+        mergeNote = ` [병합: +${merged.added} / 갱신 ${merged.updated} / 보존 ${merged.preserved}]`;
+      }
+
+      const totalBroadcasts = Math.max(
+        result.total_broadcasts || 0,
+        new Set(finalItems.filter((i) => i.is_representative).map((i) => i.start_time)).size
+      );
+
       const payload = {
         ...result,
         adapter_version: adapter.version,
         crawled_at: crawledAt,
-        total_items: result.items.length,
+        completeness,
+        total_broadcasts: totalBroadcasts,
+        total_items: finalItems.length,
+        items: finalItems,
       };
 
       await writeJsonAtomic(outPath, payload);
@@ -123,20 +181,26 @@ async function main() {
         channel_name: adapter.name,
         broadcast_date: dateStr,
         status: 'ok',
+        completeness,
         scanned_at: crawledAt,
         adapter_version: adapter.version,
         total_broadcasts: payload.total_broadcasts,
         total_items: payload.total_items,
         duration_ms: durationMs,
       };
-      runSummary.scanned.push({ code: adapter.code, items: payload.total_items, duration_ms: durationMs });
+      runSummary.scanned.push({
+        code: adapter.code,
+        items: payload.total_items,
+        completeness,
+        duration_ms: durationMs,
+      });
 
       // 채널 1건 완료 즉시 인덱스·이력 원자적 갱신 (프론트엔드 실시간 반영)
       await saveHistory(history);
       await rebuildIndex(ADAPTERS);
 
       console.log(
-        `  ✓ ${adapter.code.padEnd(10)} | v${adapter.version} | 방송 ${String(payload.total_broadcasts).padStart(2)}건 | 상품 ${String(payload.total_items).padStart(3)}건 (${durationMs}ms)`
+        `  ✓ ${adapter.code.padEnd(10)} | v${adapter.version} | [${completeness}] 방송 ${String(payload.total_broadcasts).padStart(2)}건 | 상품 ${String(payload.total_items).padStart(3)}건 (${durationMs}ms)${mergeNote}`
       );
     } catch (err) {
       const durationMs = Date.now() - started;

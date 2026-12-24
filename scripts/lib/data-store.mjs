@@ -26,6 +26,33 @@ export function getKstIsoNow() {
   return kst.toISOString().replace('Z', '+09:00');
 }
 
+export function extractKstDate(iso) {
+  if (!iso) return null;
+  if (typeof iso === 'string' && iso.endsWith('+09:00') && /^\d{4}-\d{2}-\d{2}/.test(iso)) {
+    return iso.slice(0, 10);
+  }
+  const ms = Date.parse(String(iso));
+  if (Number.isFinite(ms)) {
+    return new Date(ms + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+  }
+  const m = String(iso).match(/^(\d{4}-\d{2}-\d{2})/);
+  return m ? m[1] : null;
+}
+
+/**
+ * 방송일과 실제 수집 시각(KST)을 비교해 수집 완성도를 판정한다.
+ * - preview: 방송일 이전에 미리 수집한 미래 편성표
+ * - partial: 방송일 당일 중(진행 중)에 수집한 편성표
+ * - final:   방송일이 지난 다음 날 이후 확정 수집한 편성표
+ */
+export function computeCompleteness(broadcastDate, scannedAtIso) {
+  const scannedDate = extractKstDate(scannedAtIso);
+  if (!scannedDate || !broadcastDate) return 'partial';
+  if (scannedDate < broadcastDate) return 'preview';
+  if (scannedDate === broadcastDate) return 'partial';
+  return 'final';
+}
+
 /**
  * 임시 파일에 기록 후 rename으로 교체하는 원자적 JSON 쓰기.
  * Windows에서 rename 대상이 일시적으로 잠긴 경우 짧은 재시도를 수행한다.
@@ -84,6 +111,7 @@ export async function rebuildIndex(adapters) {
     counts: {},
     sizes: {},
     scanned_at: {},
+    completeness: {},
   };
 
   for (const adapter of adapters) {
@@ -100,6 +128,7 @@ export async function rebuildIndex(adapters) {
     index.counts[code] = {};
     index.sizes[code] = {};
     index.scanned_at[code] = {};
+    index.completeness[code] = {};
 
     for (const d of dates) {
       const filePath = path.join(chDir, `${d}.json`);
@@ -109,9 +138,11 @@ export async function rebuildIndex(adapters) {
           fs.readFile(filePath, 'utf-8'),
         ]);
         const raw = JSON.parse(content);
+        const scannedAt = raw.crawled_at || stat.mtime.toISOString();
         index.counts[code][d] = Array.isArray(raw.items) ? raw.items.length : 0;
         index.sizes[code][d] = stat.size;
-        index.scanned_at[code][d] = raw.crawled_at || stat.mtime.toISOString();
+        index.scanned_at[code][d] = scannedAt;
+        index.completeness[code][d] = computeCompleteness(d, scannedAt);
       } catch {
         index.counts[code][d] = 0;
         index.sizes[code][d] = 0;

@@ -15,7 +15,7 @@ import {
 } from 'lucide-react';
 import { CHANNELS } from '../data/channels';
 import type { ScheduleIndex } from '../types/schedule';
-import type { DataSourceMode } from '../utils/dataSource';
+import { type DataSourceMode, getDataBaseUrl } from '../utils/dataSource';
 import {
   type ExportFieldScope,
   type ExportFormat,
@@ -23,6 +23,7 @@ import {
   type ExportResult,
   STANDARD_FIELD_COLUMNS,
   downloadAnalysisCacheFile,
+  downloadUrlAsFile,
   exportCollectedData,
   resolveExportTargets,
 } from '../utils/exportData';
@@ -247,7 +248,23 @@ export function DownloadDataView({
   );
   const [cacheError, setCacheError] = useState<string | null>(null);
   const [cacheLastSize, setCacheLastSize] = useState<number | null>(null);
+  const [metaDownloading, setMetaDownloading] = useState<string | null>(null);
   const cacheAbortRef = useRef<AbortController | null>(null);
+
+  const handleDownloadMeta = async (fileName: 'index.json' | 'crawl-history.json') => {
+    if (metaDownloading === fileName) return;
+    setMetaDownloading(fileName);
+    try {
+      const url = `${getDataBaseUrl(dataSourceMode)}/${fileName}`;
+      await downloadUrlAsFile(url, fileName);
+      onToast(`다운로드 완료: ${fileName}`);
+    } catch (err) {
+      console.error(`${fileName} 다운로드 오류:`, err);
+      onToast(`${fileName} 다운로드에 실패했습니다`);
+    } finally {
+      setMetaDownloading((curr) => (curr === fileName ? null : curr));
+    }
+  };
 
   // 최초 인덱스 로드 시 보유 전체 기간으로 날짜 초기화
   const dateInitializedRef = useRef<boolean>(false);
@@ -940,6 +957,34 @@ export function DownloadDataView({
         {cacheError && !cacheDownloading && (
           <div className="download-result-banner is-error">{cacheError}</div>
         )}
+
+        <div className="download-meta-row">
+          <span className="download-meta-label">메타데이터 다운로드</span>
+          <div className="controls-group">
+            <button
+              type="button"
+              className="ctrl-btn"
+              disabled={metaDownloading === 'index.json'}
+              onClick={() => void handleDownloadMeta('index.json')}
+            >
+              <Download size={13} aria-hidden="true" />
+              <span>{metaDownloading === 'index.json' ? 'index.json 받는 중…' : 'index.json'}</span>
+            </button>
+            <button
+              type="button"
+              className="ctrl-btn"
+              disabled={metaDownloading === 'crawl-history.json'}
+              onClick={() => void handleDownloadMeta('crawl-history.json')}
+            >
+              <Download size={13} aria-hidden="true" />
+              <span>
+                {metaDownloading === 'crawl-history.json'
+                  ? 'crawl-history.json 받는 중…'
+                  : 'crawl-history.json'}
+              </span>
+            </button>
+          </div>
+        </div>
       </section>
     </div>
   );

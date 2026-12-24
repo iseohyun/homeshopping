@@ -2,12 +2,15 @@
  * SPEC 2.4 — 누적 JSON 편성표 데이터 타입 정의
  */
 
+export type CrawlCompleteness = 'final' | 'partial' | 'preview';
+
 export interface ScheduleIndex {
   updated_at: string;
   channels: Record<string, string[]>;
   counts: Record<string, Record<string, number>>;
   sizes?: Record<string, Record<string, number>>;
   scanned_at?: Record<string, Record<string, string>>;
+  completeness?: Record<string, Record<string, CrawlCompleteness>>;
 }
 
 export interface ScheduleItem {

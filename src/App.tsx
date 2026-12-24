@@ -44,6 +44,7 @@ import {
   type CollectionSubView,
   formatBytes,
 } from './components/CollectionDataView';
+import { CollectionSidebarStatus } from './components/CollectionSidebarStatus';
 import { DownloadDataView, type DownloadSidebarSummary } from './components/DownloadDataView';
 import { type InfoSubView, InfoView } from './components/InfoView';
 import { PriceRangeSlider } from './components/PriceRangeSlider';
@@ -1256,37 +1257,13 @@ export function App() {
                     </div>
                   </div>
 
-                  <p className="panel-section-title">메타데이터 다운로드</p>
-                  <ul className="panel-list">
-                    <li>
-                      <button
-                        type="button"
-                        className="panel-item-btn"
-                        disabled={downloadingMeta === 'index.json'}
-                        onClick={() => void handleDownloadMetaFile('index.json')}
-                      >
-                        <span className="date-label">
-                          <Download size={14} aria-hidden="true" />
-                          {downloadingMeta === 'index.json' ? 'index.json 받는 중…' : 'index.json'}
-                        </span>
-                      </button>
-                    </li>
-                    <li>
-                      <button
-                        type="button"
-                        className="panel-item-btn"
-                        disabled={downloadingMeta === 'crawl-history.json'}
-                        onClick={() => void handleDownloadMetaFile('crawl-history.json')}
-                      >
-                        <span className="date-label">
-                          <Download size={14} aria-hidden="true" />
-                          {downloadingMeta === 'crawl-history.json'
-                            ? 'crawl-history.json 받는 중…'
-                            : 'crawl-history.json'}
-                        </span>
-                      </button>
-                    </li>
-                  </ul>
+                  <CollectionSidebarStatus
+                    scheduleIndex={scheduleIndex}
+                    onOpenSchedule={(chCode, dStr) => {
+                      handleOpenScheduleFromCollection(chCode, dStr);
+                      if (axis === 'mobile') setDrawerOpen(false);
+                    }}
+                  />
                 </>
               ) : activePage === 'analysis' && analysisTab === 'download' ? (
                 <>

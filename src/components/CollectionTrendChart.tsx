@@ -642,58 +642,58 @@ export function CollectionTrendChart({
         </div>
 
         <div className="trend-chart-head-tools">
-          <div className="controls-group" role="group" aria-label="날짜 기준 선택">
+          <div className="trend-seg-group" role="group" aria-label="날짜 기준 선택">
             <button
               type="button"
-              className={`ctrl-btn ${dateBasis === 'collected' ? 'is-active' : ''}`}
+              className={`trend-seg-btn ${dateBasis === 'collected' ? 'is-active' : ''}`}
               aria-pressed={dateBasis === 'collected'}
               title="크롤러가 실제로 수집(스캔)한 날짜 기준"
               onClick={() => handleChangeDateBasis('collected')}
             >
-              수집일 기준
+              수집일
             </button>
             <button
               type="button"
-              className={`ctrl-btn ${dateBasis === 'broadcast' ? 'is-active' : ''}`}
+              className={`trend-seg-btn ${dateBasis === 'broadcast' ? 'is-active' : ''}`}
               aria-pressed={dateBasis === 'broadcast'}
               title="편성표 방송 날짜 기준"
               onClick={() => handleChangeDateBasis('broadcast')}
             >
-              방송일 기준
+              방송일
             </button>
           </div>
 
-          <div className="controls-group" role="group" aria-label="세로축 지표 선택">
+          <div className="trend-seg-group" role="group" aria-label="세로축 지표 선택">
             <button
               type="button"
-              className={`ctrl-btn ${effectiveMetric === 'count' ? 'is-active' : ''}`}
+              className={`trend-seg-btn ${effectiveMetric === 'count' ? 'is-active' : ''}`}
               aria-pressed={effectiveMetric === 'count'}
               onClick={() => setMetric('count')}
             >
-              상품 건수
+              상품건수
             </button>
             <button
               type="button"
-              className={`ctrl-btn ${effectiveMetric === 'files' ? 'is-active' : ''}`}
+              className={`trend-seg-btn ${effectiveMetric === 'files' ? 'is-active' : ''}`}
               aria-pressed={effectiveMetric === 'files'}
               disabled={hasSearchQuery}
               title={
                 hasSearchQuery
-                  ? '검색어 필터 사용 시 상품 건수만 표시됩니다'
+                  ? '검색어 필터 사용 시 상품건수만 표시됩니다'
                   : '세로축을 수집된 파일(편성표) 개수로 전환'
               }
               onClick={() => setMetric('files')}
             >
-              파일 수
+              파일수
             </button>
             <button
               type="button"
-              className={`ctrl-btn ${effectiveMetric === 'bytes' ? 'is-active' : ''}`}
+              className={`trend-seg-btn ${effectiveMetric === 'bytes' ? 'is-active' : ''}`}
               aria-pressed={effectiveMetric === 'bytes'}
               disabled={hasSearchQuery}
               title={
                 hasSearchQuery
-                  ? '검색어 필터 사용 시 상품 건수만 표시됩니다'
+                  ? '검색어 필터 사용 시 상품건수만 표시됩니다'
                   : '세로축을 파일 용량(MB/KB)으로 전환'
               }
               onClick={() => setMetric('bytes')}
@@ -702,10 +702,10 @@ export function CollectionTrendChart({
             </button>
           </div>
 
-          <div className="controls-group" role="group" aria-label="막대 표시 방식">
+          <div className="trend-seg-group" role="group" aria-label="막대 표시 방식">
             <button
               type="button"
-              className={`ctrl-btn ${stackMode === 'total' ? 'is-active' : ''}`}
+              className={`trend-seg-btn ${stackMode === 'total' ? 'is-active' : ''}`}
               aria-pressed={stackMode === 'total'}
               title="선택 쇼핑몰 합산 막대"
               onClick={() => setStackMode('total')}
@@ -715,13 +715,13 @@ export function CollectionTrendChart({
             </button>
             <button
               type="button"
-              className={`ctrl-btn ${stackMode === 'stacked' ? 'is-active' : ''}`}
+              className={`trend-seg-btn ${stackMode === 'stacked' ? 'is-active' : ''}`}
               aria-pressed={stackMode === 'stacked'}
               title="쇼핑몰별 색상 누적 막대"
               onClick={() => setStackMode('stacked')}
             >
               <Layers size={13} aria-hidden="true" />
-              <span>쇼핑몰별 누적</span>
+              <span>쇼핑몰 누적</span>
             </button>
           </div>
         </div>

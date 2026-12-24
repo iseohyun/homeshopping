@@ -5,6 +5,7 @@ import type { FlatAnalysisRecord } from '../hooks/useAnalysisData';
 import type { ScheduleIndex } from '../types/schedule';
 import { type DataSourceMode, getChannelScheduleUrl } from '../utils/dataSource';
 import { downloadUrlAsFile } from '../utils/exportData';
+import { CollectionCompletenessMatrix } from './CollectionCompletenessMatrix';
 import { CollectionTrendChart } from './CollectionTrendChart';
 import { YearNavigator, getLogHeatLevel } from './YearNavigator';
 
@@ -540,6 +541,12 @@ export function CollectionDataView({
         scheduleIndex={scheduleIndex}
         analysisRecords={analysisRecords}
         analysisLoading={analysisLoading}
+      />
+
+      {/* 두 번째: 쇼핑몰별 수집 완성도 잔디 (final 100% · partial 66% · preview 33% · 연속 동일 구간 ... 생략) */}
+      <CollectionCompletenessMatrix
+        scheduleIndex={scheduleIndex}
+        onOpenScheduleInDb={onOpenScheduleInDb}
       />
 
       {/* 상단 핵심 요약 지표 */}

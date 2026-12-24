@@ -64,6 +64,12 @@ jobs:
             TODAY=$(TZ=Asia/Seoul date +%Y-%m-%d)
             TOMORROW=$(TZ=Asia/Seoul date -d "+1 day" +%Y-%m-%d)
 
+            # 최근 7일(-7일 ~ -2일) 중 final이 아닌 미확정 날짜 자동 복구 (final은 자동 스킵)
+            for offset in 7 6 5 4 3 2; do
+              PAST_DATE=$(TZ=Asia/Seoul date -d "-${offset} day" +%Y-%m-%d)
+              node scripts/crawl-schedules.mjs "$PAST_DATE"
+            done
+
             # 어제(최종 확정본 보정) · 오늘(당일 확정본) · 내일(최신 편성)은 강제 갱신
             node scripts/crawl-schedules.mjs "$YESTERDAY" --force
             node scripts/crawl-schedules.mjs "$TODAY" --force
