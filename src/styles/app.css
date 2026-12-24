@@ -2127,6 +2127,47 @@ button.grass-cell {
   gap: 7px;
 }
 
+.download-col-toggle-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.download-col-toggle-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.download-channel-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+}
+
+.download-channel-table {
+  margin: 0;
+}
+
+.download-channel-row {
+  cursor: pointer;
+}
+
+.download-channel-row:hover {
+  background: var(--hover);
+}
+
+.download-channel-row.is-selected {
+  background: var(--active);
+}
+
+.download-check-btn {
+  padding: 0;
+  cursor: pointer;
+}
+
 .download-check-box {
   width: 17px;
   height: 17px;
@@ -2693,8 +2734,21 @@ button.grass-cell {
 .completeness-head-tools {
   display: flex;
   align-items: center;
+  justify-content: flex-end;
   flex-wrap: wrap;
   gap: 10px;
+  margin-left: auto;
+}
+
+.cm-refresh-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.cm-refresh-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
 }
 
 .completeness-legend {

@@ -42,7 +42,6 @@ import { AnalysisView } from './components/AnalysisView';
 import {
   CollectionDataView,
   type CollectionSubView,
-  formatBytes,
 } from './components/CollectionDataView';
 import { CollectionSidebarStatus } from './components/CollectionSidebarStatus';
 import { DownloadDataView, type DownloadSidebarSummary } from './components/DownloadDataView';
@@ -86,6 +85,7 @@ import {
   getDataBaseUrl,
   getPollIntervalMs,
 } from './utils/dataSource';
+import { formatBytes } from './utils/collectionFormat';
 import { downloadUrlAsFile } from './utils/exportData';
 import { applyAppThemeSettings, isDarkHex } from './utils/themeCore';
 import { createVersionChecker } from './utils/versionSync';
@@ -406,6 +406,7 @@ export function App() {
     enabled:
       (activePage === 'analysis' && (analysisTab === 'grass' || analysisTab === 'collection')) ||
       activePage === 'settings',
+    computeKeywords: (activePage === 'analysis' && analysisTab === 'grass') || activePage === 'settings',
     scheduleIndex,
     dataSourceMode,
     keywordOverrides: settings.keywordOverrides,
@@ -1972,6 +1973,8 @@ export function App() {
                   dataSourceMode={dataSourceMode}
                   analysisRecords={analysis.records}
                   analysisLoading={analysis.loading}
+                  refreshingIndex={refreshingIndex}
+                  onManualRefresh={() => void syncIndex({ manual: true })}
                   onOpenScheduleInDb={handleOpenScheduleFromCollection}
                   onToast={showToast}
                 />

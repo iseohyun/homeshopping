@@ -44,6 +44,7 @@ interface RawFlatRecord {
 
 interface UseAnalysisDataParams {
   enabled: boolean;
+  computeKeywords?: boolean;
   scheduleIndex: ScheduleIndex | null;
   dataSourceMode: DataSourceMode;
   keywordOverrides: Record<string, KeywordCategory>;
@@ -51,6 +52,7 @@ interface UseAnalysisDataParams {
 
 export function useAnalysisData({
   enabled,
+  computeKeywords = true,
   scheduleIndex,
   dataSourceMode,
   keywordOverrides,
@@ -203,28 +205,29 @@ export function useAnalysisData({
     };
   }, [enabled, scheduleIndex, dataSourceMode]);
 
-  // 데이터 내 실제 brand_name 신호 추출
-  const detectedBrands = useMemo(
-    () => buildDetectedBrandSet(rawRecords.map((r) => r.item)),
-    [rawRecords]
-  );
+  // 데이터 내 실제 brand_name 신호 추출 (키워드 순위가 필요한 화면에서만 계산)
+  const detectedBrands = useMemo(() => {
+    if (!computeKeywords) return new Set<string>();
+    return buildDetectedBrandSet(rawRecords.map((r) => r.item));
+  }, [rawRecords, computeKeywords]);
 
-  // 토큰화 및 검색 문자열 결합 (keywordOverrides 변경 시 재계산)
+  // 토큰화 및 검색 문자열 결합 (collection 탭 등에서는 searchText만 생성해 15만 건 토큰화 스킵)
   const records = useMemo<FlatAnalysisRecord[]>(() => {
     return rawRecords.map((rec) => ({
       ...rec,
-      tokens: extractCandidateTokens(rec.item, keywordOverrides),
+      tokens: computeKeywords ? extractCandidateTokens(rec.item, keywordOverrides) : [],
       searchText: `${rec.item.product_name} ${rec.item.brand_name || ''} ${rec.item.category || ''}`.toLowerCase(),
     }));
-  }, [rawRecords, keywordOverrides]);
+  }, [rawRecords, keywordOverrides, computeKeywords]);
 
   const scopedRecords = useMemo(() => {
     if (channelFilter === 'ALL') return records;
     return records.filter((r) => r.channelCode === channelFilter);
   }, [records, channelFilter]);
 
-  // 전체 키워드 빈도 집계 + AI/사용자 분류 적용
+  // 전체 키워드 빈도 집계 + AI/사용자 분류 적용 (키워드 순위가 필요한 화면에서만 실행)
   const allRankedKeywords = useMemo<KeywordRankItem[]>(() => {
+    if (!computeKeywords) return [];
     const freqMap = new Map<string, number>();
     for (const rec of scopedRecords) {
       for (const tok of rec.tokens) {

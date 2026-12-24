@@ -1,10 +1,14 @@
 import { useMemo, useState } from 'react';
+import { RefreshCw } from 'lucide-react';
 import { CHANNELS } from '../data/channels';
 import type { CrawlCompleteness, ScheduleIndex } from '../types/schedule';
+import { nextIsoDay, resolveCompleteness } from '../utils/collectionFormat';
 
 interface CollectionCompletenessMatrixProps {
   scheduleIndex: ScheduleIndex;
   onOpenScheduleInDb: (channelCode: string, dateStr: string) => void;
+  onManualRefresh?: () => void;
+  refreshing?: boolean;
 }
 
 type CellState = CrawlCompleteness | 'none';
@@ -33,25 +37,6 @@ const STATE_LABEL: Record<CellState, string> = {
   none: '미수집 (0%)',
 };
 
-function extractKstDate(iso: string | undefined): string | null {
-  if (!iso) return null;
-  if (iso.endsWith('+09:00') && /^\d{4}-\d{2}-\d{2}/.test(iso)) {
-    return iso.slice(0, 10);
-  }
-  const ms = Date.parse(iso);
-  if (Number.isFinite(ms)) {
-    return new Date(ms + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
-  }
-  const m = iso.match(/^(\d{4}-\d{2}-\d{2})/);
-  return m ? m[1] : null;
-}
-
-function nextIsoDay(iso: string): string {
-  const [y, m, d] = iso.split('-').map(Number);
-  const dt = new Date(Date.UTC(y, m - 1, d + 1));
-  return dt.toISOString().slice(0, 10);
-}
-
 function resolveCellState(
   index: ScheduleIndex,
   channelCode: string,
@@ -61,15 +46,7 @@ function resolveCellState(
   if (!channelDateSets.get(channelCode)?.has(dateStr)) {
     return 'none';
   }
-  const explicit = index.completeness?.[channelCode]?.[dateStr];
-  if (explicit === 'final' || explicit === 'partial' || explicit === 'preview') {
-    return explicit;
-  }
-  const scannedDate = extractKstDate(index.scanned_at?.[channelCode]?.[dateStr]);
-  if (!scannedDate) return 'partial';
-  if (scannedDate < dateStr) return 'preview';
-  if (scannedDate === dateStr) return 'partial';
-  return 'final';
+  return resolveCompleteness(index, channelCode, dateStr);
 }
 
 /**
@@ -81,6 +58,8 @@ function resolveCellState(
 export function CollectionCompletenessMatrix({
   scheduleIndex,
   onOpenScheduleInDb,
+  onManualRefresh,
+  refreshing = false,
 }: CollectionCompletenessMatrixProps) {
   const [expandAll, setExpandAll] = useState<boolean>(false);
   const [expandedKeys, setExpandedKeys] = useState<Set<string>>(() => new Set());
@@ -218,6 +197,23 @@ export function CollectionCompletenessMatrix({
               }}
             >
               {expandAll ? '동일 구간 생략(...)' : '전체 날짜 펼치기'}
+            </button>
+          )}
+
+          {onManualRefresh && (
+            <button
+              type="button"
+              className="ctrl-btn cm-refresh-btn"
+              disabled={refreshing}
+              title="최신 수집 인덱스(index.json)를 즉시 다시 불러옵니다"
+              onClick={onManualRefresh}
+            >
+              <RefreshCw
+                size={13}
+                className={refreshing ? 'hs-spin-icon' : undefined}
+                aria-hidden="true"
+              />
+              <span>{refreshing ? '최신화 중…' : '수동 최신화'}</span>
             </button>
           )}
         </div>

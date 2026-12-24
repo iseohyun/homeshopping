@@ -1,6 +1,7 @@
 import { useMemo } from 'react';
 import { CHANNELS } from '../data/channels';
-import type { CrawlCompleteness, ScheduleIndex } from '../types/schedule';
+import type { ScheduleIndex } from '../types/schedule';
+import { nextIsoDay, resolveCompleteness } from '../utils/collectionFormat';
 
 interface CollectionSidebarStatusProps {
   scheduleIndex: ScheduleIndex | null;
@@ -21,41 +22,6 @@ interface ChannelCollectionStatus {
   finalCount: number;
   partialDates: string[];
   previewDates: string[];
-}
-
-function extractKstDate(iso: string | undefined): string | null {
-  if (!iso) return null;
-  if (iso.endsWith('+09:00') && /^\d{4}-\d{2}-\d{2}/.test(iso)) {
-    return iso.slice(0, 10);
-  }
-  const ms = Date.parse(iso);
-  if (Number.isFinite(ms)) {
-    return new Date(ms + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
-  }
-  const m = iso.match(/^(\d{4}-\d{2}-\d{2})/);
-  return m ? m[1] : null;
-}
-
-function resolveCompleteness(
-  index: ScheduleIndex,
-  channelCode: string,
-  dateStr: string
-): CrawlCompleteness {
-  const explicit = index.completeness?.[channelCode]?.[dateStr];
-  if (explicit === 'final' || explicit === 'partial' || explicit === 'preview') {
-    return explicit;
-  }
-  const scannedDate = extractKstDate(index.scanned_at?.[channelCode]?.[dateStr]);
-  if (!scannedDate) return 'partial';
-  if (scannedDate < dateStr) return 'preview';
-  if (scannedDate === dateStr) return 'partial';
-  return 'final';
-}
-
-function nextIsoDay(iso: string): string {
-  const [y, m, d] = iso.split('-').map(Number);
-  const dt = new Date(Date.UTC(y, m - 1, d + 1));
-  return dt.toISOString().slice(0, 10);
 }
 
 /**

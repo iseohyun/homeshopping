@@ -27,7 +27,7 @@ import {
   exportCollectedData,
   resolveExportTargets,
 } from '../utils/exportData';
-import { formatBytes } from './CollectionDataView';
+import { formatBytes, formatMbNumber, shiftIsoDate } from '../utils/collectionFormat';
 
 export interface DownloadSidebarSummary {
   channelCount: number;
@@ -104,11 +104,32 @@ const DATE_PRESETS: Array<{ id: DatePresetId; label: string }> = [
   { id: 'all', label: '전체 기간' },
 ];
 
-function shiftIsoDate(isoDate: string, daysDelta: number): string {
-  const [y, m, d] = isoDate.split('-').map(Number);
-  const dt = new Date(Date.UTC(y, m - 1, d + daysDelta));
-  return dt.toISOString().slice(0, 10);
+interface SiteTableColumns {
+  code: boolean;
+  group: boolean;
+  days: boolean;
+  period: boolean;
+  items: boolean;
+  sizeMb: boolean;
 }
+
+const SITE_COLUMN_OPTIONS: Array<{ key: keyof SiteTableColumns; label: string }> = [
+  { key: 'code', label: '코드' },
+  { key: 'group', label: '구분' },
+  { key: 'days', label: '날수(일)' },
+  { key: 'period', label: '수집기간' },
+  { key: 'items', label: '건수(건)' },
+  { key: 'sizeMb', label: '용량(MB)' },
+];
+
+const DEFAULT_SITE_COLUMNS: SiteTableColumns = {
+  code: false,
+  group: false,
+  days: true,
+  period: false,
+  items: true,
+  sizeMb: true,
+};
 
 function getMonthLastIso(year: number, month1Based: number): string {
   const dt = new Date(Date.UTC(year, month1Based, 0));
@@ -207,12 +228,17 @@ export function DownloadDataView({
 
   // 보유 데이터 전체 날짜 범위 계산
   const { minAvailableDate, maxAvailableDate, channelStats } = useMemo(() => {
-    const stats = new Map<string, { days: number; items: number; bytes: number }>();
+    const stats = new Map<
+      string,
+      { days: number; items: number; bytes: number; minDate: string; maxDate: string }
+    >();
     let minD = '';
     let maxD = '';
     if (scheduleIndex) {
       for (const ch of CHANNELS) {
-        const dates = scheduleIndex.channels?.[ch.code] || [];
+        const dates = [...(scheduleIndex.channels?.[ch.code] || [])].sort((a, b) =>
+          a.localeCompare(b)
+        );
         let items = 0;
         let bytes = 0;
         for (const d of dates) {
@@ -221,13 +247,20 @@ export function DownloadDataView({
           items += scheduleIndex.counts?.[ch.code]?.[d] ?? 0;
           bytes += scheduleIndex.sizes?.[ch.code]?.[d] ?? 0;
         }
-        stats.set(ch.code, { days: dates.length, items, bytes });
+        stats.set(ch.code, {
+          days: dates.length,
+          items,
+          bytes,
+          minDate: dates[0] || '',
+          maxDate: dates[dates.length - 1] || '',
+        });
       }
     }
     return { minAvailableDate: minD, maxAvailableDate: maxD, channelStats: stats };
   }, [scheduleIndex]);
 
   const [selectedChannels, setSelectedChannels] = useState<string[]>(allChannelCodes);
+  const [siteCols, setSiteCols] = useState<SiteTableColumns>(DEFAULT_SITE_COLUMNS);
   const [startDate, setStartDate] = useState<string>('');
   const [endDate, setEndDate] = useState<string>('');
   const [fieldScope, setFieldScope] = useState<ExportFieldScope>('standard');
@@ -555,37 +588,175 @@ export function DownloadDataView({
             </div>
           </div>
 
-          <div className="download-channel-grid" role="group" aria-label="쇼핑몰 복수 선택">
-            {CHANNELS.map((ch) => {
-              const checked = selectedChannels.includes(ch.code);
-              const st = channelStats.get(ch.code);
-              return (
-                <button
-                  key={ch.code}
-                  type="button"
-                  className={`download-channel-card ${checked ? 'is-selected' : ''}`}
-                  aria-pressed={checked}
-                  onClick={() => toggleChannel(ch.code)}
-                >
-                  <div className="download-channel-top">
-                    <span className={`download-check-box ${checked ? 'is-checked' : ''}`}>
-                      {checked && <Check size={12} strokeWidth={3} />}
-                    </span>
-                    <strong className="download-channel-name">{ch.name}</strong>
-                    <span className={`badge ${ch.group === 'big4' ? 'badge-big4' : 'badge-spec'}`}>
-                      {ch.group === 'big4' ? '빅4' : '특화'}
-                    </span>
-                  </div>
-                  <div className="download-channel-meta">
-                    <span>{st?.days ?? 0}일</span>
-                    <span>·</span>
-                    <span>{(st?.items ?? 0).toLocaleString()}건</span>
-                    <span>·</span>
-                    <span>{formatBytes(st?.bytes ?? 0)}</span>
-                  </div>
-                </button>
-              );
-            })}
+          <div className="download-col-toggle-row" role="group" aria-label="사이트 표 표시 열 선택">
+            <span className="download-col-toggle-label">표시 열</span>
+            <div className="controls-group">
+              {SITE_COLUMN_OPTIONS.map((col) => {
+                const active = siteCols[col.key];
+                return (
+                  <button
+                    key={col.key}
+                    type="button"
+                    className={`ctrl-btn ${active ? 'is-active' : ''}`}
+                    aria-pressed={active}
+                    onClick={() =>
+                      setSiteCols((prev) => ({ ...prev, [col.key]: !prev[col.key] }))
+                    }
+                  >
+                    {col.label}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="download-channel-table-wrap">
+            <table className="data-table download-channel-table" aria-label="쇼핑몰 복수 선택 표">
+              <thead>
+                <tr>
+                  <th style={{ width: '42px', textAlign: 'center' }}>
+                    <button
+                      type="button"
+                      className={`download-check-box download-check-btn ${
+                        selectedChannels.length === CHANNELS.length ? 'is-checked' : ''
+                      }`}
+                      aria-label={
+                        selectedChannels.length === CHANNELS.length ? '전체 선택 해제' : '전체 선택'
+                      }
+                      aria-pressed={selectedChannels.length === CHANNELS.length}
+                      onClick={() =>
+                        setSelectedChannels(
+                          selectedChannels.length === CHANNELS.length ? [] : allChannelCodes
+                        )
+                      }
+                    >
+                      {selectedChannels.length === CHANNELS.length && (
+                        <Check size={12} strokeWidth={3} />
+                      )}
+                    </button>
+                  </th>
+                  <th>홈쇼핑</th>
+                  {siteCols.code && <th style={{ width: '108px' }}>코드</th>}
+                  {siteCols.group && <th style={{ width: '88px' }}>구분</th>}
+                  {siteCols.days && (
+                    <th style={{ width: '86px', textAlign: 'right' }}>날수(일)</th>
+                  )}
+                  {siteCols.period && <th style={{ width: '200px' }}>수집기간</th>}
+                  {siteCols.items && (
+                    <th style={{ width: '108px', textAlign: 'right' }}>건수(건)</th>
+                  )}
+                  {siteCols.sizeMb && (
+                    <th style={{ width: '104px', textAlign: 'right' }}>용량(MB)</th>
+                  )}
+                </tr>
+              </thead>
+              <tbody>
+                {CHANNELS.map((ch) => {
+                  const checked = selectedChannels.includes(ch.code);
+                  const st = channelStats.get(ch.code);
+                  const dateRangeText =
+                    st && st.minDate && st.maxDate
+                      ? `${st.minDate} ~ ${st.maxDate}`
+                      : '—';
+                  return (
+                    <tr
+                      key={ch.code}
+                      className={`download-channel-row ${checked ? 'is-selected' : ''}`}
+                      onClick={() => toggleChannel(ch.code)}
+                    >
+                      <td style={{ textAlign: 'center' }}>
+                        <span
+                          className={`download-check-box ${checked ? 'is-checked' : ''}`}
+                          aria-hidden="true"
+                        >
+                          {checked && <Check size={12} strokeWidth={3} />}
+                        </span>
+                      </td>
+                      <td>
+                        <strong>{ch.name}</strong>
+                      </td>
+                      {siteCols.code && (
+                        <td className="col-sub">
+                          <code>{ch.code}</code>
+                        </td>
+                      )}
+                      {siteCols.group && (
+                        <td>
+                          <span
+                            className={`badge ${ch.group === 'big4' ? 'badge-big4' : 'badge-spec'}`}
+                          >
+                            {ch.group === 'big4' ? '빅4' : '특화 3사'}
+                          </span>
+                        </td>
+                      )}
+                      {siteCols.days && (
+                        <td style={{ textAlign: 'right', fontVariantNumeric: 'tabular-nums' }}>
+                          {(st?.days ?? 0).toLocaleString()}
+                        </td>
+                      )}
+                      {siteCols.period && <td className="col-time">{dateRangeText}</td>}
+                      {siteCols.items && (
+                        <td style={{ textAlign: 'right', fontVariantNumeric: 'tabular-nums' }}>
+                          {(st?.items ?? 0).toLocaleString()}
+                        </td>
+                      )}
+                      {siteCols.sizeMb && (
+                        <td style={{ textAlign: 'right', fontVariantNumeric: 'tabular-nums' }}>
+                          {formatMbNumber(st?.bytes ?? 0)}
+                        </td>
+                      )}
+                    </tr>
+                  );
+                })}
+              </tbody>
+              <tfoot>
+                <tr className="collection-total-row">
+                  <td />
+                  <td>
+                    <strong>선택 합계 ({selectedChannels.length}개사)</strong>
+                  </td>
+                  {siteCols.code && <td />}
+                  {siteCols.group && <td />}
+                  {siteCols.days && (
+                    <td style={{ textAlign: 'right', fontVariantNumeric: 'tabular-nums' }}>
+                      <strong>
+                        {selectedChannels
+                          .reduce((acc, code) => acc + (channelStats.get(code)?.days ?? 0), 0)
+                          .toLocaleString()}
+                      </strong>
+                    </td>
+                  )}
+                  {siteCols.period && (
+                    <td className="col-time col-sub">
+                      {minAvailableDate && maxAvailableDate
+                        ? `${minAvailableDate} ~ ${maxAvailableDate}`
+                        : '—'}
+                    </td>
+                  )}
+                  {siteCols.items && (
+                    <td style={{ textAlign: 'right', fontVariantNumeric: 'tabular-nums' }}>
+                      <strong>
+                        {selectedChannels
+                          .reduce((acc, code) => acc + (channelStats.get(code)?.items ?? 0), 0)
+                          .toLocaleString()}
+                      </strong>
+                    </td>
+                  )}
+                  {siteCols.sizeMb && (
+                    <td style={{ textAlign: 'right', fontVariantNumeric: 'tabular-nums' }}>
+                      <strong>
+                        {formatMbNumber(
+                          selectedChannels.reduce(
+                            (acc, code) => acc + (channelStats.get(code)?.bytes ?? 0),
+                            0
+                          )
+                        )}
+                      </strong>
+                    </td>
+                  )}
+                </tr>
+              </tfoot>
+            </table>
           </div>
         </div>
 

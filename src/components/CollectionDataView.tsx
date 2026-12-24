@@ -4,6 +4,7 @@ import { CHANNELS } from '../data/channels';
 import type { FlatAnalysisRecord } from '../hooks/useAnalysisData';
 import type { ScheduleIndex } from '../types/schedule';
 import { type DataSourceMode, getChannelScheduleUrl } from '../utils/dataSource';
+import { formatBytes } from '../utils/collectionFormat';
 import { downloadUrlAsFile } from '../utils/exportData';
 import { CollectionCompletenessMatrix } from './CollectionCompletenessMatrix';
 import { CollectionTrendChart } from './CollectionTrendChart';
@@ -17,6 +18,8 @@ interface CollectionDataViewProps {
   dataSourceMode: DataSourceMode;
   analysisRecords: FlatAnalysisRecord[];
   analysisLoading: boolean;
+  refreshingIndex?: boolean;
+  onManualRefresh?: () => void;
   onOpenScheduleInDb: (channelCode: string, dateStr: string) => void;
   onToast?: (message: string) => void;
 }
@@ -37,14 +40,6 @@ type DetailSortKey = 'date_desc' | 'date_asc' | 'size_desc' | 'count_desc';
 
 const DOW_LABELS = ['일', '월', '화', '수', '목', '금', '토'];
 const DETAIL_PAGE_SIZE = 100;
-
-export function formatBytes(bytes: number): string {
-  if (!Number.isFinite(bytes) || bytes <= 0) return '—';
-  if (bytes < 1024) return `${bytes} B`;
-  if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
-  if (bytes < 1024 * 1024 * 1024) return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
-  return `${(bytes / (1024 * 1024 * 1024)).toFixed(2)} GB`;
-}
 
 function formatScannedAt(iso: string): string {
   if (!iso) return '—';
@@ -99,6 +94,8 @@ export function CollectionDataView({
   dataSourceMode,
   analysisRecords,
   analysisLoading,
+  refreshingIndex,
+  onManualRefresh,
   onOpenScheduleInDb,
   onToast,
 }: CollectionDataViewProps) {
@@ -547,6 +544,8 @@ export function CollectionDataView({
       <CollectionCompletenessMatrix
         scheduleIndex={scheduleIndex}
         onOpenScheduleInDb={onOpenScheduleInDb}
+        onManualRefresh={onManualRefresh}
+        refreshing={refreshingIndex}
       />
 
       {/* 상단 핵심 요약 지표 */}

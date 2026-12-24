@@ -3,7 +3,7 @@ import { BarChart3, ChevronLeft, ChevronRight, Layers, Loader2, Search, X } from
 import { CHANNELS } from '../data/channels';
 import type { FlatAnalysisRecord } from '../hooks/useAnalysisData';
 import type { ScheduleIndex } from '../types/schedule';
-import { formatBytes } from './CollectionDataView';
+import { extractKstDate, formatBytes, shiftIsoDate } from '../utils/collectionFormat';
 
 export type ChartGranularity = 'day' | 'week' | 'month';
 export type ChartRange = '7d' | '1m' | '1y' | 'all';
@@ -60,24 +60,6 @@ function getTodayKstIso(): string {
   return new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
 }
 
-/**
- * scanned_at ISO 문자열에서 KST 기준 날짜(YYYY-MM-DD)를 추출한다.
- * - +09:00 오프셋이 이미 포함된 KST 문자열은 앞 10자리를 그대로 사용
- * - UTC(Z) 또는 다른 오프셋 문자열은 KST(+09:00)로 환산해 날짜 추출
- */
-function extractKstDateFromTimestamp(iso: string | undefined | null): string | null {
-  if (!iso) return null;
-  if (iso.endsWith('+09:00') && /^\d{4}-\d{2}-\d{2}/.test(iso)) {
-    return iso.slice(0, 10);
-  }
-  const ms = Date.parse(iso);
-  if (Number.isFinite(ms)) {
-    return new Date(ms + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
-  }
-  const m = iso.match(/^(\d{4}-\d{2}-\d{2})/);
-  return m ? m[1] : null;
-}
-
 function parseIsoUtc(iso: string): Date {
   const [y, m, d] = iso.split('-').map(Number);
   return new Date(Date.UTC(y, m - 1, d));
@@ -85,12 +67,6 @@ function parseIsoUtc(iso: string): Date {
 
 function toIsoUtc(dt: Date): string {
   return dt.toISOString().slice(0, 10);
-}
-
-function shiftIsoDate(iso: string, deltaDays: number): string {
-  const dt = parseIsoUtc(iso);
-  dt.setUTCDate(dt.getUTCDate() + deltaDays);
-  return toIsoUtc(dt);
 }
 
 /** ISO 주 시작일(월요일) 반환 */
@@ -187,7 +163,7 @@ export function CollectionTrendChart({
         if (!minBcast || bDate < minBcast) minBcast = bDate;
         if (!maxBcast || bDate > maxBcast) maxBcast = bDate;
 
-        const scanDay = extractKstDateFromTimestamp(scheduleIndex.scanned_at?.[ch.code]?.[bDate]);
+        const scanDay = extractKstDate(scheduleIndex.scanned_at?.[ch.code]?.[bDate]);
         if (scanDay) {
           lookup.set(`${ch.code}:${bDate}`, scanDay);
           if (!minCol || scanDay < minCol) minCol = scanDay;
