@@ -3,7 +3,7 @@
   "channel_name": "CJ온스타일",
   "broadcast_date": "2026-12-22",
   "source_url": "https://display.cjonstyle.com/c/rest/tv/tvSchedule?bdDt=20261222&isMobile=false&broadType=live&isEmployee=false",
-  "total_broadcasts": 20,
+  "total_broadcasts": 24,
   "items": [
     {
       "broadcast_id": "CJ_20261222_562430_0",
@@ -728,6 +728,60 @@
       }
     },
     {
+      "broadcast_id": "CJ_20261222_563802_0",
+      "start_time": "03:15",
+      "end_time": "03:30",
+      "program_name": "심야재방 베스트 3부",
+      "broadcaster": null,
+      "product_id": "2075282621",
+      "product_name": "시퀸 글리터 니트 풀오버 3종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 39900,
+      "sale_price": 39900,
+      "benefit_price": 89900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/621/2075282621L.jpg?timestamp=20261224084444",
+      "product_url": "https://display.cjonstyle.com/p/item/2075282621",
+      "raw": {
+        "program": {
+          "pgmCd": "563802",
+          "pgmNm": "심야재방 베스트 3부",
+          "bdStrDtm": 1797876900000,
+          "bdEndDtm": 1797877800000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 39900,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2075282621",
+          "generalItemYn": "0",
+          "itemNm": "시퀸 글리터 니트 풀오버 3종",
+          "customerPrice": 39900,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 89900,
+          "itemTypeCd": "00010207",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/621/2075282621L.jpg?timestamp=20261224084444"
+        }
+      }
+    },
+    {
       "broadcast_id": "CJ_20261222_563801_0",
       "start_time": "03:30",
       "end_time": "03:45",
@@ -805,8 +859,8 @@
       "is_consultation": false,
       "normal_price": 239000,
       "sale_price": 239000,
-      "benefit_price": 239000,
-      "discount_rate": null,
+      "benefit_price": 159000,
+      "discount_rate": 33,
       "free_shipping": false,
       "benefit_tags": [
         "무이자"
@@ -848,7 +902,7 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": false,
-          "hpSalePrice": 239000,
+          "hpSalePrice": 159000,
           "itemTypeCd": "04010202",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/716/2095758716L.jpg?timestamp=20261013194838"
@@ -857,6 +911,70 @@
     },
     {
       "broadcast_id": "CJ_20261222_563801_2",
+      "start_time": "03:30",
+      "end_time": "03:45",
+      "program_name": "심야재방 베스트 4부",
+      "broadcaster": null,
+      "product_id": "2092555934",
+      "product_name": "[론칭가89,000원] 26FW 모크넥 4종 남성",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 79000,
+      "sale_price": 79000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/934/2092555934L.jpg?timestamp=20260915110433",
+      "product_url": "https://display.cjonstyle.com/p/item/2092555934",
+      "raw": {
+        "program": {
+          "pgmCd": "563801",
+          "pgmNm": "심야재방 베스트 4부",
+          "bdStrDtm": 1797877800000,
+          "bdEndDtm": 1797878700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 79000,
+          "benefitList": [
+            {
+              "amount": 3,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2092555934",
+          "generalItemYn": "0",
+          "itemNm": "[론칭가89,000원] 26FW 모크넥 4종 남성",
+          "customerPrice": 79000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 89000,
+          "itemTypeCd": "04010303",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/934/2092555934L.jpg?timestamp=20260915110433"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_563801_3",
       "start_time": "03:30",
       "end_time": "03:45",
       "program_name": "심야재방 베스트 4부",
@@ -1112,7 +1230,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_562491_1",
+      "broadcast_id": "CJ_20261222_562491_0",
       "start_time": "05:15",
       "end_time": "06:15",
       "program_name": "Weekly Best 1부",
@@ -1121,7 +1239,7 @@
       "product_name": "EMS 건강 마사지기 1개세트 (블랙or레드)",
       "brand_name": null,
       "category": null,
-      "is_representative": false,
+      "is_representative": true,
       "is_consultation": false,
       "normal_price": 39800,
       "sale_price": 39800,
@@ -1166,7 +1284,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_562491_2",
+      "broadcast_id": "CJ_20261222_562491_1",
       "start_time": "05:15",
       "end_time": "06:15",
       "program_name": "Weekly Best 1부",
@@ -1220,7 +1338,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_562491_3",
+      "broadcast_id": "CJ_20261222_562491_2",
       "start_time": "05:15",
       "end_time": "06:15",
       "program_name": "Weekly Best 1부",
@@ -1274,7 +1392,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_562491_4",
+      "broadcast_id": "CJ_20261222_562491_3",
       "start_time": "05:15",
       "end_time": "06:15",
       "program_name": "Weekly Best 1부",
@@ -1328,7 +1446,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_562491_5",
+      "broadcast_id": "CJ_20261222_562491_4",
       "start_time": "05:15",
       "end_time": "06:15",
       "program_name": "Weekly Best 1부",
@@ -1382,7 +1500,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_562491_6",
+      "broadcast_id": "CJ_20261222_562491_5",
       "start_time": "05:15",
       "end_time": "06:15",
       "program_name": "Weekly Best 1부",
@@ -1436,7 +1554,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_562491_7",
+      "broadcast_id": "CJ_20261222_562491_6",
       "start_time": "05:15",
       "end_time": "06:15",
       "program_name": "Weekly Best 1부",
@@ -1490,7 +1608,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_562491_8",
+      "broadcast_id": "CJ_20261222_562491_7",
       "start_time": "05:15",
       "end_time": "06:15",
       "program_name": "Weekly Best 1부",
@@ -1540,6 +1658,358 @@
           "itemTypeCd": "07020307",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/21/221/2101320221L.jpg?timestamp=20261211160253"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561239_0",
+      "start_time": "06:15",
+      "end_time": "07:15",
+      "program_name": "건강식품 1부",
+      "broadcaster": null,
+      "product_id": "2054810054",
+      "product_name": "구수한맛 밸런스업 총 144팩 (230ml X 24팩 X 6박스)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 279000,
+      "sale_price": 289000,
+      "benefit_price": 289000,
+      "discount_rate": 3,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/054/2054810054L.jpg?timestamp=20260504145604",
+      "product_url": "https://display.cjonstyle.com/p/item/2054810054",
+      "raw": {
+        "program": {
+          "pgmCd": "561239",
+          "pgmNm": "건강식품 1부",
+          "bdStrDtm": 1797887700000,
+          "bdEndDtm": 1797891300000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 3,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 289000,
+          "benefitList": [
+            {
+              "amount": 12,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2054810054",
+          "generalItemYn": "0",
+          "itemNm": "구수한맛 밸런스업 총 144팩 (230ml X 24팩 X 6박스)",
+          "customerPrice": 279000,
+          "chnCd": 30002002,
+          "limitYn": "0",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 289000,
+          "itemTypeCd": "06070201",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/054/2054810054L.jpg?timestamp=20260504145604"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561239_1",
+      "start_time": "06:15",
+      "end_time": "07:15",
+      "program_name": "건강식품 1부",
+      "broadcaster": null,
+      "product_id": "2054810390",
+      "product_name": "구수한맛 밸런스업 총 72팩 (230ml X 24팩 X 3박스)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 161100,
+      "sale_price": 179000,
+      "benefit_price": 179000,
+      "discount_rate": 10,
+      "free_shipping": false,
+      "benefit_tags": [
+        "쿠폰",
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/390/2054810390L.jpg?timestamp=20260504145628",
+      "product_url": "https://display.cjonstyle.com/p/item/2054810390",
+      "raw": {
+        "program": {
+          "pgmCd": "561239",
+          "pgmNm": "건강식품 1부",
+          "bdStrDtm": 1797887700000,
+          "bdEndDtm": 1797891300000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 10,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 179000,
+          "benefitList": [
+            {
+              "amount": 0,
+              "dcCls": "2",
+              "rate": 10,
+              "name": "쿠폰",
+              "type": "coupon"
+            },
+            {
+              "amount": 3,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2054810390",
+          "generalItemYn": "0",
+          "itemNm": "구수한맛 밸런스업 총 72팩 (230ml X 24팩 X 3박스)",
+          "customerPrice": 161100,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 179000,
+          "itemTypeCd": "06070201",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/390/2054810390L.jpg?timestamp=20260504145628"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561239_2",
+      "start_time": "06:15",
+      "end_time": "07:15",
+      "program_name": "건강식품 1부",
+      "broadcaster": null,
+      "product_id": "2054811057",
+      "product_name": "구수한맛 밸런스업 총 48팩 (230ml X 24팩 X 2박스)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 109620,
+      "sale_price": 121800,
+      "benefit_price": 109800,
+      "discount_rate": 10,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/057/2054811057L.jpg?timestamp=20260527180847",
+      "product_url": "https://display.cjonstyle.com/p/item/2054811057",
+      "raw": {
+        "program": {
+          "pgmCd": "561239",
+          "pgmNm": "건강식품 1부",
+          "bdStrDtm": 1797887700000,
+          "bdEndDtm": 1797891300000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 10,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 121800,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2054811057",
+          "generalItemYn": "1",
+          "itemNm": "구수한맛 밸런스업 총 48팩 (230ml X 24팩 X 2박스)",
+          "customerPrice": 109620,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 109800,
+          "itemTypeCd": "06070201",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/057/2054811057L.jpg?timestamp=20260527180847"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561239_3",
+      "start_time": "06:15",
+      "end_time": "07:15",
+      "program_name": "건강식품 1부",
+      "broadcaster": null,
+      "product_id": "2054713799",
+      "product_name": "구수한맛 밸런스업 총 24팩 (230ml X 24팩 X 1박스)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 54810,
+      "sale_price": 60900,
+      "benefit_price": 54900,
+      "discount_rate": 10,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/799/2054713799L.jpg?timestamp=20260527180913",
+      "product_url": "https://display.cjonstyle.com/p/item/2054713799",
+      "raw": {
+        "program": {
+          "pgmCd": "561239",
+          "pgmNm": "건강식품 1부",
+          "bdStrDtm": 1797887700000,
+          "bdEndDtm": 1797891300000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 10,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 60900,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2054713799",
+          "generalItemYn": "1",
+          "itemNm": "구수한맛 밸런스업 총 24팩 (230ml X 24팩 X 1박스)",
+          "customerPrice": 54810,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 54900,
+          "itemTypeCd": "06070201",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/799/2054713799L.jpg?timestamp=20260527180913"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561239_4",
+      "start_time": "06:15",
+      "end_time": "07:15",
+      "program_name": "건강식품 1부",
+      "broadcaster": null,
+      "product_id": "2041704751",
+      "product_name": "뉴케어 구수한맛 밸런스업 3박스 72팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 179000,
+      "sale_price": 179000,
+      "benefit_price": 179000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/751/2041704751L.jpg?timestamp=20260518114250",
+      "product_url": "https://display.cjonstyle.com/p/item/2041704751",
+      "raw": {
+        "program": {
+          "pgmCd": "561239",
+          "pgmNm": "건강식품 1부",
+          "bdStrDtm": 1797887700000,
+          "bdEndDtm": 1797891300000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 179000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2041704751",
+          "generalItemYn": "1",
+          "itemNm": "뉴케어 구수한맛 밸런스업 3박스 72팩",
+          "customerPrice": 179000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 179000,
+          "itemTypeCd": "06070201",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/751/2041704751L.jpg?timestamp=20260518114250"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561239_5",
+      "start_time": "06:15",
+      "end_time": "07:15",
+      "program_name": "건강식품 1부",
+      "broadcaster": null,
+      "product_id": "2063856259",
+      "product_name": "뉴케어 구수한맛 밸런스업 2박스 48팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 121800,
+      "sale_price": 121800,
+      "benefit_price": 109800,
+      "discount_rate": 10,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/259/2063856259L.jpg?timestamp=20250729121011",
+      "product_url": "https://display.cjonstyle.com/p/item/2063856259",
+      "raw": {
+        "program": {
+          "pgmCd": "561239",
+          "pgmNm": "건강식품 1부",
+          "bdStrDtm": 1797887700000,
+          "bdEndDtm": 1797891300000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 121800,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2063856259",
+          "generalItemYn": "1",
+          "itemNm": "뉴케어 구수한맛 밸런스업 2박스 48팩",
+          "customerPrice": 121800,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 109800,
+          "itemTypeCd": "06070201",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/259/2063856259L.jpg?timestamp=20250729121011"
         }
       }
     },
@@ -1598,7 +2068,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561234_1",
+      "broadcast_id": "CJ_20261222_561234_0",
       "start_time": "07:15",
       "end_time": "08:15",
       "program_name": "화장품 1부",
@@ -1607,7 +2077,7 @@
       "product_name": "[로얄너리싱 워터] 최신상 풀리프트 아이크림 포페이스 특별구성",
       "brand_name": null,
       "category": null,
-      "is_representative": false,
+      "is_representative": true,
       "is_consultation": false,
       "normal_price": 89000,
       "sale_price": 89000,
@@ -1634,7 +2104,7 @@
           "benefitList": [],
           "nanumDelivTpCd": null,
           "itemCd": "2076519220",
-          "generalItemYn": "1",
+          "generalItemYn": "0",
           "itemNm": "[로얄너리싱 워터] 최신상 풀리프트 아이크림 포페이스 특별구성",
           "customerPrice": 89000,
           "chnCd": 30002002,
@@ -1652,7 +2122,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561234_2",
+      "broadcast_id": "CJ_20261222_561234_1",
       "start_time": "07:15",
       "end_time": "08:15",
       "program_name": "화장품 1부",
@@ -1706,7 +2176,61 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561234_3",
+      "broadcast_id": "CJ_20261222_561234_10",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "화장품 1부",
+      "broadcaster": null,
+      "product_id": "2098921299",
+      "product_name": "[기본패키지] 아이크림 40ML*8개+홀리데이에디션 풀너리싱크림 50ML*2개+체험분 1ML*2매",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 109000,
+      "sale_price": 109000,
+      "benefit_price": 109000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/299/2098921299L.jpg?timestamp=20261126150433",
+      "product_url": "https://display.cjonstyle.com/p/item/2098921299",
+      "raw": {
+        "program": {
+          "pgmCd": "561234",
+          "pgmNm": "화장품 1부",
+          "bdStrDtm": 1797891300000,
+          "bdEndDtm": 1797894900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 109000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2098921299",
+          "generalItemYn": "1",
+          "itemNm": "[기본패키지] 아이크림 40ML*8개+홀리데이에디션 풀너리싱크림 50ML*2개+체험분 1ML*2매",
+          "customerPrice": 109000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 109000,
+          "itemTypeCd": "08010501",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/299/2098921299L.jpg?timestamp=20261126150433"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561234_2",
       "start_time": "07:15",
       "end_time": "08:15",
       "program_name": "화장품 1부",
@@ -1760,7 +2284,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561234_4",
+      "broadcast_id": "CJ_20261222_561234_3",
       "start_time": "07:15",
       "end_time": "08:15",
       "program_name": "화장품 1부",
@@ -1814,7 +2338,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561234_5",
+      "broadcast_id": "CJ_20261222_561234_4",
       "start_time": "07:15",
       "end_time": "08:15",
       "program_name": "화장품 1부",
@@ -1868,7 +2392,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561234_6",
+      "broadcast_id": "CJ_20261222_561234_5",
       "start_time": "07:15",
       "end_time": "08:15",
       "program_name": "화장품 1부",
@@ -1922,7 +2446,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561234_7",
+      "broadcast_id": "CJ_20261222_561234_6",
       "start_time": "07:15",
       "end_time": "08:15",
       "program_name": "화장품 1부",
@@ -1976,7 +2500,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561234_8",
+      "broadcast_id": "CJ_20261222_561234_7",
       "start_time": "07:15",
       "end_time": "08:15",
       "program_name": "화장품 1부",
@@ -2030,7 +2554,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561234_9",
+      "broadcast_id": "CJ_20261222_561234_8",
       "start_time": "07:15",
       "end_time": "08:15",
       "program_name": "화장품 1부",
@@ -2084,7 +2608,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561234_10",
+      "broadcast_id": "CJ_20261222_561234_9",
       "start_time": "07:15",
       "end_time": "08:15",
       "program_name": "화장품 1부",
@@ -2134,60 +2658,6 @@
           "itemTypeCd": "08010501",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/149/2076519149L.jpg?timestamp=20251225093249"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261222_561234_11",
-      "start_time": "07:15",
-      "end_time": "08:15",
-      "program_name": "화장품 1부",
-      "broadcaster": null,
-      "product_id": "2098921299",
-      "product_name": "[기본패키지] 아이크림 40ML*8개+홀리데이에디션 풀너리싱크림 50ML*2개+체험분 1ML*2매",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 109000,
-      "sale_price": 109000,
-      "benefit_price": 109000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/299/2098921299L.jpg?timestamp=20261126150433",
-      "product_url": "https://display.cjonstyle.com/p/item/2098921299",
-      "raw": {
-        "program": {
-          "pgmCd": "561234",
-          "pgmNm": "화장품 1부",
-          "bdStrDtm": 1797891300000,
-          "bdEndDtm": 1797894900000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 109000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2098921299",
-          "generalItemYn": "1",
-          "itemNm": "[기본패키지] 아이크림 40ML*8개+홀리데이에디션 풀너리싱크림 50ML*2개+체험분 1ML*2매",
-          "customerPrice": 109000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": true,
-          "hpSalePrice": 109000,
-          "itemTypeCd": "08010501",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/299/2098921299L.jpg?timestamp=20261126150433"
         }
       }
     },
@@ -2256,371 +2726,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561264_1",
-      "start_time": "08:15",
-      "end_time": "10:25",
-      "program_name": "패션의류+패션잡화",
-      "broadcaster": null,
-      "product_id": "2091315376",
-      "product_name": "[최초가 109,000원]26FW 도미닉 스트라이프 니트 팬츠",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 69000,
-      "sale_price": 69000,
-      "benefit_price": 109000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/376/2091315376L.jpg?timestamp=20260820161045",
-      "product_url": "https://display.cjonstyle.com/p/item/2091315376",
-      "raw": {
-        "program": {
-          "pgmCd": "561264",
-          "pgmNm": "패션의류+패션잡화",
-          "bdStrDtm": 1797894900000,
-          "bdEndDtm": 1797902700000,
-          "moreYn": "0"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 69000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2091315376",
-          "generalItemYn": "0",
-          "itemNm": "[최초가 109,000원]26FW 도미닉 스트라이프 니트 팬츠",
-          "customerPrice": 69000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 109000,
-          "itemTypeCd": "00010301",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/376/2091315376L.jpg?timestamp=20260820161045"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261222_561264_2",
-      "start_time": "08:15",
-      "end_time": "10:25",
-      "program_name": "패션의류+패션잡화",
-      "broadcaster": null,
-      "product_id": "2091310596",
-      "product_name": "[최초가 129,000원]26FW 이반 쿼터집업 셔츠 블라우스",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 99000,
-      "sale_price": 99000,
-      "benefit_price": 129000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "무이자"
-      ],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/596/2091310596L.jpg?timestamp=20260821103452",
-      "product_url": "https://display.cjonstyle.com/p/item/2091310596",
-      "raw": {
-        "program": {
-          "pgmCd": "561264",
-          "pgmNm": "패션의류+패션잡화",
-          "bdStrDtm": 1797894900000,
-          "bdEndDtm": 1797902700000,
-          "moreYn": "0"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 99000,
-          "benefitList": [
-            {
-              "amount": 3,
-              "dcCls": "1",
-              "rate": null,
-              "name": "무이자",
-              "type": "promotion"
-            }
-          ],
-          "nanumDelivTpCd": null,
-          "itemCd": "2091310596",
-          "generalItemYn": "0",
-          "itemNm": "[최초가 129,000원]26FW 이반 쿼터집업 셔츠 블라우스",
-          "customerPrice": 99000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 129000,
-          "itemTypeCd": "00010203",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/596/2091310596L.jpg?timestamp=20260821103452"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261222_561264_3",
-      "start_time": "08:15",
-      "end_time": "10:25",
-      "program_name": "패션의류+패션잡화",
-      "broadcaster": null,
-      "product_id": "2090665719",
-      "product_name": "[최초가 99,000원]26FW 세라 카라 블라우스",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 69000,
-      "sale_price": 69000,
-      "benefit_price": 99000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "무이자"
-      ],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/719/2090665719L.jpg?timestamp=20260824174406",
-      "product_url": "https://display.cjonstyle.com/p/item/2090665719",
-      "raw": {
-        "program": {
-          "pgmCd": "561264",
-          "pgmNm": "패션의류+패션잡화",
-          "bdStrDtm": 1797894900000,
-          "bdEndDtm": 1797902700000,
-          "moreYn": "0"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 69000,
-          "benefitList": [
-            {
-              "amount": 3,
-              "dcCls": "1",
-              "rate": null,
-              "name": "무이자",
-              "type": "promotion"
-            }
-          ],
-          "nanumDelivTpCd": null,
-          "itemCd": "2090665719",
-          "generalItemYn": "0",
-          "itemNm": "[최초가 99,000원]26FW 세라 카라 블라우스",
-          "customerPrice": 69000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 99000,
-          "itemTypeCd": "00010203",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/719/2090665719L.jpg?timestamp=20260824174406"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261222_561264_4",
-      "start_time": "08:15",
-      "end_time": "10:25",
-      "program_name": "패션의류+패션잡화",
-      "broadcaster": null,
-      "product_id": "2090665255",
-      "product_name": "[최초가 79,000원]26FW 줄리아 셔링 풀오버 2종",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 69000,
-      "sale_price": 79000,
-      "benefit_price": 79000,
-      "discount_rate": 13,
-      "free_shipping": false,
-      "benefit_tags": [
-        "쿠폰"
-      ],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/255/2090665255L.jpg?timestamp=20260828153923",
-      "product_url": "https://display.cjonstyle.com/p/item/2090665255",
-      "raw": {
-        "program": {
-          "pgmCd": "561264",
-          "pgmNm": "패션의류+패션잡화",
-          "bdStrDtm": 1797894900000,
-          "bdEndDtm": 1797902700000,
-          "moreYn": "0"
-        },
-        "item": {
-          "discountRate": 13,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 79000,
-          "benefitList": [
-            {
-              "amount": 10000,
-              "dcCls": "1",
-              "rate": 0,
-              "name": "쿠폰",
-              "type": "coupon"
-            }
-          ],
-          "nanumDelivTpCd": null,
-          "itemCd": "2090665255",
-          "generalItemYn": "0",
-          "itemNm": "[최초가 79,000원]26FW 줄리아 셔링 풀오버 2종",
-          "customerPrice": 69000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 79000,
-          "itemTypeCd": "00010205",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/255/2090665255L.jpg?timestamp=20260828153923"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261222_561264_5",
-      "start_time": "08:15",
-      "end_time": "10:25",
-      "program_name": "패션의류+패션잡화",
-      "broadcaster": null,
-      "product_id": "2090664835",
-      "product_name": "[최초가 79,000원]26FW 레터스 프릴 풀오버",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 59000,
-      "sale_price": 79000,
-      "benefit_price": 79000,
-      "discount_rate": 25,
-      "free_shipping": false,
-      "benefit_tags": [
-        "쿠폰"
-      ],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/835/2090664835L.jpg?timestamp=20260824180851",
-      "product_url": "https://display.cjonstyle.com/p/item/2090664835",
-      "raw": {
-        "program": {
-          "pgmCd": "561264",
-          "pgmNm": "패션의류+패션잡화",
-          "bdStrDtm": 1797894900000,
-          "bdEndDtm": 1797902700000,
-          "moreYn": "0"
-        },
-        "item": {
-          "discountRate": 25,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 79000,
-          "benefitList": [
-            {
-              "amount": 20000,
-              "dcCls": "1",
-              "rate": 0,
-              "name": "쿠폰",
-              "type": "coupon"
-            }
-          ],
-          "nanumDelivTpCd": null,
-          "itemCd": "2090664835",
-          "generalItemYn": "0",
-          "itemNm": "[최초가 79,000원]26FW 레터스 프릴 풀오버",
-          "customerPrice": 59000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 79000,
-          "itemTypeCd": "00010205",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/835/2090664835L.jpg?timestamp=20260824180851"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261222_561264_6",
-      "start_time": "08:15",
-      "end_time": "10:25",
-      "program_name": "패션의류+패션잡화",
-      "broadcaster": null,
-      "product_id": "2091954850",
-      "product_name": "[최초가 79,000원]26FW 안나 프릴 골지 풀오버",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 59000,
-      "sale_price": 59000,
-      "benefit_price": 79000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/850/2091954850L.jpg?timestamp=20260914103808",
-      "product_url": "https://display.cjonstyle.com/p/item/2091954850",
-      "raw": {
-        "program": {
-          "pgmCd": "561264",
-          "pgmNm": "패션의류+패션잡화",
-          "bdStrDtm": 1797894900000,
-          "bdEndDtm": 1797902700000,
-          "moreYn": "0"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 59000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2091954850",
-          "generalItemYn": "0",
-          "itemNm": "[최초가 79,000원]26FW 안나 프릴 골지 풀오버",
-          "customerPrice": 59000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 79000,
-          "itemTypeCd": "00010205",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/850/2091954850L.jpg?timestamp=20260914103808"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261222_561264_7",
+      "broadcast_id": "CJ_20261222_561264_0",
       "start_time": "08:15",
       "end_time": "10:25",
       "program_name": "패션의류+패션잡화",
@@ -2629,7 +2735,7 @@
       "product_name": "[최초가79,000원]26FW 울트라 파인울100 홀가먼트 풀오버",
       "brand_name": null,
       "category": null,
-      "is_representative": false,
+      "is_representative": true,
       "is_consultation": false,
       "normal_price": 79000,
       "sale_price": 79000,
@@ -2684,91 +2790,25 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561264_8",
+      "broadcast_id": "CJ_20261222_561264_1",
       "start_time": "08:15",
       "end_time": "10:25",
       "program_name": "패션의류+패션잡화",
       "broadcaster": null,
-      "product_id": "2092204625",
-      "product_name": "[최초가 99,000원]26FW 이안 울블렌드 터틀 풀오버 2종",
+      "product_id": "2091315376",
+      "product_name": "[최초가 109,000원]26FW 도미닉 스트라이프 니트 팬츠",
       "brand_name": null,
       "category": null,
       "is_representative": false,
       "is_consultation": false,
       "normal_price": 69000,
-      "sale_price": 99000,
-      "benefit_price": 99000,
-      "discount_rate": 30,
-      "free_shipping": false,
-      "benefit_tags": [
-        "쿠폰"
-      ],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/625/2092204625L.jpg?timestamp=20260911151155",
-      "product_url": "https://display.cjonstyle.com/p/item/2092204625",
-      "raw": {
-        "program": {
-          "pgmCd": "561264",
-          "pgmNm": "패션의류+패션잡화",
-          "bdStrDtm": 1797894900000,
-          "bdEndDtm": 1797902700000,
-          "moreYn": "0"
-        },
-        "item": {
-          "discountRate": 30,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 99000,
-          "benefitList": [
-            {
-              "amount": 30000,
-              "dcCls": "1",
-              "rate": 0,
-              "name": "쿠폰",
-              "type": "coupon"
-            }
-          ],
-          "nanumDelivTpCd": null,
-          "itemCd": "2092204625",
-          "generalItemYn": "0",
-          "itemNm": "[최초가 99,000원]26FW 이안 울블렌드 터틀 풀오버 2종",
-          "customerPrice": 69000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 99000,
-          "itemTypeCd": "00010205",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/625/2092204625L.jpg?timestamp=20260911151155"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261222_561264_9",
-      "start_time": "08:15",
-      "end_time": "10:25",
-      "program_name": "패션의류+패션잡화",
-      "broadcaster": null,
-      "product_id": "2091955118",
-      "product_name": "[최초가 109,000원]26FW 비비 헤어리 쉬어 가디건",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 99000,
-      "sale_price": 99000,
+      "sale_price": 69000,
       "benefit_price": 109000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "무이자"
-      ],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/118/2091955118L.jpg?timestamp=20260908142607",
-      "product_url": "https://display.cjonstyle.com/p/item/2091955118",
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/376/2091315376L.jpg?timestamp=20260820161045",
+      "product_url": "https://display.cjonstyle.com/p/item/2091315376",
       "raw": {
         "program": {
           "pgmCd": "561264",
@@ -2782,21 +2822,13 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 99000,
-          "benefitList": [
-            {
-              "amount": 3,
-              "dcCls": "1",
-              "rate": null,
-              "name": "무이자",
-              "type": "promotion"
-            }
-          ],
+          "salePrice": 69000,
+          "benefitList": [],
           "nanumDelivTpCd": null,
-          "itemCd": "2091955118",
+          "itemCd": "2091315376",
           "generalItemYn": "0",
-          "itemNm": "[최초가 109,000원]26FW 비비 헤어리 쉬어 가디건",
-          "customerPrice": 99000,
+          "itemNm": "[최초가 109,000원]26FW 도미닉 스트라이프 니트 팬츠",
+          "customerPrice": 69000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -2805,9 +2837,73 @@
           "soldOutYn": "0",
           "onlyUnitYn": false,
           "hpSalePrice": 109000,
-          "itemTypeCd": "00010206",
+          "itemTypeCd": "00010301",
           "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/118/2091955118L.jpg?timestamp=20260908142607"
+          "itemImgUrl": "goods_images/20/376/2091315376L.jpg?timestamp=20260820161045"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561264_1",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류+패션잡화",
+      "broadcaster": null,
+      "product_id": "2098770984",
+      "product_name": "26FW 시어링 무스탕 카라 자켓",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 1290000,
+      "sale_price": 1290000,
+      "benefit_price": 1290000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/984/2098770984L.jpg?timestamp=20261214094356",
+      "product_url": "https://display.cjonstyle.com/p/item/2098770984",
+      "raw": {
+        "program": {
+          "pgmCd": "561264",
+          "pgmNm": "패션의류+패션잡화",
+          "bdStrDtm": 1797894900000,
+          "bdEndDtm": 1797902700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 1290000,
+          "benefitList": [
+            {
+              "amount": 12,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2098770984",
+          "generalItemYn": "0",
+          "itemNm": "26FW 시어링 무스탕 카라 자켓",
+          "customerPrice": 1290000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 1290000,
+          "itemTypeCd": "00010105",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/984/2098770984L.jpg?timestamp=20261214094356"
         }
       }
     },
@@ -2884,6 +2980,70 @@
       }
     },
     {
+      "broadcast_id": "CJ_20261222_561264_10",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류+패션잡화",
+      "broadcaster": null,
+      "product_id": "2094888663",
+      "product_name": "[버뮤다] 26FW 램스킨 레더 팬츠",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 399000,
+      "sale_price": 399000,
+      "benefit_price": 399000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/663/2094888663L.jpg?timestamp=20261015161829",
+      "product_url": "https://display.cjonstyle.com/p/item/2094888663",
+      "raw": {
+        "program": {
+          "pgmCd": "561264",
+          "pgmNm": "패션의류+패션잡화",
+          "bdStrDtm": 1797894900000,
+          "bdEndDtm": 1797902700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 399000,
+          "benefitList": [
+            {
+              "amount": 10,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2094888663",
+          "generalItemYn": "0",
+          "itemNm": "[버뮤다] 26FW 램스킨 레더 팬츠",
+          "customerPrice": 399000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 399000,
+          "itemTypeCd": "00010301",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/663/2094888663L.jpg?timestamp=20261015161829"
+        }
+      }
+    },
+    {
       "broadcast_id": "CJ_20261222_561264_11",
       "start_time": "08:15",
       "end_time": "10:25",
@@ -2944,6 +3104,70 @@
           "itemTypeCd": "00010109",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/629/2092205629L.jpg?timestamp=20260911175154"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561264_11",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류+패션잡화",
+      "broadcaster": null,
+      "product_id": "2094887684",
+      "product_name": "[숏] 26FW 램스킨 레더 팬츠",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 299000,
+      "sale_price": 299000,
+      "benefit_price": 299000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/684/2094887684L.jpg?timestamp=20261015160305",
+      "product_url": "https://display.cjonstyle.com/p/item/2094887684",
+      "raw": {
+        "program": {
+          "pgmCd": "561264",
+          "pgmNm": "패션의류+패션잡화",
+          "bdStrDtm": 1797894900000,
+          "bdEndDtm": 1797902700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 299000,
+          "benefitList": [
+            {
+              "amount": 10,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2094887684",
+          "generalItemYn": "0",
+          "itemNm": "[숏] 26FW 램스킨 레더 팬츠",
+          "customerPrice": 299000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 299000,
+          "itemTypeCd": "00010301",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/684/2094887684L.jpg?timestamp=20261015160305"
         }
       }
     },
@@ -3012,6 +3236,70 @@
       }
     },
     {
+      "broadcast_id": "CJ_20261222_561264_12",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류+패션잡화",
+      "broadcaster": null,
+      "product_id": "2096472059",
+      "product_name": "[NEW/에스프레소컬러] 울 블렌드 니삭스 5종 세트",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 75000,
+      "sale_price": 75000,
+      "benefit_price": 75000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/059/2096472059L.jpg?timestamp=20261105145311",
+      "product_url": "https://display.cjonstyle.com/p/item/2096472059",
+      "raw": {
+        "program": {
+          "pgmCd": "561264",
+          "pgmNm": "패션의류+패션잡화",
+          "bdStrDtm": 1797894900000,
+          "bdEndDtm": 1797902700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 75000,
+          "benefitList": [
+            {
+              "amount": 3,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2096472059",
+          "generalItemYn": "0",
+          "itemNm": "[NEW/에스프레소컬러] 울 블렌드 니삭스 5종 세트",
+          "customerPrice": 75000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 0,
+          "itemTypeCd": "01010607",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/059/2096472059L.jpg?timestamp=20261105145311"
+        }
+      }
+    },
+    {
       "broadcast_id": "CJ_20261222_561264_13",
       "start_time": "08:15",
       "end_time": "10:25",
@@ -3072,6 +3360,78 @@
           "itemTypeCd": "00010301",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/513/2091806513L.jpg?timestamp=20260922120623"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561264_13",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류+패션잡화",
+      "broadcaster": null,
+      "product_id": "2091727623",
+      "product_name": "[최초가129,000원]26FW 컬러밤 울블렌드 클라우드 자켓",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 79000,
+      "sale_price": 99000,
+      "benefit_price": 129000,
+      "discount_rate": 20,
+      "free_shipping": false,
+      "benefit_tags": [
+        "쿠폰",
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/623/2091727623L.jpg?timestamp=20261019150829",
+      "product_url": "https://display.cjonstyle.com/p/item/2091727623",
+      "raw": {
+        "program": {
+          "pgmCd": "561264",
+          "pgmNm": "패션의류+패션잡화",
+          "bdStrDtm": 1797894900000,
+          "bdEndDtm": 1797902700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 20,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 99000,
+          "benefitList": [
+            {
+              "amount": 20000,
+              "dcCls": "1",
+              "rate": 0,
+              "name": "쿠폰",
+              "type": "coupon"
+            },
+            {
+              "amount": 3,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2091727623",
+          "generalItemYn": "0",
+          "itemNm": "[최초가129,000원]26FW 컬러밤 울블렌드 클라우드 자켓",
+          "customerPrice": 79000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 129000,
+          "itemTypeCd": "00010206",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/623/2091727623L.jpg?timestamp=20261019150829"
         }
       }
     },
@@ -3148,6 +3508,70 @@
       }
     },
     {
+      "broadcast_id": "CJ_20261222_561264_14",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류+패션잡화",
+      "broadcaster": null,
+      "product_id": "2094777296",
+      "product_name": "[최초가109,000원]26FW 레논 하이플레어 2.0기모 데님",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 109000,
+      "sale_price": 109000,
+      "benefit_price": 109000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/296/2094777296L.jpg?timestamp=20261019151707",
+      "product_url": "https://display.cjonstyle.com/p/item/2094777296",
+      "raw": {
+        "program": {
+          "pgmCd": "561264",
+          "pgmNm": "패션의류+패션잡화",
+          "bdStrDtm": 1797894900000,
+          "bdEndDtm": 1797902700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 109000,
+          "benefitList": [
+            {
+              "amount": 5,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2094777296",
+          "generalItemYn": "0",
+          "itemNm": "[최초가109,000원]26FW 레논 하이플레어 2.0기모 데님",
+          "customerPrice": 109000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 109000,
+          "itemTypeCd": "00010302",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/296/2094777296L.jpg?timestamp=20261019151707"
+        }
+      }
+    },
+    {
       "broadcast_id": "CJ_20261222_561264_15",
       "start_time": "08:15",
       "end_time": "10:25",
@@ -3208,6 +3632,70 @@
           "itemTypeCd": "00010304",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/827/2091052827L.jpg?timestamp=20260909163130"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561264_15",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류+패션잡화",
+      "broadcaster": null,
+      "product_id": "2094777409",
+      "product_name": "[최초가119,000원]26FW (+7cm)레논 하이플레어 2.0기모 데님",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 119000,
+      "sale_price": 119000,
+      "benefit_price": 119000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/409/2094777409L.jpg?timestamp=20261019151741",
+      "product_url": "https://display.cjonstyle.com/p/item/2094777409",
+      "raw": {
+        "program": {
+          "pgmCd": "561264",
+          "pgmNm": "패션의류+패션잡화",
+          "bdStrDtm": 1797894900000,
+          "bdEndDtm": 1797902700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 119000,
+          "benefitList": [
+            {
+              "amount": 5,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2094777409",
+          "generalItemYn": "0",
+          "itemNm": "[최초가119,000원]26FW (+7cm)레논 하이플레어 2.0기모 데님",
+          "customerPrice": 119000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 119000,
+          "itemTypeCd": "00010302",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/409/2094777409L.jpg?timestamp=20261019151741"
         }
       }
     },
@@ -3496,6 +3984,134 @@
           "itemTypeCd": "00010302",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/013/2089874013L.jpg?timestamp=20260824144420"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561264_2",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류+패션잡화",
+      "broadcaster": null,
+      "product_id": "2091310596",
+      "product_name": "[최초가 129,000원]26FW 이반 쿼터집업 셔츠 블라우스",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 99000,
+      "sale_price": 99000,
+      "benefit_price": 129000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/596/2091310596L.jpg?timestamp=20260821103452",
+      "product_url": "https://display.cjonstyle.com/p/item/2091310596",
+      "raw": {
+        "program": {
+          "pgmCd": "561264",
+          "pgmNm": "패션의류+패션잡화",
+          "bdStrDtm": 1797894900000,
+          "bdEndDtm": 1797902700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 99000,
+          "benefitList": [
+            {
+              "amount": 3,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2091310596",
+          "generalItemYn": "0",
+          "itemNm": "[최초가 129,000원]26FW 이반 쿼터집업 셔츠 블라우스",
+          "customerPrice": 99000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 129000,
+          "itemTypeCd": "00010203",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/596/2091310596L.jpg?timestamp=20260821103452"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561264_2",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류+패션잡화",
+      "broadcaster": null,
+      "product_id": "2098770243",
+      "product_name": "26FW 시그니처 더블 하프 무스탕",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 1590000,
+      "sale_price": 1590000,
+      "benefit_price": 1590000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/243/2098770243L.jpg?timestamp=20261125155623",
+      "product_url": "https://display.cjonstyle.com/p/item/2098770243",
+      "raw": {
+        "program": {
+          "pgmCd": "561264",
+          "pgmNm": "패션의류+패션잡화",
+          "bdStrDtm": 1797894900000,
+          "bdEndDtm": 1797902700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 1590000,
+          "benefitList": [
+            {
+              "amount": 12,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2098770243",
+          "generalItemYn": "0",
+          "itemNm": "26FW 시그니처 더블 하프 무스탕",
+          "customerPrice": 1590000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 1590000,
+          "itemTypeCd": "00010105",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/243/2098770243L.jpg?timestamp=20261125155623"
         }
       }
     },
@@ -3924,78 +4540,6 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561264_26",
-      "start_time": "08:15",
-      "end_time": "10:25",
-      "program_name": "패션의류+패션잡화",
-      "broadcaster": null,
-      "product_id": "2092622577",
-      "product_name": "[최초가 109,000원]26FW 가렛 주얼 니트 베스트",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 79000,
-      "sale_price": 109000,
-      "benefit_price": 109000,
-      "discount_rate": 28,
-      "free_shipping": false,
-      "benefit_tags": [
-        "쿠폰",
-        "무이자"
-      ],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/577/2092622577L.jpg?timestamp=20260916173802",
-      "product_url": "https://display.cjonstyle.com/p/item/2092622577",
-      "raw": {
-        "program": {
-          "pgmCd": "561264",
-          "pgmNm": "패션의류+패션잡화",
-          "bdStrDtm": 1797894900000,
-          "bdEndDtm": 1797902700000,
-          "moreYn": "0"
-        },
-        "item": {
-          "discountRate": 28,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 109000,
-          "benefitList": [
-            {
-              "amount": 30000,
-              "dcCls": "1",
-              "rate": 0,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
-            {
-              "amount": 3,
-              "dcCls": "1",
-              "rate": null,
-              "name": "무이자",
-              "type": "promotion"
-            }
-          ],
-          "nanumDelivTpCd": null,
-          "itemCd": "2092622577",
-          "generalItemYn": "0",
-          "itemNm": "[최초가 109,000원]26FW 가렛 주얼 니트 베스트",
-          "customerPrice": 79000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 0,
-          "itemTypeCd": "00010207",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/577/2092622577L.jpg?timestamp=20260916173802"
-        }
-      }
-    },
-    {
       "broadcast_id": "CJ_20261222_561264_27",
       "start_time": "08:15",
       "end_time": "10:25",
@@ -4056,70 +4600,6 @@
           "itemTypeCd": "00010207",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/263/2092720263L.jpg?timestamp=20260914162259"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261222_561264_28",
-      "start_time": "08:15",
-      "end_time": "10:25",
-      "program_name": "패션의류+패션잡화",
-      "broadcaster": null,
-      "product_id": "2093741447",
-      "product_name": "26FW 가브리엘 카멜100% 시그니처 코트",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 599000,
-      "sale_price": 599000,
-      "benefit_price": 599000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "무이자"
-      ],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/447/2093741447L.jpg?timestamp=20261117081242",
-      "product_url": "https://display.cjonstyle.com/p/item/2093741447",
-      "raw": {
-        "program": {
-          "pgmCd": "561264",
-          "pgmNm": "패션의류+패션잡화",
-          "bdStrDtm": 1797894900000,
-          "bdEndDtm": 1797902700000,
-          "moreYn": "0"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 599000,
-          "benefitList": [
-            {
-              "amount": 12,
-              "dcCls": "1",
-              "rate": null,
-              "name": "무이자",
-              "type": "promotion"
-            }
-          ],
-          "nanumDelivTpCd": null,
-          "itemCd": "2093741447",
-          "generalItemYn": "0",
-          "itemNm": "26FW 가브리엘 카멜100% 시그니처 코트",
-          "customerPrice": 599000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 599000,
-          "itemTypeCd": "00010101",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/447/2093741447L.jpg?timestamp=20261117081242"
         }
       }
     },
@@ -4196,27 +4676,27 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561264_30",
+      "broadcast_id": "CJ_20261222_561264_3",
       "start_time": "08:15",
       "end_time": "10:25",
       "program_name": "패션의류+패션잡화",
       "broadcaster": null,
-      "product_id": "2093944162",
-      "product_name": "[최초가239,000원]26FW 윈터 아르젠토 헤링본 퀼팅코트",
+      "product_id": "2090665719",
+      "product_name": "[최초가 99,000원]26FW 세라 카라 블라우스",
       "brand_name": null,
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 199000,
-      "sale_price": 199000,
-      "benefit_price": 199000,
+      "normal_price": 69000,
+      "sale_price": 69000,
+      "benefit_price": 99000,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
         "무이자"
       ],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/162/2093944162L.jpg?timestamp=20261002162701",
-      "product_url": "https://display.cjonstyle.com/p/item/2093944162",
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/719/2090665719L.jpg?timestamp=20260824174406",
+      "product_url": "https://display.cjonstyle.com/p/item/2090665719",
       "raw": {
         "program": {
           "pgmCd": "561264",
@@ -4230,10 +4710,10 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 199000,
+          "salePrice": 69000,
           "benefitList": [
             {
-              "amount": 5,
+              "amount": 3,
               "dcCls": "1",
               "rate": null,
               "name": "무이자",
@@ -4241,10 +4721,10 @@
             }
           ],
           "nanumDelivTpCd": null,
-          "itemCd": "2093944162",
+          "itemCd": "2090665719",
           "generalItemYn": "0",
-          "itemNm": "[최초가239,000원]26FW 윈터 아르젠토 헤링본 퀼팅코트",
-          "customerPrice": 199000,
+          "itemNm": "[최초가 99,000원]26FW 세라 카라 블라우스",
+          "customerPrice": 69000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -4252,10 +4732,74 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": false,
-          "hpSalePrice": 0,
-          "itemTypeCd": "00010101",
+          "hpSalePrice": 99000,
+          "itemTypeCd": "00010203",
           "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/162/2093944162L.jpg?timestamp=20261002162701"
+          "itemImgUrl": "goods_images/20/719/2090665719L.jpg?timestamp=20260824174406"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561264_3",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류+패션잡화",
+      "broadcaster": null,
+      "product_id": "2098770325",
+      "product_name": "26FW 드레이프 하이넥 롱 무스탕",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 1790000,
+      "sale_price": 1790000,
+      "benefit_price": 1790000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/325/2098770325L.jpg?timestamp=20261125171841",
+      "product_url": "https://display.cjonstyle.com/p/item/2098770325",
+      "raw": {
+        "program": {
+          "pgmCd": "561264",
+          "pgmNm": "패션의류+패션잡화",
+          "bdStrDtm": 1797894900000,
+          "bdEndDtm": 1797902700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 1790000,
+          "benefitList": [
+            {
+              "amount": 12,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2098770325",
+          "generalItemYn": "0",
+          "itemNm": "26FW 드레이프 하이넥 롱 무스탕",
+          "customerPrice": 1790000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 1790000,
+          "itemTypeCd": "00010105",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/325/2098770325L.jpg?timestamp=20261125171841"
         }
       }
     },
@@ -4400,70 +4944,6 @@
           "itemTypeCd": "00010109",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/952/2092205952L.jpg?timestamp=20260911151752"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261222_561264_33",
-      "start_time": "08:15",
-      "end_time": "10:25",
-      "program_name": "패션의류+패션잡화",
-      "broadcaster": null,
-      "product_id": "2091727623",
-      "product_name": "[최초가129,000원]26FW 컬러밤 울블렌드 클라우드 자켓",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 99000,
-      "sale_price": 99000,
-      "benefit_price": 129000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "무이자"
-      ],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/623/2091727623L.jpg?timestamp=20261019150829",
-      "product_url": "https://display.cjonstyle.com/p/item/2091727623",
-      "raw": {
-        "program": {
-          "pgmCd": "561264",
-          "pgmNm": "패션의류+패션잡화",
-          "bdStrDtm": 1797894900000,
-          "bdEndDtm": 1797902700000,
-          "moreYn": "0"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 99000,
-          "benefitList": [
-            {
-              "amount": 3,
-              "dcCls": "1",
-              "rate": null,
-              "name": "무이자",
-              "type": "promotion"
-            }
-          ],
-          "nanumDelivTpCd": null,
-          "itemCd": "2091727623",
-          "generalItemYn": "0",
-          "itemNm": "[최초가129,000원]26FW 컬러밤 울블렌드 클라우드 자켓",
-          "customerPrice": 99000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 129000,
-          "itemTypeCd": "00010206",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/623/2091727623L.jpg?timestamp=20261019150829"
         }
       }
     },
@@ -4876,27 +5356,27 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561264_40",
+      "broadcast_id": "CJ_20261222_561264_4",
       "start_time": "08:15",
       "end_time": "10:25",
       "program_name": "패션의류+패션잡화",
       "broadcaster": null,
-      "product_id": "2094777296",
-      "product_name": "[최초가109,000원]26FW 레논 하이플레어 2.0기모 데님",
+      "product_id": "2090665255",
+      "product_name": "[최초가 79,000원]26FW 줄리아 셔링 풀오버 2종",
       "brand_name": null,
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 109000,
-      "sale_price": 109000,
-      "benefit_price": 109000,
-      "discount_rate": null,
+      "normal_price": 69000,
+      "sale_price": 79000,
+      "benefit_price": 79000,
+      "discount_rate": 13,
       "free_shipping": false,
       "benefit_tags": [
-        "무이자"
+        "쿠폰"
       ],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/296/2094777296L.jpg?timestamp=20261019151707",
-      "product_url": "https://display.cjonstyle.com/p/item/2094777296",
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/255/2090665255L.jpg?timestamp=20260828153923",
+      "product_url": "https://display.cjonstyle.com/p/item/2090665255",
       "raw": {
         "program": {
           "pgmCd": "561264",
@@ -4906,25 +5386,25 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 0,
+          "discountRate": 13,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 109000,
+          "salePrice": 79000,
           "benefitList": [
             {
-              "amount": 5,
+              "amount": 10000,
               "dcCls": "1",
-              "rate": null,
-              "name": "무이자",
-              "type": "promotion"
+              "rate": 0,
+              "name": "쿠폰",
+              "type": "coupon"
             }
           ],
           "nanumDelivTpCd": null,
-          "itemCd": "2094777296",
+          "itemCd": "2090665255",
           "generalItemYn": "0",
-          "itemNm": "[최초가109,000원]26FW 레논 하이플레어 2.0기모 데님",
-          "customerPrice": 109000,
+          "itemNm": "[최초가 79,000원]26FW 줄리아 셔링 풀오버 2종",
+          "customerPrice": 69000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -4932,35 +5412,35 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": false,
-          "hpSalePrice": 109000,
-          "itemTypeCd": "00010302",
+          "hpSalePrice": 79000,
+          "itemTypeCd": "00010205",
           "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/296/2094777296L.jpg?timestamp=20261019151707"
+          "itemImgUrl": "goods_images/20/255/2090665255L.jpg?timestamp=20260828153923"
         }
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561264_41",
+      "broadcast_id": "CJ_20261222_561264_4",
       "start_time": "08:15",
       "end_time": "10:25",
       "program_name": "패션의류+패션잡화",
       "broadcaster": null,
-      "product_id": "2094777409",
-      "product_name": "[최초가119,000원]26FW (+7cm)레논 하이플레어 2.0기모 데님",
+      "product_id": "2098770394",
+      "product_name": "블랙라벨 26FW 램스킨 후드 롱 무스탕",
       "brand_name": null,
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 119000,
-      "sale_price": 119000,
-      "benefit_price": 119000,
+      "normal_price": 2990000,
+      "sale_price": 2990000,
+      "benefit_price": 2990000,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
         "무이자"
       ],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/409/2094777409L.jpg?timestamp=20261019151741",
-      "product_url": "https://display.cjonstyle.com/p/item/2094777409",
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/394/2098770394L.jpg?timestamp=20261127150814",
+      "product_url": "https://display.cjonstyle.com/p/item/2098770394",
       "raw": {
         "program": {
           "pgmCd": "561264",
@@ -4974,10 +5454,10 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 119000,
+          "salePrice": 2990000,
           "benefitList": [
             {
-              "amount": 5,
+              "amount": 15,
               "dcCls": "1",
               "rate": null,
               "name": "무이자",
@@ -4985,10 +5465,10 @@
             }
           ],
           "nanumDelivTpCd": null,
-          "itemCd": "2094777409",
+          "itemCd": "2098770394",
           "generalItemYn": "0",
-          "itemNm": "[최초가119,000원]26FW (+7cm)레논 하이플레어 2.0기모 데님",
-          "customerPrice": 119000,
+          "itemNm": "블랙라벨 26FW 램스킨 후드 롱 무스탕",
+          "customerPrice": 2990000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -4996,10 +5476,10 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": false,
-          "hpSalePrice": 119000,
-          "itemTypeCd": "00010302",
+          "hpSalePrice": 2990000,
+          "itemTypeCd": "00010105",
           "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/409/2094777409L.jpg?timestamp=20261019151741"
+          "itemImgUrl": "goods_images/20/394/2098770394L.jpg?timestamp=20261127150814"
         }
       }
     },
@@ -5496,6 +5976,142 @@
           "itemTypeCd": "00010201",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/948/2070469948L.jpg?timestamp=20251016183143"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561264_5",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류+패션잡화",
+      "broadcaster": null,
+      "product_id": "2090664835",
+      "product_name": "[최초가 79,000원]26FW 레터스 프릴 풀오버",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 59000,
+      "sale_price": 79000,
+      "benefit_price": 79000,
+      "discount_rate": 25,
+      "free_shipping": false,
+      "benefit_tags": [
+        "쿠폰"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/835/2090664835L.jpg?timestamp=20260824180851",
+      "product_url": "https://display.cjonstyle.com/p/item/2090664835",
+      "raw": {
+        "program": {
+          "pgmCd": "561264",
+          "pgmNm": "패션의류+패션잡화",
+          "bdStrDtm": 1797894900000,
+          "bdEndDtm": 1797902700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 25,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 79000,
+          "benefitList": [
+            {
+              "amount": 20000,
+              "dcCls": "1",
+              "rate": 0,
+              "name": "쿠폰",
+              "type": "coupon"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2090664835",
+          "generalItemYn": "0",
+          "itemNm": "[최초가 79,000원]26FW 레터스 프릴 풀오버",
+          "customerPrice": 59000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 79000,
+          "itemTypeCd": "00010205",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/835/2090664835L.jpg?timestamp=20260824180851"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561264_5",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류+패션잡화",
+      "broadcaster": null,
+      "product_id": "2092622577",
+      "product_name": "[최초가 109,000원]26FW 가렛 주얼 니트 베스트",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 79000,
+      "sale_price": 109000,
+      "benefit_price": 109000,
+      "discount_rate": 28,
+      "free_shipping": false,
+      "benefit_tags": [
+        "쿠폰",
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/577/2092622577L.jpg?timestamp=20260916173802",
+      "product_url": "https://display.cjonstyle.com/p/item/2092622577",
+      "raw": {
+        "program": {
+          "pgmCd": "561264",
+          "pgmNm": "패션의류+패션잡화",
+          "bdStrDtm": 1797894900000,
+          "bdEndDtm": 1797902700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 28,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 109000,
+          "benefitList": [
+            {
+              "amount": 30000,
+              "dcCls": "1",
+              "rate": 0,
+              "name": "쿠폰",
+              "type": "coupon"
+            },
+            {
+              "amount": 3,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2092622577",
+          "generalItemYn": "0",
+          "itemNm": "[최초가 109,000원]26FW 가렛 주얼 니트 베스트",
+          "customerPrice": 79000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 0,
+          "itemTypeCd": "00010207",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/577/2092622577L.jpg?timestamp=20260916173802"
         }
       }
     },
@@ -5998,6 +6614,452 @@
       }
     },
     {
+      "broadcast_id": "CJ_20261222_561264_6",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류+패션잡화",
+      "broadcaster": null,
+      "product_id": "2091954850",
+      "product_name": "[최초가 79,000원]26FW 안나 프릴 골지 풀오버",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 59000,
+      "sale_price": 59000,
+      "benefit_price": 79000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/850/2091954850L.jpg?timestamp=20260914103808",
+      "product_url": "https://display.cjonstyle.com/p/item/2091954850",
+      "raw": {
+        "program": {
+          "pgmCd": "561264",
+          "pgmNm": "패션의류+패션잡화",
+          "bdStrDtm": 1797894900000,
+          "bdEndDtm": 1797902700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 59000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2091954850",
+          "generalItemYn": "0",
+          "itemNm": "[최초가 79,000원]26FW 안나 프릴 골지 풀오버",
+          "customerPrice": 59000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 79000,
+          "itemTypeCd": "00010205",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/850/2091954850L.jpg?timestamp=20260914103808"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561264_6",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류+패션잡화",
+      "broadcaster": null,
+      "product_id": "2091042425",
+      "product_name": "26FW 이태리 레더 스퀘어백",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 399000,
+      "sale_price": 399000,
+      "benefit_price": 399000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/425/2091042425L.jpg?timestamp=20261024224306",
+      "product_url": "https://display.cjonstyle.com/p/item/2091042425",
+      "raw": {
+        "program": {
+          "pgmCd": "561264",
+          "pgmNm": "패션의류+패션잡화",
+          "bdStrDtm": 1797894900000,
+          "bdEndDtm": 1797902700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 399000,
+          "benefitList": [
+            {
+              "amount": 10,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2091042425",
+          "generalItemYn": "0",
+          "itemNm": "26FW 이태리 레더 스퀘어백",
+          "customerPrice": 399000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 399000,
+          "itemTypeCd": "01010101",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/425/2091042425L.jpg?timestamp=20261024224306"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561264_7",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류+패션잡화",
+      "broadcaster": null,
+      "product_id": "2093741447",
+      "product_name": "[최초가599,000원]26FW 가브리엘 카멜100% 시그니처 코트",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 519000,
+      "sale_price": 599000,
+      "benefit_price": 599000,
+      "discount_rate": 13,
+      "free_shipping": false,
+      "benefit_tags": [
+        "쿠폰",
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/447/2093741447L.jpg?timestamp=20261117081242",
+      "product_url": "https://display.cjonstyle.com/p/item/2093741447",
+      "raw": {
+        "program": {
+          "pgmCd": "561264",
+          "pgmNm": "패션의류+패션잡화",
+          "bdStrDtm": 1797894900000,
+          "bdEndDtm": 1797902700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 13,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 599000,
+          "benefitList": [
+            {
+              "amount": 80000,
+              "dcCls": "1",
+              "rate": 0,
+              "name": "쿠폰",
+              "type": "coupon"
+            },
+            {
+              "amount": 12,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2093741447",
+          "generalItemYn": "0",
+          "itemNm": "[최초가599,000원]26FW 가브리엘 카멜100% 시그니처 코트",
+          "customerPrice": 519000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 599000,
+          "itemTypeCd": "00010101",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/447/2093741447L.jpg?timestamp=20261117081242"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561264_8",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류+패션잡화",
+      "broadcaster": null,
+      "product_id": "2092204625",
+      "product_name": "[최초가 99,000원]26FW 이안 울블렌드 터틀 풀오버 2종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 69000,
+      "sale_price": 99000,
+      "benefit_price": 99000,
+      "discount_rate": 30,
+      "free_shipping": false,
+      "benefit_tags": [
+        "쿠폰"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/625/2092204625L.jpg?timestamp=20260911151155",
+      "product_url": "https://display.cjonstyle.com/p/item/2092204625",
+      "raw": {
+        "program": {
+          "pgmCd": "561264",
+          "pgmNm": "패션의류+패션잡화",
+          "bdStrDtm": 1797894900000,
+          "bdEndDtm": 1797902700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 30,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 99000,
+          "benefitList": [
+            {
+              "amount": 30000,
+              "dcCls": "1",
+              "rate": 0,
+              "name": "쿠폰",
+              "type": "coupon"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2092204625",
+          "generalItemYn": "0",
+          "itemNm": "[최초가 99,000원]26FW 이안 울블렌드 터틀 풀오버 2종",
+          "customerPrice": 69000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 99000,
+          "itemTypeCd": "00010205",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/625/2092204625L.jpg?timestamp=20260911151155"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561264_8",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류+패션잡화",
+      "broadcaster": null,
+      "product_id": "2096730654",
+      "product_name": "26FW 울100 커브드캡",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/654/2096730654L.jpg?timestamp=20261109155154",
+      "product_url": "https://display.cjonstyle.com/p/item/2096730654",
+      "raw": {
+        "program": {
+          "pgmCd": "561264",
+          "pgmNm": "패션의류+패션잡화",
+          "bdStrDtm": 1797894900000,
+          "bdEndDtm": 1797902700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 89000,
+          "benefitList": [
+            {
+              "amount": 3,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2096730654",
+          "generalItemYn": "0",
+          "itemNm": "26FW 울100 커브드캡",
+          "customerPrice": 89000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 89000,
+          "itemTypeCd": "01010605",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/654/2096730654L.jpg?timestamp=20261109155154"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561264_9",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류+패션잡화",
+      "broadcaster": null,
+      "product_id": "2091955118",
+      "product_name": "[최초가 109,000원]26FW 비비 헤어리 쉬어 가디건",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 99000,
+      "sale_price": 99000,
+      "benefit_price": 109000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/118/2091955118L.jpg?timestamp=20260908142607",
+      "product_url": "https://display.cjonstyle.com/p/item/2091955118",
+      "raw": {
+        "program": {
+          "pgmCd": "561264",
+          "pgmNm": "패션의류+패션잡화",
+          "bdStrDtm": 1797894900000,
+          "bdEndDtm": 1797902700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 99000,
+          "benefitList": [
+            {
+              "amount": 3,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2091955118",
+          "generalItemYn": "0",
+          "itemNm": "[최초가 109,000원]26FW 비비 헤어리 쉬어 가디건",
+          "customerPrice": 99000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 109000,
+          "itemTypeCd": "00010206",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/118/2091955118L.jpg?timestamp=20260908142607"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561264_9",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류+패션잡화",
+      "broadcaster": null,
+      "product_id": "2093944162",
+      "product_name": "[최초가239,000원]26FW 윈터 아르젠토 헤링본 퀼팅코트",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 199000,
+      "sale_price": 199000,
+      "benefit_price": 199000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/162/2093944162L.jpg?timestamp=20261002162701",
+      "product_url": "https://display.cjonstyle.com/p/item/2093944162",
+      "raw": {
+        "program": {
+          "pgmCd": "561264",
+          "pgmNm": "패션의류+패션잡화",
+          "bdStrDtm": 1797894900000,
+          "bdEndDtm": 1797902700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 199000,
+          "benefitList": [
+            {
+              "amount": 5,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2093944162",
+          "generalItemYn": "0",
+          "itemNm": "[최초가239,000원]26FW 윈터 아르젠토 헤링본 퀼팅코트",
+          "customerPrice": 199000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 0,
+          "itemTypeCd": "00010101",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/162/2093944162L.jpg?timestamp=20261002162701"
+        }
+      }
+    },
+    {
       "broadcast_id": "CJ_20261222_561191_0",
       "start_time": "10:25",
       "end_time": "11:35",
@@ -6009,12 +7071,14 @@
       "category": null,
       "is_representative": true,
       "is_consultation": false,
-      "normal_price": 359000,
+      "normal_price": 329000,
       "sale_price": 359000,
       "benefit_price": 359000,
-      "discount_rate": null,
+      "discount_rate": 8,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "무이자"
+      ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/445/2086744445L.jpg?timestamp=20260820161042",
       "product_url": "https://display.cjonstyle.com/p/item/2086744445",
       "raw": {
@@ -6026,17 +7090,25 @@
           "moreYn": "1"
         },
         "item": {
-          "discountRate": 0,
+          "discountRate": 8,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 359000,
-          "benefitList": [],
+          "benefitList": [
+            {
+              "amount": 12,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2086744445",
           "generalItemYn": "0",
           "itemNm": "잇몸유산균CMU  (1000mg x 30정) 12개월분",
-          "customerPrice": 359000,
+          "customerPrice": 329000,
           "chnCd": 30002002,
           "limitYn": "0",
           "pgmOpenGrdCd": "01",
@@ -6068,7 +7140,9 @@
       "benefit_price": 299000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "무이자"
+      ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/926/2087125926L.jpg?timestamp=20260820161101",
       "product_url": "https://display.cjonstyle.com/p/item/2087125926",
       "raw": {
@@ -6085,7 +7159,15 @@
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 299000,
-          "benefitList": [],
+          "benefitList": [
+            {
+              "amount": 6,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2087125926",
           "generalItemYn": "0",
@@ -6210,6 +7292,384 @@
           "itemTypeCd": "06062101",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/950/2087125950L.jpg?timestamp=20260910112909"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_562492_0",
+      "start_time": "11:35",
+      "end_time": "12:35",
+      "program_name": "Weekly Best 2부",
+      "broadcaster": null,
+      "product_id": "2097290059",
+      "product_name": "[정상가259만원] 최신상 킹/수퍼킹_세인트 양털이불+울패드+양털베개커버2 풀세트",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 2590000,
+      "sale_price": 2590000,
+      "benefit_price": 2590000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/059/2097290059L.jpg?timestamp=20261103180040",
+      "product_url": "https://display.cjonstyle.com/p/item/2097290059",
+      "raw": {
+        "program": {
+          "pgmCd": "562492",
+          "pgmNm": "Weekly Best 2부",
+          "bdStrDtm": 1797906900000,
+          "bdEndDtm": 1797910500000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 2590000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2097290059",
+          "generalItemYn": "0",
+          "itemNm": "[정상가259만원] 최신상 킹/수퍼킹_세인트 양털이불+울패드+양털베개커버2 풀세트",
+          "customerPrice": 2590000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 2590000,
+          "itemTypeCd": "02010205",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/059/2097290059L.jpg?timestamp=20261103180040"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_562492_1",
+      "start_time": "11:35",
+      "end_time": "12:35",
+      "program_name": "Weekly Best 2부",
+      "broadcaster": null,
+      "product_id": "2097289960",
+      "product_name": "[정상가239만원] 최신상 퀸_양털이불+울패드+양털베개커버2 풀세트",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 2390000,
+      "sale_price": 2390000,
+      "benefit_price": 2390000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/960/2097289960L.jpg?timestamp=20261103174917",
+      "product_url": "https://display.cjonstyle.com/p/item/2097289960",
+      "raw": {
+        "program": {
+          "pgmCd": "562492",
+          "pgmNm": "Weekly Best 2부",
+          "bdStrDtm": 1797906900000,
+          "bdEndDtm": 1797910500000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 2390000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2097289960",
+          "generalItemYn": "0",
+          "itemNm": "[정상가239만원] 최신상 퀸_양털이불+울패드+양털베개커버2 풀세트",
+          "customerPrice": 2390000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 2390000,
+          "itemTypeCd": "02010205",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/960/2097289960L.jpg?timestamp=20261103174917"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_562492_2",
+      "start_time": "11:35",
+      "end_time": "12:35",
+      "program_name": "Weekly Best 2부",
+      "broadcaster": null,
+      "product_id": "2097289457",
+      "product_name": "[정상가199만원] 최신상 수퍼싱글_세인트양털이불+울패드+양털베개커버1 풀세트",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 1990000,
+      "sale_price": 1990000,
+      "benefit_price": 1990000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/457/2097289457L.jpg?timestamp=20261103174248",
+      "product_url": "https://display.cjonstyle.com/p/item/2097289457",
+      "raw": {
+        "program": {
+          "pgmCd": "562492",
+          "pgmNm": "Weekly Best 2부",
+          "bdStrDtm": 1797906900000,
+          "bdEndDtm": 1797910500000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 1990000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2097289457",
+          "generalItemYn": "0",
+          "itemNm": "[정상가199만원] 최신상 수퍼싱글_세인트양털이불+울패드+양털베개커버1 풀세트",
+          "customerPrice": 1990000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 1990000,
+          "itemTypeCd": "02010401",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/457/2097289457L.jpg?timestamp=20261103174248"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_562492_3",
+      "start_time": "11:35",
+      "end_time": "12:35",
+      "program_name": "Weekly Best 2부",
+      "broadcaster": null,
+      "product_id": "2093748003",
+      "product_name": "26년 F/W 수퍼킹_프리미엄 울패드(단품)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 900000,
+      "sale_price": 900000,
+      "benefit_price": 900000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/003/2093748003L.jpg?timestamp=20260915135708",
+      "product_url": "https://display.cjonstyle.com/p/item/2093748003",
+      "raw": {
+        "program": {
+          "pgmCd": "562492",
+          "pgmNm": "Weekly Best 2부",
+          "bdStrDtm": 1797906900000,
+          "bdEndDtm": 1797910500000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 900000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2093748003",
+          "generalItemYn": "0",
+          "itemNm": "26년 F/W 수퍼킹_프리미엄 울패드(단품)",
+          "customerPrice": 900000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 900000,
+          "itemTypeCd": "02010401",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/003/2093748003L.jpg?timestamp=20260915135708"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_562492_4",
+      "start_time": "11:35",
+      "end_time": "12:35",
+      "program_name": "Weekly Best 2부",
+      "broadcaster": null,
+      "product_id": "2093747617",
+      "product_name": "26년 F/W 퀸_프리미엄 울패드(단품)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 700000,
+      "sale_price": 700000,
+      "benefit_price": 700000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/617/2093747617L.jpg?timestamp=20260915135238",
+      "product_url": "https://display.cjonstyle.com/p/item/2093747617",
+      "raw": {
+        "program": {
+          "pgmCd": "562492",
+          "pgmNm": "Weekly Best 2부",
+          "bdStrDtm": 1797906900000,
+          "bdEndDtm": 1797910500000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 700000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2093747617",
+          "generalItemYn": "0",
+          "itemNm": "26년 F/W 퀸_프리미엄 울패드(단품)",
+          "customerPrice": 700000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 700000,
+          "itemTypeCd": "02010401",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/617/2093747617L.jpg?timestamp=20260915135238"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_562492_5",
+      "start_time": "11:35",
+      "end_time": "12:35",
+      "program_name": "Weekly Best 2부",
+      "broadcaster": null,
+      "product_id": "2093746847",
+      "product_name": "수퍼싱글_26년 F/W 프리미엄 울패드(단품)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 600000,
+      "sale_price": 600000,
+      "benefit_price": 600000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/847/2093746847L.jpg?timestamp=20260915134544",
+      "product_url": "https://display.cjonstyle.com/p/item/2093746847",
+      "raw": {
+        "program": {
+          "pgmCd": "562492",
+          "pgmNm": "Weekly Best 2부",
+          "bdStrDtm": 1797906900000,
+          "bdEndDtm": 1797910500000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 600000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2093746847",
+          "generalItemYn": "0",
+          "itemNm": "수퍼싱글_26년 F/W 프리미엄 울패드(단품)",
+          "customerPrice": 600000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 600000,
+          "itemTypeCd": "02010401",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/847/2093746847L.jpg?timestamp=20260915134544"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_562492_6",
+      "start_time": "11:35",
+      "end_time": "12:35",
+      "program_name": "Weekly Best 2부",
+      "broadcaster": null,
+      "product_id": "2093645562",
+      "product_name": "[정상가 3,190,000원] 수퍼싱글_26년 최고가 트리니티 양털이불+양털패드+양털베개커버1",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 3190000,
+      "sale_price": 3190000,
+      "benefit_price": 2690000,
+      "discount_rate": 16,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/562/2093645562L.jpg?timestamp=20260928133101",
+      "product_url": "https://display.cjonstyle.com/p/item/2093645562",
+      "raw": {
+        "program": {
+          "pgmCd": "562492",
+          "pgmNm": "Weekly Best 2부",
+          "bdStrDtm": 1797906900000,
+          "bdEndDtm": 1797910500000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 3190000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2093645562",
+          "generalItemYn": "1",
+          "itemNm": "[정상가 3,190,000원] 수퍼싱글_26년 최고가 트리니티 양털이불+양털패드+양털베개커버1",
+          "customerPrice": 3190000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 2690000,
+          "itemTypeCd": "02010104",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/562/2093645562L.jpg?timestamp=20260928133101"
         }
       }
     },
@@ -6774,7 +8234,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561173_1",
+      "broadcast_id": "CJ_20261222_561173_0",
       "start_time": "14:35",
       "end_time": "15:30",
       "program_name": "화장품 2부",
@@ -6783,7 +8243,7 @@
       "product_name": "[로즈미스트] 최신상 풀리프트 아이크림 포페이스 특별구성",
       "brand_name": null,
       "category": null,
-      "is_representative": false,
+      "is_representative": true,
       "is_consultation": false,
       "normal_price": 89000,
       "sale_price": 89000,
@@ -6810,7 +8270,7 @@
           "benefitList": [],
           "nanumDelivTpCd": null,
           "itemCd": "2076519228",
-          "generalItemYn": "1",
+          "generalItemYn": "0",
           "itemNm": "[로즈미스트] 최신상 풀리프트 아이크림 포페이스 특별구성",
           "customerPrice": 89000,
           "chnCd": 30002002,
@@ -6828,7 +8288,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561173_2",
+      "broadcast_id": "CJ_20261222_561173_1",
       "start_time": "14:35",
       "end_time": "15:30",
       "program_name": "화장품 2부",
@@ -6882,7 +8342,61 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561173_3",
+      "broadcast_id": "CJ_20261222_561173_10",
+      "start_time": "14:35",
+      "end_time": "15:30",
+      "program_name": "화장품 2부",
+      "broadcaster": null,
+      "product_id": "2076519220",
+      "product_name": "[로얄너리싱 워터] 최신상 풀리프트 아이크림 포페이스 특별구성",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/220/2076519220L.jpg?timestamp=20251225094229",
+      "product_url": "https://display.cjonstyle.com/p/item/2076519220",
+      "raw": {
+        "program": {
+          "pgmCd": "561173",
+          "pgmNm": "화장품 2부",
+          "bdStrDtm": 1797917700000,
+          "bdEndDtm": 1797921000000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 89000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2076519220",
+          "generalItemYn": "1",
+          "itemNm": "[로얄너리싱 워터] 최신상 풀리프트 아이크림 포페이스 특별구성",
+          "customerPrice": 89000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 89000,
+          "itemTypeCd": "08010501",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/220/2076519220L.jpg?timestamp=20251225094229"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561173_2",
       "start_time": "14:35",
       "end_time": "15:30",
       "program_name": "화장품 2부",
@@ -6936,7 +8450,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561173_4",
+      "broadcast_id": "CJ_20261222_561173_3",
       "start_time": "14:35",
       "end_time": "15:30",
       "program_name": "화장품 2부",
@@ -6990,7 +8504,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561173_5",
+      "broadcast_id": "CJ_20261222_561173_4",
       "start_time": "14:35",
       "end_time": "15:30",
       "program_name": "화장품 2부",
@@ -7044,7 +8558,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561173_6",
+      "broadcast_id": "CJ_20261222_561173_5",
       "start_time": "14:35",
       "end_time": "15:30",
       "program_name": "화장품 2부",
@@ -7098,7 +8612,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561173_7",
+      "broadcast_id": "CJ_20261222_561173_6",
       "start_time": "14:35",
       "end_time": "15:30",
       "program_name": "화장품 2부",
@@ -7152,7 +8666,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561173_8",
+      "broadcast_id": "CJ_20261222_561173_7",
       "start_time": "14:35",
       "end_time": "15:30",
       "program_name": "화장품 2부",
@@ -7206,7 +8720,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561173_9",
+      "broadcast_id": "CJ_20261222_561173_8",
       "start_time": "14:35",
       "end_time": "15:30",
       "program_name": "화장품 2부",
@@ -7260,7 +8774,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561173_10",
+      "broadcast_id": "CJ_20261222_561173_9",
       "start_time": "14:35",
       "end_time": "15:30",
       "program_name": "화장품 2부",
@@ -7310,60 +8824,6 @@
           "itemTypeCd": "08010501",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/299/2098921299L.jpg?timestamp=20261126150433"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261222_561173_11",
-      "start_time": "14:35",
-      "end_time": "15:30",
-      "program_name": "화장품 2부",
-      "broadcaster": null,
-      "product_id": "2076519220",
-      "product_name": "[로얄너리싱 워터] 최신상 풀리프트 아이크림 포페이스 특별구성",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 89000,
-      "sale_price": 89000,
-      "benefit_price": 89000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/220/2076519220L.jpg?timestamp=20251225094229",
-      "product_url": "https://display.cjonstyle.com/p/item/2076519220",
-      "raw": {
-        "program": {
-          "pgmCd": "561173",
-          "pgmNm": "화장품 2부",
-          "bdStrDtm": 1797917700000,
-          "bdEndDtm": 1797921000000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 89000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2076519220",
-          "generalItemYn": "1",
-          "itemNm": "[로얄너리싱 워터] 최신상 풀리프트 아이크림 포페이스 특별구성",
-          "customerPrice": 89000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": true,
-          "hpSalePrice": 89000,
-          "itemTypeCd": "08010501",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/220/2076519220L.jpg?timestamp=20251225094229"
         }
       }
     },
@@ -7781,20 +9241,20 @@
       "end_time": "20:45",
       "program_name": "김신영이 산다",
       "broadcaster": null,
-      "product_id": "2098768241",
-      "product_name": "[김신영이산다 단독 선론칭] 롤팬 플러스+ 로즈골드 자동회전냄비",
+      "product_id": "2102219346",
+      "product_name": "[김신영이산다PICK] [싱글] 버건디 무드박스+화이트2+블랙1+린+린블랙+빈패치2",
       "brand_name": null,
       "category": null,
       "is_representative": true,
       "is_consultation": false,
-      "normal_price": 159000,
-      "sale_price": 159000,
-      "benefit_price": 179000,
-      "discount_rate": null,
+      "normal_price": 109900,
+      "sale_price": 109900,
+      "benefit_price": 89900,
+      "discount_rate": 18,
       "free_shipping": false,
       "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/241/2098768241L.jpg?timestamp=20261130153437",
-      "product_url": "https://display.cjonstyle.com/p/item/2098768241",
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/346/2102219346L.jpg?timestamp=20261221172841",
+      "product_url": "https://display.cjonstyle.com/p/item/2102219346",
       "raw": {
         "program": {
           "pgmCd": "563961",
@@ -7808,13 +9268,13 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 159000,
+          "salePrice": 109900,
           "benefitList": [],
           "nanumDelivTpCd": null,
-          "itemCd": "2098768241",
+          "itemCd": "2102219346",
           "generalItemYn": "0",
-          "itemNm": "[김신영이산다 단독 선론칭] 롤팬 플러스+ 로즈골드 자동회전냄비",
-          "customerPrice": 159000,
+          "itemNm": "[김신영이산다PICK] [싱글] 버건디 무드박스+화이트2+블랙1+린+린블랙+빈패치2",
+          "customerPrice": 109900,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -7822,10 +9282,10 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": true,
-          "hpSalePrice": 179000,
-          "itemTypeCd": "07010112",
+          "hpSalePrice": 89900,
+          "itemTypeCd": "07020806",
           "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/241/2098768241L.jpg?timestamp=20261130153437"
+          "itemImgUrl": "goods_images/21/346/2102219346L.jpg?timestamp=20261221172841"
         }
       }
     },
@@ -7836,18 +9296,18 @@
       "program_name": "김신영이 산다",
       "broadcaster": null,
       "product_id": "2102219627",
-      "product_name": "[김신영이산다PICK] [더블] 버건디 무드박스2+화이트4+블랙2+린2+린블랙2+빈패치2",
+      "product_name": "[김신영이산다PICK] [더블] 버건디 무드박스2+화이트4+블랙2+린2+린블랙2+빈패치4",
       "brand_name": null,
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 168000,
-      "sale_price": 168000,
+      "normal_price": 188000,
+      "sale_price": 188000,
       "benefit_price": 168000,
-      "discount_rate": null,
+      "discount_rate": 11,
       "free_shipping": false,
       "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/627/2102219627L.jpg?timestamp=20261217210038",
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/627/2102219627L.jpg?timestamp=20261221172921",
       "product_url": "https://display.cjonstyle.com/p/item/2102219627",
       "raw": {
         "program": {
@@ -7862,15 +9322,15 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 168000,
+          "salePrice": 188000,
           "benefitList": [],
           "nanumDelivTpCd": null,
           "itemCd": "2102219627",
           "generalItemYn": "0",
-          "itemNm": "[김신영이산다PICK] [더블] 버건디 무드박스2+화이트4+블랙2+린2+린블랙2+빈패치2",
-          "customerPrice": 168000,
+          "itemNm": "[김신영이산다PICK] [더블] 버건디 무드박스2+화이트4+블랙2+린2+린블랙2+빈패치4",
+          "customerPrice": 188000,
           "chnCd": 30002002,
-          "limitYn": "0",
+          "limitYn": "1",
           "pgmOpenGrdCd": "01",
           "vodYn": "0",
           "contact2ndYn": false,
@@ -7879,390 +9339,12 @@
           "hpSalePrice": 168000,
           "itemTypeCd": "07020806",
           "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/21/627/2102219627L.jpg?timestamp=20261217210038"
+          "itemImgUrl": "goods_images/21/627/2102219627L.jpg?timestamp=20261221172921"
         }
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_2",
-      "start_time": "18:30",
-      "end_time": "20:45",
-      "program_name": "김신영이 산다",
-      "broadcaster": null,
-      "product_id": "2083807584",
-      "product_name": "롤팬 오리지널 자동회전냄비 6종 택1",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 129000,
-      "sale_price": 129000,
-      "benefit_price": 129000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/584/2083807584L.jpg?timestamp=20260429161009",
-      "product_url": "https://display.cjonstyle.com/p/item/2083807584",
-      "raw": {
-        "program": {
-          "pgmCd": "563961",
-          "pgmNm": "김신영이 산다",
-          "bdStrDtm": 1797931800000,
-          "bdEndDtm": 1797939900000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 129000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2083807584",
-          "generalItemYn": "1",
-          "itemNm": "롤팬 오리지널 자동회전냄비 6종 택1",
-          "customerPrice": 129000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 129000,
-          "itemTypeCd": "07010112",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/584/2083807584L.jpg?timestamp=20260429161009"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261222_563961_3",
-      "start_time": "18:30",
-      "end_time": "20:45",
-      "program_name": "김신영이 산다",
-      "broadcaster": null,
-      "product_id": "2083857837",
-      "product_name": "롤팬 블랙 오리지널 자동회전냄비",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 129000,
-      "sale_price": 129000,
-      "benefit_price": 129000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/837/2083857837L.jpg?timestamp=20260430135013",
-      "product_url": "https://display.cjonstyle.com/p/item/2083857837",
-      "raw": {
-        "program": {
-          "pgmCd": "563961",
-          "pgmNm": "김신영이 산다",
-          "bdStrDtm": 1797931800000,
-          "bdEndDtm": 1797939900000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 129000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2083857837",
-          "generalItemYn": "1",
-          "itemNm": "롤팬 블랙 오리지널 자동회전냄비",
-          "customerPrice": 129000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 129000,
-          "itemTypeCd": "07010112",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/837/2083857837L.jpg?timestamp=20260430135013"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261222_563961_4",
-      "start_time": "18:30",
-      "end_time": "20:45",
-      "program_name": "김신영이 산다",
-      "broadcaster": null,
-      "product_id": "2083867163",
-      "product_name": "롤팬 오리지널 봄에디션 3종 택1",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 129000,
-      "sale_price": 129000,
-      "benefit_price": 129000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/163/2083867163L.jpg?timestamp=20260504090456",
-      "product_url": "https://display.cjonstyle.com/p/item/2083867163",
-      "raw": {
-        "program": {
-          "pgmCd": "563961",
-          "pgmNm": "김신영이 산다",
-          "bdStrDtm": 1797931800000,
-          "bdEndDtm": 1797939900000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 129000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2083867163",
-          "generalItemYn": "1",
-          "itemNm": "롤팬 오리지널 봄에디션 3종 택1",
-          "customerPrice": 129000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 129000,
-          "itemTypeCd": "07010112",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/163/2083867163L.jpg?timestamp=20260504090456"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261222_563961_5",
-      "start_time": "18:30",
-      "end_time": "20:45",
-      "program_name": "김신영이 산다",
-      "broadcaster": null,
-      "product_id": "2090400852",
-      "product_name": "롤팬 오리지널 자동회전냄비 6개색상 택1",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 105000,
-      "sale_price": 105000,
-      "benefit_price": 129000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/852/2090400852L.jpg?timestamp=20261210105110",
-      "product_url": "https://display.cjonstyle.com/p/item/2090400852",
-      "raw": {
-        "program": {
-          "pgmCd": "563961",
-          "pgmNm": "김신영이 산다",
-          "bdStrDtm": 1797931800000,
-          "bdEndDtm": 1797939900000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 105000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2090400852",
-          "generalItemYn": "1",
-          "itemNm": "롤팬 오리지널 자동회전냄비 6개색상 택1",
-          "customerPrice": 105000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 129000,
-          "itemTypeCd": "07010112",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/852/2090400852L.jpg?timestamp=20261210105110"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261222_563961_6",
-      "start_time": "18:30",
-      "end_time": "20:45",
-      "program_name": "김신영이 산다",
-      "broadcaster": null,
-      "product_id": "2091626179",
-      "product_name": "롤팬 플러스+ 자동회전냄비 4종 택1(블랙/그레이/크림/로즈골드)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 179000,
-      "sale_price": 179000,
-      "benefit_price": 179000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/179/2091626179L.jpg?timestamp=20260826182049",
-      "product_url": "https://display.cjonstyle.com/p/item/2091626179",
-      "raw": {
-        "program": {
-          "pgmCd": "563961",
-          "pgmNm": "김신영이 산다",
-          "bdStrDtm": 1797931800000,
-          "bdEndDtm": 1797939900000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 179000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2091626179",
-          "generalItemYn": "1",
-          "itemNm": "롤팬 플러스+ 자동회전냄비 4종 택1(블랙/그레이/크림/로즈골드)",
-          "customerPrice": 179000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 179000,
-          "itemTypeCd": "07010112",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/179/2091626179L.jpg?timestamp=20260826182049"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261222_563961_7",
-      "start_time": "18:30",
-      "end_time": "20:45",
-      "program_name": "김신영이 산다",
-      "broadcaster": null,
-      "product_id": "2083863315",
-      "product_name": "롤팬 차콜 오리지널 자동회전냄비",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 129000,
-      "sale_price": 129000,
-      "benefit_price": 129000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/315/2083863315L.jpg?timestamp=20260430154050",
-      "product_url": "https://display.cjonstyle.com/p/item/2083863315",
-      "raw": {
-        "program": {
-          "pgmCd": "563961",
-          "pgmNm": "김신영이 산다",
-          "bdStrDtm": 1797931800000,
-          "bdEndDtm": 1797939900000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 129000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2083863315",
-          "generalItemYn": "1",
-          "itemNm": "롤팬 차콜 오리지널 자동회전냄비",
-          "customerPrice": 129000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 129000,
-          "itemTypeCd": "07010112",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/315/2083863315L.jpg?timestamp=20260430154050"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261222_563961_8",
-      "start_time": "18:30",
-      "end_time": "20:45",
-      "program_name": "김신영이 산다",
-      "broadcaster": null,
-      "product_id": "2083863815",
-      "product_name": "롤팬 크림 오리지널 자동회전냄비",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 129000,
-      "sale_price": 129000,
-      "benefit_price": 129000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/815/2083863815L.jpg?timestamp=20261214183355",
-      "product_url": "https://display.cjonstyle.com/p/item/2083863815",
-      "raw": {
-        "program": {
-          "pgmCd": "563961",
-          "pgmNm": "김신영이 산다",
-          "bdStrDtm": 1797931800000,
-          "bdEndDtm": 1797939900000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 129000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2083863815",
-          "generalItemYn": "1",
-          "itemNm": "롤팬 크림 오리지널 자동회전냄비",
-          "customerPrice": 129000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 129000,
-          "itemTypeCd": "07010112",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/815/2083863815L.jpg?timestamp=20261214183355"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261222_563961_9",
+      "broadcast_id": "CJ_20261222_563961_10",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -8316,7 +9398,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_10",
+      "broadcast_id": "CJ_20261222_563961_11",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -8370,7 +9452,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_11",
+      "broadcast_id": "CJ_20261222_563961_12",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -8424,7 +9506,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_12",
+      "broadcast_id": "CJ_20261222_563961_13",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -8478,7 +9560,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_13",
+      "broadcast_id": "CJ_20261222_563961_14",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -8532,7 +9614,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_14",
+      "broadcast_id": "CJ_20261222_563961_15",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -8586,7 +9668,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_15",
+      "broadcast_id": "CJ_20261222_563961_16",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -8640,7 +9722,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_16",
+      "broadcast_id": "CJ_20261222_563961_17",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -8694,7 +9776,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_17",
+      "broadcast_id": "CJ_20261222_563961_18",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -8748,7 +9830,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_18",
+      "broadcast_id": "CJ_20261222_563961_19",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -8802,7 +9884,61 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_19",
+      "broadcast_id": "CJ_20261222_563961_2",
+      "start_time": "18:30",
+      "end_time": "20:45",
+      "program_name": "김신영이 산다",
+      "broadcaster": null,
+      "product_id": "2098768241",
+      "product_name": "[김신영이산다 단독 선론칭] 롤팬 플러스+ 로즈골드 자동회전냄비",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 159000,
+      "sale_price": 159000,
+      "benefit_price": 179000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/241/2098768241L.jpg?timestamp=20261130153437",
+      "product_url": "https://display.cjonstyle.com/p/item/2098768241",
+      "raw": {
+        "program": {
+          "pgmCd": "563961",
+          "pgmNm": "김신영이 산다",
+          "bdStrDtm": 1797931800000,
+          "bdEndDtm": 1797939900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 159000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2098768241",
+          "generalItemYn": "1",
+          "itemNm": "[김신영이산다 단독 선론칭] 롤팬 플러스+ 로즈골드 자동회전냄비",
+          "customerPrice": 159000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 179000,
+          "itemTypeCd": "07010112",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/241/2098768241L.jpg?timestamp=20261130153437"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_563961_20",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -8856,7 +9992,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_20",
+      "broadcast_id": "CJ_20261222_563961_21",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -8910,7 +10046,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_21",
+      "broadcast_id": "CJ_20261222_563961_22",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -8964,7 +10100,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_22",
+      "broadcast_id": "CJ_20261222_563961_23",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -9018,7 +10154,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_23",
+      "broadcast_id": "CJ_20261222_563961_24",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -9072,7 +10208,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_24",
+      "broadcast_id": "CJ_20261222_563961_25",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -9126,7 +10262,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_25",
+      "broadcast_id": "CJ_20261222_563961_26",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -9180,7 +10316,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_26",
+      "broadcast_id": "CJ_20261222_563961_27",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -9234,7 +10370,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_27",
+      "broadcast_id": "CJ_20261222_563961_28",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -9288,7 +10424,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_28",
+      "broadcast_id": "CJ_20261222_563961_29",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -9342,7 +10478,61 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_29",
+      "broadcast_id": "CJ_20261222_563961_3",
+      "start_time": "18:30",
+      "end_time": "20:45",
+      "program_name": "김신영이 산다",
+      "broadcaster": null,
+      "product_id": "2083807584",
+      "product_name": "롤팬 오리지널 자동회전냄비 6종 택1",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 129000,
+      "sale_price": 129000,
+      "benefit_price": 129000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/584/2083807584L.jpg?timestamp=20260429161009",
+      "product_url": "https://display.cjonstyle.com/p/item/2083807584",
+      "raw": {
+        "program": {
+          "pgmCd": "563961",
+          "pgmNm": "김신영이 산다",
+          "bdStrDtm": 1797931800000,
+          "bdEndDtm": 1797939900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 129000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2083807584",
+          "generalItemYn": "1",
+          "itemNm": "롤팬 오리지널 자동회전냄비 6종 택1",
+          "customerPrice": 129000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 129000,
+          "itemTypeCd": "07010112",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/584/2083807584L.jpg?timestamp=20260429161009"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_563961_30",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -9396,7 +10586,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_30",
+      "broadcast_id": "CJ_20261222_563961_31",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -9450,7 +10640,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_31",
+      "broadcast_id": "CJ_20261222_563961_32",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -9504,7 +10694,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_563961_32",
+      "broadcast_id": "CJ_20261222_563961_33",
       "start_time": "18:30",
       "end_time": "20:45",
       "program_name": "김신영이 산다",
@@ -9554,6 +10744,384 @@
           "itemTypeCd": "07020806",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/594/2097381594L.jpg?timestamp=20261118175005"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_563961_4",
+      "start_time": "18:30",
+      "end_time": "20:45",
+      "program_name": "김신영이 산다",
+      "broadcaster": null,
+      "product_id": "2083857837",
+      "product_name": "롤팬 블랙 오리지널 자동회전냄비",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 129000,
+      "sale_price": 129000,
+      "benefit_price": 129000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/837/2083857837L.jpg?timestamp=20260430135013",
+      "product_url": "https://display.cjonstyle.com/p/item/2083857837",
+      "raw": {
+        "program": {
+          "pgmCd": "563961",
+          "pgmNm": "김신영이 산다",
+          "bdStrDtm": 1797931800000,
+          "bdEndDtm": 1797939900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 129000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2083857837",
+          "generalItemYn": "1",
+          "itemNm": "롤팬 블랙 오리지널 자동회전냄비",
+          "customerPrice": 129000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 129000,
+          "itemTypeCd": "07010112",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/837/2083857837L.jpg?timestamp=20260430135013"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_563961_5",
+      "start_time": "18:30",
+      "end_time": "20:45",
+      "program_name": "김신영이 산다",
+      "broadcaster": null,
+      "product_id": "2083867163",
+      "product_name": "롤팬 오리지널 봄에디션 3종 택1",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 129000,
+      "sale_price": 129000,
+      "benefit_price": 129000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/163/2083867163L.jpg?timestamp=20260504090456",
+      "product_url": "https://display.cjonstyle.com/p/item/2083867163",
+      "raw": {
+        "program": {
+          "pgmCd": "563961",
+          "pgmNm": "김신영이 산다",
+          "bdStrDtm": 1797931800000,
+          "bdEndDtm": 1797939900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 129000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2083867163",
+          "generalItemYn": "1",
+          "itemNm": "롤팬 오리지널 봄에디션 3종 택1",
+          "customerPrice": 129000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 129000,
+          "itemTypeCd": "07010112",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/163/2083867163L.jpg?timestamp=20260504090456"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_563961_6",
+      "start_time": "18:30",
+      "end_time": "20:45",
+      "program_name": "김신영이 산다",
+      "broadcaster": null,
+      "product_id": "2090400852",
+      "product_name": "롤팬 오리지널 자동회전냄비 6개색상 택1",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 129000,
+      "sale_price": 129000,
+      "benefit_price": 129000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/852/2090400852L.jpg?timestamp=20261210105110",
+      "product_url": "https://display.cjonstyle.com/p/item/2090400852",
+      "raw": {
+        "program": {
+          "pgmCd": "563961",
+          "pgmNm": "김신영이 산다",
+          "bdStrDtm": 1797931800000,
+          "bdEndDtm": 1797939900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 129000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2090400852",
+          "generalItemYn": "1",
+          "itemNm": "롤팬 오리지널 자동회전냄비 6개색상 택1",
+          "customerPrice": 129000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 129000,
+          "itemTypeCd": "07010112",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/852/2090400852L.jpg?timestamp=20261210105110"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_563961_7",
+      "start_time": "18:30",
+      "end_time": "20:45",
+      "program_name": "김신영이 산다",
+      "broadcaster": null,
+      "product_id": "2091626179",
+      "product_name": "롤팬 플러스+ 자동회전냄비 3종 택1(블랙/그레이/크림)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 179000,
+      "sale_price": 179000,
+      "benefit_price": 179000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/179/2091626179L.jpg?timestamp=20260826182049",
+      "product_url": "https://display.cjonstyle.com/p/item/2091626179",
+      "raw": {
+        "program": {
+          "pgmCd": "563961",
+          "pgmNm": "김신영이 산다",
+          "bdStrDtm": 1797931800000,
+          "bdEndDtm": 1797939900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 179000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2091626179",
+          "generalItemYn": "1",
+          "itemNm": "롤팬 플러스+ 자동회전냄비 3종 택1(블랙/그레이/크림)",
+          "customerPrice": 179000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 179000,
+          "itemTypeCd": "07010112",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/179/2091626179L.jpg?timestamp=20260826182049"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_563961_8",
+      "start_time": "18:30",
+      "end_time": "20:45",
+      "program_name": "김신영이 산다",
+      "broadcaster": null,
+      "product_id": "2083863315",
+      "product_name": "롤팬 차콜 오리지널 자동회전냄비",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 129000,
+      "sale_price": 129000,
+      "benefit_price": 129000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/315/2083863315L.jpg?timestamp=20260430154050",
+      "product_url": "https://display.cjonstyle.com/p/item/2083863315",
+      "raw": {
+        "program": {
+          "pgmCd": "563961",
+          "pgmNm": "김신영이 산다",
+          "bdStrDtm": 1797931800000,
+          "bdEndDtm": 1797939900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 129000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2083863315",
+          "generalItemYn": "1",
+          "itemNm": "롤팬 차콜 오리지널 자동회전냄비",
+          "customerPrice": 129000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 129000,
+          "itemTypeCd": "07010112",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/315/2083863315L.jpg?timestamp=20260430154050"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_563961_9",
+      "start_time": "18:30",
+      "end_time": "20:45",
+      "program_name": "김신영이 산다",
+      "broadcaster": null,
+      "product_id": "2083863815",
+      "product_name": "롤팬 크림 오리지널 자동회전냄비",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 129000,
+      "sale_price": 129000,
+      "benefit_price": 129000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/815/2083863815L.jpg?timestamp=20261214183355",
+      "product_url": "https://display.cjonstyle.com/p/item/2083863815",
+      "raw": {
+        "program": {
+          "pgmCd": "563961",
+          "pgmNm": "김신영이 산다",
+          "bdStrDtm": 1797931800000,
+          "bdEndDtm": 1797939900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 129000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2083863815",
+          "generalItemYn": "1",
+          "itemNm": "롤팬 크림 오리지널 자동회전냄비",
+          "customerPrice": 129000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 129000,
+          "itemTypeCd": "07010112",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/815/2083863815L.jpg?timestamp=20261214183355"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561174_0",
+      "start_time": "20:45",
+      "end_time": "21:45",
+      "program_name": "화장품 3부",
+      "broadcaster": null,
+      "product_id": "2102325990",
+      "product_name": "루미너스 스파 앰플 1박스(2병)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 120000,
+      "sale_price": 120000,
+      "benefit_price": 120000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/990/2102325990L.jpg?timestamp=20261218151700",
+      "product_url": "https://display.cjonstyle.com/p/item/2102325990",
+      "raw": {
+        "program": {
+          "pgmCd": "561174",
+          "pgmNm": "화장품 3부",
+          "bdStrDtm": 1797939900000,
+          "bdEndDtm": 1797943500000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 120000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2102325990",
+          "generalItemYn": "0",
+          "itemNm": "루미너스 스파 앰플 1박스(2병)",
+          "customerPrice": 120000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 120000,
+          "itemTypeCd": "08010103",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/21/990/2102325990L.jpg?timestamp=20261218151700"
         }
       }
     },
@@ -9738,7 +11306,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561832_1",
+      "broadcast_id": "CJ_20261222_561832_0",
       "start_time": "22:55",
       "end_time": "23:55",
       "program_name": "이미용기기",
@@ -9747,7 +11315,7 @@
       "product_name": "[다이슨 공식] 클린앤워시 하이진 물청소기+롤러추가",
       "brand_name": null,
       "category": null,
-      "is_representative": false,
+      "is_representative": true,
       "is_consultation": false,
       "normal_price": 438000,
       "sale_price": 699000,
@@ -9765,7 +11333,7 @@
           "pgmNm": "이미용기기 ",
           "bdStrDtm": 1797947700000,
           "bdEndDtm": 1797951300000,
-          "moreYn": "0"
+          "moreYn": "1"
         },
         "item": {
           "discountRate": 37,
@@ -9802,7 +11370,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261222_561832_2",
+      "broadcast_id": "CJ_20261222_561832_1",
       "start_time": "22:55",
       "end_time": "23:55",
       "program_name": "이미용기기",
@@ -9829,7 +11397,7 @@
           "pgmNm": "이미용기기 ",
           "bdStrDtm": 1797947700000,
           "bdEndDtm": 1797951300000,
-          "moreYn": "0"
+          "moreYn": "1"
         },
         "item": {
           "discountRate": 50,
@@ -9866,23 +11434,133 @@
       }
     },
     {
+      "broadcast_id": "CJ_20261222_561832_2",
+      "start_time": "22:55",
+      "end_time": "23:55",
+      "program_name": "이미용기기",
+      "broadcaster": null,
+      "product_id": "2088932839",
+      "product_name": "슈퍼소닉 트래블 헤어드라이어 세라믹핑크",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 399000,
+      "sale_price": 399000,
+      "benefit_price": 399000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/839/2088932839L.jpg?timestamp=20260710134837",
+      "product_url": "https://display.cjonstyle.com/p/item/2088932839",
+      "raw": {
+        "program": {
+          "pgmCd": "561832",
+          "pgmNm": "이미용기기 ",
+          "bdStrDtm": 1797947700000,
+          "bdEndDtm": 1797951300000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 399000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2088932839",
+          "generalItemYn": "1",
+          "itemNm": "슈퍼소닉 트래블 헤어드라이어 세라믹핑크",
+          "customerPrice": 399000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 399000,
+          "itemTypeCd": "08140105",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/839/2088932839L.jpg?timestamp=20260710134837"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_561832_3",
+      "start_time": "22:55",
+      "end_time": "23:55",
+      "program_name": "이미용기기",
+      "broadcaster": null,
+      "product_id": "2089315735",
+      "product_name": "에어랩 오리진 블루/코퍼",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 499000,
+      "sale_price": 499000,
+      "benefit_price": 499000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/735/2089315735L.jpg?timestamp=20260715100308",
+      "product_url": "https://display.cjonstyle.com/p/item/2089315735",
+      "raw": {
+        "program": {
+          "pgmCd": "561832",
+          "pgmNm": "이미용기기 ",
+          "bdStrDtm": 1797947700000,
+          "bdEndDtm": 1797951300000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 499000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2089315735",
+          "generalItemYn": "1",
+          "itemNm": "에어랩 오리진 블루/코퍼",
+          "customerPrice": 499000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 499000,
+          "itemTypeCd": "08140101",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/735/2089315735L.jpg?timestamp=20260715100308"
+        }
+      }
+    },
+    {
       "broadcast_id": "CJ_20261222_562493_0",
       "start_time": "23:55",
       "end_time": "01:00",
       "program_name": "Weekly Best 3부",
       "broadcaster": null,
       "product_id": "2102353096",
-      "product_name": "[조윤주패키지] 피토프로틴 헤어컬러 5박스+살롱염색키트1세트",
+      "product_name": "[2026 마지막 / 조윤주패키지] 피토프로틴 헤어컬러 5박스+살롱염색키트1세트",
       "brand_name": null,
       "category": null,
       "is_representative": true,
       "is_consultation": false,
       "normal_price": 179000,
       "sale_price": 179000,
-      "benefit_price": 159000,
-      "discount_rate": 11,
+      "benefit_price": 179000,
+      "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "무이자"
+      ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/096/2102353096L.jpg?timestamp=20261217152247",
       "product_url": "https://display.cjonstyle.com/p/item/2102353096",
       "raw": {
@@ -9899,11 +11577,19 @@
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 179000,
-          "benefitList": [],
+          "benefitList": [
+            {
+              "amount": 10,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2102353096",
           "generalItemYn": "0",
-          "itemNm": "[조윤주패키지] 피토프로틴 헤어컬러 5박스+살롱염색키트1세트",
+          "itemNm": "[2026 마지막 / 조윤주패키지] 피토프로틴 헤어컬러 5박스+살롱염색키트1세트",
           "customerPrice": 179000,
           "chnCd": 30002002,
           "limitYn": "1",
@@ -9912,8 +11598,8 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": false,
-          "hpSalePrice": 159000,
-          "itemTypeCd": "08020104",
+          "hpSalePrice": 179000,
+          "itemTypeCd": "08010403",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/21/096/2102353096L.jpg?timestamp=20261217152247"
         }
@@ -9926,17 +11612,19 @@
       "program_name": "Weekly Best 3부",
       "broadcaster": null,
       "product_id": "2102353011",
-      "product_name": "[매니아패키지] 피토프로틴 헤어컬러 10박스 + 살롱염색키트1세트",
+      "product_name": "[2026 마지막 / 원장님패키지] 피토프로틴 헤어컬러 10박스 + 살롱염색키트1세트",
       "brand_name": null,
       "category": null,
       "is_representative": false,
       "is_consultation": false,
       "normal_price": 299000,
       "sale_price": 299000,
-      "benefit_price": 289000,
-      "discount_rate": 3,
+      "benefit_price": 299000,
+      "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "무이자"
+      ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/011/2102353011L.jpg?timestamp=20261217152056",
       "product_url": "https://display.cjonstyle.com/p/item/2102353011",
       "raw": {
@@ -9953,11 +11641,19 @@
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 299000,
-          "benefitList": [],
+          "benefitList": [
+            {
+              "amount": 15,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2102353011",
           "generalItemYn": "0",
-          "itemNm": "[매니아패키지] 피토프로틴 헤어컬러 10박스 + 살롱염색키트1세트",
+          "itemNm": "[2026 마지막 / 원장님패키지] 피토프로틴 헤어컬러 10박스 + 살롱염색키트1세트",
           "customerPrice": 299000,
           "chnCd": 30002002,
           "limitYn": "1",
@@ -9966,10 +11662,172 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": false,
-          "hpSalePrice": 289000,
-          "itemTypeCd": "08020104",
+          "hpSalePrice": 299000,
+          "itemTypeCd": "08010403",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/21/011/2102353011L.jpg?timestamp=20261217152056"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_562493_10",
+      "start_time": "23:55",
+      "end_time": "01:00",
+      "program_name": "Weekly Best 3부",
+      "broadcaster": null,
+      "product_id": "2059405802",
+      "product_name": "[최신수입] 트리트먼트 220ml*2",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 139000,
+      "sale_price": 139000,
+      "benefit_price": 139000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/802/2059405802L.jpg?timestamp=20250605160557",
+      "product_url": "https://display.cjonstyle.com/p/item/2059405802",
+      "raw": {
+        "program": {
+          "pgmCd": "562493",
+          "pgmNm": "Weekly Best 3부",
+          "bdStrDtm": 1797951300000,
+          "bdEndDtm": 1797955200000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 139000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2059405802",
+          "generalItemYn": "1",
+          "itemNm": "[최신수입] 트리트먼트 220ml*2",
+          "customerPrice": 139000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 139000,
+          "itemTypeCd": "08010104",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/802/2059405802L.jpg?timestamp=20250605160557"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_562493_11",
+      "start_time": "23:55",
+      "end_time": "01:00",
+      "program_name": "Weekly Best 3부",
+      "broadcaster": null,
+      "product_id": "2075776605",
+      "product_name": "폰타나콘타리니 팩트 단품",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 88000,
+      "sale_price": 88000,
+      "benefit_price": 88000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/605/2075776605L.jpg?timestamp=20251203142425",
+      "product_url": "https://display.cjonstyle.com/p/item/2075776605",
+      "raw": {
+        "program": {
+          "pgmCd": "562493",
+          "pgmNm": "Weekly Best 3부",
+          "bdStrDtm": 1797951300000,
+          "bdEndDtm": 1797955200000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 88000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2075776605",
+          "generalItemYn": "1",
+          "itemNm": "폰타나콘타리니 팩트 단품",
+          "customerPrice": 88000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 88000,
+          "itemTypeCd": "08020104",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/605/2075776605L.jpg?timestamp=20251203142425"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261222_562493_12",
+      "start_time": "23:55",
+      "end_time": "01:00",
+      "program_name": "Weekly Best 3부",
+      "broadcaster": null,
+      "product_id": "2093759705",
+      "product_name": "립스테인 4개세트 (리얼레드2+로지핑크2)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 109000,
+      "sale_price": 109000,
+      "benefit_price": 109000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/705/2093759705L.jpg?timestamp=20260915155742",
+      "product_url": "https://display.cjonstyle.com/p/item/2093759705",
+      "raw": {
+        "program": {
+          "pgmCd": "562493",
+          "pgmNm": "Weekly Best 3부",
+          "bdStrDtm": 1797951300000,
+          "bdEndDtm": 1797955200000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 109000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2093759705",
+          "generalItemYn": "1",
+          "itemNm": "립스테인 4개세트 (리얼레드2+로지핑크2)",
+          "customerPrice": 109000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 109000,
+          "itemTypeCd": "08020202",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/705/2093759705L.jpg?timestamp=20260915155742"
         }
       }
     },
@@ -10404,171 +12262,10 @@
           "itemImgUrl": "goods_images/20/845/2060798845L.jpg?timestamp=20250626180604"
         }
       }
-    },
-    {
-      "broadcast_id": "CJ_20261222_562493_10",
-      "start_time": "23:55",
-      "end_time": "01:00",
-      "program_name": "Weekly Best 3부",
-      "broadcaster": null,
-      "product_id": "2059405802",
-      "product_name": "[최신수입] 트리트먼트 220ml*2",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 139000,
-      "sale_price": 139000,
-      "benefit_price": 139000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/802/2059405802L.jpg?timestamp=20250605160557",
-      "product_url": "https://display.cjonstyle.com/p/item/2059405802",
-      "raw": {
-        "program": {
-          "pgmCd": "562493",
-          "pgmNm": "Weekly Best 3부",
-          "bdStrDtm": 1797951300000,
-          "bdEndDtm": 1797955200000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 139000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2059405802",
-          "generalItemYn": "1",
-          "itemNm": "[최신수입] 트리트먼트 220ml*2",
-          "customerPrice": 139000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": true,
-          "hpSalePrice": 139000,
-          "itemTypeCd": "08010104",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/802/2059405802L.jpg?timestamp=20250605160557"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261222_562493_11",
-      "start_time": "23:55",
-      "end_time": "01:00",
-      "program_name": "Weekly Best 3부",
-      "broadcaster": null,
-      "product_id": "2075776605",
-      "product_name": "폰타나콘타리니 팩트 단품",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 88000,
-      "sale_price": 88000,
-      "benefit_price": 88000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/605/2075776605L.jpg?timestamp=20251203142425",
-      "product_url": "https://display.cjonstyle.com/p/item/2075776605",
-      "raw": {
-        "program": {
-          "pgmCd": "562493",
-          "pgmNm": "Weekly Best 3부",
-          "bdStrDtm": 1797951300000,
-          "bdEndDtm": 1797955200000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 88000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2075776605",
-          "generalItemYn": "1",
-          "itemNm": "폰타나콘타리니 팩트 단품",
-          "customerPrice": 88000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 88000,
-          "itemTypeCd": "08020104",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/605/2075776605L.jpg?timestamp=20251203142425"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261222_562493_12",
-      "start_time": "23:55",
-      "end_time": "01:00",
-      "program_name": "Weekly Best 3부",
-      "broadcaster": null,
-      "product_id": "2093759705",
-      "product_name": "립스테인 4개세트 (리얼레드2+로지핑크2)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 109000,
-      "sale_price": 109000,
-      "benefit_price": 109000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/705/2093759705L.jpg?timestamp=20260915155742",
-      "product_url": "https://display.cjonstyle.com/p/item/2093759705",
-      "raw": {
-        "program": {
-          "pgmCd": "562493",
-          "pgmNm": "Weekly Best 3부",
-          "bdStrDtm": 1797951300000,
-          "bdEndDtm": 1797955200000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 109000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2093759705",
-          "generalItemYn": "1",
-          "itemNm": "립스테인 4개세트 (리얼레드2+로지핑크2)",
-          "customerPrice": 109000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": true,
-          "hpSalePrice": 109000,
-          "itemTypeCd": "08020202",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/705/2093759705L.jpg?timestamp=20260915155742"
-        }
-      }
     }
   ],
   "adapter_version": "1.0.0",
-  "crawled_at": "2026-12-19T06:17:49.304+09:00",
-  "total_items": 180
+  "crawled_at": "2026-12-24T20:51:47.025+09:00",
+  "completeness": "final",
+  "total_items": 208
 }

@@ -6,6 +6,343 @@
   "total_broadcasts": 22,
   "items": [
     {
+      "broadcast_id": "NS_20261219_1139925_0",
+      "start_time": "01:20",
+      "end_time": "02:00",
+      "program_name": "N_히트상품앵콜방송 1부",
+      "broadcaster": null,
+      "product_id": "36303834",
+      "product_name": "두뇌엔 닥터PS 맥스플러스 3박스/3개월분",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 198000,
+      "sale_price": 198000,
+      "benefit_price": 198000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "구매 후 3천원 적립",
+        "무료배송"
+      ],
+      "thumbnail_url": "https://product-image.prod-nsmall.com/itemimg/4/834/36303834_Q.jpg",
+      "product_url": "https://m.nsmall.com/product/36303834",
+      "raw": {
+        "endDtm": "20261220020000",
+        "goodsCd": 36303834,
+        "liveCd": "C",
+        "pgmCd": "1139925",
+        "startDtm": "20261220012000",
+        "pgmNm": "N_히트상품앵콜방송 1부",
+        "brdctOrd": "3",
+        "goods": {
+          "sysDate": "2026-12-24 20:50:06",
+          "accptPathCd": "500",
+          "busChnId": "TV",
+          "deviceChnId": "INT",
+          "goodsCd": 36303834,
+          "vndrCd": 1004804,
+          "saleYn": "Y",
+          "styleMngYn": "N",
+          "brandCd": 870414,
+          "dlvrWayCd1": "10",
+          "dlvrWayCd2": "10",
+          "ctrPositCd": "H01",
+          "outgoLocId": 2,
+          "saleWayCd": "20",
+          "orderPrgrsTypeCd": "100",
+          "instGoodsYn": "N",
+          "adltGoodsYn": "N",
+          "brdctLimitGoodsYn": "N",
+          "brdctStartPreOrderPossMi": 0,
+          "brdctEndPostOrderPossMi": 0,
+          "brdctDateLimitYn": "N",
+          "dispTypeCd": "10",
+          "apprStatCd": "20",
+          "itnEpsuYn": "Y",
+          "cnnlCd": "TV",
+          "saleStat": "ON",
+          "stockQty": 994,
+          "productNm": "두뇌엔 닥터PS 맥스플러스 3박스/3개월분",
+          "headCopy": "구매 후 3천원 적립",
+          "brdctContractYn": "Y",
+          "salePrice": 198000,
+          "dcPrice": 198000,
+          "dcRate": 0,
+          "applyPrice": 198000,
+          "cstTypeCd": "10",
+          "costBase": 110880,
+          "minSalePrice": -1,
+          "optionMinPrice": 0,
+          "acamtVal": 0,
+          "iefrInstmMnmnt": 0,
+          "lspDcApplyYn": "N",
+          "lspVal": 0,
+          "goodsType": "product",
+          "headCopyInfo": {
+            "goodsCd": 36303834,
+            "hdcpNm": "구매 후 3천원 적립"
+          },
+          "brdctInfo": {
+            "pgmCd": 1139925,
+            "brdctDate": "20261219",
+            "formStartDttm": "2026-12-20 01:20:00",
+            "formEndDttm": "2026-12-20 02:00:00",
+            "liveCd": "C"
+          },
+          "labelInfo": {
+            "labelList": [
+              {
+                "classNm": "tv",
+                "labelCd": "TV",
+                "text": "TV쇼핑"
+              },
+              {
+                "classNm": "free",
+                "labelCd": "FREE",
+                "text": "무료배송"
+              }
+            ]
+          },
+          "chkSaleYn": "Y",
+          "pgmCd": "1139925",
+          "brdctDate": "20261219",
+          "formStartDttm": "2026-12-20 01:20:00",
+          "formEndDttm": "2026-12-20 02:00:00",
+          "liveCd": "C"
+        }
+      }
+    },
+    {
+      "broadcast_id": "NS_20261219_1139925_R1",
+      "start_time": "01:20",
+      "end_time": "02:00",
+      "program_name": "N_히트상품앵콜방송 1부",
+      "broadcaster": null,
+      "product_id": "36303831",
+      "product_name": "두뇌엔 닥터PS 맥스플러스 10박스/10개월분",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 514000,
+      "sale_price": 514000,
+      "benefit_price": 484000,
+      "discount_rate": 5,
+      "free_shipping": true,
+      "benefit_tags": [
+        "구매 후 3천원 적립",
+        "무료배송"
+      ],
+      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36303831_F.jpg",
+      "product_url": "https://m.nsmall.com/product/36303831",
+      "raw": {
+        "goodsCd": 36303831,
+        "imageUrl": "http://product-image.prod-nsmall.com/new/36303831_F.jpg",
+        "orderYn": "T_UN",
+        "pgmCd": "1139925",
+        "relGbn": "subProd",
+        "broadProdYn": "Y",
+        "brdctPrgrsYn": "Y",
+        "goods": {
+          "sysDate": "2026-12-24 20:50:06",
+          "accptPathCd": "500",
+          "busChnId": "TV",
+          "deviceChnId": "INT",
+          "goodsCd": 36303831,
+          "vndrCd": 1004804,
+          "saleYn": "Y",
+          "styleMngYn": "N",
+          "brandCd": 870414,
+          "dlvrWayCd1": "10",
+          "dlvrWayCd2": "10",
+          "ctrPositCd": "H01",
+          "outgoLocId": 2,
+          "saleWayCd": "20",
+          "orderPrgrsTypeCd": "100",
+          "instGoodsYn": "N",
+          "adltGoodsYn": "N",
+          "brdctLimitGoodsYn": "Y",
+          "brdctStartPreOrderPossMi": 30,
+          "brdctEndPostOrderPossMi": 30,
+          "brdctDateLimitYn": "N",
+          "dispTypeCd": "10",
+          "apprStatCd": "20",
+          "itnEpsuYn": "Y",
+          "cnnlCd": "TV",
+          "saleStat": "ON",
+          "stockQty": 1978,
+          "productNm": "두뇌엔 닥터PS 맥스플러스 10박스/10개월분",
+          "headCopy": "구매 후 3천원 적립",
+          "brdctContractYn": "N",
+          "salePrice": 514000,
+          "dcPrice": 484000,
+          "dcRate": 5,
+          "applyPrice": 514000,
+          "cstTypeCd": "10",
+          "costBase": 287840,
+          "minSalePrice": -1,
+          "optionMinPrice": 0,
+          "acamtVal": 0,
+          "iefrInstmMnmnt": 0,
+          "lspDcApplyYn": "N",
+          "lspVal": 0,
+          "goodsType": "product",
+          "headCopyInfo": {
+            "goodsCd": 36303831,
+            "hdcpNm": "구매 후 3천원 적립"
+          },
+          "brdctInfo": {
+            "pgmCd": 1139925,
+            "brdctDate": "20261219",
+            "formStartDttm": "2026-12-20 01:20:00",
+            "formEndDttm": "2026-12-20 02:00:00",
+            "liveCd": "C"
+          },
+          "labelInfo": {
+            "labelList": [
+              {
+                "classNm": "tv",
+                "labelCd": "TV",
+                "text": "TV쇼핑"
+              },
+              {
+                "classNm": "text",
+                "labelCd": "COUPON",
+                "text": "쿠폰"
+              },
+              {
+                "classNm": "free",
+                "labelCd": "FREE",
+                "text": "무료배송"
+              }
+            ]
+          },
+          "chkSaleYn": "Y",
+          "pgmCd": "1139925",
+          "brdctDate": "20261219",
+          "formStartDttm": "2026-12-20 01:20:00",
+          "formEndDttm": "2026-12-20 02:00:00",
+          "liveCd": "C"
+        }
+      }
+    },
+    {
+      "broadcast_id": "NS_20261219_1139925_R2",
+      "start_time": "01:20",
+      "end_time": "02:00",
+      "program_name": "N_히트상품앵콜방송 1부",
+      "broadcaster": null,
+      "product_id": "36303832",
+      "product_name": "두뇌엔 닥터PS 맥스플러스 6박스/6개월분",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 356000,
+      "sale_price": 356000,
+      "benefit_price": 326000,
+      "discount_rate": 8,
+      "free_shipping": true,
+      "benefit_tags": [
+        "구매 후 3천원 적립",
+        "무료배송"
+      ],
+      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36303832_F.jpg",
+      "product_url": "https://m.nsmall.com/product/36303832",
+      "raw": {
+        "goodsCd": 36303832,
+        "imageUrl": "http://product-image.prod-nsmall.com/new/36303832_F.jpg",
+        "orderYn": "T_UN",
+        "pgmCd": "1139925",
+        "relGbn": "subProd",
+        "broadProdYn": "Y",
+        "brdctPrgrsYn": "Y",
+        "goods": {
+          "sysDate": "2026-12-24 20:50:06",
+          "accptPathCd": "500",
+          "busChnId": "TV",
+          "deviceChnId": "INT",
+          "goodsCd": 36303832,
+          "vndrCd": 1004804,
+          "saleYn": "Y",
+          "styleMngYn": "N",
+          "brandCd": 870414,
+          "dlvrWayCd1": "10",
+          "dlvrWayCd2": "10",
+          "ctrPositCd": "H01",
+          "outgoLocId": 2,
+          "saleWayCd": "20",
+          "orderPrgrsTypeCd": "100",
+          "instGoodsYn": "N",
+          "adltGoodsYn": "N",
+          "brdctLimitGoodsYn": "Y",
+          "brdctStartPreOrderPossMi": 30,
+          "brdctEndPostOrderPossMi": 30,
+          "brdctDateLimitYn": "N",
+          "dispTypeCd": "10",
+          "apprStatCd": "20",
+          "itnEpsuYn": "Y",
+          "cnnlCd": "TV",
+          "saleStat": "ON",
+          "stockQty": 994,
+          "productNm": "두뇌엔 닥터PS 맥스플러스 6박스/6개월분",
+          "headCopy": "구매 후 3천원 적립",
+          "brdctContractYn": "N",
+          "salePrice": 356000,
+          "dcPrice": 326000,
+          "dcRate": 8,
+          "applyPrice": 356000,
+          "cstTypeCd": "10",
+          "costBase": 199359,
+          "minSalePrice": -1,
+          "optionMinPrice": 0,
+          "acamtVal": 0,
+          "iefrInstmMnmnt": 0,
+          "lspDcApplyYn": "N",
+          "lspVal": 0,
+          "goodsType": "product",
+          "headCopyInfo": {
+            "goodsCd": 36303832,
+            "hdcpNm": "구매 후 3천원 적립"
+          },
+          "brdctInfo": {
+            "pgmCd": 1139925,
+            "brdctDate": "20261219",
+            "formStartDttm": "2026-12-20 01:20:00",
+            "formEndDttm": "2026-12-20 02:00:00",
+            "liveCd": "C"
+          },
+          "labelInfo": {
+            "labelList": [
+              {
+                "classNm": "tv",
+                "labelCd": "TV",
+                "text": "TV쇼핑"
+              },
+              {
+                "classNm": "text",
+                "labelCd": "COUPON",
+                "text": "쿠폰"
+              },
+              {
+                "classNm": "free",
+                "labelCd": "FREE",
+                "text": "무료배송"
+              }
+            ]
+          },
+          "chkSaleYn": "Y",
+          "pgmCd": "1139925",
+          "brdctDate": "20261219",
+          "formStartDttm": "2026-12-20 01:20:00",
+          "formEndDttm": "2026-12-20 02:00:00",
+          "liveCd": "C"
+        }
+      }
+    },
+    {
       "broadcast_id": "NS_20261219_1139926_0",
       "start_time": "02:00",
       "end_time": "03:00",
@@ -37,7 +374,7 @@
         "pgmNm": "N_히트상품앵콜방송 2부",
         "brdctOrd": "1",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -63,7 +400,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 827,
+          "stockQty": 814,
           "productNm": "정옥 국내산 재첩국 300gX11팩",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -146,7 +483,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -173,7 +510,7 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "미정의",
-          "stockQty": 493,
+          "stockQty": 495,
           "productNm": "지주식 곱창돌김 100매(10매X10봉)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -256,7 +593,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -282,7 +619,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 354,
+          "stockQty": 356,
           "productNm": "사조 숙성 백명란 5통+숙성 순란 3통",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -370,7 +707,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -397,7 +734,7 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "미정의",
-          "stockQty": 900,
+          "stockQty": 907,
           "productNm": "지주식 곱창돌김 200매(10매X20봉)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -480,7 +817,7 @@
         "pgmNm": "N_히트상품앵콜방송 3부",
         "brdctOrd": "1",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -506,7 +843,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 876,
+          "stockQty": 842,
           "productNm": "생강품은 도라지배즙 100포(80gX20포X5박스)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -589,7 +926,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -615,7 +952,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 975,
+          "stockQty": 972,
           "productNm": "강진 향심씨 메주 세트(메주 5kg+천일염 3kg+건고추X2+건대추X2+볶은참깨+숯+물 12L)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -698,7 +1035,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -807,7 +1144,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -833,7 +1170,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 2716,
+          "stockQty": 2718,
           "productNm": "브이존 특허받은 양말 24세트",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -916,7 +1253,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -942,7 +1279,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 2160,
+          "stockQty": 2161,
           "productNm": "브이존 특허받은 양말 12세트",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -999,11 +1336,229 @@
       "end_time": "05:20",
       "program_name": "N_히트상품앵콜방송 4부",
       "broadcaster": null,
+      "product_id": "36349742",
+      "product_name": "빈블랑 스핀행거 1세트+(포토상품평시)빈블랑 멀티옷걸이 15P",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 109000,
+      "sale_price": 109000,
+      "benefit_price": 104000,
+      "discount_rate": 4,
+      "free_shipping": true,
+      "benefit_tags": [
+        "구매 후 3천원 적립",
+        "무료배송"
+      ],
+      "thumbnail_url": "https://product-image.prod-nsmall.com/itemimg/2/742/36349742_Q.jpg",
+      "product_url": "https://m.nsmall.com/product/36349742",
+      "raw": {
+        "endDtm": "20261219052000",
+        "goodsCd": 36349742,
+        "liveCd": "C",
+        "pgmCd": "1139928",
+        "startDtm": "20261219042000",
+        "pgmNm": "N_히트상품앵콜방송 4부",
+        "brdctOrd": "1",
+        "goods": {
+          "sysDate": "2026-12-24 20:50:06",
+          "accptPathCd": "500",
+          "busChnId": "TV",
+          "deviceChnId": "INT",
+          "goodsCd": 36349742,
+          "vndrCd": 1004756,
+          "saleYn": "Y",
+          "styleMngYn": "Y",
+          "brandCd": 778231,
+          "dlvrWayCd1": "10",
+          "dlvrWayCd2": "10",
+          "ctrPositCd": "H01",
+          "outgoLocId": 2,
+          "saleWayCd": "20",
+          "orderPrgrsTypeCd": "100",
+          "instGoodsYn": "N",
+          "adltGoodsYn": "N",
+          "brdctLimitGoodsYn": "Y",
+          "brdctStartPreOrderPossMi": 30,
+          "brdctEndPostOrderPossMi": 30,
+          "brdctDateLimitYn": "N",
+          "dispTypeCd": "15",
+          "apprStatCd": "20",
+          "itnEpsuYn": "Y",
+          "cnnlCd": "TV",
+          "saleStat": "ON",
+          "stockQty": 1424,
+          "productNm": "빈블랑 스핀행거 1세트+(포토상품평시)빈블랑 멀티옷걸이 15P",
+          "headCopy": "구매 후 3천원 적립",
+          "brdctContractYn": "N",
+          "salePrice": 109000,
+          "dcPrice": 104000,
+          "dcRate": 4,
+          "applyPrice": 109000,
+          "cstTypeCd": "10",
+          "costBase": 63220,
+          "minSalePrice": -1,
+          "optionMinPrice": 0,
+          "acamtVal": 0,
+          "iefrInstmMnmnt": 0,
+          "lspDcApplyYn": "N",
+          "lspVal": 0,
+          "goodsType": "product",
+          "headCopyInfo": {
+            "goodsCd": 36349742,
+            "hdcpNm": "구매 후 3천원 적립"
+          },
+          "brdctInfo": {
+            "pgmCd": 1139928,
+            "brdctDate": "20261219",
+            "formStartDttm": "2026-12-19 04:20:00",
+            "formEndDttm": "2026-12-19 05:20:00",
+            "liveCd": "C"
+          },
+          "labelInfo": {
+            "labelList": [
+              {
+                "classNm": "tv",
+                "labelCd": "TV",
+                "text": "TV쇼핑"
+              },
+              {
+                "classNm": "free",
+                "labelCd": "FREE",
+                "text": "무료배송"
+              }
+            ]
+          },
+          "chkSaleYn": "Y",
+          "pgmCd": "1139928",
+          "brdctDate": "20261219",
+          "formStartDttm": "2026-12-19 04:20:00",
+          "formEndDttm": "2026-12-19 05:20:00",
+          "liveCd": "C"
+        }
+      }
+    },
+    {
+      "broadcast_id": "NS_20261219_1139928_R1",
+      "start_time": "04:20",
+      "end_time": "05:20",
+      "program_name": "N_히트상품앵콜방송 4부",
+      "broadcaster": null,
+      "product_id": "36349750",
+      "product_name": "빈블랑 스핀행거 1+1세트+(포토상품평시)빈블랑 멀티옷걸이 15P",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 208000,
+      "sale_price": 208000,
+      "benefit_price": 198000,
+      "discount_rate": 4,
+      "free_shipping": true,
+      "benefit_tags": [
+        "구매 후 3천원 적립",
+        "무료배송"
+      ],
+      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36349750_F.jpg",
+      "product_url": "https://m.nsmall.com/product/36349750",
+      "raw": {
+        "goodsCd": 36349750,
+        "imageUrl": "http://product-image.prod-nsmall.com/new/36349750_F.jpg",
+        "orderYn": "T_UN",
+        "pgmCd": "1139928",
+        "relGbn": "subProd",
+        "broadProdYn": "Y",
+        "brdctPrgrsYn": "Y",
+        "goods": {
+          "sysDate": "2026-12-24 20:50:06",
+          "accptPathCd": "500",
+          "busChnId": "TV",
+          "deviceChnId": "INT",
+          "goodsCd": 36349750,
+          "vndrCd": 1004756,
+          "saleYn": "Y",
+          "styleMngYn": "Y",
+          "brandCd": 778231,
+          "dlvrWayCd1": "10",
+          "dlvrWayCd2": "10",
+          "ctrPositCd": "H01",
+          "outgoLocId": 2,
+          "saleWayCd": "20",
+          "orderPrgrsTypeCd": "100",
+          "instGoodsYn": "N",
+          "adltGoodsYn": "N",
+          "brdctLimitGoodsYn": "Y",
+          "brdctStartPreOrderPossMi": 30,
+          "brdctEndPostOrderPossMi": 30,
+          "brdctDateLimitYn": "N",
+          "dispTypeCd": "15",
+          "apprStatCd": "20",
+          "itnEpsuYn": "Y",
+          "cnnlCd": "TV",
+          "saleStat": "ON",
+          "stockQty": 1462,
+          "productNm": "빈블랑 스핀행거 1+1세트+(포토상품평시)빈블랑 멀티옷걸이 15P",
+          "headCopy": "구매 후 3천원 적립",
+          "brdctContractYn": "N",
+          "salePrice": 208000,
+          "dcPrice": 198000,
+          "dcRate": 4,
+          "applyPrice": 208000,
+          "cstTypeCd": "10",
+          "costBase": 120640,
+          "minSalePrice": -1,
+          "optionMinPrice": 0,
+          "acamtVal": 0,
+          "iefrInstmMnmnt": 0,
+          "lspDcApplyYn": "N",
+          "lspVal": 0,
+          "goodsType": "product",
+          "headCopyInfo": {
+            "goodsCd": 36349750,
+            "hdcpNm": "구매 후 3천원 적립"
+          },
+          "brdctInfo": {
+            "pgmCd": 1139928,
+            "brdctDate": "20261219",
+            "formStartDttm": "2026-12-19 04:20:00",
+            "formEndDttm": "2026-12-19 05:20:00",
+            "liveCd": "C"
+          },
+          "labelInfo": {
+            "labelList": [
+              {
+                "classNm": "tv",
+                "labelCd": "TV",
+                "text": "TV쇼핑"
+              },
+              {
+                "classNm": "free",
+                "labelCd": "FREE",
+                "text": "무료배송"
+              }
+            ]
+          },
+          "chkSaleYn": "Y",
+          "pgmCd": "1139928",
+          "brdctDate": "20261219",
+          "formStartDttm": "2026-12-19 04:20:00",
+          "formEndDttm": "2026-12-19 05:20:00",
+          "liveCd": "C"
+        }
+      }
+    },
+    {
+      "broadcast_id": "NS_20261219_1139928_R2",
+      "start_time": "04:20",
+      "end_time": "05:20",
+      "program_name": "N_히트상품앵콜방송 4부",
+      "broadcaster": null,
       "product_id": "36310806",
       "product_name": "벨라홈 세정탈취 행주티슈 21팩",
       "brand_name": "벨라홈",
       "category": null,
-      "is_representative": true,
+      "is_representative": false,
       "is_consultation": false,
       "normal_price": 37800,
       "sale_price": 37800,
@@ -1014,19 +1569,18 @@
         "구매 후 3천원 적립",
         "무료배송"
       ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/itemimg/6/806/36310806_Q.jpg",
+      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36310806_F.jpg",
       "product_url": "https://m.nsmall.com/product/36310806",
       "raw": {
-        "endDtm": "20261219052000",
         "goodsCd": 36310806,
-        "liveCd": "A",
+        "imageUrl": "http://product-image.prod-nsmall.com/new/36310806_F.jpg",
+        "orderYn": "T_UN",
         "pgmCd": "1139928",
-        "startDtm": "20261219042000",
-        "pgmNm": "N_히트상품앵콜방송 4부",
-        "brdctOrd": "3",
-        "emrBrdctOrd": "3",
+        "relGbn": "subProd",
+        "broadProdYn": "Y",
+        "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -1053,10 +1607,10 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "벨라홈",
-          "stockQty": 685,
+          "stockQty": 149,
           "productNm": "벨라홈 세정탈취 행주티슈 21팩",
           "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "Y",
+          "brdctContractYn": "N",
           "salePrice": 37800,
           "dcPrice": 37800,
           "dcRate": 0,
@@ -1079,7 +1633,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 04:20:00",
             "formEndDttm": "2026-12-19 05:20:00",
-            "liveCd": "A"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -1100,235 +1654,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 04:20:00",
           "formEndDttm": "2026-12-19 05:20:00",
-          "liveCd": "A"
-        }
-      }
-    },
-    {
-      "broadcast_id": "NS_20261219_1139928_R1",
-      "start_time": "04:20",
-      "end_time": "05:20",
-      "program_name": "N_히트상품앵콜방송 4부",
-      "broadcaster": null,
-      "product_id": "36349742",
-      "product_name": "빈블랑 스핀행거 1세트+(포토상품평시)빈블랑 멀티옷걸이 15P",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 109000,
-      "sale_price": 109000,
-      "benefit_price": 94000,
-      "discount_rate": 13,
-      "free_shipping": true,
-      "benefit_tags": [
-        "구매 후 3천원 적립",
-        "무료배송"
-      ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36349742_F.jpg",
-      "product_url": "https://m.nsmall.com/product/36349742",
-      "raw": {
-        "goodsCd": 36349742,
-        "imageUrl": "http://product-image.prod-nsmall.com/new/36349742_F.jpg",
-        "orderYn": "T_EN",
-        "pgmCd": "1139928",
-        "relGbn": "subProd",
-        "broadProdYn": "Y",
-        "brdctPrgrsYn": "Y",
-        "goods": {
-          "sysDate": "2026-12-19 05:10:00",
-          "accptPathCd": "500",
-          "busChnId": "TV",
-          "deviceChnId": "INT",
-          "goodsCd": 36349742,
-          "vndrCd": 1004756,
-          "saleYn": "Y",
-          "styleMngYn": "Y",
-          "brandCd": 778231,
-          "dlvrWayCd1": "10",
-          "dlvrWayCd2": "10",
-          "ctrPositCd": "H01",
-          "outgoLocId": 2,
-          "saleWayCd": "20",
-          "orderPrgrsTypeCd": "100",
-          "instGoodsYn": "N",
-          "adltGoodsYn": "N",
-          "brdctLimitGoodsYn": "Y",
-          "brdctStartPreOrderPossMi": 30,
-          "brdctEndPostOrderPossMi": 30,
-          "brdctDateLimitYn": "N",
-          "dispTypeCd": "15",
-          "apprStatCd": "20",
-          "itnEpsuYn": "Y",
-          "cnnlCd": "TV",
-          "saleStat": "ON",
-          "stockQty": 1422,
-          "productNm": "빈블랑 스핀행거 1세트+(포토상품평시)빈블랑 멀티옷걸이 15P",
-          "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "Y",
-          "salePrice": 109000,
-          "dcPrice": 94000,
-          "dcRate": 13,
-          "applyPrice": 109000,
-          "cstTypeCd": "10",
-          "costBase": 63220,
-          "minSalePrice": -1,
-          "optionMinPrice": 0,
-          "acamtVal": 0,
-          "iefrInstmMnmnt": 0,
-          "lspDcApplyYn": "N",
-          "lspVal": 0,
-          "goodsType": "product",
-          "headCopyInfo": {
-            "goodsCd": 36349742,
-            "hdcpNm": "구매 후 3천원 적립"
-          },
-          "brdctInfo": {
-            "pgmCd": 1139928,
-            "brdctDate": "20261219",
-            "formStartDttm": "2026-12-19 04:20:00",
-            "formEndDttm": "2026-12-19 05:20:00",
-            "liveCd": "A"
-          },
-          "labelInfo": {
-            "labelList": [
-              {
-                "classNm": "tv",
-                "labelCd": "TV",
-                "text": "TV쇼핑"
-              },
-              {
-                "classNm": "text",
-                "labelCd": "COUPON",
-                "text": "쿠폰"
-              },
-              {
-                "classNm": "free",
-                "labelCd": "FREE",
-                "text": "무료배송"
-              }
-            ]
-          },
-          "chkSaleYn": "Y",
-          "pgmCd": "1139928",
-          "brdctDate": "20261219",
-          "formStartDttm": "2026-12-19 04:20:00",
-          "formEndDttm": "2026-12-19 05:20:00",
-          "liveCd": "A"
-        }
-      }
-    },
-    {
-      "broadcast_id": "NS_20261219_1139928_R2",
-      "start_time": "04:20",
-      "end_time": "05:20",
-      "program_name": "N_히트상품앵콜방송 4부",
-      "broadcaster": null,
-      "product_id": "36349750",
-      "product_name": "빈블랑 스핀행거 1+1세트+(포토상품평시)빈블랑 멀티옷걸이 15P",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 208000,
-      "sale_price": 208000,
-      "benefit_price": 178000,
-      "discount_rate": 14,
-      "free_shipping": true,
-      "benefit_tags": [
-        "구매 후 3천원 적립",
-        "무료배송"
-      ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36349750_F.jpg",
-      "product_url": "https://m.nsmall.com/product/36349750",
-      "raw": {
-        "goodsCd": 36349750,
-        "imageUrl": "http://product-image.prod-nsmall.com/new/36349750_F.jpg",
-        "orderYn": "T_EN",
-        "pgmCd": "1139928",
-        "relGbn": "subProd",
-        "broadProdYn": "Y",
-        "brdctPrgrsYn": "Y",
-        "goods": {
-          "sysDate": "2026-12-19 05:10:00",
-          "accptPathCd": "500",
-          "busChnId": "TV",
-          "deviceChnId": "INT",
-          "goodsCd": 36349750,
-          "vndrCd": 1004756,
-          "saleYn": "Y",
-          "styleMngYn": "Y",
-          "brandCd": 778231,
-          "dlvrWayCd1": "10",
-          "dlvrWayCd2": "10",
-          "ctrPositCd": "H01",
-          "outgoLocId": 2,
-          "saleWayCd": "20",
-          "orderPrgrsTypeCd": "100",
-          "instGoodsYn": "N",
-          "adltGoodsYn": "N",
-          "brdctLimitGoodsYn": "Y",
-          "brdctStartPreOrderPossMi": 30,
-          "brdctEndPostOrderPossMi": 30,
-          "brdctDateLimitYn": "N",
-          "dispTypeCd": "15",
-          "apprStatCd": "20",
-          "itnEpsuYn": "Y",
-          "cnnlCd": "TV",
-          "saleStat": "ON",
-          "stockQty": 1461,
-          "productNm": "빈블랑 스핀행거 1+1세트+(포토상품평시)빈블랑 멀티옷걸이 15P",
-          "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "Y",
-          "salePrice": 208000,
-          "dcPrice": 178000,
-          "dcRate": 14,
-          "applyPrice": 208000,
-          "cstTypeCd": "10",
-          "costBase": 120640,
-          "minSalePrice": -1,
-          "optionMinPrice": 0,
-          "acamtVal": 0,
-          "iefrInstmMnmnt": 0,
-          "lspDcApplyYn": "N",
-          "lspVal": 0,
-          "goodsType": "product",
-          "headCopyInfo": {
-            "goodsCd": 36349750,
-            "hdcpNm": "구매 후 3천원 적립"
-          },
-          "brdctInfo": {
-            "pgmCd": 1139928,
-            "brdctDate": "20261219",
-            "formStartDttm": "2026-12-19 04:20:00",
-            "formEndDttm": "2026-12-19 05:20:00",
-            "liveCd": "A"
-          },
-          "labelInfo": {
-            "labelList": [
-              {
-                "classNm": "tv",
-                "labelCd": "TV",
-                "text": "TV쇼핑"
-              },
-              {
-                "classNm": "text",
-                "labelCd": "COUPON",
-                "text": "쿠폰"
-              },
-              {
-                "classNm": "free",
-                "labelCd": "FREE",
-                "text": "무료배송"
-              }
-            ]
-          },
-          "chkSaleYn": "Y",
-          "pgmCd": "1139928",
-          "brdctDate": "20261219",
-          "formStartDttm": "2026-12-19 04:20:00",
-          "formEndDttm": "2026-12-19 05:20:00",
-          "liveCd": "A"
+          "liveCd": "C"
         }
       }
     },
@@ -1338,229 +1664,11 @@
       "end_time": "06:20",
       "program_name": "폴리코사놀",
       "broadcaster": null,
-      "product_id": "36377083",
-      "product_name": "레이델 폴리코사놀5 18박스/18개월분",
-      "brand_name": null,
-      "category": null,
-      "is_representative": true,
-      "is_consultation": false,
-      "normal_price": 499000,
-      "sale_price": 499000,
-      "benefit_price": 499000,
-      "discount_rate": null,
-      "free_shipping": true,
-      "benefit_tags": [
-        "구매 후 3천원 적립",
-        "무료배송"
-      ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/itemimg/3/083/36377083_Q.jpg",
-      "product_url": "https://m.nsmall.com/product/36377083",
-      "raw": {
-        "endDtm": "20261219062000",
-        "goodsCd": 36377083,
-        "liveCd": "B",
-        "pgmCd": "1111316",
-        "startDtm": "20261219052000",
-        "pgmNm": "폴리코사놀",
-        "brdctOrd": "1",
-        "goods": {
-          "sysDate": "2026-12-19 05:10:00",
-          "accptPathCd": "500",
-          "busChnId": "TV",
-          "deviceChnId": "INT",
-          "goodsCd": 36377083,
-          "vndrCd": 108136,
-          "saleYn": "Y",
-          "styleMngYn": "N",
-          "brandCd": 826584,
-          "dlvrWayCd1": "10",
-          "dlvrWayCd2": "10",
-          "ctrPositCd": "H01",
-          "outgoLocId": 4,
-          "saleWayCd": "20",
-          "orderPrgrsTypeCd": "100",
-          "instGoodsYn": "N",
-          "adltGoodsYn": "N",
-          "brdctLimitGoodsYn": "Y",
-          "brdctStartPreOrderPossMi": 30,
-          "brdctEndPostOrderPossMi": 30,
-          "brdctDateLimitYn": "N",
-          "dispTypeCd": "10",
-          "apprStatCd": "20",
-          "itnEpsuYn": "Y",
-          "cnnlCd": "TV",
-          "saleStat": "ON",
-          "stockQty": 499,
-          "productNm": "레이델 폴리코사놀5 18박스/18개월분",
-          "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "Y",
-          "salePrice": 499000,
-          "dcPrice": 499000,
-          "dcRate": 0,
-          "applyPrice": 499000,
-          "cstTypeCd": "10",
-          "costBase": 279439,
-          "minSalePrice": -1,
-          "optionMinPrice": 0,
-          "acamtVal": 0,
-          "iefrInstmMnmnt": 0,
-          "lspDcApplyYn": "N",
-          "lspVal": 0,
-          "goodsType": "product",
-          "headCopyInfo": {
-            "goodsCd": 36377083,
-            "hdcpNm": "구매 후 3천원 적립"
-          },
-          "brdctInfo": {
-            "pgmCd": 1111316,
-            "brdctDate": "20261219",
-            "formStartDttm": "2026-12-19 05:20:00",
-            "formEndDttm": "2026-12-19 06:20:00",
-            "liveCd": "B"
-          },
-          "labelInfo": {
-            "labelList": [
-              {
-                "classNm": "tv",
-                "labelCd": "TV",
-                "text": "TV쇼핑"
-              },
-              {
-                "classNm": "free",
-                "labelCd": "FREE",
-                "text": "무료배송"
-              }
-            ]
-          },
-          "chkSaleYn": "Y",
-          "pgmCd": "1111316",
-          "brdctDate": "20261219",
-          "formStartDttm": "2026-12-19 05:20:00",
-          "formEndDttm": "2026-12-19 06:20:00",
-          "liveCd": "B"
-        }
-      }
-    },
-    {
-      "broadcast_id": "NS_20261219_1111316_R1",
-      "start_time": "05:20",
-      "end_time": "06:20",
-      "program_name": "폴리코사놀",
-      "broadcaster": null,
-      "product_id": "36377091",
-      "product_name": "레이델 폴리코사놀 더블액션 10박스/20주분",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 499000,
-      "sale_price": 499000,
-      "benefit_price": 499000,
-      "discount_rate": null,
-      "free_shipping": true,
-      "benefit_tags": [
-        "구매 후 3천원 적립",
-        "무료배송"
-      ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36377091_F.jpg",
-      "product_url": "https://m.nsmall.com/product/36377091",
-      "raw": {
-        "goodsCd": 36377091,
-        "imageUrl": "http://product-image.prod-nsmall.com/new/36377091_F.jpg",
-        "orderYn": "Y",
-        "pgmCd": "1111316",
-        "relGbn": "subProd",
-        "broadProdYn": "Y",
-        "brdctPrgrsYn": "Y",
-        "goods": {
-          "sysDate": "2026-12-19 05:10:00",
-          "accptPathCd": "500",
-          "busChnId": "TV",
-          "deviceChnId": "INT",
-          "goodsCd": 36377091,
-          "vndrCd": 108136,
-          "saleYn": "Y",
-          "styleMngYn": "N",
-          "brandCd": 826584,
-          "dlvrWayCd1": "10",
-          "dlvrWayCd2": "10",
-          "ctrPositCd": "H01",
-          "outgoLocId": 1,
-          "saleWayCd": "20",
-          "orderPrgrsTypeCd": "100",
-          "instGoodsYn": "N",
-          "adltGoodsYn": "N",
-          "brdctLimitGoodsYn": "N",
-          "brdctStartPreOrderPossMi": 0,
-          "brdctEndPostOrderPossMi": 0,
-          "brdctDateLimitYn": "N",
-          "dispTypeCd": "10",
-          "apprStatCd": "20",
-          "itnEpsuYn": "Y",
-          "cnnlCd": "TV",
-          "saleStat": "ON",
-          "stockQty": 35,
-          "productNm": "레이델 폴리코사놀 더블액션 10박스/20주분",
-          "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "Y",
-          "salePrice": 499000,
-          "dcPrice": 499000,
-          "dcRate": 0,
-          "applyPrice": 499000,
-          "cstTypeCd": "10",
-          "costBase": 279439,
-          "minSalePrice": -1,
-          "optionMinPrice": 0,
-          "acamtVal": 0,
-          "iefrInstmMnmnt": 0,
-          "lspDcApplyYn": "N",
-          "lspVal": 0,
-          "goodsType": "product",
-          "headCopyInfo": {
-            "goodsCd": 36377091,
-            "hdcpNm": "구매 후 3천원 적립"
-          },
-          "brdctInfo": {
-            "pgmCd": 1111316,
-            "brdctDate": "20261219",
-            "formStartDttm": "2026-12-19 05:20:00",
-            "formEndDttm": "2026-12-19 06:20:00",
-            "liveCd": "B"
-          },
-          "labelInfo": {
-            "labelList": [
-              {
-                "classNm": "tv",
-                "labelCd": "TV",
-                "text": "TV쇼핑"
-              },
-              {
-                "classNm": "free",
-                "labelCd": "FREE",
-                "text": "무료배송"
-              }
-            ]
-          },
-          "chkSaleYn": "Y",
-          "pgmCd": "1111316",
-          "brdctDate": "20261219",
-          "formStartDttm": "2026-12-19 05:20:00",
-          "formEndDttm": "2026-12-19 06:20:00",
-          "liveCd": "B"
-        }
-      }
-    },
-    {
-      "broadcast_id": "NS_20261219_1111316_R2",
-      "start_time": "05:20",
-      "end_time": "06:20",
-      "program_name": "폴리코사놀",
-      "broadcaster": null,
       "product_id": "36377086",
       "product_name": "레이델 폴리코사놀5 6박스/6개월분",
       "brand_name": null,
       "category": null,
-      "is_representative": false,
+      "is_representative": true,
       "is_consultation": false,
       "normal_price": 229000,
       "sale_price": 229000,
@@ -1571,18 +1679,18 @@
         "구매 후 3천원 적립",
         "무료배송"
       ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36377086_F.jpg",
+      "thumbnail_url": "https://product-image.prod-nsmall.com/itemimg/6/086/36377086_Q.jpg",
       "product_url": "https://m.nsmall.com/product/36377086",
       "raw": {
+        "endDtm": "20261219062000",
         "goodsCd": 36377086,
-        "imageUrl": "http://product-image.prod-nsmall.com/new/36377086_F.jpg",
-        "orderYn": "Y",
+        "liveCd": "C",
         "pgmCd": "1111316",
-        "relGbn": "subProd",
-        "broadProdYn": "Y",
-        "brdctPrgrsYn": "Y",
+        "startDtm": "20261219052000",
+        "pgmNm": "폴리코사놀",
+        "brdctOrd": "3",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -1608,7 +1716,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 500,
+          "stockQty": 466,
           "productNm": "레이델 폴리코사놀5 6박스/6개월분",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -1634,7 +1742,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 05:20:00",
             "formEndDttm": "2026-12-19 06:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -1655,7 +1763,227 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 05:20:00",
           "formEndDttm": "2026-12-19 06:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
+        }
+      }
+    },
+    {
+      "broadcast_id": "NS_20261219_1111316_R1",
+      "start_time": "05:20",
+      "end_time": "06:20",
+      "program_name": "폴리코사놀",
+      "broadcaster": null,
+      "product_id": "36377083",
+      "product_name": "레이델 폴리코사놀5 18박스/18개월분",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 499000,
+      "sale_price": 499000,
+      "benefit_price": 499000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "구매 후 3천원 적립",
+        "무료배송"
+      ],
+      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36377083_F.jpg",
+      "product_url": "https://m.nsmall.com/product/36377083",
+      "raw": {
+        "goodsCd": 36377083,
+        "imageUrl": "http://product-image.prod-nsmall.com/new/36377083_F.jpg",
+        "orderYn": "T_UN",
+        "pgmCd": "1111316",
+        "relGbn": "subProd",
+        "broadProdYn": "Y",
+        "brdctPrgrsYn": "Y",
+        "goods": {
+          "sysDate": "2026-12-24 20:50:06",
+          "accptPathCd": "500",
+          "busChnId": "TV",
+          "deviceChnId": "INT",
+          "goodsCd": 36377083,
+          "vndrCd": 108136,
+          "saleYn": "Y",
+          "styleMngYn": "N",
+          "brandCd": 826584,
+          "dlvrWayCd1": "10",
+          "dlvrWayCd2": "10",
+          "ctrPositCd": "H01",
+          "outgoLocId": 4,
+          "saleWayCd": "20",
+          "orderPrgrsTypeCd": "100",
+          "instGoodsYn": "N",
+          "adltGoodsYn": "N",
+          "brdctLimitGoodsYn": "Y",
+          "brdctStartPreOrderPossMi": 30,
+          "brdctEndPostOrderPossMi": 30,
+          "brdctDateLimitYn": "N",
+          "dispTypeCd": "10",
+          "apprStatCd": "20",
+          "itnEpsuYn": "Y",
+          "cnnlCd": "TV",
+          "saleStat": "ON",
+          "stockQty": 409,
+          "productNm": "레이델 폴리코사놀5 18박스/18개월분",
+          "headCopy": "구매 후 3천원 적립",
+          "brdctContractYn": "N",
+          "salePrice": 499000,
+          "dcPrice": 499000,
+          "dcRate": 0,
+          "applyPrice": 499000,
+          "cstTypeCd": "10",
+          "costBase": 279439,
+          "minSalePrice": -1,
+          "optionMinPrice": 0,
+          "acamtVal": 0,
+          "iefrInstmMnmnt": 0,
+          "lspDcApplyYn": "N",
+          "lspVal": 0,
+          "goodsType": "product",
+          "headCopyInfo": {
+            "goodsCd": 36377083,
+            "hdcpNm": "구매 후 3천원 적립"
+          },
+          "brdctInfo": {
+            "pgmCd": 1111316,
+            "brdctDate": "20261219",
+            "formStartDttm": "2026-12-19 05:20:00",
+            "formEndDttm": "2026-12-19 06:20:00",
+            "liveCd": "C"
+          },
+          "labelInfo": {
+            "labelList": [
+              {
+                "classNm": "tv",
+                "labelCd": "TV",
+                "text": "TV쇼핑"
+              },
+              {
+                "classNm": "free",
+                "labelCd": "FREE",
+                "text": "무료배송"
+              }
+            ]
+          },
+          "chkSaleYn": "Y",
+          "pgmCd": "1111316",
+          "brdctDate": "20261219",
+          "formStartDttm": "2026-12-19 05:20:00",
+          "formEndDttm": "2026-12-19 06:20:00",
+          "liveCd": "C"
+        }
+      }
+    },
+    {
+      "broadcast_id": "NS_20261219_1111316_R2",
+      "start_time": "05:20",
+      "end_time": "06:20",
+      "program_name": "폴리코사놀",
+      "broadcaster": null,
+      "product_id": "36377091",
+      "product_name": "레이델 폴리코사놀 더블액션 10박스/20주분",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 499000,
+      "sale_price": 499000,
+      "benefit_price": 499000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "구매 후 3천원 적립",
+        "무료배송"
+      ],
+      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36377091_F.jpg",
+      "product_url": "https://m.nsmall.com/product/36377091",
+      "raw": {
+        "goodsCd": 36377091,
+        "imageUrl": "http://product-image.prod-nsmall.com/new/36377091_F.jpg",
+        "orderYn": "N",
+        "pgmCd": "1111316",
+        "relGbn": "subProd",
+        "broadProdYn": "Y",
+        "brdctPrgrsYn": "Y",
+        "goods": {
+          "sysDate": "2026-12-24 20:50:06",
+          "accptPathCd": "500",
+          "busChnId": "TV",
+          "deviceChnId": "INT",
+          "goodsCd": 36377091,
+          "vndrCd": 108136,
+          "saleYn": "Y",
+          "styleMngYn": "N",
+          "brandCd": 826584,
+          "dlvrWayCd1": "10",
+          "dlvrWayCd2": "10",
+          "ctrPositCd": "H01",
+          "outgoLocId": 1,
+          "saleWayCd": "20",
+          "orderPrgrsTypeCd": "100",
+          "instGoodsYn": "N",
+          "adltGoodsYn": "N",
+          "brdctLimitGoodsYn": "N",
+          "brdctStartPreOrderPossMi": 0,
+          "brdctEndPostOrderPossMi": 0,
+          "brdctDateLimitYn": "N",
+          "dispTypeCd": "10",
+          "apprStatCd": "20",
+          "itnEpsuYn": "Y",
+          "cnnlCd": "TV",
+          "saleStat": "ON",
+          "stockQty": 0,
+          "stockOutFlag": "S",
+          "stockOutType": "재고 품절",
+          "productNm": "레이델 폴리코사놀 더블액션 10박스/20주분",
+          "headCopy": "구매 후 3천원 적립",
+          "brdctContractYn": "Y",
+          "salePrice": 499000,
+          "dcPrice": 499000,
+          "dcRate": 0,
+          "applyPrice": 499000,
+          "cstTypeCd": "10",
+          "costBase": 279439,
+          "minSalePrice": -1,
+          "optionMinPrice": 0,
+          "acamtVal": 0,
+          "iefrInstmMnmnt": 0,
+          "lspDcApplyYn": "N",
+          "lspVal": 0,
+          "goodsType": "product",
+          "headCopyInfo": {
+            "goodsCd": 36377091,
+            "hdcpNm": "구매 후 3천원 적립"
+          },
+          "brdctInfo": {
+            "pgmCd": 1111316,
+            "brdctDate": "20261219",
+            "formStartDttm": "2026-12-19 05:20:00",
+            "formEndDttm": "2026-12-19 06:20:00",
+            "liveCd": "C"
+          },
+          "labelInfo": {
+            "labelList": [
+              {
+                "classNm": "tv",
+                "labelCd": "TV",
+                "text": "TV쇼핑"
+              },
+              {
+                "classNm": "free",
+                "labelCd": "FREE",
+                "text": "무료배송"
+              }
+            ]
+          },
+          "chkSaleYn": "Y",
+          "pgmCd": "1111316",
+          "brdctDate": "20261219",
+          "formStartDttm": "2026-12-19 05:20:00",
+          "formEndDttm": "2026-12-19 06:20:00",
+          "liveCd": "C"
         }
       }
     },
@@ -1685,13 +2013,13 @@
       "raw": {
         "endDtm": "20261219072000",
         "goodsCd": 35978984,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1140350",
         "startDtm": "20261219062000",
         "pgmNm": "스와니브아이크림",
         "brdctOrd": "3",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -1743,7 +2071,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 06:20:00",
             "formEndDttm": "2026-12-19 07:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -1764,7 +2092,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 06:20:00",
           "formEndDttm": "2026-12-19 07:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -1800,7 +2128,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -1852,7 +2180,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 06:20:00",
             "formEndDttm": "2026-12-19 07:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -1873,884 +2201,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 06:20:00",
           "formEndDttm": "2026-12-19 07:20:00",
-          "liveCd": "B"
-        }
-      }
-    },
-    {
-      "broadcast_id": "NS_20261219_1140350_R2",
-      "start_time": "06:20",
-      "end_time": "07:20",
-      "program_name": "스와니브아이크림",
-      "broadcaster": null,
-      "product_id": "35887853",
-      "product_name": "스와니브 멜라즈노 톤업 선크림X5",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 49900,
-      "sale_price": 49900,
-      "benefit_price": 49900,
-      "discount_rate": null,
-      "free_shipping": true,
-      "benefit_tags": [
-        "구매 후 3천원 적립",
-        "무료배송"
-      ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/new/35887853_F.jpg",
-      "product_url": "https://m.nsmall.com/product/35887853",
-      "raw": {
-        "goodsCd": 35887853,
-        "imageUrl": "http://product-image.prod-nsmall.com/new/35887853_F.jpg",
-        "orderYn": "Y",
-        "pgmCd": "1140350",
-        "relGbn": "subProd",
-        "broadProdYn": "Y",
-        "brdctPrgrsYn": "N",
-        "goods": {
-          "sysDate": "2026-12-19 05:10:00",
-          "accptPathCd": "500",
-          "busChnId": "TV",
-          "deviceChnId": "INT",
-          "goodsCd": 35887853,
-          "vndrCd": 1007702,
-          "saleYn": "Y",
-          "styleMngYn": "N",
-          "brandCd": 852357,
-          "dlvrWayCd1": "10",
-          "dlvrWayCd2": "10",
-          "ctrPositCd": "H01",
-          "outgoLocId": 1,
-          "saleWayCd": "20",
-          "orderPrgrsTypeCd": "100",
-          "instGoodsYn": "N",
-          "adltGoodsYn": "N",
-          "brdctLimitGoodsYn": "N",
-          "brdctStartPreOrderPossMi": 0,
-          "brdctEndPostOrderPossMi": 0,
-          "brdctDateLimitYn": "N",
-          "dispTypeCd": "10",
-          "apprStatCd": "20",
-          "itnEpsuYn": "Y",
-          "cnnlCd": "TV",
-          "saleStat": "ON",
-          "stockQty": 4996,
-          "productNm": "스와니브 멜라즈노 톤업 선크림X5",
-          "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "Y",
-          "salePrice": 49900,
-          "dcPrice": 49900,
-          "dcRate": 0,
-          "applyPrice": 49900,
-          "cstTypeCd": "10",
-          "costBase": 32434,
-          "minSalePrice": -1,
-          "optionMinPrice": 0,
-          "acamtVal": 0,
-          "iefrInstmMnmnt": 0,
-          "lspDcApplyYn": "N",
-          "lspVal": 0,
-          "goodsType": "product",
-          "headCopyInfo": {
-            "goodsCd": 35887853,
-            "hdcpNm": "구매 후 3천원 적립"
-          },
-          "brdctInfo": {
-            "pgmCd": 1140350,
-            "brdctDate": "20261219",
-            "formStartDttm": "2026-12-19 06:20:00",
-            "formEndDttm": "2026-12-19 07:20:00",
-            "liveCd": "B"
-          },
-          "labelInfo": {
-            "labelList": [
-              {
-                "classNm": "tv",
-                "labelCd": "TV",
-                "text": "TV쇼핑"
-              },
-              {
-                "classNm": "free",
-                "labelCd": "FREE",
-                "text": "무료배송"
-              }
-            ]
-          },
-          "chkSaleYn": "Y",
-          "pgmCd": "1140350",
-          "brdctDate": "20261219",
-          "formStartDttm": "2026-12-19 06:20:00",
-          "formEndDttm": "2026-12-19 07:20:00",
-          "liveCd": "B"
-        }
-      }
-    },
-    {
-      "broadcast_id": "NS_20261219_1140350_R3",
-      "start_time": "06:20",
-      "end_time": "07:20",
-      "program_name": "스와니브아이크림",
-      "broadcaster": null,
-      "product_id": "36110626",
-      "product_name": "다연화 진주쿠션 본품X2+리필",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 39900,
-      "sale_price": 39900,
-      "benefit_price": 29920,
-      "discount_rate": 25,
-      "free_shipping": true,
-      "benefit_tags": [
-        "구매 후 3천원 적립",
-        "무료배송"
-      ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36110626_F.jpg",
-      "product_url": "https://m.nsmall.com/product/36110626",
-      "raw": {
-        "goodsCd": 36110626,
-        "imageUrl": "http://product-image.prod-nsmall.com/new/36110626_F.jpg",
-        "orderYn": "Y",
-        "pgmCd": "1140350",
-        "relGbn": "subProd",
-        "broadProdYn": "Y",
-        "brdctPrgrsYn": "N",
-        "goods": {
-          "sysDate": "2026-12-19 05:10:00",
-          "accptPathCd": "500",
-          "busChnId": "TV",
-          "deviceChnId": "INT",
-          "goodsCd": 36110626,
-          "vndrCd": 1007702,
-          "saleYn": "Y",
-          "styleMngYn": "Y",
-          "brandCd": 852357,
-          "dlvrWayCd1": "10",
-          "dlvrWayCd2": "10",
-          "ctrPositCd": "H01",
-          "outgoLocId": 1,
-          "saleWayCd": "20",
-          "orderPrgrsTypeCd": "100",
-          "instGoodsYn": "N",
-          "adltGoodsYn": "N",
-          "brdctLimitGoodsYn": "N",
-          "brdctStartPreOrderPossMi": 0,
-          "brdctEndPostOrderPossMi": 0,
-          "brdctDateLimitYn": "N",
-          "dispTypeCd": "15",
-          "apprStatCd": "20",
-          "itnEpsuYn": "Y",
-          "cnnlCd": "TV",
-          "saleStat": "ON",
-          "stockQty": 5972,
-          "productNm": "다연화 진주쿠션 본품X2+리필",
-          "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "Y",
-          "salePrice": 39900,
-          "dcPrice": 29920,
-          "dcRate": 25,
-          "applyPrice": 39900,
-          "cstTypeCd": "10",
-          "costBase": 25934,
-          "minSalePrice": -1,
-          "optionMinPrice": 0,
-          "acamtVal": 0,
-          "iefrInstmMnmnt": 0,
-          "lspDcApplyYn": "N",
-          "lspVal": 0,
-          "goodsType": "product",
-          "headCopyInfo": {
-            "goodsCd": 36110626,
-            "hdcpNm": "구매 후 3천원 적립"
-          },
-          "brdctInfo": {
-            "pgmCd": 1140350,
-            "brdctDate": "20261219",
-            "formStartDttm": "2026-12-19 06:20:00",
-            "formEndDttm": "2026-12-19 07:20:00",
-            "liveCd": "B"
-          },
-          "labelInfo": {
-            "labelList": [
-              {
-                "classNm": "tv",
-                "labelCd": "TV",
-                "text": "TV쇼핑"
-              },
-              {
-                "classNm": "text",
-                "labelCd": "COUPON",
-                "text": "쿠폰25%"
-              },
-              {
-                "classNm": "free",
-                "labelCd": "FREE",
-                "text": "무료배송"
-              }
-            ]
-          },
-          "chkSaleYn": "Y",
-          "pgmCd": "1140350",
-          "brdctDate": "20261219",
-          "formStartDttm": "2026-12-19 06:20:00",
-          "formEndDttm": "2026-12-19 07:20:00",
-          "liveCd": "B"
-        }
-      }
-    },
-    {
-      "broadcast_id": "NS_20261219_1140350_R4",
-      "start_time": "06:20",
-      "end_time": "07:20",
-      "program_name": "스와니브아이크림",
-      "broadcaster": null,
-      "product_id": "36111113",
-      "product_name": "스와니브 발효 쌀겨수 PDRN 앰플미스트 150mX2+80ml",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 49900,
-      "sale_price": 49900,
-      "benefit_price": 49900,
-      "discount_rate": null,
-      "free_shipping": true,
-      "benefit_tags": [
-        "구매 후 3천원 적립",
-        "무료배송"
-      ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36111113_F.jpg",
-      "product_url": "https://m.nsmall.com/product/36111113",
-      "raw": {
-        "goodsCd": 36111113,
-        "imageUrl": "http://product-image.prod-nsmall.com/new/36111113_F.jpg",
-        "orderYn": "Y",
-        "pgmCd": "1140350",
-        "relGbn": "subProd",
-        "broadProdYn": "Y",
-        "brdctPrgrsYn": "N",
-        "goods": {
-          "sysDate": "2026-12-19 05:10:00",
-          "accptPathCd": "500",
-          "busChnId": "TV",
-          "deviceChnId": "INT",
-          "goodsCd": 36111113,
-          "vndrCd": 1007702,
-          "saleYn": "Y",
-          "styleMngYn": "N",
-          "brandCd": 852357,
-          "dlvrWayCd1": "10",
-          "dlvrWayCd2": "10",
-          "ctrPositCd": "H01",
-          "outgoLocId": 1,
-          "saleWayCd": "20",
-          "orderPrgrsTypeCd": "100",
-          "instGoodsYn": "N",
-          "adltGoodsYn": "N",
-          "brdctLimitGoodsYn": "N",
-          "brdctStartPreOrderPossMi": 0,
-          "brdctEndPostOrderPossMi": 0,
-          "brdctDateLimitYn": "N",
-          "dispTypeCd": "10",
-          "apprStatCd": "20",
-          "itnEpsuYn": "Y",
-          "cnnlCd": "TV",
-          "saleStat": "ON",
-          "stockQty": 2993,
-          "productNm": "스와니브 발효 쌀겨수 PDRN 앰플미스트 150mX2+80ml",
-          "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "Y",
-          "salePrice": 49900,
-          "dcPrice": 49900,
-          "dcRate": 0,
-          "applyPrice": 49900,
-          "cstTypeCd": "10",
-          "costBase": 32434,
-          "minSalePrice": -1,
-          "optionMinPrice": 0,
-          "acamtVal": 0,
-          "iefrInstmMnmnt": 0,
-          "lspDcApplyYn": "N",
-          "lspVal": 0,
-          "goodsType": "product",
-          "headCopyInfo": {
-            "goodsCd": 36111113,
-            "hdcpNm": "구매 후 3천원 적립"
-          },
-          "brdctInfo": {
-            "pgmCd": 1140350,
-            "brdctDate": "20261219",
-            "formStartDttm": "2026-12-19 06:20:00",
-            "formEndDttm": "2026-12-19 07:20:00",
-            "liveCd": "B"
-          },
-          "labelInfo": {
-            "labelList": [
-              {
-                "classNm": "tv",
-                "labelCd": "TV",
-                "text": "TV쇼핑"
-              },
-              {
-                "classNm": "free",
-                "labelCd": "FREE",
-                "text": "무료배송"
-              }
-            ]
-          },
-          "chkSaleYn": "Y",
-          "pgmCd": "1140350",
-          "brdctDate": "20261219",
-          "formStartDttm": "2026-12-19 06:20:00",
-          "formEndDttm": "2026-12-19 07:20:00",
-          "liveCd": "B"
-        }
-      }
-    },
-    {
-      "broadcast_id": "NS_20261219_1140350_R5",
-      "start_time": "06:20",
-      "end_time": "07:20",
-      "program_name": "스와니브아이크림",
-      "broadcaster": null,
-      "product_id": "36194212",
-      "product_name": "스와니브 발효 쌀겨수 PDRN 앰플미스트 150ml",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 30000,
-      "sale_price": 30000,
-      "benefit_price": 30000,
-      "discount_rate": null,
-      "free_shipping": true,
-      "benefit_tags": [
-        "구매 후 3천원 적립",
-        "무료배송"
-      ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36194212_F.jpg",
-      "product_url": "https://m.nsmall.com/product/36194212",
-      "raw": {
-        "goodsCd": 36194212,
-        "imageUrl": "http://product-image.prod-nsmall.com/new/36194212_F.jpg",
-        "orderYn": "Y",
-        "pgmCd": "1140350",
-        "relGbn": "subProd",
-        "broadProdYn": "Y",
-        "brdctPrgrsYn": "N",
-        "goods": {
-          "sysDate": "2026-12-19 05:10:00",
-          "accptPathCd": "500",
-          "busChnId": "TV",
-          "deviceChnId": "INT",
-          "goodsCd": 36194212,
-          "vndrCd": 1007702,
-          "saleYn": "Y",
-          "styleMngYn": "N",
-          "brandCd": 852357,
-          "dlvrWayCd1": "10",
-          "dlvrWayCd2": "10",
-          "ctrPositCd": "H01",
-          "outgoLocId": 1,
-          "saleWayCd": "20",
-          "orderPrgrsTypeCd": "100",
-          "instGoodsYn": "N",
-          "adltGoodsYn": "N",
-          "brdctLimitGoodsYn": "N",
-          "brdctStartPreOrderPossMi": 0,
-          "brdctEndPostOrderPossMi": 0,
-          "brdctDateLimitYn": "N",
-          "dispTypeCd": "10",
-          "apprStatCd": "20",
-          "itnEpsuYn": "Y",
-          "cnnlCd": "TV",
-          "saleStat": "ON",
-          "stockQty": 4995,
-          "productNm": "스와니브 발효 쌀겨수 PDRN 앰플미스트 150ml",
-          "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "Y",
-          "salePrice": 30000,
-          "dcPrice": 30000,
-          "dcRate": 0,
-          "applyPrice": 30000,
-          "cstTypeCd": "10",
-          "costBase": 19499,
-          "minSalePrice": -1,
-          "optionMinPrice": 0,
-          "acamtVal": 0,
-          "iefrInstmMnmnt": 0,
-          "lspDcApplyYn": "N",
-          "lspVal": 0,
-          "goodsType": "product",
-          "headCopyInfo": {
-            "goodsCd": 36194212,
-            "hdcpNm": "구매 후 3천원 적립"
-          },
-          "brdctInfo": {
-            "pgmCd": 1140350,
-            "brdctDate": "20261219",
-            "formStartDttm": "2026-12-19 06:20:00",
-            "formEndDttm": "2026-12-19 07:20:00",
-            "liveCd": "B"
-          },
-          "labelInfo": {
-            "labelList": [
-              {
-                "classNm": "tv",
-                "labelCd": "TV",
-                "text": "TV쇼핑"
-              },
-              {
-                "classNm": "free",
-                "labelCd": "FREE",
-                "text": "무료배송"
-              }
-            ]
-          },
-          "chkSaleYn": "Y",
-          "pgmCd": "1140350",
-          "brdctDate": "20261219",
-          "formStartDttm": "2026-12-19 06:20:00",
-          "formEndDttm": "2026-12-19 07:20:00",
-          "liveCd": "B"
-        }
-      }
-    },
-    {
-      "broadcast_id": "NS_20261219_1140350_R6",
-      "start_time": "06:20",
-      "end_time": "07:20",
-      "program_name": "스와니브아이크림",
-      "broadcaster": null,
-      "product_id": "36209748",
-      "product_name": "스와니브 발효 쌀겨수 PDRN 앰플미스트 150mX4+80mlX2",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 79900,
-      "sale_price": 79900,
-      "benefit_price": 79900,
-      "discount_rate": null,
-      "free_shipping": true,
-      "benefit_tags": [
-        "구매 후 3천원 적립",
-        "무료배송"
-      ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36209748_F.jpg",
-      "product_url": "https://m.nsmall.com/product/36209748",
-      "raw": {
-        "goodsCd": 36209748,
-        "imageUrl": "http://product-image.prod-nsmall.com/new/36209748_F.jpg",
-        "orderYn": "Y",
-        "pgmCd": "1140350",
-        "relGbn": "subProd",
-        "broadProdYn": "Y",
-        "brdctPrgrsYn": "N",
-        "goods": {
-          "sysDate": "2026-12-19 05:10:00",
-          "accptPathCd": "500",
-          "busChnId": "TV",
-          "deviceChnId": "INT",
-          "goodsCd": 36209748,
-          "vndrCd": 1007702,
-          "saleYn": "Y",
-          "styleMngYn": "N",
-          "brandCd": 852357,
-          "dlvrWayCd1": "10",
-          "dlvrWayCd2": "10",
-          "ctrPositCd": "H01",
-          "outgoLocId": 1,
-          "saleWayCd": "20",
-          "orderPrgrsTypeCd": "100",
-          "instGoodsYn": "N",
-          "adltGoodsYn": "N",
-          "brdctLimitGoodsYn": "N",
-          "brdctStartPreOrderPossMi": 0,
-          "brdctEndPostOrderPossMi": 0,
-          "brdctDateLimitYn": "N",
-          "dispTypeCd": "10",
-          "apprStatCd": "20",
-          "itnEpsuYn": "Y",
-          "cnnlCd": "TV",
-          "saleStat": "ON",
-          "stockQty": 4999,
-          "productNm": "스와니브 발효 쌀겨수 PDRN 앰플미스트 150mX4+80mlX2",
-          "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "Y",
-          "salePrice": 79900,
-          "dcPrice": 79900,
-          "dcRate": 0,
-          "applyPrice": 79900,
-          "cstTypeCd": "10",
-          "costBase": 51934,
-          "minSalePrice": -1,
-          "optionMinPrice": 0,
-          "acamtVal": 0,
-          "iefrInstmMnmnt": 0,
-          "lspDcApplyYn": "N",
-          "lspVal": 0,
-          "goodsType": "product",
-          "headCopyInfo": {
-            "goodsCd": 36209748,
-            "hdcpNm": "구매 후 3천원 적립"
-          },
-          "brdctInfo": {
-            "pgmCd": 1140350,
-            "brdctDate": "20261219",
-            "formStartDttm": "2026-12-19 06:20:00",
-            "formEndDttm": "2026-12-19 07:20:00",
-            "liveCd": "B"
-          },
-          "labelInfo": {
-            "labelList": [
-              {
-                "classNm": "tv",
-                "labelCd": "TV",
-                "text": "TV쇼핑"
-              },
-              {
-                "classNm": "free",
-                "labelCd": "FREE",
-                "text": "무료배송"
-              }
-            ]
-          },
-          "chkSaleYn": "Y",
-          "pgmCd": "1140350",
-          "brdctDate": "20261219",
-          "formStartDttm": "2026-12-19 06:20:00",
-          "formEndDttm": "2026-12-19 07:20:00",
-          "liveCd": "B"
-        }
-      }
-    },
-    {
-      "broadcast_id": "NS_20261219_1140350_R7",
-      "start_time": "06:20",
-      "end_time": "07:20",
-      "program_name": "스와니브아이크림",
-      "broadcaster": null,
-      "product_id": "36282299",
-      "product_name": "스와니브 EGF 콜라겐 기초 5종 세트(에멀전+토너+영양크림+앰플+아이크림)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 59900,
-      "sale_price": 59900,
-      "benefit_price": 59900,
-      "discount_rate": null,
-      "free_shipping": true,
-      "benefit_tags": [
-        "구매 후 3천원 적립",
-        "무료배송"
-      ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36282299_F.jpg",
-      "product_url": "https://m.nsmall.com/product/36282299",
-      "raw": {
-        "goodsCd": 36282299,
-        "imageUrl": "http://product-image.prod-nsmall.com/new/36282299_F.jpg",
-        "orderYn": "Y",
-        "pgmCd": "1140350",
-        "relGbn": "subProd",
-        "broadProdYn": "Y",
-        "brdctPrgrsYn": "N",
-        "goods": {
-          "sysDate": "2026-12-19 05:10:00",
-          "accptPathCd": "500",
-          "busChnId": "TV",
-          "deviceChnId": "INT",
-          "goodsCd": 36282299,
-          "vndrCd": 1007702,
-          "saleYn": "Y",
-          "styleMngYn": "N",
-          "brandCd": 852357,
-          "dlvrWayCd1": "10",
-          "dlvrWayCd2": "10",
-          "ctrPositCd": "H01",
-          "outgoLocId": 1,
-          "saleWayCd": "20",
-          "orderPrgrsTypeCd": "100",
-          "instGoodsYn": "N",
-          "adltGoodsYn": "N",
-          "brdctLimitGoodsYn": "N",
-          "brdctStartPreOrderPossMi": 0,
-          "brdctEndPostOrderPossMi": 0,
-          "brdctDateLimitYn": "N",
-          "dispTypeCd": "10",
-          "apprStatCd": "20",
-          "itnEpsuYn": "Y",
-          "cnnlCd": "TV",
-          "saleStat": "ON",
-          "stockQty": 992,
-          "productNm": "스와니브 EGF 콜라겐 기초 5종 세트(에멀전+토너+영양크림+앰플+아이크림)",
-          "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "Y",
-          "salePrice": 59900,
-          "dcPrice": 59900,
-          "dcRate": 0,
-          "applyPrice": 59900,
-          "cstTypeCd": "10",
-          "costBase": 38934,
-          "minSalePrice": -1,
-          "optionMinPrice": 0,
-          "acamtVal": 0,
-          "iefrInstmMnmnt": 0,
-          "lspDcApplyYn": "N",
-          "lspVal": 0,
-          "goodsType": "product",
-          "headCopyInfo": {
-            "goodsCd": 36282299,
-            "hdcpNm": "구매 후 3천원 적립"
-          },
-          "brdctInfo": {
-            "pgmCd": 1140350,
-            "brdctDate": "20261219",
-            "formStartDttm": "2026-12-19 06:20:00",
-            "formEndDttm": "2026-12-19 07:20:00",
-            "liveCd": "B"
-          },
-          "labelInfo": {
-            "labelList": [
-              {
-                "classNm": "tv",
-                "labelCd": "TV",
-                "text": "TV쇼핑"
-              },
-              {
-                "classNm": "free",
-                "labelCd": "FREE",
-                "text": "무료배송"
-              }
-            ]
-          },
-          "chkSaleYn": "Y",
-          "pgmCd": "1140350",
-          "brdctDate": "20261219",
-          "formStartDttm": "2026-12-19 06:20:00",
-          "formEndDttm": "2026-12-19 07:20:00",
-          "liveCd": "B"
-        }
-      }
-    },
-    {
-      "broadcast_id": "NS_20261219_1140350_R8",
-      "start_time": "06:20",
-      "end_time": "07:20",
-      "program_name": "스와니브아이크림",
-      "broadcaster": null,
-      "product_id": "36383981",
-      "product_name": "스와니브 멜라즈노 아이크림 5개",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 59900,
-      "sale_price": 59900,
-      "benefit_price": 59900,
-      "discount_rate": null,
-      "free_shipping": true,
-      "benefit_tags": [
-        "구매 후 3천원 적립",
-        "무료배송"
-      ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36383981_F.jpg",
-      "product_url": "https://m.nsmall.com/product/36383981",
-      "raw": {
-        "goodsCd": 36383981,
-        "imageUrl": "http://product-image.prod-nsmall.com/new/36383981_F.jpg",
-        "orderYn": "Y",
-        "pgmCd": "1140350",
-        "relGbn": "subProd",
-        "broadProdYn": "Y",
-        "brdctPrgrsYn": "N",
-        "goods": {
-          "sysDate": "2026-12-19 05:10:00",
-          "accptPathCd": "500",
-          "busChnId": "TV",
-          "deviceChnId": "INT",
-          "goodsCd": 36383981,
-          "vndrCd": 1007702,
-          "saleYn": "Y",
-          "styleMngYn": "N",
-          "brandCd": 852357,
-          "dlvrWayCd1": "10",
-          "dlvrWayCd2": "10",
-          "ctrPositCd": "H01",
-          "outgoLocId": 1,
-          "saleWayCd": "20",
-          "orderPrgrsTypeCd": "100",
-          "instGoodsYn": "N",
-          "adltGoodsYn": "N",
-          "brdctLimitGoodsYn": "N",
-          "brdctStartPreOrderPossMi": 0,
-          "brdctEndPostOrderPossMi": 0,
-          "brdctDateLimitYn": "N",
-          "dispTypeCd": "10",
-          "apprStatCd": "20",
-          "itnEpsuYn": "Y",
-          "cnnlCd": "TV",
-          "saleStat": "ON",
-          "stockQty": 100,
-          "productNm": "스와니브 멜라즈노 아이크림 5개",
-          "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "Y",
-          "salePrice": 59900,
-          "dcPrice": 59900,
-          "dcRate": 0,
-          "applyPrice": 59900,
-          "cstTypeCd": "10",
-          "costBase": 38934,
-          "minSalePrice": -1,
-          "optionMinPrice": 0,
-          "acamtVal": 0,
-          "iefrInstmMnmnt": 0,
-          "lspDcApplyYn": "N",
-          "lspVal": 0,
-          "goodsType": "product",
-          "headCopyInfo": {
-            "goodsCd": 36383981,
-            "hdcpNm": "구매 후 3천원 적립"
-          },
-          "brdctInfo": {
-            "pgmCd": 1140350,
-            "brdctDate": "20261219",
-            "formStartDttm": "2026-12-19 06:20:00",
-            "formEndDttm": "2026-12-19 07:20:00",
-            "liveCd": "B"
-          },
-          "labelInfo": {
-            "labelList": [
-              {
-                "classNm": "tv",
-                "labelCd": "TV",
-                "text": "TV쇼핑"
-              },
-              {
-                "classNm": "free",
-                "labelCd": "FREE",
-                "text": "무료배송"
-              }
-            ]
-          },
-          "chkSaleYn": "Y",
-          "pgmCd": "1140350",
-          "brdctDate": "20261219",
-          "formStartDttm": "2026-12-19 06:20:00",
-          "formEndDttm": "2026-12-19 07:20:00",
-          "liveCd": "B"
-        }
-      }
-    },
-    {
-      "broadcast_id": "NS_20261219_1140350_R9",
-      "start_time": "06:20",
-      "end_time": "07:20",
-      "program_name": "스와니브아이크림",
-      "broadcaster": null,
-      "product_id": "36383987",
-      "product_name": "스와니브 멜라즈노 아이크림 1개",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 25000,
-      "sale_price": 25000,
-      "benefit_price": 25000,
-      "discount_rate": null,
-      "free_shipping": true,
-      "benefit_tags": [
-        "구매 후 3천원 적립",
-        "무료배송"
-      ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36383987_F.jpg",
-      "product_url": "https://m.nsmall.com/product/36383987",
-      "raw": {
-        "goodsCd": 36383987,
-        "imageUrl": "http://product-image.prod-nsmall.com/new/36383987_F.jpg",
-        "orderYn": "Y",
-        "pgmCd": "1140350",
-        "relGbn": "subProd",
-        "broadProdYn": "Y",
-        "brdctPrgrsYn": "N",
-        "goods": {
-          "sysDate": "2026-12-19 05:10:00",
-          "accptPathCd": "500",
-          "busChnId": "TV",
-          "deviceChnId": "INT",
-          "goodsCd": 36383987,
-          "vndrCd": 1007702,
-          "saleYn": "Y",
-          "styleMngYn": "N",
-          "brandCd": 852357,
-          "dlvrWayCd1": "10",
-          "dlvrWayCd2": "10",
-          "ctrPositCd": "H01",
-          "outgoLocId": 1,
-          "saleWayCd": "20",
-          "orderPrgrsTypeCd": "100",
-          "instGoodsYn": "N",
-          "adltGoodsYn": "N",
-          "brdctLimitGoodsYn": "N",
-          "brdctStartPreOrderPossMi": 0,
-          "brdctEndPostOrderPossMi": 0,
-          "brdctDateLimitYn": "N",
-          "dispTypeCd": "10",
-          "apprStatCd": "20",
-          "itnEpsuYn": "Y",
-          "cnnlCd": "TV",
-          "saleStat": "ON",
-          "stockQty": 100,
-          "productNm": "스와니브 멜라즈노 아이크림 1개",
-          "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "Y",
-          "salePrice": 25000,
-          "dcPrice": 25000,
-          "dcRate": 0,
-          "applyPrice": 25000,
-          "cstTypeCd": "10",
-          "costBase": 16249,
-          "minSalePrice": -1,
-          "optionMinPrice": 0,
-          "acamtVal": 0,
-          "iefrInstmMnmnt": 0,
-          "lspDcApplyYn": "N",
-          "lspVal": 0,
-          "goodsType": "product",
-          "headCopyInfo": {
-            "goodsCd": 36383987,
-            "hdcpNm": "구매 후 3천원 적립"
-          },
-          "brdctInfo": {
-            "pgmCd": 1140350,
-            "brdctDate": "20261219",
-            "formStartDttm": "2026-12-19 06:20:00",
-            "formEndDttm": "2026-12-19 07:20:00",
-            "liveCd": "B"
-          },
-          "labelInfo": {
-            "labelList": [
-              {
-                "classNm": "tv",
-                "labelCd": "TV",
-                "text": "TV쇼핑"
-              },
-              {
-                "classNm": "free",
-                "labelCd": "FREE",
-                "text": "무료배송"
-              }
-            ]
-          },
-          "chkSaleYn": "Y",
-          "pgmCd": "1140350",
-          "brdctDate": "20261219",
-          "formStartDttm": "2026-12-19 06:20:00",
-          "formEndDttm": "2026-12-19 07:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -2786,7 +2237,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -2812,7 +2263,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 1500,
+          "stockQty": 1022,
           "productNm": "스와니브 멜라즈노 아이크림X11(무료체험포함)+24K골드앰플X2+쇼핑백",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -2838,7 +2289,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 06:20:00",
             "formEndDttm": "2026-12-19 07:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -2859,7 +2310,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 06:20:00",
           "formEndDttm": "2026-12-19 07:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -2895,7 +2346,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -2921,7 +2372,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 500,
+          "stockQty": 34,
           "productNm": "스와니브 멜라즈노 아이크림X22(무료체험포함)+24K골드앰플X4+쇼핑백X2",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -2947,7 +2398,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 06:20:00",
             "formEndDttm": "2026-12-19 07:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -2968,7 +2419,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 06:20:00",
           "formEndDttm": "2026-12-19 07:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -3004,7 +2455,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -3058,7 +2509,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 06:20:00",
             "formEndDttm": "2026-12-19 07:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -3079,7 +2530,884 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 06:20:00",
           "formEndDttm": "2026-12-19 07:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
+        }
+      }
+    },
+    {
+      "broadcast_id": "NS_20261219_1140350_R2",
+      "start_time": "06:20",
+      "end_time": "07:20",
+      "program_name": "스와니브아이크림",
+      "broadcaster": null,
+      "product_id": "35887853",
+      "product_name": "스와니브 멜라즈노 톤업 선크림X5",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "구매 후 3천원 적립",
+        "무료배송"
+      ],
+      "thumbnail_url": "https://product-image.prod-nsmall.com/new/35887853_F.jpg",
+      "product_url": "https://m.nsmall.com/product/35887853",
+      "raw": {
+        "goodsCd": 35887853,
+        "imageUrl": "http://product-image.prod-nsmall.com/new/35887853_F.jpg",
+        "orderYn": "Y",
+        "pgmCd": "1140350",
+        "relGbn": "subProd",
+        "broadProdYn": "Y",
+        "brdctPrgrsYn": "N",
+        "goods": {
+          "sysDate": "2026-12-24 20:50:06",
+          "accptPathCd": "500",
+          "busChnId": "TV",
+          "deviceChnId": "INT",
+          "goodsCd": 35887853,
+          "vndrCd": 1007702,
+          "saleYn": "Y",
+          "styleMngYn": "N",
+          "brandCd": 852357,
+          "dlvrWayCd1": "10",
+          "dlvrWayCd2": "10",
+          "ctrPositCd": "H01",
+          "outgoLocId": 1,
+          "saleWayCd": "20",
+          "orderPrgrsTypeCd": "100",
+          "instGoodsYn": "N",
+          "adltGoodsYn": "N",
+          "brdctLimitGoodsYn": "N",
+          "brdctStartPreOrderPossMi": 0,
+          "brdctEndPostOrderPossMi": 0,
+          "brdctDateLimitYn": "N",
+          "dispTypeCd": "10",
+          "apprStatCd": "20",
+          "itnEpsuYn": "Y",
+          "cnnlCd": "TV",
+          "saleStat": "ON",
+          "stockQty": 4996,
+          "productNm": "스와니브 멜라즈노 톤업 선크림X5",
+          "headCopy": "구매 후 3천원 적립",
+          "brdctContractYn": "Y",
+          "salePrice": 49900,
+          "dcPrice": 49900,
+          "dcRate": 0,
+          "applyPrice": 49900,
+          "cstTypeCd": "10",
+          "costBase": 32434,
+          "minSalePrice": -1,
+          "optionMinPrice": 0,
+          "acamtVal": 0,
+          "iefrInstmMnmnt": 0,
+          "lspDcApplyYn": "N",
+          "lspVal": 0,
+          "goodsType": "product",
+          "headCopyInfo": {
+            "goodsCd": 35887853,
+            "hdcpNm": "구매 후 3천원 적립"
+          },
+          "brdctInfo": {
+            "pgmCd": 1140350,
+            "brdctDate": "20261219",
+            "formStartDttm": "2026-12-19 06:20:00",
+            "formEndDttm": "2026-12-19 07:20:00",
+            "liveCd": "C"
+          },
+          "labelInfo": {
+            "labelList": [
+              {
+                "classNm": "tv",
+                "labelCd": "TV",
+                "text": "TV쇼핑"
+              },
+              {
+                "classNm": "free",
+                "labelCd": "FREE",
+                "text": "무료배송"
+              }
+            ]
+          },
+          "chkSaleYn": "Y",
+          "pgmCd": "1140350",
+          "brdctDate": "20261219",
+          "formStartDttm": "2026-12-19 06:20:00",
+          "formEndDttm": "2026-12-19 07:20:00",
+          "liveCd": "C"
+        }
+      }
+    },
+    {
+      "broadcast_id": "NS_20261219_1140350_R3",
+      "start_time": "06:20",
+      "end_time": "07:20",
+      "program_name": "스와니브아이크림",
+      "broadcaster": null,
+      "product_id": "36110626",
+      "product_name": "다연화 진주쿠션 본품X2+리필",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 39900,
+      "sale_price": 39900,
+      "benefit_price": 29920,
+      "discount_rate": 25,
+      "free_shipping": true,
+      "benefit_tags": [
+        "구매 후 3천원 적립",
+        "무료배송"
+      ],
+      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36110626_F.jpg",
+      "product_url": "https://m.nsmall.com/product/36110626",
+      "raw": {
+        "goodsCd": 36110626,
+        "imageUrl": "http://product-image.prod-nsmall.com/new/36110626_F.jpg",
+        "orderYn": "Y",
+        "pgmCd": "1140350",
+        "relGbn": "subProd",
+        "broadProdYn": "Y",
+        "brdctPrgrsYn": "N",
+        "goods": {
+          "sysDate": "2026-12-24 20:50:06",
+          "accptPathCd": "500",
+          "busChnId": "TV",
+          "deviceChnId": "INT",
+          "goodsCd": 36110626,
+          "vndrCd": 1007702,
+          "saleYn": "Y",
+          "styleMngYn": "Y",
+          "brandCd": 852357,
+          "dlvrWayCd1": "10",
+          "dlvrWayCd2": "10",
+          "ctrPositCd": "H01",
+          "outgoLocId": 1,
+          "saleWayCd": "20",
+          "orderPrgrsTypeCd": "100",
+          "instGoodsYn": "N",
+          "adltGoodsYn": "N",
+          "brdctLimitGoodsYn": "N",
+          "brdctStartPreOrderPossMi": 0,
+          "brdctEndPostOrderPossMi": 0,
+          "brdctDateLimitYn": "N",
+          "dispTypeCd": "15",
+          "apprStatCd": "20",
+          "itnEpsuYn": "Y",
+          "cnnlCd": "TV",
+          "saleStat": "ON",
+          "stockQty": 5972,
+          "productNm": "다연화 진주쿠션 본품X2+리필",
+          "headCopy": "구매 후 3천원 적립",
+          "brdctContractYn": "Y",
+          "salePrice": 39900,
+          "dcPrice": 29920,
+          "dcRate": 25,
+          "applyPrice": 39900,
+          "cstTypeCd": "10",
+          "costBase": 25934,
+          "minSalePrice": -1,
+          "optionMinPrice": 0,
+          "acamtVal": 0,
+          "iefrInstmMnmnt": 0,
+          "lspDcApplyYn": "N",
+          "lspVal": 0,
+          "goodsType": "product",
+          "headCopyInfo": {
+            "goodsCd": 36110626,
+            "hdcpNm": "구매 후 3천원 적립"
+          },
+          "brdctInfo": {
+            "pgmCd": 1140350,
+            "brdctDate": "20261219",
+            "formStartDttm": "2026-12-19 06:20:00",
+            "formEndDttm": "2026-12-19 07:20:00",
+            "liveCd": "C"
+          },
+          "labelInfo": {
+            "labelList": [
+              {
+                "classNm": "tv",
+                "labelCd": "TV",
+                "text": "TV쇼핑"
+              },
+              {
+                "classNm": "text",
+                "labelCd": "COUPON",
+                "text": "쿠폰25%"
+              },
+              {
+                "classNm": "free",
+                "labelCd": "FREE",
+                "text": "무료배송"
+              }
+            ]
+          },
+          "chkSaleYn": "Y",
+          "pgmCd": "1140350",
+          "brdctDate": "20261219",
+          "formStartDttm": "2026-12-19 06:20:00",
+          "formEndDttm": "2026-12-19 07:20:00",
+          "liveCd": "C"
+        }
+      }
+    },
+    {
+      "broadcast_id": "NS_20261219_1140350_R4",
+      "start_time": "06:20",
+      "end_time": "07:20",
+      "program_name": "스와니브아이크림",
+      "broadcaster": null,
+      "product_id": "36111113",
+      "product_name": "스와니브 발효 쌀겨수 PDRN 앰플미스트 150mX2+80ml",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "구매 후 3천원 적립",
+        "무료배송"
+      ],
+      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36111113_F.jpg",
+      "product_url": "https://m.nsmall.com/product/36111113",
+      "raw": {
+        "goodsCd": 36111113,
+        "imageUrl": "http://product-image.prod-nsmall.com/new/36111113_F.jpg",
+        "orderYn": "Y",
+        "pgmCd": "1140350",
+        "relGbn": "subProd",
+        "broadProdYn": "Y",
+        "brdctPrgrsYn": "N",
+        "goods": {
+          "sysDate": "2026-12-24 20:50:06",
+          "accptPathCd": "500",
+          "busChnId": "TV",
+          "deviceChnId": "INT",
+          "goodsCd": 36111113,
+          "vndrCd": 1007702,
+          "saleYn": "Y",
+          "styleMngYn": "N",
+          "brandCd": 852357,
+          "dlvrWayCd1": "10",
+          "dlvrWayCd2": "10",
+          "ctrPositCd": "H01",
+          "outgoLocId": 1,
+          "saleWayCd": "20",
+          "orderPrgrsTypeCd": "100",
+          "instGoodsYn": "N",
+          "adltGoodsYn": "N",
+          "brdctLimitGoodsYn": "N",
+          "brdctStartPreOrderPossMi": 0,
+          "brdctEndPostOrderPossMi": 0,
+          "brdctDateLimitYn": "N",
+          "dispTypeCd": "10",
+          "apprStatCd": "20",
+          "itnEpsuYn": "Y",
+          "cnnlCd": "TV",
+          "saleStat": "ON",
+          "stockQty": 2993,
+          "productNm": "스와니브 발효 쌀겨수 PDRN 앰플미스트 150mX2+80ml",
+          "headCopy": "구매 후 3천원 적립",
+          "brdctContractYn": "Y",
+          "salePrice": 49900,
+          "dcPrice": 49900,
+          "dcRate": 0,
+          "applyPrice": 49900,
+          "cstTypeCd": "10",
+          "costBase": 32434,
+          "minSalePrice": -1,
+          "optionMinPrice": 0,
+          "acamtVal": 0,
+          "iefrInstmMnmnt": 0,
+          "lspDcApplyYn": "N",
+          "lspVal": 0,
+          "goodsType": "product",
+          "headCopyInfo": {
+            "goodsCd": 36111113,
+            "hdcpNm": "구매 후 3천원 적립"
+          },
+          "brdctInfo": {
+            "pgmCd": 1140350,
+            "brdctDate": "20261219",
+            "formStartDttm": "2026-12-19 06:20:00",
+            "formEndDttm": "2026-12-19 07:20:00",
+            "liveCd": "C"
+          },
+          "labelInfo": {
+            "labelList": [
+              {
+                "classNm": "tv",
+                "labelCd": "TV",
+                "text": "TV쇼핑"
+              },
+              {
+                "classNm": "free",
+                "labelCd": "FREE",
+                "text": "무료배송"
+              }
+            ]
+          },
+          "chkSaleYn": "Y",
+          "pgmCd": "1140350",
+          "brdctDate": "20261219",
+          "formStartDttm": "2026-12-19 06:20:00",
+          "formEndDttm": "2026-12-19 07:20:00",
+          "liveCd": "C"
+        }
+      }
+    },
+    {
+      "broadcast_id": "NS_20261219_1140350_R5",
+      "start_time": "06:20",
+      "end_time": "07:20",
+      "program_name": "스와니브아이크림",
+      "broadcaster": null,
+      "product_id": "36194212",
+      "product_name": "스와니브 발효 쌀겨수 PDRN 앰플미스트 150ml",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 30000,
+      "sale_price": 30000,
+      "benefit_price": 30000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "구매 후 3천원 적립",
+        "무료배송"
+      ],
+      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36194212_F.jpg",
+      "product_url": "https://m.nsmall.com/product/36194212",
+      "raw": {
+        "goodsCd": 36194212,
+        "imageUrl": "http://product-image.prod-nsmall.com/new/36194212_F.jpg",
+        "orderYn": "Y",
+        "pgmCd": "1140350",
+        "relGbn": "subProd",
+        "broadProdYn": "Y",
+        "brdctPrgrsYn": "N",
+        "goods": {
+          "sysDate": "2026-12-24 20:50:06",
+          "accptPathCd": "500",
+          "busChnId": "TV",
+          "deviceChnId": "INT",
+          "goodsCd": 36194212,
+          "vndrCd": 1007702,
+          "saleYn": "Y",
+          "styleMngYn": "N",
+          "brandCd": 852357,
+          "dlvrWayCd1": "10",
+          "dlvrWayCd2": "10",
+          "ctrPositCd": "H01",
+          "outgoLocId": 1,
+          "saleWayCd": "20",
+          "orderPrgrsTypeCd": "100",
+          "instGoodsYn": "N",
+          "adltGoodsYn": "N",
+          "brdctLimitGoodsYn": "N",
+          "brdctStartPreOrderPossMi": 0,
+          "brdctEndPostOrderPossMi": 0,
+          "brdctDateLimitYn": "N",
+          "dispTypeCd": "10",
+          "apprStatCd": "20",
+          "itnEpsuYn": "Y",
+          "cnnlCd": "TV",
+          "saleStat": "ON",
+          "stockQty": 4995,
+          "productNm": "스와니브 발효 쌀겨수 PDRN 앰플미스트 150ml",
+          "headCopy": "구매 후 3천원 적립",
+          "brdctContractYn": "Y",
+          "salePrice": 30000,
+          "dcPrice": 30000,
+          "dcRate": 0,
+          "applyPrice": 30000,
+          "cstTypeCd": "10",
+          "costBase": 19499,
+          "minSalePrice": -1,
+          "optionMinPrice": 0,
+          "acamtVal": 0,
+          "iefrInstmMnmnt": 0,
+          "lspDcApplyYn": "N",
+          "lspVal": 0,
+          "goodsType": "product",
+          "headCopyInfo": {
+            "goodsCd": 36194212,
+            "hdcpNm": "구매 후 3천원 적립"
+          },
+          "brdctInfo": {
+            "pgmCd": 1140350,
+            "brdctDate": "20261219",
+            "formStartDttm": "2026-12-19 06:20:00",
+            "formEndDttm": "2026-12-19 07:20:00",
+            "liveCd": "C"
+          },
+          "labelInfo": {
+            "labelList": [
+              {
+                "classNm": "tv",
+                "labelCd": "TV",
+                "text": "TV쇼핑"
+              },
+              {
+                "classNm": "free",
+                "labelCd": "FREE",
+                "text": "무료배송"
+              }
+            ]
+          },
+          "chkSaleYn": "Y",
+          "pgmCd": "1140350",
+          "brdctDate": "20261219",
+          "formStartDttm": "2026-12-19 06:20:00",
+          "formEndDttm": "2026-12-19 07:20:00",
+          "liveCd": "C"
+        }
+      }
+    },
+    {
+      "broadcast_id": "NS_20261219_1140350_R6",
+      "start_time": "06:20",
+      "end_time": "07:20",
+      "program_name": "스와니브아이크림",
+      "broadcaster": null,
+      "product_id": "36209748",
+      "product_name": "스와니브 발효 쌀겨수 PDRN 앰플미스트 150mX4+80mlX2",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 79900,
+      "sale_price": 79900,
+      "benefit_price": 79900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "구매 후 3천원 적립",
+        "무료배송"
+      ],
+      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36209748_F.jpg",
+      "product_url": "https://m.nsmall.com/product/36209748",
+      "raw": {
+        "goodsCd": 36209748,
+        "imageUrl": "http://product-image.prod-nsmall.com/new/36209748_F.jpg",
+        "orderYn": "Y",
+        "pgmCd": "1140350",
+        "relGbn": "subProd",
+        "broadProdYn": "Y",
+        "brdctPrgrsYn": "N",
+        "goods": {
+          "sysDate": "2026-12-24 20:50:06",
+          "accptPathCd": "500",
+          "busChnId": "TV",
+          "deviceChnId": "INT",
+          "goodsCd": 36209748,
+          "vndrCd": 1007702,
+          "saleYn": "Y",
+          "styleMngYn": "N",
+          "brandCd": 852357,
+          "dlvrWayCd1": "10",
+          "dlvrWayCd2": "10",
+          "ctrPositCd": "H01",
+          "outgoLocId": 1,
+          "saleWayCd": "20",
+          "orderPrgrsTypeCd": "100",
+          "instGoodsYn": "N",
+          "adltGoodsYn": "N",
+          "brdctLimitGoodsYn": "N",
+          "brdctStartPreOrderPossMi": 0,
+          "brdctEndPostOrderPossMi": 0,
+          "brdctDateLimitYn": "N",
+          "dispTypeCd": "10",
+          "apprStatCd": "20",
+          "itnEpsuYn": "Y",
+          "cnnlCd": "TV",
+          "saleStat": "ON",
+          "stockQty": 4999,
+          "productNm": "스와니브 발효 쌀겨수 PDRN 앰플미스트 150mX4+80mlX2",
+          "headCopy": "구매 후 3천원 적립",
+          "brdctContractYn": "Y",
+          "salePrice": 79900,
+          "dcPrice": 79900,
+          "dcRate": 0,
+          "applyPrice": 79900,
+          "cstTypeCd": "10",
+          "costBase": 51934,
+          "minSalePrice": -1,
+          "optionMinPrice": 0,
+          "acamtVal": 0,
+          "iefrInstmMnmnt": 0,
+          "lspDcApplyYn": "N",
+          "lspVal": 0,
+          "goodsType": "product",
+          "headCopyInfo": {
+            "goodsCd": 36209748,
+            "hdcpNm": "구매 후 3천원 적립"
+          },
+          "brdctInfo": {
+            "pgmCd": 1140350,
+            "brdctDate": "20261219",
+            "formStartDttm": "2026-12-19 06:20:00",
+            "formEndDttm": "2026-12-19 07:20:00",
+            "liveCd": "C"
+          },
+          "labelInfo": {
+            "labelList": [
+              {
+                "classNm": "tv",
+                "labelCd": "TV",
+                "text": "TV쇼핑"
+              },
+              {
+                "classNm": "free",
+                "labelCd": "FREE",
+                "text": "무료배송"
+              }
+            ]
+          },
+          "chkSaleYn": "Y",
+          "pgmCd": "1140350",
+          "brdctDate": "20261219",
+          "formStartDttm": "2026-12-19 06:20:00",
+          "formEndDttm": "2026-12-19 07:20:00",
+          "liveCd": "C"
+        }
+      }
+    },
+    {
+      "broadcast_id": "NS_20261219_1140350_R7",
+      "start_time": "06:20",
+      "end_time": "07:20",
+      "program_name": "스와니브아이크림",
+      "broadcaster": null,
+      "product_id": "36282299",
+      "product_name": "스와니브 EGF 콜라겐 기초 5종 세트(에멀전+토너+영양크림+앰플+아이크림)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 59900,
+      "sale_price": 59900,
+      "benefit_price": 59900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "구매 후 3천원 적립",
+        "무료배송"
+      ],
+      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36282299_F.jpg",
+      "product_url": "https://m.nsmall.com/product/36282299",
+      "raw": {
+        "goodsCd": 36282299,
+        "imageUrl": "http://product-image.prod-nsmall.com/new/36282299_F.jpg",
+        "orderYn": "Y",
+        "pgmCd": "1140350",
+        "relGbn": "subProd",
+        "broadProdYn": "Y",
+        "brdctPrgrsYn": "N",
+        "goods": {
+          "sysDate": "2026-12-24 20:50:06",
+          "accptPathCd": "500",
+          "busChnId": "TV",
+          "deviceChnId": "INT",
+          "goodsCd": 36282299,
+          "vndrCd": 1007702,
+          "saleYn": "Y",
+          "styleMngYn": "N",
+          "brandCd": 852357,
+          "dlvrWayCd1": "10",
+          "dlvrWayCd2": "10",
+          "ctrPositCd": "H01",
+          "outgoLocId": 1,
+          "saleWayCd": "20",
+          "orderPrgrsTypeCd": "100",
+          "instGoodsYn": "N",
+          "adltGoodsYn": "N",
+          "brdctLimitGoodsYn": "N",
+          "brdctStartPreOrderPossMi": 0,
+          "brdctEndPostOrderPossMi": 0,
+          "brdctDateLimitYn": "N",
+          "dispTypeCd": "10",
+          "apprStatCd": "20",
+          "itnEpsuYn": "Y",
+          "cnnlCd": "TV",
+          "saleStat": "ON",
+          "stockQty": 992,
+          "productNm": "스와니브 EGF 콜라겐 기초 5종 세트(에멀전+토너+영양크림+앰플+아이크림)",
+          "headCopy": "구매 후 3천원 적립",
+          "brdctContractYn": "Y",
+          "salePrice": 59900,
+          "dcPrice": 59900,
+          "dcRate": 0,
+          "applyPrice": 59900,
+          "cstTypeCd": "10",
+          "costBase": 38934,
+          "minSalePrice": -1,
+          "optionMinPrice": 0,
+          "acamtVal": 0,
+          "iefrInstmMnmnt": 0,
+          "lspDcApplyYn": "N",
+          "lspVal": 0,
+          "goodsType": "product",
+          "headCopyInfo": {
+            "goodsCd": 36282299,
+            "hdcpNm": "구매 후 3천원 적립"
+          },
+          "brdctInfo": {
+            "pgmCd": 1140350,
+            "brdctDate": "20261219",
+            "formStartDttm": "2026-12-19 06:20:00",
+            "formEndDttm": "2026-12-19 07:20:00",
+            "liveCd": "C"
+          },
+          "labelInfo": {
+            "labelList": [
+              {
+                "classNm": "tv",
+                "labelCd": "TV",
+                "text": "TV쇼핑"
+              },
+              {
+                "classNm": "free",
+                "labelCd": "FREE",
+                "text": "무료배송"
+              }
+            ]
+          },
+          "chkSaleYn": "Y",
+          "pgmCd": "1140350",
+          "brdctDate": "20261219",
+          "formStartDttm": "2026-12-19 06:20:00",
+          "formEndDttm": "2026-12-19 07:20:00",
+          "liveCd": "C"
+        }
+      }
+    },
+    {
+      "broadcast_id": "NS_20261219_1140350_R8",
+      "start_time": "06:20",
+      "end_time": "07:20",
+      "program_name": "스와니브아이크림",
+      "broadcaster": null,
+      "product_id": "36383981",
+      "product_name": "스와니브 멜라즈노 아이크림 30mlX5",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 59900,
+      "sale_price": 59900,
+      "benefit_price": 59900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "구매 후 3천원 적립",
+        "무료배송"
+      ],
+      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36383981_F.jpg",
+      "product_url": "https://m.nsmall.com/product/36383981",
+      "raw": {
+        "goodsCd": 36383981,
+        "imageUrl": "http://product-image.prod-nsmall.com/new/36383981_F.jpg",
+        "orderYn": "Y",
+        "pgmCd": "1140350",
+        "relGbn": "subProd",
+        "broadProdYn": "Y",
+        "brdctPrgrsYn": "N",
+        "goods": {
+          "sysDate": "2026-12-24 20:50:06",
+          "accptPathCd": "500",
+          "busChnId": "TV",
+          "deviceChnId": "INT",
+          "goodsCd": 36383981,
+          "vndrCd": 1007702,
+          "saleYn": "Y",
+          "styleMngYn": "N",
+          "brandCd": 852357,
+          "dlvrWayCd1": "10",
+          "dlvrWayCd2": "10",
+          "ctrPositCd": "H01",
+          "outgoLocId": 1,
+          "saleWayCd": "20",
+          "orderPrgrsTypeCd": "100",
+          "instGoodsYn": "N",
+          "adltGoodsYn": "N",
+          "brdctLimitGoodsYn": "N",
+          "brdctStartPreOrderPossMi": 0,
+          "brdctEndPostOrderPossMi": 0,
+          "brdctDateLimitYn": "N",
+          "dispTypeCd": "10",
+          "apprStatCd": "20",
+          "itnEpsuYn": "Y",
+          "cnnlCd": "TV",
+          "saleStat": "ON",
+          "stockQty": 100,
+          "productNm": "스와니브 멜라즈노 아이크림 30mlX5",
+          "headCopy": "구매 후 3천원 적립",
+          "brdctContractYn": "Y",
+          "salePrice": 59900,
+          "dcPrice": 59900,
+          "dcRate": 0,
+          "applyPrice": 59900,
+          "cstTypeCd": "10",
+          "costBase": 38934,
+          "minSalePrice": -1,
+          "optionMinPrice": 0,
+          "acamtVal": 0,
+          "iefrInstmMnmnt": 0,
+          "lspDcApplyYn": "N",
+          "lspVal": 0,
+          "goodsType": "product",
+          "headCopyInfo": {
+            "goodsCd": 36383981,
+            "hdcpNm": "구매 후 3천원 적립"
+          },
+          "brdctInfo": {
+            "pgmCd": 1140350,
+            "brdctDate": "20261219",
+            "formStartDttm": "2026-12-19 06:20:00",
+            "formEndDttm": "2026-12-19 07:20:00",
+            "liveCd": "C"
+          },
+          "labelInfo": {
+            "labelList": [
+              {
+                "classNm": "tv",
+                "labelCd": "TV",
+                "text": "TV쇼핑"
+              },
+              {
+                "classNm": "free",
+                "labelCd": "FREE",
+                "text": "무료배송"
+              }
+            ]
+          },
+          "chkSaleYn": "Y",
+          "pgmCd": "1140350",
+          "brdctDate": "20261219",
+          "formStartDttm": "2026-12-19 06:20:00",
+          "formEndDttm": "2026-12-19 07:20:00",
+          "liveCd": "C"
+        }
+      }
+    },
+    {
+      "broadcast_id": "NS_20261219_1140350_R9",
+      "start_time": "06:20",
+      "end_time": "07:20",
+      "program_name": "스와니브아이크림",
+      "broadcaster": null,
+      "product_id": "36383987",
+      "product_name": "스와니브 멜라즈노 아이크림 30ml",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 25000,
+      "sale_price": 25000,
+      "benefit_price": 25000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "구매 후 3천원 적립",
+        "무료배송"
+      ],
+      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36383987_F.jpg",
+      "product_url": "https://m.nsmall.com/product/36383987",
+      "raw": {
+        "goodsCd": 36383987,
+        "imageUrl": "http://product-image.prod-nsmall.com/new/36383987_F.jpg",
+        "orderYn": "Y",
+        "pgmCd": "1140350",
+        "relGbn": "subProd",
+        "broadProdYn": "Y",
+        "brdctPrgrsYn": "N",
+        "goods": {
+          "sysDate": "2026-12-24 20:50:06",
+          "accptPathCd": "500",
+          "busChnId": "TV",
+          "deviceChnId": "INT",
+          "goodsCd": 36383987,
+          "vndrCd": 1007702,
+          "saleYn": "Y",
+          "styleMngYn": "N",
+          "brandCd": 852357,
+          "dlvrWayCd1": "10",
+          "dlvrWayCd2": "10",
+          "ctrPositCd": "H01",
+          "outgoLocId": 1,
+          "saleWayCd": "20",
+          "orderPrgrsTypeCd": "100",
+          "instGoodsYn": "N",
+          "adltGoodsYn": "N",
+          "brdctLimitGoodsYn": "N",
+          "brdctStartPreOrderPossMi": 0,
+          "brdctEndPostOrderPossMi": 0,
+          "brdctDateLimitYn": "N",
+          "dispTypeCd": "10",
+          "apprStatCd": "20",
+          "itnEpsuYn": "Y",
+          "cnnlCd": "TV",
+          "saleStat": "ON",
+          "stockQty": 100,
+          "productNm": "스와니브 멜라즈노 아이크림 30ml",
+          "headCopy": "구매 후 3천원 적립",
+          "brdctContractYn": "Y",
+          "salePrice": 25000,
+          "dcPrice": 25000,
+          "dcRate": 0,
+          "applyPrice": 25000,
+          "cstTypeCd": "10",
+          "costBase": 16249,
+          "minSalePrice": -1,
+          "optionMinPrice": 0,
+          "acamtVal": 0,
+          "iefrInstmMnmnt": 0,
+          "lspDcApplyYn": "N",
+          "lspVal": 0,
+          "goodsType": "product",
+          "headCopyInfo": {
+            "goodsCd": 36383987,
+            "hdcpNm": "구매 후 3천원 적립"
+          },
+          "brdctInfo": {
+            "pgmCd": 1140350,
+            "brdctDate": "20261219",
+            "formStartDttm": "2026-12-19 06:20:00",
+            "formEndDttm": "2026-12-19 07:20:00",
+            "liveCd": "C"
+          },
+          "labelInfo": {
+            "labelList": [
+              {
+                "classNm": "tv",
+                "labelCd": "TV",
+                "text": "TV쇼핑"
+              },
+              {
+                "classNm": "free",
+                "labelCd": "FREE",
+                "text": "무료배송"
+              }
+            ]
+          },
+          "chkSaleYn": "Y",
+          "pgmCd": "1140350",
+          "brdctDate": "20261219",
+          "formStartDttm": "2026-12-19 06:20:00",
+          "formEndDttm": "2026-12-19 07:20:00",
+          "liveCd": "C"
         }
       }
     },
@@ -3109,13 +3437,13 @@
       "raw": {
         "endDtm": "20261219082000",
         "goodsCd": 35965509,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1139585",
         "startDtm": "20261219072000",
         "pgmNm": "이시형마그네슘",
         "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -3141,7 +3469,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 169,
+          "stockQty": 151,
           "productNm": "이시형 박사의 인생 마그네슘 영양제 1박스",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -3167,7 +3495,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 07:20:00",
             "formEndDttm": "2026-12-19 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -3175,11 +3503,6 @@
                 "classNm": "tv",
                 "labelCd": "TV",
                 "text": "TV쇼핑"
-              },
-              {
-                "classNm": "text",
-                "labelCd": "CARD",
-                "text": "카드5%"
               },
               {
                 "classNm": "free",
@@ -3193,7 +3516,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 07:20:00",
           "formEndDttm": "2026-12-19 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -3229,7 +3552,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -3255,7 +3578,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 346,
+          "stockQty": 338,
           "productNm": "이시형 박사의 인생 마그네슘 영양제 6박스",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -3281,7 +3604,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 07:20:00",
             "formEndDttm": "2026-12-19 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -3289,11 +3612,6 @@
                 "classNm": "tv",
                 "labelCd": "TV",
                 "text": "TV쇼핑"
-              },
-              {
-                "classNm": "text",
-                "labelCd": "CARD",
-                "text": "카드5%"
               },
               {
                 "classNm": "free",
@@ -3307,7 +3625,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 07:20:00",
           "formEndDttm": "2026-12-19 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -3343,7 +3661,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -3369,7 +3687,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 40,
+          "stockQty": 38,
           "productNm": "이시형 박사의 인생 마그네슘 영양제 9박스",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -3395,7 +3713,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 07:20:00",
             "formEndDttm": "2026-12-19 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -3403,11 +3721,6 @@
                 "classNm": "tv",
                 "labelCd": "TV",
                 "text": "TV쇼핑"
-              },
-              {
-                "classNm": "text",
-                "labelCd": "CARD",
-                "text": "카드5%"
               },
               {
                 "classNm": "free",
@@ -3421,7 +3734,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 07:20:00",
           "formEndDttm": "2026-12-19 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -3457,7 +3770,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -3483,7 +3796,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 710,
+          "stockQty": 279,
           "productNm": "이시형 박사의 인생 마그네슘 영양제 9+6박스/총 15박스",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -3509,7 +3822,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 07:20:00",
             "formEndDttm": "2026-12-19 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -3517,11 +3830,6 @@
                 "classNm": "tv",
                 "labelCd": "TV",
                 "text": "TV쇼핑"
-              },
-              {
-                "classNm": "text",
-                "labelCd": "CARD",
-                "text": "카드5%"
               },
               {
                 "classNm": "free",
@@ -3535,7 +3843,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 07:20:00",
           "formEndDttm": "2026-12-19 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -3565,13 +3873,13 @@
       "raw": {
         "endDtm": "20261219092000",
         "goodsCd": 35866928,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1139418",
         "startDtm": "20261219082000",
         "pgmNm": "am저압냄비",
         "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -3597,7 +3905,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 229,
+          "stockQty": 214,
           "productNm": "am통3중 스테인리스 IH 저압냄비 세트(4L+6L+스테인리스 찜판)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -3623,7 +3931,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 08:20:00",
             "formEndDttm": "2026-12-19 09:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -3644,7 +3952,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 08:20:00",
           "formEndDttm": "2026-12-19 09:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -3680,7 +3988,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -3706,7 +4014,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 81,
+          "stockQty": 74,
           "productNm": "am통3중 스테인리스 IH 저압냄비 6리터",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -3732,7 +4040,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 08:20:00",
             "formEndDttm": "2026-12-19 09:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -3753,7 +4061,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 08:20:00",
           "formEndDttm": "2026-12-19 09:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -3789,7 +4097,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -3815,7 +4123,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 131,
+          "stockQty": 123,
           "productNm": "am통3중 스테인리스 IH 저압냄비 4리터",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -3841,7 +4149,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 08:20:00",
             "formEndDttm": "2026-12-19 09:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -3862,7 +4170,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 08:20:00",
           "formEndDttm": "2026-12-19 09:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -3898,7 +4206,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -3924,7 +4232,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 499,
+          "stockQty": 464,
           "productNm": "안방그릴 MAX(AB1201MF)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -3950,7 +4258,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 08:20:00",
             "formEndDttm": "2026-12-19 09:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -3971,7 +4279,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 08:20:00",
           "formEndDttm": "2026-12-19 09:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -4007,7 +4315,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -4033,7 +4341,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 121,
+          "stockQty": 118,
           "productNm": "마이어 와이드 생선그릴(GF-008)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -4059,7 +4367,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 08:20:00",
             "formEndDttm": "2026-12-19 09:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -4080,7 +4388,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 08:20:00",
           "formEndDttm": "2026-12-19 09:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -4116,7 +4424,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -4142,7 +4450,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 1530,
+          "stockQty": 211,
           "productNm": "am통3중 스테인리스 IH 저압냄비 세트(4L+6L+스테인리스 찜판)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -4168,7 +4476,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 08:20:00",
             "formEndDttm": "2026-12-19 09:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -4189,7 +4497,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 08:20:00",
           "formEndDttm": "2026-12-19 09:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -4219,13 +4527,13 @@
       "raw": {
         "endDtm": "20261219102000",
         "goodsCd": 36382350,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1140170",
         "startDtm": "20261219092000",
         "pgmNm": "에버콜라겐타임프라임",
         "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -4251,7 +4559,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 500,
+          "stockQty": 461,
           "productNm": "에버콜라겐 타임프라임 12개월분 GPH콜라겐",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -4277,7 +4585,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 09:20:00",
             "formEndDttm": "2026-12-19 10:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -4298,7 +4606,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 09:20:00",
           "formEndDttm": "2026-12-19 10:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -4334,7 +4642,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -4360,7 +4668,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 500,
+          "stockQty": 404,
           "productNm": "에버콜라겐 타임프라임 6개월분 GPH콜라겐",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -4386,7 +4694,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 09:20:00",
             "formEndDttm": "2026-12-19 10:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -4407,7 +4715,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 09:20:00",
           "formEndDttm": "2026-12-19 10:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -4443,7 +4751,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -4469,7 +4777,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 480,
+          "stockQty": 479,
           "productNm": "에버콜라겐 타임프라임 18개월분 GPH콜라겐",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -4495,7 +4803,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 09:20:00",
             "formEndDttm": "2026-12-19 10:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -4516,7 +4824,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 09:20:00",
           "formEndDttm": "2026-12-19 10:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -4552,7 +4860,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -4578,7 +4886,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 489,
+          "stockQty": 488,
           "productNm": "에버콜라겐 타임프라임 12개월분 GPH콜라겐",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -4604,7 +4912,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 09:20:00",
             "formEndDttm": "2026-12-19 10:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -4625,7 +4933,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 09:20:00",
           "formEndDttm": "2026-12-19 10:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -4661,7 +4969,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -4687,7 +4995,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 380,
+          "stockQty": 371,
           "productNm": "에버콜라겐 타임프라임 6개월분 GPH콜라겐",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -4713,7 +5021,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 09:20:00",
             "formEndDttm": "2026-12-19 10:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -4734,7 +5042,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 09:20:00",
           "formEndDttm": "2026-12-19 10:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -4770,7 +5078,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -4796,7 +5104,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 276,
+          "stockQty": 248,
           "productNm": "에버콜라겐 타임프라임 3개월분 GPH콜라겐",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -4822,7 +5130,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 09:20:00",
             "formEndDttm": "2026-12-19 10:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -4843,7 +5151,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 09:20:00",
           "formEndDttm": "2026-12-19 10:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -4879,7 +5187,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -4905,7 +5213,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 392,
+          "stockQty": 386,
           "productNm": "에버콜라겐 타임프라임 1개월분 GPH콜라겐",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -4931,7 +5239,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 09:20:00",
             "formEndDttm": "2026-12-19 10:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -4952,7 +5260,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 09:20:00",
           "formEndDttm": "2026-12-19 10:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -4988,7 +5296,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -5014,7 +5322,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 500,
+          "stockQty": 178,
           "productNm": "에버콜라겐 타임프라임 18개월분+30포/총 570포 GPH콜라겐+신세계 모바일 상품권 10만원",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -5040,7 +5348,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 09:20:00",
             "formEndDttm": "2026-12-19 10:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -5061,7 +5369,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 09:20:00",
           "formEndDttm": "2026-12-19 10:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -5091,13 +5399,13 @@
       "raw": {
         "endDtm": "20261219112000",
         "goodsCd": 36310903,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1136346",
         "startDtm": "20261219102000",
         "pgmNm": "상황버섯쌀",
         "brdctOrd": "1",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -5123,7 +5431,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 3000,
+          "stockQty": 2403,
           "productNm": "유기농 지리산 상황버섯쌀 300gX20팩 ",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -5149,7 +5457,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 10:20:00",
             "formEndDttm": "2026-12-19 11:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -5175,7 +5483,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 10:20:00",
           "formEndDttm": "2026-12-19 11:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -5211,7 +5519,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -5237,7 +5545,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 3000,
+          "stockQty": 2896,
           "productNm": "유기농 지리산 상황버섯쌀 300gX10팩 ",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -5263,7 +5571,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 10:20:00",
             "formEndDttm": "2026-12-19 11:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -5284,7 +5592,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 10:20:00",
           "formEndDttm": "2026-12-19 11:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -5314,13 +5622,13 @@
       "raw": {
         "endDtm": "20261219122000",
         "goodsCd": 35841364,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1138736",
         "startDtm": "20261219112000",
         "pgmNm": "모발콜라겐3270",
         "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -5346,7 +5654,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 1000,
+          "stockQty": 338,
           "productNm": "모발콜라겐 3270 3박스 ",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -5372,7 +5680,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 11:20:00",
             "formEndDttm": "2026-12-19 12:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -5393,7 +5701,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 11:20:00",
           "formEndDttm": "2026-12-19 12:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -5429,7 +5737,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -5455,7 +5763,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 664,
+          "stockQty": 438,
           "productNm": "모발콜라겐 3270 6박스 ",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -5481,7 +5789,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 11:20:00",
             "formEndDttm": "2026-12-19 12:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -5502,7 +5810,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 11:20:00",
           "formEndDttm": "2026-12-19 12:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -5538,7 +5846,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -5564,7 +5872,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 563,
+          "stockQty": 487,
           "productNm": "모발콜라겐 3270 3박스 ",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -5590,7 +5898,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 11:20:00",
             "formEndDttm": "2026-12-19 12:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -5611,7 +5919,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 11:20:00",
           "formEndDttm": "2026-12-19 12:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -5647,7 +5955,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -5699,7 +6007,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 11:20:00",
             "formEndDttm": "2026-12-19 12:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -5720,7 +6028,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 11:20:00",
           "formEndDttm": "2026-12-19 12:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -5756,7 +6064,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -5782,7 +6090,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 1000,
+          "stockQty": 510,
           "productNm": "모발콜라겐 3270 6박스+식물성 오메가3 600 미니 1박스 ",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -5808,7 +6116,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 11:20:00",
             "formEndDttm": "2026-12-19 12:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -5834,7 +6142,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 11:20:00",
           "formEndDttm": "2026-12-19 12:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -5864,13 +6172,13 @@
       "raw": {
         "endDtm": "20261219132000",
         "goodsCd": 35921605,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1135741",
         "startDtm": "20261219122000",
         "pgmNm": "드모아매트리스",
         "brdctOrd": "3",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -5922,7 +6230,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 12:20:00",
             "formEndDttm": "2026-12-19 13:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -5943,7 +6251,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 12:20:00",
           "formEndDttm": "2026-12-19 13:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -5979,7 +6287,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -6031,7 +6339,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 12:20:00",
             "formEndDttm": "2026-12-19 13:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -6052,7 +6360,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 12:20:00",
           "formEndDttm": "2026-12-19 13:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -6088,7 +6396,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -6114,7 +6422,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 10000,
+          "stockQty": 634,
           "productNm": "퀸사이즈 드모아 7 딥슬립 매트리스+드모아 전용 패드",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -6140,7 +6448,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 12:20:00",
             "formEndDttm": "2026-12-19 13:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -6161,7 +6469,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 12:20:00",
           "formEndDttm": "2026-12-19 13:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -6197,7 +6505,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -6223,7 +6531,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 10000,
+          "stockQty": 9886,
           "productNm": "슈퍼싱글 드모아 7 딥슬립 매트리스+드모아 전용 패드",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -6249,7 +6557,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 12:20:00",
             "formEndDttm": "2026-12-19 13:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -6270,7 +6578,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 12:20:00",
           "formEndDttm": "2026-12-19 13:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -6300,13 +6608,13 @@
       "raw": {
         "endDtm": "20261219142000",
         "goodsCd": 35921605,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1136855",
         "startDtm": "20261219132000",
         "pgmNm": "드모아매트리스2부",
         "brdctOrd": "3",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -6358,7 +6666,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 13:20:00",
             "formEndDttm": "2026-12-19 14:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -6379,7 +6687,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 13:20:00",
           "formEndDttm": "2026-12-19 14:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -6415,7 +6723,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -6467,7 +6775,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 13:20:00",
             "formEndDttm": "2026-12-19 14:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -6488,7 +6796,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 13:20:00",
           "formEndDttm": "2026-12-19 14:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -6524,7 +6832,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -6550,7 +6858,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 10000,
+          "stockQty": 66,
           "productNm": "퀸사이즈 드모아 7 딥슬립 매트리스+드모아 전용 패드",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -6576,7 +6884,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 13:20:00",
             "formEndDttm": "2026-12-19 14:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -6597,7 +6905,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 13:20:00",
           "formEndDttm": "2026-12-19 14:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -6633,7 +6941,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -6659,7 +6967,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 10000,
+          "stockQty": 9855,
           "productNm": "슈퍼싱글 드모아 7 딥슬립 매트리스+드모아 전용 패드",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -6685,7 +6993,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 13:20:00",
             "formEndDttm": "2026-12-19 14:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -6706,7 +7014,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 13:20:00",
           "formEndDttm": "2026-12-19 14:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -6736,13 +7044,13 @@
       "raw": {
         "endDtm": "20261219161000",
         "goodsCd": 36041298,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1131950",
         "startDtm": "20261219142000",
         "pgmNm": "이경제흑염소진액",
         "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -6768,7 +7076,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 1000,
+          "stockQty": 4,
           "productNm": "이경제 흑염소진액 眞 4박스/총 120포",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -6794,7 +7102,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 14:20:00",
             "formEndDttm": "2026-12-19 16:10:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -6815,7 +7123,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 14:20:00",
           "formEndDttm": "2026-12-19 16:10:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -6851,7 +7159,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -6877,7 +7185,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 941,
+          "stockQty": 938,
           "productNm": "이경제 흑염소진액 眞 8박스/총 240포",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -6903,7 +7211,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 14:20:00",
             "formEndDttm": "2026-12-19 16:10:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -6924,7 +7232,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 14:20:00",
           "formEndDttm": "2026-12-19 16:10:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -6960,7 +7268,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -6986,7 +7294,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 998,
+          "stockQty": 994,
           "productNm": "이경제 흑염소진액 眞 4박스/총 120포",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -7012,7 +7320,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 14:20:00",
             "formEndDttm": "2026-12-19 16:10:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -7033,7 +7341,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 14:20:00",
           "formEndDttm": "2026-12-19 16:10:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -7069,7 +7377,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -7095,7 +7403,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 998,
+          "stockQty": 991,
           "productNm": "이경제 흑염소진액 眞 1박스/총 30포",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -7121,7 +7429,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 14:20:00",
             "formEndDttm": "2026-12-19 16:10:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -7142,7 +7450,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 14:20:00",
           "formEndDttm": "2026-12-19 16:10:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -7178,7 +7486,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -7204,7 +7512,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 900,
+          "stockQty": 187,
           "productNm": "(5,000억판매 돌파 특집전! 방송에서만 두 박스 더!)이경제 흑염소진액 眞 8+2박스/총 300포",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -7230,7 +7538,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 14:20:00",
             "formEndDttm": "2026-12-19 16:10:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -7256,7 +7564,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 14:20:00",
           "formEndDttm": "2026-12-19 16:10:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -7286,13 +7594,13 @@
       "raw": {
         "endDtm": "20261219171500",
         "goodsCd": 36184598,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1133183",
         "startDtm": "20261219161000",
         "pgmNm": "두뇌엔닥터PS",
         "brdctOrd": "3",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -7318,7 +7626,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 1000,
+          "stockQty": 916,
           "productNm": "두뇌엔 닥터PS 맥스플러스 3박스/3개월분",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -7344,7 +7652,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 16:10:00",
             "formEndDttm": "2026-12-19 17:15:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -7365,7 +7673,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 16:10:00",
           "formEndDttm": "2026-12-19 17:15:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -7401,7 +7709,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -7427,7 +7735,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 2000,
+          "stockQty": 1786,
           "productNm": "두뇌엔 닥터PS 맥스플러스 15박스/15개월분",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -7453,7 +7761,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 16:10:00",
             "formEndDttm": "2026-12-19 17:15:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -7479,7 +7787,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 16:10:00",
           "formEndDttm": "2026-12-19 17:15:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -7515,7 +7823,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -7541,7 +7849,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 1000,
+          "stockQty": 855,
           "productNm": "두뇌엔 닥터PS 맥스플러스 6박스/6개월분",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -7567,7 +7875,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 16:10:00",
             "formEndDttm": "2026-12-19 17:15:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -7593,7 +7901,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 16:10:00",
           "formEndDttm": "2026-12-19 17:15:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -7623,13 +7931,13 @@
       "raw": {
         "endDtm": "20261219181500",
         "goodsCd": 36359129,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1131716",
         "startDtm": "20261219171500",
         "pgmNm": "꽃게장",
         "brdctOrd": "1",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -7655,7 +7963,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 4600,
+          "stockQty": 1173,
           "productNm": "국내산 간장 꽃게장 3kg+양념 꽃게장 500g",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -7681,7 +7989,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 17:15:00",
             "formEndDttm": "2026-12-19 18:15:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -7702,7 +8010,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 17:15:00",
           "formEndDttm": "2026-12-19 18:15:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -7731,13 +8039,13 @@
       "raw": {
         "endDtm": "20261219191500",
         "goodsCd": 36383103,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1121944",
         "startDtm": "20261219181500",
         "pgmNm": "여행상품",
         "brdctOrd": "1",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -7787,7 +8095,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 18:15:00",
             "formEndDttm": "2026-12-19 19:15:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -7808,7 +8116,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 18:15:00",
           "formEndDttm": "2026-12-19 19:15:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -7838,13 +8146,13 @@
       "raw": {
         "endDtm": "20261219203500",
         "goodsCd": 36370378,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1137187",
         "startDtm": "20261219193500",
         "pgmNm": "라클라우드침대",
         "brdctOrd": "6",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -7870,7 +8178,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 300,
+          "stockQty": 294,
           "productNm": "(단품)라클라우드 오가르 패널",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -7896,7 +8204,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 19:35:00",
             "formEndDttm": "2026-12-19 20:35:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -7917,7 +8225,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 19:35:00",
           "formEndDttm": "2026-12-19 20:35:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -7953,7 +8261,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -8005,7 +8313,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 19:35:00",
             "formEndDttm": "2026-12-19 20:35:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -8026,7 +8334,116 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 19:35:00",
           "formEndDttm": "2026-12-19 20:35:00",
-          "liveCd": "B"
+          "liveCd": "C"
+        }
+      }
+    },
+    {
+      "broadcast_id": "NS_20261219_1137187_R10",
+      "start_time": "19:35",
+      "end_time": "20:35",
+      "program_name": "라클라우드침대",
+      "broadcaster": null,
+      "product_id": "36370364",
+      "product_name": "TW사이즈 라클라우드 오가르 호텔식 침대 풀패키지(프레임X2+매트리스X2+패널)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 3090000,
+      "sale_price": 3090000,
+      "benefit_price": 2990000,
+      "discount_rate": 3,
+      "free_shipping": true,
+      "benefit_tags": [
+        "구매 후 3천원 적립",
+        "무료배송"
+      ],
+      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36370364_F.jpg",
+      "product_url": "https://m.nsmall.com/product/36370364",
+      "raw": {
+        "goodsCd": 36370364,
+        "imageUrl": "http://product-image.prod-nsmall.com/new/36370364_F.jpg",
+        "orderYn": "T_UN",
+        "pgmCd": "1137187",
+        "relGbn": "subProd",
+        "broadProdYn": "Y",
+        "brdctPrgrsYn": "Y",
+        "goods": {
+          "sysDate": "2026-12-24 20:50:06",
+          "accptPathCd": "500",
+          "busChnId": "TV",
+          "deviceChnId": "INT",
+          "goodsCd": 36370364,
+          "vndrCd": 1003172,
+          "saleYn": "Y",
+          "styleMngYn": "Y",
+          "brandCd": 820404,
+          "dlvrWayCd1": "10",
+          "dlvrWayCd2": "30",
+          "ctrPositCd": "H01",
+          "outgoLocId": 1,
+          "saleWayCd": "20",
+          "orderPrgrsTypeCd": "100",
+          "instGoodsYn": "Y",
+          "adltGoodsYn": "N",
+          "brdctLimitGoodsYn": "Y",
+          "brdctStartPreOrderPossMi": 30,
+          "brdctEndPostOrderPossMi": 30,
+          "brdctDateLimitYn": "N",
+          "dispTypeCd": "15",
+          "apprStatCd": "20",
+          "itnEpsuYn": "Y",
+          "cnnlCd": "TV",
+          "saleStat": "ON",
+          "stockQty": 291,
+          "productNm": "TW사이즈 라클라우드  오가르 호텔식 침대 풀패키지(프레임X2+매트리스X2+패널)",
+          "headCopy": "구매 후 3천원 적립",
+          "brdctContractYn": "N",
+          "salePrice": 3090000,
+          "dcPrice": 2990000,
+          "dcRate": 3,
+          "applyPrice": 3090000,
+          "cstTypeCd": "10",
+          "costBase": 2472000,
+          "minSalePrice": -1,
+          "optionMinPrice": 0,
+          "acamtVal": 0,
+          "iefrInstmMnmnt": 0,
+          "lspDcApplyYn": "N",
+          "lspVal": 0,
+          "goodsType": "product",
+          "headCopyInfo": {
+            "goodsCd": 36370364,
+            "hdcpNm": "구매 후 3천원 적립"
+          },
+          "brdctInfo": {
+            "pgmCd": 1137187,
+            "brdctDate": "20261219",
+            "formStartDttm": "2026-12-19 19:35:00",
+            "formEndDttm": "2026-12-19 20:35:00",
+            "liveCd": "C"
+          },
+          "labelInfo": {
+            "labelList": [
+              {
+                "classNm": "tv",
+                "labelCd": "TV",
+                "text": "TV쇼핑"
+              },
+              {
+                "classNm": "free",
+                "labelCd": "FREE",
+                "text": "무료배송"
+              }
+            ]
+          },
+          "chkSaleYn": "Y",
+          "pgmCd": "1137187",
+          "brdctDate": "20261219",
+          "formStartDttm": "2026-12-19 19:35:00",
+          "formEndDttm": "2026-12-19 20:35:00",
+          "liveCd": "C"
         }
       }
     },
@@ -8062,7 +8479,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -8114,7 +8531,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 19:35:00",
             "formEndDttm": "2026-12-19 20:35:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -8135,7 +8552,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 19:35:00",
           "formEndDttm": "2026-12-19 20:35:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -8171,7 +8588,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -8223,7 +8640,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 19:35:00",
             "formEndDttm": "2026-12-19 20:35:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -8244,7 +8661,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 19:35:00",
           "formEndDttm": "2026-12-19 20:35:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -8280,7 +8697,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -8332,7 +8749,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 19:35:00",
             "formEndDttm": "2026-12-19 20:35:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -8353,7 +8770,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 19:35:00",
           "formEndDttm": "2026-12-19 20:35:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -8389,7 +8806,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -8441,7 +8858,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 19:35:00",
             "formEndDttm": "2026-12-19 20:35:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -8462,7 +8879,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 19:35:00",
           "formEndDttm": "2026-12-19 20:35:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -8498,7 +8915,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -8524,7 +8941,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 300,
+          "stockQty": 263,
           "productNm": "LK사이즈 라클라우드  오가르 호텔식 침대 풀패키지(프레임+매트리스+패널)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -8550,7 +8967,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 19:35:00",
             "formEndDttm": "2026-12-19 20:35:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -8571,7 +8988,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 19:35:00",
           "formEndDttm": "2026-12-19 20:35:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -8607,7 +9024,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -8633,7 +9050,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 300,
+          "stockQty": 285,
           "productNm": "K사이즈 라클라우드  오가르 호텔식 침대 풀패키지(프레임+매트리스+패널)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -8659,7 +9076,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 19:35:00",
             "formEndDttm": "2026-12-19 20:35:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -8680,7 +9097,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 19:35:00",
           "formEndDttm": "2026-12-19 20:35:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -8716,7 +9133,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -8742,7 +9159,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 300,
+          "stockQty": 272,
           "productNm": "Q사이즈 라클라우드  오가르 호텔식 침대 풀패키지(프레임+매트리스+패널)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -8768,7 +9185,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 19:35:00",
             "formEndDttm": "2026-12-19 20:35:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -8789,7 +9206,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 19:35:00",
           "formEndDttm": "2026-12-19 20:35:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -8825,7 +9242,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -8851,7 +9268,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 300,
+          "stockQty": 280,
           "productNm": "SS사이즈 라클라우드  오가르 호텔식 침대 풀패키지(프레임+매트리스+패널)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -8877,7 +9294,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 19:35:00",
             "formEndDttm": "2026-12-19 20:35:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -8898,116 +9315,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 19:35:00",
           "formEndDttm": "2026-12-19 20:35:00",
-          "liveCd": "B"
-        }
-      }
-    },
-    {
-      "broadcast_id": "NS_20261219_1137187_R10",
-      "start_time": "19:35",
-      "end_time": "20:35",
-      "program_name": "라클라우드침대",
-      "broadcaster": null,
-      "product_id": "36370364",
-      "product_name": "TW사이즈 라클라우드 오가르 호텔식 침대 풀패키지(프레임X2+매트리스X2+패널)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 3090000,
-      "sale_price": 3090000,
-      "benefit_price": 2990000,
-      "discount_rate": 3,
-      "free_shipping": true,
-      "benefit_tags": [
-        "구매 후 3천원 적립",
-        "무료배송"
-      ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36370364_F.jpg",
-      "product_url": "https://m.nsmall.com/product/36370364",
-      "raw": {
-        "goodsCd": 36370364,
-        "imageUrl": "http://product-image.prod-nsmall.com/new/36370364_F.jpg",
-        "orderYn": "T_UN",
-        "pgmCd": "1137187",
-        "relGbn": "subProd",
-        "broadProdYn": "Y",
-        "brdctPrgrsYn": "Y",
-        "goods": {
-          "sysDate": "2026-12-19 05:10:00",
-          "accptPathCd": "500",
-          "busChnId": "TV",
-          "deviceChnId": "INT",
-          "goodsCd": 36370364,
-          "vndrCd": 1003172,
-          "saleYn": "Y",
-          "styleMngYn": "Y",
-          "brandCd": 820404,
-          "dlvrWayCd1": "10",
-          "dlvrWayCd2": "30",
-          "ctrPositCd": "H01",
-          "outgoLocId": 1,
-          "saleWayCd": "20",
-          "orderPrgrsTypeCd": "100",
-          "instGoodsYn": "Y",
-          "adltGoodsYn": "N",
-          "brdctLimitGoodsYn": "Y",
-          "brdctStartPreOrderPossMi": 30,
-          "brdctEndPostOrderPossMi": 30,
-          "brdctDateLimitYn": "N",
-          "dispTypeCd": "15",
-          "apprStatCd": "20",
-          "itnEpsuYn": "Y",
-          "cnnlCd": "TV",
-          "saleStat": "ON",
-          "stockQty": 300,
-          "productNm": "TW사이즈 라클라우드  오가르 호텔식 침대 풀패키지(프레임X2+매트리스X2+패널)",
-          "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "N",
-          "salePrice": 3090000,
-          "dcPrice": 2990000,
-          "dcRate": 3,
-          "applyPrice": 3090000,
-          "cstTypeCd": "10",
-          "costBase": 2472000,
-          "minSalePrice": -1,
-          "optionMinPrice": 0,
-          "acamtVal": 0,
-          "iefrInstmMnmnt": 0,
-          "lspDcApplyYn": "N",
-          "lspVal": 0,
-          "goodsType": "product",
-          "headCopyInfo": {
-            "goodsCd": 36370364,
-            "hdcpNm": "구매 후 3천원 적립"
-          },
-          "brdctInfo": {
-            "pgmCd": 1137187,
-            "brdctDate": "20261219",
-            "formStartDttm": "2026-12-19 19:35:00",
-            "formEndDttm": "2026-12-19 20:35:00",
-            "liveCd": "B"
-          },
-          "labelInfo": {
-            "labelList": [
-              {
-                "classNm": "tv",
-                "labelCd": "TV",
-                "text": "TV쇼핑"
-              },
-              {
-                "classNm": "free",
-                "labelCd": "FREE",
-                "text": "무료배송"
-              }
-            ]
-          },
-          "chkSaleYn": "Y",
-          "pgmCd": "1137187",
-          "brdctDate": "20261219",
-          "formStartDttm": "2026-12-19 19:35:00",
-          "formEndDttm": "2026-12-19 20:35:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -9037,13 +9345,13 @@
       "raw": {
         "endDtm": "20261219214000",
         "goodsCd": 36192013,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1132431",
         "startDtm": "20261219203500",
         "pgmNm": "쿡셀후라이팬",
         "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -9095,7 +9403,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 20:35:00",
             "formEndDttm": "2026-12-19 21:40:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -9116,7 +9424,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 20:35:00",
           "formEndDttm": "2026-12-19 21:40:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -9152,7 +9460,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -9204,7 +9512,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 20:35:00",
             "formEndDttm": "2026-12-19 21:40:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -9225,7 +9533,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 20:35:00",
           "formEndDttm": "2026-12-19 21:40:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -9261,7 +9569,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -9287,7 +9595,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 100,
+          "stockQty": 98,
           "productNm": "차승원의 블랙큐브 쿡셀 홀로그램 28cm큐브 프라이팬",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -9313,7 +9621,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 20:35:00",
             "formEndDttm": "2026-12-19 21:40:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -9334,7 +9642,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 20:35:00",
           "formEndDttm": "2026-12-19 21:40:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -9370,7 +9678,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -9396,7 +9704,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 2319,
+          "stockQty": 1564,
           "productNm": "차승원의 블랙큐브 쿡셀 홀로그램 큐브팬 풀세트(프라이팬 28cm+궁중팬 28cm+가마솥 18cm+유리뚜껑 18cm+찜기 28cm+유리뚜껑 28cm+천일염)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -9422,7 +9730,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 20:35:00",
             "formEndDttm": "2026-12-19 21:40:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -9443,7 +9751,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 20:35:00",
           "formEndDttm": "2026-12-19 21:40:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -9473,13 +9781,13 @@
       "raw": {
         "endDtm": "20261219225000",
         "goodsCd": 36336975,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1138568",
         "startDtm": "20261219214000",
         "pgmNm": "국내산촉촉오징어",
         "brdctOrd": "1",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -9505,7 +9813,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 3020,
+          "stockQty": 59,
           "productNm": "어부예찬 국내산 촉촉오징어 왕특대 8미(2미X4봉)+오징어채 1봉(50g)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -9531,7 +9839,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 21:40:00",
             "formEndDttm": "2026-12-19 22:50:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -9552,7 +9860,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 21:40:00",
           "formEndDttm": "2026-12-19 22:50:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -9582,13 +9890,13 @@
       "raw": {
         "endDtm": "20261219235500",
         "goodsCd": 36281264,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1140090",
         "startDtm": "20261219225000",
         "pgmNm": "에버홈에어프라이어",
         "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -9615,7 +9923,7 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "에버홈",
-          "stockQty": 294,
+          "stockQty": 293,
           "productNm": "에버홈 XL 에어그릴 광파(EV-WA7000)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -9641,7 +9949,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 22:50:00",
             "formEndDttm": "2026-12-19 23:55:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -9662,7 +9970,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 22:50:00",
           "formEndDttm": "2026-12-19 23:55:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -9698,7 +10006,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -9751,7 +10059,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 22:50:00",
             "formEndDttm": "2026-12-19 23:55:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -9772,7 +10080,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 22:50:00",
           "formEndDttm": "2026-12-19 23:55:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -9808,7 +10116,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -9861,7 +10169,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 22:50:00",
             "formEndDttm": "2026-12-19 23:55:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -9882,7 +10190,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 22:50:00",
           "formEndDttm": "2026-12-19 23:55:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -9918,7 +10226,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -9971,7 +10279,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 22:50:00",
             "formEndDttm": "2026-12-19 23:55:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -9992,7 +10300,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 22:50:00",
           "formEndDttm": "2026-12-19 23:55:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -10028,7 +10336,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -10055,7 +10363,7 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "에버홈",
-          "stockQty": 1200,
+          "stockQty": 300,
           "productNm": "에버홈 XL 에어그릴 광파(EV-WA7000)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -10081,7 +10389,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 22:50:00",
             "formEndDttm": "2026-12-19 23:55:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -10102,7 +10410,7 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 22:50:00",
           "formEndDttm": "2026-12-19 23:55:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -10132,13 +10440,13 @@
       "raw": {
         "endDtm": "20261220012000",
         "goodsCd": 36366821,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1125559",
         "startDtm": "20261219235500",
         "pgmNm": "자이언트킹랍스터",
         "brdctOrd": "1",
         "goods": {
-          "sysDate": "2026-12-19 05:10:00",
+          "sysDate": "2026-12-24 20:50:06",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -10163,8 +10471,10 @@
           "apprStatCd": "20",
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
-          "saleStat": "ON",
-          "stockQty": 500,
+          "saleStat": "OFF",
+          "stockQty": 0,
+          "stockOutFlag": "S",
+          "stockOutType": "S1-판매중 상품 아님",
           "productNm": "자이언트킹 랍스터 점보사이즈 3미+크래커 ",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -10190,7 +10500,7 @@
             "brdctDate": "20261219",
             "formStartDttm": "2026-12-19 23:55:00",
             "formEndDttm": "2026-12-20 01:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -10211,349 +10521,13 @@
           "brdctDate": "20261219",
           "formStartDttm": "2026-12-19 23:55:00",
           "formEndDttm": "2026-12-20 01:20:00",
-          "liveCd": "B"
-        }
-      }
-    },
-    {
-      "broadcast_id": "NS_20261219_1139925_0",
-      "start_time": "01:20",
-      "end_time": "02:00",
-      "program_name": "N_히트상품앵콜방송 1부",
-      "broadcaster": null,
-      "product_id": "36303834",
-      "product_name": "두뇌엔 닥터PS 맥스플러스 3박스/3개월분",
-      "brand_name": null,
-      "category": null,
-      "is_representative": true,
-      "is_consultation": false,
-      "normal_price": 198000,
-      "sale_price": 198000,
-      "benefit_price": 198000,
-      "discount_rate": null,
-      "free_shipping": true,
-      "benefit_tags": [
-        "구매 후 3천원 적립",
-        "무료배송"
-      ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/itemimg/4/834/36303834_Q.jpg",
-      "product_url": "https://m.nsmall.com/product/36303834",
-      "raw": {
-        "endDtm": "20261220020000",
-        "goodsCd": 36303834,
-        "liveCd": "B",
-        "pgmCd": "1139925",
-        "startDtm": "20261220012000",
-        "pgmNm": "N_히트상품앵콜방송 1부",
-        "brdctOrd": "3",
-        "goods": {
-          "sysDate": "2026-12-19 05:10:00",
-          "accptPathCd": "500",
-          "busChnId": "TV",
-          "deviceChnId": "INT",
-          "goodsCd": 36303834,
-          "vndrCd": 1004804,
-          "saleYn": "Y",
-          "styleMngYn": "N",
-          "brandCd": 870414,
-          "dlvrWayCd1": "10",
-          "dlvrWayCd2": "10",
-          "ctrPositCd": "H01",
-          "outgoLocId": 2,
-          "saleWayCd": "20",
-          "orderPrgrsTypeCd": "100",
-          "instGoodsYn": "N",
-          "adltGoodsYn": "N",
-          "brdctLimitGoodsYn": "N",
-          "brdctStartPreOrderPossMi": 0,
-          "brdctEndPostOrderPossMi": 0,
-          "brdctDateLimitYn": "N",
-          "dispTypeCd": "10",
-          "apprStatCd": "20",
-          "itnEpsuYn": "Y",
-          "cnnlCd": "TV",
-          "saleStat": "ON",
-          "stockQty": 1000,
-          "productNm": "두뇌엔 닥터PS 맥스플러스 3박스/3개월분",
-          "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "Y",
-          "salePrice": 198000,
-          "dcPrice": 198000,
-          "dcRate": 0,
-          "applyPrice": 198000,
-          "cstTypeCd": "10",
-          "costBase": 110880,
-          "minSalePrice": -1,
-          "optionMinPrice": 0,
-          "acamtVal": 0,
-          "iefrInstmMnmnt": 0,
-          "lspDcApplyYn": "N",
-          "lspVal": 0,
-          "goodsType": "product",
-          "headCopyInfo": {
-            "goodsCd": 36303834,
-            "hdcpNm": "구매 후 3천원 적립"
-          },
-          "brdctInfo": {
-            "pgmCd": 1139925,
-            "brdctDate": "20261219",
-            "formStartDttm": "2026-12-20 01:20:00",
-            "formEndDttm": "2026-12-20 02:00:00",
-            "liveCd": "B"
-          },
-          "labelInfo": {
-            "labelList": [
-              {
-                "classNm": "tv",
-                "labelCd": "TV",
-                "text": "TV쇼핑"
-              },
-              {
-                "classNm": "free",
-                "labelCd": "FREE",
-                "text": "무료배송"
-              }
-            ]
-          },
-          "chkSaleYn": "Y",
-          "pgmCd": "1139925",
-          "brdctDate": "20261219",
-          "formStartDttm": "2026-12-20 01:20:00",
-          "formEndDttm": "2026-12-20 02:00:00",
-          "liveCd": "B"
-        }
-      }
-    },
-    {
-      "broadcast_id": "NS_20261219_1139925_R1",
-      "start_time": "01:20",
-      "end_time": "02:00",
-      "program_name": "N_히트상품앵콜방송 1부",
-      "broadcaster": null,
-      "product_id": "36303831",
-      "product_name": "두뇌엔 닥터PS 맥스플러스 10박스/10개월분",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 514000,
-      "sale_price": 514000,
-      "benefit_price": 484000,
-      "discount_rate": 5,
-      "free_shipping": true,
-      "benefit_tags": [
-        "구매 후 3천원 적립",
-        "무료배송"
-      ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36303831_F.jpg",
-      "product_url": "https://m.nsmall.com/product/36303831",
-      "raw": {
-        "goodsCd": 36303831,
-        "imageUrl": "http://product-image.prod-nsmall.com/new/36303831_F.jpg",
-        "orderYn": "T_UN",
-        "pgmCd": "1139925",
-        "relGbn": "subProd",
-        "broadProdYn": "Y",
-        "brdctPrgrsYn": "Y",
-        "goods": {
-          "sysDate": "2026-12-19 05:10:00",
-          "accptPathCd": "500",
-          "busChnId": "TV",
-          "deviceChnId": "INT",
-          "goodsCd": 36303831,
-          "vndrCd": 1004804,
-          "saleYn": "Y",
-          "styleMngYn": "N",
-          "brandCd": 870414,
-          "dlvrWayCd1": "10",
-          "dlvrWayCd2": "10",
-          "ctrPositCd": "H01",
-          "outgoLocId": 2,
-          "saleWayCd": "20",
-          "orderPrgrsTypeCd": "100",
-          "instGoodsYn": "N",
-          "adltGoodsYn": "N",
-          "brdctLimitGoodsYn": "Y",
-          "brdctStartPreOrderPossMi": 30,
-          "brdctEndPostOrderPossMi": 30,
-          "brdctDateLimitYn": "N",
-          "dispTypeCd": "10",
-          "apprStatCd": "20",
-          "itnEpsuYn": "Y",
-          "cnnlCd": "TV",
-          "saleStat": "ON",
-          "stockQty": 2000,
-          "productNm": "두뇌엔 닥터PS 맥스플러스 10박스/10개월분",
-          "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "N",
-          "salePrice": 514000,
-          "dcPrice": 484000,
-          "dcRate": 5,
-          "applyPrice": 514000,
-          "cstTypeCd": "10",
-          "costBase": 287840,
-          "minSalePrice": -1,
-          "optionMinPrice": 0,
-          "acamtVal": 0,
-          "iefrInstmMnmnt": 0,
-          "lspDcApplyYn": "N",
-          "lspVal": 0,
-          "goodsType": "product",
-          "headCopyInfo": {
-            "goodsCd": 36303831,
-            "hdcpNm": "구매 후 3천원 적립"
-          },
-          "brdctInfo": {
-            "pgmCd": 1139925,
-            "brdctDate": "20261219",
-            "formStartDttm": "2026-12-20 01:20:00",
-            "formEndDttm": "2026-12-20 02:00:00",
-            "liveCd": "B"
-          },
-          "labelInfo": {
-            "labelList": [
-              {
-                "classNm": "tv",
-                "labelCd": "TV",
-                "text": "TV쇼핑"
-              },
-              {
-                "classNm": "text",
-                "labelCd": "COUPON",
-                "text": "쿠폰"
-              },
-              {
-                "classNm": "free",
-                "labelCd": "FREE",
-                "text": "무료배송"
-              }
-            ]
-          },
-          "chkSaleYn": "Y",
-          "pgmCd": "1139925",
-          "brdctDate": "20261219",
-          "formStartDttm": "2026-12-20 01:20:00",
-          "formEndDttm": "2026-12-20 02:00:00",
-          "liveCd": "B"
-        }
-      }
-    },
-    {
-      "broadcast_id": "NS_20261219_1139925_R2",
-      "start_time": "01:20",
-      "end_time": "02:00",
-      "program_name": "N_히트상품앵콜방송 1부",
-      "broadcaster": null,
-      "product_id": "36303832",
-      "product_name": "두뇌엔 닥터PS 맥스플러스 6박스/6개월분",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 356000,
-      "sale_price": 356000,
-      "benefit_price": 326000,
-      "discount_rate": 8,
-      "free_shipping": true,
-      "benefit_tags": [
-        "구매 후 3천원 적립",
-        "무료배송"
-      ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36303832_F.jpg",
-      "product_url": "https://m.nsmall.com/product/36303832",
-      "raw": {
-        "goodsCd": 36303832,
-        "imageUrl": "http://product-image.prod-nsmall.com/new/36303832_F.jpg",
-        "orderYn": "T_UN",
-        "pgmCd": "1139925",
-        "relGbn": "subProd",
-        "broadProdYn": "Y",
-        "brdctPrgrsYn": "Y",
-        "goods": {
-          "sysDate": "2026-12-19 05:10:00",
-          "accptPathCd": "500",
-          "busChnId": "TV",
-          "deviceChnId": "INT",
-          "goodsCd": 36303832,
-          "vndrCd": 1004804,
-          "saleYn": "Y",
-          "styleMngYn": "N",
-          "brandCd": 870414,
-          "dlvrWayCd1": "10",
-          "dlvrWayCd2": "10",
-          "ctrPositCd": "H01",
-          "outgoLocId": 2,
-          "saleWayCd": "20",
-          "orderPrgrsTypeCd": "100",
-          "instGoodsYn": "N",
-          "adltGoodsYn": "N",
-          "brdctLimitGoodsYn": "Y",
-          "brdctStartPreOrderPossMi": 30,
-          "brdctEndPostOrderPossMi": 30,
-          "brdctDateLimitYn": "N",
-          "dispTypeCd": "10",
-          "apprStatCd": "20",
-          "itnEpsuYn": "Y",
-          "cnnlCd": "TV",
-          "saleStat": "ON",
-          "stockQty": 1000,
-          "productNm": "두뇌엔 닥터PS 맥스플러스 6박스/6개월분",
-          "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "N",
-          "salePrice": 356000,
-          "dcPrice": 326000,
-          "dcRate": 8,
-          "applyPrice": 356000,
-          "cstTypeCd": "10",
-          "costBase": 199359,
-          "minSalePrice": -1,
-          "optionMinPrice": 0,
-          "acamtVal": 0,
-          "iefrInstmMnmnt": 0,
-          "lspDcApplyYn": "N",
-          "lspVal": 0,
-          "goodsType": "product",
-          "headCopyInfo": {
-            "goodsCd": 36303832,
-            "hdcpNm": "구매 후 3천원 적립"
-          },
-          "brdctInfo": {
-            "pgmCd": 1139925,
-            "brdctDate": "20261219",
-            "formStartDttm": "2026-12-20 01:20:00",
-            "formEndDttm": "2026-12-20 02:00:00",
-            "liveCd": "B"
-          },
-          "labelInfo": {
-            "labelList": [
-              {
-                "classNm": "tv",
-                "labelCd": "TV",
-                "text": "TV쇼핑"
-              },
-              {
-                "classNm": "text",
-                "labelCd": "COUPON",
-                "text": "쿠폰"
-              },
-              {
-                "classNm": "free",
-                "labelCd": "FREE",
-                "text": "무료배송"
-              }
-            ]
-          },
-          "chkSaleYn": "Y",
-          "pgmCd": "1139925",
-          "brdctDate": "20261219",
-          "formStartDttm": "2026-12-20 01:20:00",
-          "formEndDttm": "2026-12-20 02:00:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     }
   ],
-  "adapter_version": "1.0.0",
-  "crawled_at": "2026-12-19T05:11:13.676+09:00",
+  "adapter_version": "1.1.0",
+  "crawled_at": "2026-12-24T20:50:30.272+09:00",
+  "completeness": "final",
   "total_items": 96
 }

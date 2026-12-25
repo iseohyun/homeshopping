@@ -867,7 +867,9 @@
       "benefit_price": 279000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/406/88959406_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88959406",
       "raw": {
@@ -877,7 +879,9 @@
         "goodsCode": "88959406",
         "title": "[방송에서만] 바엘 파로쌀 광채 앰플 점보 완벽더블패키지(앰플 50mlX12병+광채크림 70mlX4+점보앰플 150mlX2)",
         "salePrice": 279000,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/406/88959406_g.jpg"
       }
     },
@@ -1003,6 +1007,37 @@
         "salePrice": 749000,
         "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/700/88537700_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261220_1115_10_10",
+      "start_time": "11:15",
+      "end_time": "12:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88546451",
+      "product_name": "[클로리에] 24K 순금 루나볼 펜던트 목걸이",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 499000,
+      "sale_price": 499000,
+      "benefit_price": 499000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/451/88546451_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88546451",
+      "raw": {
+        "startTime": "11:15",
+        "endTime": "12:30",
+        "slotLabel": "클로리에순금컬렉션",
+        "goodsCode": "88546451",
+        "title": "[클로리에] 24K 순금 루나볼 펜던트 목걸이",
+        "salePrice": 499000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/451/88546451_g.jpg"
       }
     },
     {
@@ -1254,37 +1289,6 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261220_1115_10_10",
-      "start_time": "11:15",
-      "end_time": "12:30",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "88546451",
-      "product_name": "[클로리에] 24K 순금 루나볼 펜던트 목걸이",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 499000,
-      "sale_price": 499000,
-      "benefit_price": 499000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/451/88546451_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88546451",
-      "raw": {
-        "startTime": "11:15",
-        "endTime": "12:30",
-        "slotLabel": "클로리에순금컬렉션",
-        "goodsCode": "88546451",
-        "title": "[클로리에] 24K 순금 루나볼 펜던트 목걸이",
-        "salePrice": 499000,
-        "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/451/88546451_g.jpg"
-      }
-    },
-    {
       "broadcast_id": "HNS_20261220_1230_11_0",
       "start_time": "12:30",
       "end_time": "13:40",
@@ -1316,7 +1320,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261220_1230_11_1",
+      "broadcast_id": "HNS_20261220_1230_11_0",
       "start_time": "12:30",
       "end_time": "13:40",
       "program_name": "",
@@ -1325,17 +1329,17 @@
       "product_name": "쿡셀 홀로그램큐브 프라이팬3종세트(정사각프라이팬20cm, 프라이팬28cm, 궁중팬28cm)",
       "brand_name": null,
       "category": null,
-      "is_representative": false,
+      "is_representative": true,
       "is_consultation": false,
-      "normal_price": 219000,
-      "sale_price": 219000,
-      "benefit_price": 219000,
+      "normal_price": 259000,
+      "sale_price": 259000,
+      "benefit_price": 259000,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
         "5%적립"
       ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/506/84214506_g.png",
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/506/84214506_wide.png",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=84214506",
       "raw": {
         "startTime": "12:30",
@@ -1343,15 +1347,15 @@
         "slotLabel": "쿡셀후라이팬",
         "goodsCode": "84214506",
         "title": "쿡셀 홀로그램큐브 프라이팬3종세트(정사각프라이팬20cm, 프라이팬28cm, 궁중팬28cm)",
-        "salePrice": 219000,
+        "salePrice": 259000,
         "benefitMatches": [
           "5%적립"
         ],
-        "imgSrc": "//image.hnsmall.com/images/goods/506/84214506_g.png"
+        "imgSrc": "//image.hnsmall.com/images/goods/506/84214506_wide.png"
       }
     },
     {
-      "broadcast_id": "HNS_20261220_1230_11_2",
+      "broadcast_id": "HNS_20261220_1230_11_1",
       "start_time": "12:30",
       "end_time": "13:40",
       "program_name": "",
@@ -1386,7 +1390,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261220_1230_11_3",
+      "broadcast_id": "HNS_20261220_1230_11_2",
       "start_time": "12:30",
       "end_time": "13:40",
       "program_name": "",
@@ -1421,7 +1425,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261220_1230_11_4",
+      "broadcast_id": "HNS_20261220_1230_11_3",
       "start_time": "12:30",
       "end_time": "13:40",
       "program_name": "",
@@ -1456,7 +1460,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261220_1230_11_5",
+      "broadcast_id": "HNS_20261220_1230_11_4",
       "start_time": "12:30",
       "end_time": "13:40",
       "program_name": "",
@@ -1713,6 +1717,68 @@
         "salePrice": 149000,
         "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/970/86321970_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261220_1605_14_10",
+      "start_time": "16:05",
+      "end_time": "17:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86314657",
+      "product_name": "[Q] 드모아 프랑스산 양모100% 이불 1장",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 139000,
+      "sale_price": 139000,
+      "benefit_price": 139000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/657/86314657_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86314657",
+      "raw": {
+        "startTime": "16:05",
+        "endTime": "17:20",
+        "slotLabel": "드모아기능성베개",
+        "goodsCode": "86314657",
+        "title": "[Q] 드모아 프랑스산 양모100% 이불 1장",
+        "salePrice": 139000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/657/86314657_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261220_1605_14_11",
+      "start_time": "16:05",
+      "end_time": "17:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86314557",
+      "product_name": "[K] 드모아 프랑스산 양모100% 이불 1장",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 149000,
+      "sale_price": 149000,
+      "benefit_price": 149000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/557/86314557_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86314557",
+      "raw": {
+        "startTime": "16:05",
+        "endTime": "17:20",
+        "slotLabel": "드모아기능성베개",
+        "goodsCode": "86314557",
+        "title": "[K] 드모아 프랑스산 양모100% 이불 1장",
+        "salePrice": 149000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/557/86314557_g.jpg"
       }
     },
     {
@@ -1976,68 +2042,6 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261220_1605_14_10",
-      "start_time": "16:05",
-      "end_time": "17:20",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "86314657",
-      "product_name": "[Q] 드모아 프랑스산 양모100% 이불 1장",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 139000,
-      "sale_price": 139000,
-      "benefit_price": 139000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/657/86314657_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86314657",
-      "raw": {
-        "startTime": "16:05",
-        "endTime": "17:20",
-        "slotLabel": "드모아기능성베개",
-        "goodsCode": "86314657",
-        "title": "[Q] 드모아 프랑스산 양모100% 이불 1장",
-        "salePrice": 139000,
-        "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/657/86314657_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261220_1605_14_11",
-      "start_time": "16:05",
-      "end_time": "17:20",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "86314557",
-      "product_name": "[K] 드모아 프랑스산 양모100% 이불 1장",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 149000,
-      "sale_price": 149000,
-      "benefit_price": 149000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/557/86314557_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86314557",
-      "raw": {
-        "startTime": "16:05",
-        "endTime": "17:20",
-        "slotLabel": "드모아기능성베개",
-        "goodsCode": "86314557",
-        "title": "[K] 드모아 프랑스산 양모100% 이불 1장",
-        "salePrice": 149000,
-        "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/557/86314557_g.jpg"
-      }
-    },
-    {
       "broadcast_id": "HNS_20261220_1720_15_0",
       "start_time": "17:20",
       "end_time": "18:20",
@@ -2147,9 +2151,7 @@
       "benefit_price": 225000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/831/88368831_wide.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88368831",
       "raw": {
@@ -2159,9 +2161,7 @@
         "goodsCode": "88368831",
         "title": "[특집][50%세일][그레인온]골드 파로효소 캡슐레이션 13박스+저압냄비+저당밥솥",
         "salePrice": 225000,
-        "benefitMatches": [
-          "5%적립"
-        ],
+        "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/831/88368831_wide.jpg"
       }
     },
@@ -2203,7 +2203,7 @@
       "program_name": "",
       "broadcaster": null,
       "product_id": "88967726",
-      "product_name": "[로보락] 로봇청소기 S9 MaxV Ultra (일반형)",
+      "product_name": "(75만원 할인) [로보락] 로봇청소기 S9 MaxV Ultra (일반형)",
       "brand_name": null,
       "category": null,
       "is_representative": true,
@@ -2221,7 +2221,7 @@
         "endTime": "23:50",
         "slotLabel": "로보락청소기",
         "goodsCode": "88967726",
-        "title": "[로보락] 로봇청소기 S9 MaxV Ultra (일반형)",
+        "title": "(75만원 할인) [로보락] 로봇청소기 S9 MaxV Ultra (일반형)",
         "salePrice": 1840000,
         "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/726/88967726_wide.jpg"
@@ -2234,7 +2234,7 @@
       "program_name": "",
       "broadcaster": null,
       "product_id": "88317867",
-      "product_name": "[로보락] 로봇청소기 S9 MaxV Ultra (직배수형)",
+      "product_name": "(85만원 할인) [로보락] 로봇청소기 S9 MaxV Ultra (직배수형)",
       "brand_name": null,
       "category": null,
       "is_representative": false,
@@ -2252,7 +2252,7 @@
         "endTime": "23:50",
         "slotLabel": "로보락청소기",
         "goodsCode": "88317867",
-        "title": "[로보락] 로봇청소기 S9 MaxV Ultra (직배수형)",
+        "title": "(85만원 할인) [로보락] 로봇청소기 S9 MaxV Ultra (직배수형)",
         "salePrice": 1990000,
         "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/867/88317867_g.jpg"
@@ -2322,6 +2322,7 @@
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-19T06:17:09.199+09:00",
+  "crawled_at": "2026-12-24T20:51:08.799+09:00",
+  "completeness": "final",
   "total_items": 73
 }

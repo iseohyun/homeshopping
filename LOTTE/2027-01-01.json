@@ -1,0 +1,2817 @@
+{
+  "channel_code": "LOTTE",
+  "channel_name": "롯데홈쇼핑",
+  "broadcast_date": "2027-01-01",
+  "source_url": "https://www.lotteimall.com/main/scheduleLive.lotte?bdDate=20270101&date=2027-01-01",
+  "total_broadcasts": 8,
+  "items": [
+    {
+      "broadcast_id": "LOTTE_20270101_356116_0",
+      "start_time": "23:55",
+      "end_time": "01:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12907670",
+      "product_name": "[에스까다] 에스까다 더블윙 서포트 브라팬티 4세트(+세컨팬티 4종)",
+      "brand_name": "에스까다",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 179900,
+      "sale_price": 179900,
+      "benefit_price": 179900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/70/76/90/12907670_13.jpg/dims/resizemc/640x360/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12907670",
+      "raw": {
+        "gaStrRefresh": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_새로고침",
+            "eventCategory": "편성표",
+            "ga_prName": "[에스까다] 에스까다 더블윙 서포트 브라팬티 4세트(+세컨팬티 4종) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_새로고침",
+            "eventLabel": "[에스까다] 에스까다 더블윙 서포트 브라팬티 4세트(+세컨팬티 4종) ",
+            "ga_prPs": "SC_2_5_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_1"
+          }
+        },
+        "gaStrSend": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_보내기",
+            "eventCategory": "편성표",
+            "ga_prName": "[에스까다] 에스까다 더블윙 서포트 브라팬티 4세트(+세컨팬티 4종) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_보내기",
+            "eventLabel": "[에스까다] 에스까다 더블윙 서포트 브라팬티 4세트(+세컨팬티 4종) ",
+            "ga_prPs": "SC_2_5_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_2"
+          }
+        },
+        "talkViewYn": "N",
+        "benefit5": "무료배송",
+        "hae_flag": "N",
+        "bdctCnt": 12,
+        "gaStrAlarm": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_방송알림",
+            "eventCategory": "편성표",
+            "ga_prName": "[에스까다] 에스까다 더블윙 서포트 브라팬티 4세트(+세컨팬티 4종) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_방송알림",
+            "eventLabel": "[에스까다] 에스까다 더블윙 서포트 브라팬티 4세트(+세컨팬티 4종) ",
+            "ga_prPs": "SC_2_2_5"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_5"
+          }
+        },
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로구매",
+            "eventCategory": "편성표",
+            "ga_prName": "[에스까다] 에스까다 더블윙 서포트 브라팬티 4세트(+세컨팬티 4종) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로구매",
+            "eventLabel": "[에스까다] 에스까다 더블윙 서포트 브라팬티 4세트(+세컨팬티 4종) ",
+            "ga_prPs": "SC_2_2_6"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_6"
+          }
+        },
+        "discount": 0,
+        "price_disc": "179,900",
+        "stime": "23:55",
+        "gaStrTimeLine": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_타임테이블",
+            "eventCategory": "편성표",
+            "ga_prName": "[에스까다] 에스까다 더블윙 서포트 브라팬티 4세트(+세컨팬티 4종) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_타임테이블",
+            "eventLabel": "[에스까다] 에스까다 더블윙 서포트 브라팬티 4세트(+세컨팬티 4종) ",
+            "ga_prPs": "SC_2_1_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_1_1"
+          }
+        },
+        "isInfoBd": false,
+        "gaStrDetail": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_더보기",
+            "eventCategory": "편성표",
+            "ga_prName": "더보기",
+            "eventType": "event",
+            "eventAction": "라이브TV_더보기",
+            "eventLabel": "더보기",
+            "ga_prPs": "SC_2_3_0"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_0"
+          }
+        },
+        "orderBtnStr": "바로구매",
+        "gaStrPlay": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_영상재생",
+            "eventCategory": "편성표",
+            "ga_prName": "[에스까다] 에스까다 더블윙 서포트 브라팬티 4세트(+세컨팬티 4종) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_영상재생",
+            "eventLabel": "[에스까다] 에스까다 더블윙 서포트 브라팬티 4세트(+세컨팬티 4종) ",
+            "ga_prPs": "SC_2_2_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_2"
+          }
+        },
+        "soo_flag": "N",
+        "bdPrgmId": "356116",
+        "brand": "에스까다",
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12907670",
+        "goodsNo": 12907670,
+        "sdate": "2026-12-31",
+        "gaStrTalk": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡",
+            "eventCategory": "편성표",
+            "ga_prName": "[에스까다] 에스까다 더블윙 서포트 브라팬티 4세트(+세컨팬티 4종) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡",
+            "eventLabel": "[에스까다] 에스까다 더블윙 서포트 브라팬티 4세트(+세컨팬티 4종) ",
+            "ga_prPs": "SC_2_2_4"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_4"
+          }
+        },
+        "time_img_url": "https://image2.lotteimall.com/goods/70/76/90/12907670_1.jpg/dims/resizemc/280x280/optimize",
+        "orderCount": 1556,
+        "gaStrList": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_편성상품",
+            "eventCategory": "편성표",
+            "ga_prName": "[에스까다] 에스까다 더블윙 서포트 브라팬티 4세트(+세컨팬티 4종) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_편성상품",
+            "eventLabel": "[에스까다] 에스까다 더블윙 서포트 브라팬티 4세트(+세컨팬티 4종) ",
+            "ga_prPs": "SC_2_2_3",
+            "ga_prPr": "179,900"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_3"
+          }
+        },
+        "alarmLinkAttr": "L_03_12907670",
+        "edate": "2027-01-01",
+        "soldOut": "N",
+        "goodsType": "01",
+        "price_orig": "0",
+        "ja_flag": "N",
+        "img_url": "https://image2.lotteimall.com/goods/70/76/90/12907670_13.jpg/dims/resizemc/640x360/optimize",
+        "byrAgeLmtCd": "0",
+        "etime": "01:00",
+        "name": "[에스까다] 에스까다 더블윙 서포트 브라팬티 4세트(+세컨팬티 4종) ",
+        "idx": 0,
+        "benefit7": "무이자"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_356116_R1",
+      "start_time": "23:55",
+      "end_time": "01:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12907677",
+      "product_name": "[에스까다] 에스까다 퓨징 브라팬티 4세트",
+      "brand_name": "에스까다",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 69900,
+      "sale_price": 59410,
+      "benefit_price": 59410,
+      "discount_rate": 15,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/77/76/90/12907677_2.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12907677",
+      "raw": {
+        "goodsNo": 12907677,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12907677",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prName": "[에스까다] 에스까다 퓨징 브라팬티 4세트 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[에스까다] 에스까다 퓨징 브라팬티 4세트 ",
+            "ga_prPs": "SC_2_3_2",
+            "ga_prPr": "59,410"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_2"
+          }
+        },
+        "price_disc": "59,410",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매",
+        "price_orig": "69,900",
+        "img_url": "https://image2.lotteimall.com/goods/77/76/90/12907677_2.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[에스까다] 에스까다 퓨징 브라팬티 4세트 "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_357394_0",
+      "start_time": "01:00",
+      "end_time": "01:55",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12930959",
+      "product_name": "[프롬바이오] ●[방송에서만 3+3박스]프롬바이오 위 건강엔 매스틱 6개월분",
+      "brand_name": "프롬바이오",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 399000,
+      "sale_price": 399000,
+      "benefit_price": 399000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/59/09/93/12930959_13.jpg/dims/resizemc/640x360/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12930959",
+      "raw": {
+        "gaStrRefresh": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_새로고침",
+            "eventCategory": "편성표",
+            "ga_prName": "[프롬바이오] ●[방송에서만 3+3박스]프롬바이오 위 건강엔 매스틱 6개월분  ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_새로고침",
+            "eventLabel": "[프롬바이오] ●[방송에서만 3+3박스]프롬바이오 위 건강엔 매스틱 6개월분  ",
+            "ga_prPs": "SC_2_5_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_1"
+          }
+        },
+        "gaStrSend": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_보내기",
+            "eventCategory": "편성표",
+            "ga_prName": "[프롬바이오] ●[방송에서만 3+3박스]프롬바이오 위 건강엔 매스틱 6개월분  ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_보내기",
+            "eventLabel": "[프롬바이오] ●[방송에서만 3+3박스]프롬바이오 위 건강엔 매스틱 6개월분  ",
+            "ga_prPs": "SC_2_5_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_2"
+          }
+        },
+        "talkViewYn": "N",
+        "benefit5": "무료배송",
+        "hae_flag": "N",
+        "gaStrAlarm": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_방송알림",
+            "eventCategory": "편성표",
+            "ga_prName": "[프롬바이오] ●[방송에서만 3+3박스]프롬바이오 위 건강엔 매스틱 6개월분  ",
+            "eventType": "event",
+            "eventAction": "라이브TV_방송알림",
+            "eventLabel": "[프롬바이오] ●[방송에서만 3+3박스]프롬바이오 위 건강엔 매스틱 6개월분  ",
+            "ga_prPs": "SC_2_2_5"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_5"
+          }
+        },
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로구매",
+            "eventCategory": "편성표",
+            "ga_prName": "[프롬바이오] ●[방송에서만 3+3박스]프롬바이오 위 건강엔 매스틱 6개월분  ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로구매",
+            "eventLabel": "[프롬바이오] ●[방송에서만 3+3박스]프롬바이오 위 건강엔 매스틱 6개월분  ",
+            "ga_prPs": "SC_2_2_6"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_6"
+          }
+        },
+        "mmsg": "방송 중 구매가능",
+        "soldOutLabel": "Y",
+        "discount": 0,
+        "price_disc": "399,000",
+        "stime": "01:00",
+        "gaStrTimeLine": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_타임테이블",
+            "eventCategory": "편성표",
+            "ga_prName": "[프롬바이오] ●[방송에서만 3+3박스]프롬바이오 위 건강엔 매스틱 6개월분  ",
+            "eventType": "event",
+            "eventAction": "라이브TV_타임테이블",
+            "eventLabel": "[프롬바이오] ●[방송에서만 3+3박스]프롬바이오 위 건강엔 매스틱 6개월분  ",
+            "ga_prPs": "SC_2_1_3"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_1_3"
+          }
+        },
+        "isInfoBd": false,
+        "orderBtnStr": "바로구매",
+        "gaStrPlay": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_영상재생",
+            "eventCategory": "편성표",
+            "ga_prName": "[프롬바이오] ●[방송에서만 3+3박스]프롬바이오 위 건강엔 매스틱 6개월분  ",
+            "eventType": "event",
+            "eventAction": "라이브TV_영상재생",
+            "eventLabel": "[프롬바이오] ●[방송에서만 3+3박스]프롬바이오 위 건강엔 매스틱 6개월분  ",
+            "ga_prPs": "SC_2_2_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_2"
+          }
+        },
+        "soo_flag": "N",
+        "bdPrgmId": "357394",
+        "brand": "프롬바이오",
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12930959",
+        "goodsNo": 12930959,
+        "sdate": "2027-01-01",
+        "gaStrTalk": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡",
+            "eventCategory": "편성표",
+            "ga_prName": "[프롬바이오] ●[방송에서만 3+3박스]프롬바이오 위 건강엔 매스틱 6개월분  ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡",
+            "eventLabel": "[프롬바이오] ●[방송에서만 3+3박스]프롬바이오 위 건강엔 매스틱 6개월분  ",
+            "ga_prPs": "SC_2_2_4"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_4"
+          }
+        },
+        "time_img_url": "https://image2.lotteimall.com/goods/59/09/93/12930959_1.jpg/dims/resizemc/280x280/optimize",
+        "orderCount": 128,
+        "gaStrList": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_편성상품",
+            "eventCategory": "편성표",
+            "ga_prName": "[프롬바이오] ●[방송에서만 3+3박스]프롬바이오 위 건강엔 매스틱 6개월분  ",
+            "eventType": "product",
+            "eventAction": "라이브TV_편성상품",
+            "eventLabel": "[프롬바이오] ●[방송에서만 3+3박스]프롬바이오 위 건강엔 매스틱 6개월분  ",
+            "ga_prPs": "SC_2_2_3",
+            "ga_prPr": "399,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_3"
+          }
+        },
+        "alarmLinkAttr": "L_03_12930959",
+        "edate": "2027-01-01",
+        "soldOut": "Y",
+        "goodsType": "01",
+        "price_orig": "0",
+        "ja_flag": "N",
+        "img_url": "https://image2.lotteimall.com/goods/59/09/93/12930959_13.jpg/dims/resizemc/640x360/optimize",
+        "byrAgeLmtCd": "0",
+        "etime": "01:55",
+        "name": "[프롬바이오] ●[방송에서만 3+3박스]프롬바이오 위 건강엔 매스틱 6개월분  ",
+        "idx": 2,
+        "benefit7": "무이자"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_357393_0",
+      "start_time": "04:45",
+      "end_time": "05:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12919509",
+      "product_name": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 자켓",
+      "brand_name": "바이브리짓",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 99000,
+      "sale_price": 99000,
+      "benefit_price": 99000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/09/95/91/12919509_13.jpg/dims/resizemc/640x360/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12919509",
+      "raw": {
+        "gaStrRefresh": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_새로고침",
+            "eventCategory": "편성표",
+            "ga_prName": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 자켓 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_새로고침",
+            "eventLabel": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 자켓 ",
+            "ga_prPs": "SC_2_5_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_1"
+          }
+        },
+        "gaStrSend": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_보내기",
+            "eventCategory": "편성표",
+            "ga_prName": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 자켓 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_보내기",
+            "eventLabel": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 자켓 ",
+            "ga_prPs": "SC_2_5_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_2"
+          }
+        },
+        "talkViewYn": "N",
+        "benefit5": "무료배송",
+        "hae_flag": "N",
+        "gaStrAlarm": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_방송알림",
+            "eventCategory": "편성표",
+            "ga_prName": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 자켓 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_방송알림",
+            "eventLabel": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 자켓 ",
+            "ga_prPs": "SC_2_2_5"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_5"
+          }
+        },
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로구매",
+            "eventCategory": "편성표",
+            "ga_prName": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 자켓 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로구매",
+            "eventLabel": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 자켓 ",
+            "ga_prPs": "SC_2_2_6"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_6"
+          }
+        },
+        "discount": 0,
+        "price_disc": "99,000",
+        "stime": "04:45",
+        "gaStrTimeLine": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_타임테이블",
+            "eventCategory": "편성표",
+            "ga_prName": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 자켓 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_타임테이블",
+            "eventLabel": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 자켓 ",
+            "ga_prPs": "SC_2_1_4"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_1_4"
+          }
+        },
+        "isInfoBd": false,
+        "gaStrDetail": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_더보기",
+            "eventCategory": "편성표",
+            "ga_prName": "더보기",
+            "eventType": "event",
+            "eventAction": "라이브TV_더보기",
+            "eventLabel": "더보기",
+            "ga_prPs": "SC_2_4_0"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_0"
+          }
+        },
+        "orderBtnStr": "바로구매",
+        "gaStrPlay": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_영상재생",
+            "eventCategory": "편성표",
+            "ga_prName": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 자켓 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_영상재생",
+            "eventLabel": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 자켓 ",
+            "ga_prPs": "SC_2_2_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_2"
+          }
+        },
+        "soo_flag": "N",
+        "bdPrgmId": "357393",
+        "brand": "바이브리짓",
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12919509",
+        "goodsNo": 12919509,
+        "sdate": "2027-01-01",
+        "gaStrTalk": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡",
+            "eventCategory": "편성표",
+            "ga_prName": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 자켓 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡",
+            "eventLabel": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 자켓 ",
+            "ga_prPs": "SC_2_2_4"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_4"
+          }
+        },
+        "time_img_url": "https://image2.lotteimall.com/goods/09/95/91/12919509_1.jpg/dims/resizemc/280x280/optimize",
+        "orderCount": 2731,
+        "gaStrList": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_편성상품",
+            "eventCategory": "편성표",
+            "ga_prName": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 자켓 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_편성상품",
+            "eventLabel": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 자켓 ",
+            "ga_prPs": "SC_2_2_3",
+            "ga_prPr": "99,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_3"
+          }
+        },
+        "alarmLinkAttr": "L_03_12919509",
+        "edate": "2027-01-01",
+        "soldOut": "N",
+        "goodsType": "01",
+        "price_orig": "0",
+        "ja_flag": "N",
+        "img_url": "https://image2.lotteimall.com/goods/09/95/91/12919509_13.jpg/dims/resizemc/640x360/optimize",
+        "byrAgeLmtCd": "0",
+        "etime": "05:15",
+        "name": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 자켓 ",
+        "idx": 3,
+        "benefit7": "무이자"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_357393_R1",
+      "start_time": "04:45",
+      "end_time": "05:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12920288",
+      "product_name": "[바이브리짓] (런칭가 69,900원) 26FW 커프스 티블라우스 3종",
+      "brand_name": "바이브리짓",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 39900,
+      "sale_price": 39900,
+      "benefit_price": 39900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/88/02/92/12920288_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12920288",
+      "raw": {
+        "goodsNo": 12920288,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12920288",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prName": "[바이브리짓] (런칭가 69,900원) 26FW 커프스 티블라우스 3종 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[바이브리짓] (런칭가 69,900원) 26FW 커프스 티블라우스 3종 ",
+            "ga_prPs": "SC_2_3_5",
+            "ga_prPr": "39,900"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_5"
+          }
+        },
+        "price_disc": "39,900",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "img_url": "https://image2.lotteimall.com/goods/88/02/92/12920288_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[바이브리짓] (런칭가 69,900원) 26FW 커프스 티블라우스 3종 "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_357393_R2",
+      "start_time": "04:45",
+      "end_time": "05:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12919539",
+      "product_name": "[바이브리짓X슈퍼띵스] 26FW 자카드 플레어 스커트",
+      "brand_name": "바이브리짓",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 79900,
+      "sale_price": 79900,
+      "benefit_price": 79900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/39/95/91/12919539_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12919539",
+      "raw": {
+        "goodsNo": 12919539,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12919539",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prName": "[바이브리짓X슈퍼띵스] 26FW 자카드 플레어 스커트 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[바이브리짓X슈퍼띵스] 26FW 자카드 플레어 스커트 ",
+            "ga_prPs": "SC_2_3_6",
+            "ga_prPr": "79,900"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_6"
+          }
+        },
+        "price_disc": "79,900",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "img_url": "https://image2.lotteimall.com/goods/39/95/91/12919539_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[바이브리짓X슈퍼띵스] 26FW 자카드 플레어 스커트 "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_357393_R3",
+      "start_time": "04:45",
+      "end_time": "05:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12919534",
+      "product_name": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 베스트",
+      "brand_name": "바이브리짓",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 79900,
+      "sale_price": 79900,
+      "benefit_price": 79900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/34/95/91/12919534_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12919534",
+      "raw": {
+        "goodsNo": 12919534,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12919534",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prName": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 베스트 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 베스트 ",
+            "ga_prPs": "SC_2_3_7",
+            "ga_prPr": "79,900"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_7"
+          }
+        },
+        "price_disc": "79,900",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "img_url": "https://image2.lotteimall.com/goods/34/95/91/12919534_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[바이브리짓X슈퍼띵스] 26FW 펄 트위드 베스트 "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_357393_R4",
+      "start_time": "04:45",
+      "end_time": "05:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12920682",
+      "product_name": "[바이브리짓X슈퍼띵스] (26FW) 펄 트위드 자켓",
+      "brand_name": "바이브리짓",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 99000,
+      "sale_price": 99000,
+      "benefit_price": 99000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/82/06/92/12920682_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12920682",
+      "raw": {
+        "price_orig": "0",
+        "goodsNo": 12920682,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12920682",
+        "img_url": "https://image2.lotteimall.com/goods/82/06/92/12920682_1.jpg/dims/resizemc/280x280/optimize",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품8",
+            "eventCategory": "편성표",
+            "ga_prName": "[바이브리짓X슈퍼띵스] (26FW) 펄 트위드 자켓 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품8",
+            "eventLabel": "[바이브리짓X슈퍼띵스] (26FW) 펄 트위드 자켓 ",
+            "ga_prPs": "SC_2_4_8",
+            "ga_prPr": "99,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_8"
+          }
+        },
+        "name": "[바이브리짓X슈퍼띵스] (26FW) 펄 트위드 자켓 ",
+        "price_disc": "99,000",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_357393_R5",
+      "start_time": "04:45",
+      "end_time": "05:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12920685",
+      "product_name": "[바이브리짓X슈퍼띵스] (26FW) 자카드 플레어 스커트",
+      "brand_name": "바이브리짓",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 79900,
+      "sale_price": 79900,
+      "benefit_price": 79900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/85/06/92/12920685_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12920685",
+      "raw": {
+        "price_orig": "0",
+        "goodsNo": 12920685,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12920685",
+        "img_url": "https://image2.lotteimall.com/goods/85/06/92/12920685_1.jpg/dims/resizemc/280x280/optimize",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품9",
+            "eventCategory": "편성표",
+            "ga_prName": "[바이브리짓X슈퍼띵스] (26FW) 자카드 플레어 스커트 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품9",
+            "eventLabel": "[바이브리짓X슈퍼띵스] (26FW) 자카드 플레어 스커트 ",
+            "ga_prPs": "SC_2_4_9",
+            "ga_prPr": "79,900"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_9"
+          }
+        },
+        "name": "[바이브리짓X슈퍼띵스] (26FW) 자카드 플레어 스커트 ",
+        "price_disc": "79,900",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_357393_R6",
+      "start_time": "04:45",
+      "end_time": "05:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12920683",
+      "product_name": "[바이브리짓X슈퍼띵스] (26FW) 펄 트위드 베스트",
+      "brand_name": "바이브리짓",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 79900,
+      "sale_price": 79900,
+      "benefit_price": 79900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/83/06/92/12920683_2.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12920683",
+      "raw": {
+        "price_orig": "0",
+        "goodsNo": 12920683,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12920683",
+        "img_url": "https://image2.lotteimall.com/goods/83/06/92/12920683_2.jpg/dims/resizemc/280x280/optimize",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품10",
+            "eventCategory": "편성표",
+            "ga_prName": "[바이브리짓X슈퍼띵스] (26FW) 펄 트위드 베스트 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품10",
+            "eventLabel": "[바이브리짓X슈퍼띵스] (26FW) 펄 트위드 베스트 ",
+            "ga_prPs": "SC_2_4_10",
+            "ga_prPr": "79,900"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_10"
+          }
+        },
+        "name": "[바이브리짓X슈퍼띵스] (26FW) 펄 트위드 베스트 ",
+        "price_disc": "79,900",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_356990_0",
+      "start_time": "05:15",
+      "end_time": "06:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12906067",
+      "product_name": "[뉴트리코어] ○방송에서만[12박스] 뉴트리코어 관절엔 DEM 12박스(1박스:900mgX30정)",
+      "brand_name": "뉴트리코어",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 648000,
+      "sale_price": 648000,
+      "benefit_price": 648000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/67/60/90/12906067_13.jpg/dims/resizemc/640x360/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12906067",
+      "raw": {
+        "gaStrRefresh": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_새로고침",
+            "eventCategory": "편성표",
+            "ga_prName": "[뉴트리코어] ○방송에서만[12박스] 뉴트리코어 관절엔 DEM 12박스(1박스:900mgX30정) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_새로고침",
+            "eventLabel": "[뉴트리코어] ○방송에서만[12박스] 뉴트리코어 관절엔 DEM 12박스(1박스:900mgX30정) ",
+            "ga_prPs": "SC_2_5_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_1"
+          }
+        },
+        "gaStrSend": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_보내기",
+            "eventCategory": "편성표",
+            "ga_prName": "[뉴트리코어] ○방송에서만[12박스] 뉴트리코어 관절엔 DEM 12박스(1박스:900mgX30정) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_보내기",
+            "eventLabel": "[뉴트리코어] ○방송에서만[12박스] 뉴트리코어 관절엔 DEM 12박스(1박스:900mgX30정) ",
+            "ga_prPs": "SC_2_5_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_2"
+          }
+        },
+        "talkViewYn": "N",
+        "benefit5": "무료배송",
+        "hae_flag": "N",
+        "gaStrAlarm": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_방송알림",
+            "eventCategory": "편성표",
+            "ga_prName": "[뉴트리코어] ○방송에서만[12박스] 뉴트리코어 관절엔 DEM 12박스(1박스:900mgX30정) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_방송알림",
+            "eventLabel": "[뉴트리코어] ○방송에서만[12박스] 뉴트리코어 관절엔 DEM 12박스(1박스:900mgX30정) ",
+            "ga_prPs": "SC_2_2_5"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_5"
+          }
+        },
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로구매",
+            "eventCategory": "편성표",
+            "ga_prName": "[뉴트리코어] ○방송에서만[12박스] 뉴트리코어 관절엔 DEM 12박스(1박스:900mgX30정) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로구매",
+            "eventLabel": "[뉴트리코어] ○방송에서만[12박스] 뉴트리코어 관절엔 DEM 12박스(1박스:900mgX30정) ",
+            "ga_prPs": "SC_2_2_6"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_6"
+          }
+        },
+        "mmsg": "방송 중 구매가능",
+        "soldOutLabel": "Y",
+        "discount": 0,
+        "price_disc": "648,000",
+        "stime": "05:15",
+        "gaStrTimeLine": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_타임테이블",
+            "eventCategory": "편성표",
+            "ga_prName": "[뉴트리코어] ○방송에서만[12박스] 뉴트리코어 관절엔 DEM 12박스(1박스:900mgX30정) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_타임테이블",
+            "eventLabel": "[뉴트리코어] ○방송에서만[12박스] 뉴트리코어 관절엔 DEM 12박스(1박스:900mgX30정) ",
+            "ga_prPs": "SC_2_1_11"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_1_11"
+          }
+        },
+        "isInfoBd": false,
+        "gaStrDetail": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_더보기",
+            "eventCategory": "편성표",
+            "ga_prName": "더보기",
+            "eventType": "event",
+            "eventAction": "라이브TV_더보기",
+            "eventLabel": "더보기",
+            "ga_prPs": "SC_2_3_0"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_0"
+          }
+        },
+        "orderBtnStr": "바로구매",
+        "gaStrPlay": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_영상재생",
+            "eventCategory": "편성표",
+            "ga_prName": "[뉴트리코어] ○방송에서만[12박스] 뉴트리코어 관절엔 DEM 12박스(1박스:900mgX30정) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_영상재생",
+            "eventLabel": "[뉴트리코어] ○방송에서만[12박스] 뉴트리코어 관절엔 DEM 12박스(1박스:900mgX30정) ",
+            "ga_prPs": "SC_2_2_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_2"
+          }
+        },
+        "soo_flag": "N",
+        "bdPrgmId": "356990",
+        "brand": "뉴트리코어",
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12906067",
+        "goodsNo": 12906067,
+        "sdate": "2027-01-01",
+        "gaStrTalk": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡",
+            "eventCategory": "편성표",
+            "ga_prName": "[뉴트리코어] ○방송에서만[12박스] 뉴트리코어 관절엔 DEM 12박스(1박스:900mgX30정) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡",
+            "eventLabel": "[뉴트리코어] ○방송에서만[12박스] 뉴트리코어 관절엔 DEM 12박스(1박스:900mgX30정) ",
+            "ga_prPs": "SC_2_2_4"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_4"
+          }
+        },
+        "time_img_url": "https://image2.lotteimall.com/goods/67/60/90/12906067_1.jpg/dims/resizemc/280x280/optimize",
+        "orderCount": 852,
+        "gaStrList": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_편성상품",
+            "eventCategory": "편성표",
+            "ga_prName": "[뉴트리코어] ○방송에서만[12박스] 뉴트리코어 관절엔 DEM 12박스(1박스:900mgX30정) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_편성상품",
+            "eventLabel": "[뉴트리코어] ○방송에서만[12박스] 뉴트리코어 관절엔 DEM 12박스(1박스:900mgX30정) ",
+            "ga_prPs": "SC_2_2_3",
+            "ga_prPr": "648,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_3"
+          }
+        },
+        "alarmLinkAttr": "L_03_12906067",
+        "edate": "2027-01-01",
+        "soldOut": "Y",
+        "goodsType": "01",
+        "price_orig": "0",
+        "ja_flag": "N",
+        "img_url": "https://image2.lotteimall.com/goods/67/60/90/12906067_13.jpg/dims/resizemc/640x360/optimize",
+        "byrAgeLmtCd": "0",
+        "etime": "06:15",
+        "name": "[뉴트리코어] ○방송에서만[12박스] 뉴트리코어 관절엔 DEM 12박스(1박스:900mgX30정) ",
+        "idx": 10,
+        "benefit7": "무이자"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_356990_R1",
+      "start_time": "05:15",
+      "end_time": "06:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12906068",
+      "product_name": "[뉴트리코어] ○[6박스] 뉴트리코어 관절엔 DEM 6박스(1박스:900mgX30정)",
+      "brand_name": "뉴트리코어",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 429000,
+      "sale_price": 429000,
+      "benefit_price": 429000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/68/60/90/12906068_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12906068",
+      "raw": {
+        "goodsNo": 12906068,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12906068",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prName": "[뉴트리코어] ○[6박스] 뉴트리코어 관절엔 DEM 6박스(1박스:900mgX30정) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[뉴트리코어] ○[6박스] 뉴트리코어 관절엔 DEM 6박스(1박스:900mgX30정) ",
+            "ga_prPs": "SC_2_3_12",
+            "ga_prPr": "429,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_12"
+          }
+        },
+        "price_disc": "429,000",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "img_url": "https://image2.lotteimall.com/goods/68/60/90/12906068_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[뉴트리코어] ○[6박스] 뉴트리코어 관절엔 DEM 6박스(1박스:900mgX30정) "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_356995_0",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5005555474101",
+      "product_name": "[정관장] ■[방송에서만 12박스!] 홍삼진고 데일리스틱 12박스(10gx30포x12박스)+쇼핑백12장",
+      "brand_name": "정관장",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 498800,
+      "sale_price": 488800,
+      "benefit_price": 488800,
+      "discount_rate": 2,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/74/54/55/5005555474_13.jpg/dims/resizemc/640x360/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5005555474101",
+      "raw": {
+        "gaStrRefresh": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_새로고침",
+            "eventCategory": "편성표",
+            "ga_prName": "[정관장] ■[방송에서만 12박스!] 홍삼진고 데일리스틱 12박스(10gx30포x12박스)+쇼핑백12장 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_새로고침",
+            "eventLabel": "[정관장] ■[방송에서만 12박스!] 홍삼진고 데일리스틱 12박스(10gx30포x12박스)+쇼핑백12장 ",
+            "ga_prPs": "SC_2_5_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_1"
+          }
+        },
+        "gaStrSend": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_보내기",
+            "eventCategory": "편성표",
+            "ga_prName": "[정관장] ■[방송에서만 12박스!] 홍삼진고 데일리스틱 12박스(10gx30포x12박스)+쇼핑백12장 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_보내기",
+            "eventLabel": "[정관장] ■[방송에서만 12박스!] 홍삼진고 데일리스틱 12박스(10gx30포x12박스)+쇼핑백12장 ",
+            "ga_prPs": "SC_2_5_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_2"
+          }
+        },
+        "talkViewYn": "N",
+        "benefit5": "무료배송",
+        "hae_flag": "N",
+        "gaStrAlarm": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_방송알림",
+            "eventCategory": "편성표",
+            "ga_prName": "[정관장] ■[방송에서만 12박스!] 홍삼진고 데일리스틱 12박스(10gx30포x12박스)+쇼핑백12장 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_방송알림",
+            "eventLabel": "[정관장] ■[방송에서만 12박스!] 홍삼진고 데일리스틱 12박스(10gx30포x12박스)+쇼핑백12장 ",
+            "ga_prPs": "SC_2_2_5"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_5"
+          }
+        },
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로구매",
+            "eventCategory": "편성표",
+            "ga_prName": "[정관장] ■[방송에서만 12박스!] 홍삼진고 데일리스틱 12박스(10gx30포x12박스)+쇼핑백12장 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로구매",
+            "eventLabel": "[정관장] ■[방송에서만 12박스!] 홍삼진고 데일리스틱 12박스(10gx30포x12박스)+쇼핑백12장 ",
+            "ga_prPs": "SC_2_2_6"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_6"
+          }
+        },
+        "discount": 2,
+        "price_disc": "488,800",
+        "stime": "10:25",
+        "gaStrTimeLine": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_타임테이블",
+            "eventCategory": "편성표",
+            "ga_prName": "[정관장] ■[방송에서만 12박스!] 홍삼진고 데일리스틱 12박스(10gx30포x12박스)+쇼핑백12장 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_타임테이블",
+            "eventLabel": "[정관장] ■[방송에서만 12박스!] 홍삼진고 데일리스틱 12박스(10gx30포x12박스)+쇼핑백12장 ",
+            "ga_prPs": "SC_2_1_15"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_1_15"
+          }
+        },
+        "isInfoBd": false,
+        "gaStrDetail": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_더보기",
+            "eventCategory": "편성표",
+            "ga_prName": "더보기",
+            "eventType": "event",
+            "eventAction": "라이브TV_더보기",
+            "eventLabel": "더보기",
+            "ga_prPs": "SC_2_4_0"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_0"
+          }
+        },
+        "orderBtnStr": "바로구매",
+        "gaStrPlay": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_영상재생",
+            "eventCategory": "편성표",
+            "ga_prName": "[정관장] ■[방송에서만 12박스!] 홍삼진고 데일리스틱 12박스(10gx30포x12박스)+쇼핑백12장 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_영상재생",
+            "eventLabel": "[정관장] ■[방송에서만 12박스!] 홍삼진고 데일리스틱 12박스(10gx30포x12박스)+쇼핑백12장 ",
+            "ga_prPs": "SC_2_2_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_2"
+          }
+        },
+        "soo_flag": "N",
+        "bdPrgmId": "356995",
+        "brand": "정관장",
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5005555474101",
+        "goodsNo": 5005555474101,
+        "sdate": "2027-01-01",
+        "gaStrTalk": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡",
+            "eventCategory": "편성표",
+            "ga_prName": "[정관장] ■[방송에서만 12박스!] 홍삼진고 데일리스틱 12박스(10gx30포x12박스)+쇼핑백12장 ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡",
+            "eventLabel": "[정관장] ■[방송에서만 12박스!] 홍삼진고 데일리스틱 12박스(10gx30포x12박스)+쇼핑백12장 ",
+            "ga_prPs": "SC_2_2_4"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_4"
+          }
+        },
+        "time_img_url": "https://image2.lotteimall.com/goods/74/54/55/5005555474_1.jpg/dims/resizemc/280x280/optimize",
+        "orderCount": 0,
+        "gaStrList": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_편성상품",
+            "eventCategory": "편성표",
+            "ga_prName": "[정관장] ■[방송에서만 12박스!] 홍삼진고 데일리스틱 12박스(10gx30포x12박스)+쇼핑백12장 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_편성상품",
+            "eventLabel": "[정관장] ■[방송에서만 12박스!] 홍삼진고 데일리스틱 12박스(10gx30포x12박스)+쇼핑백12장 ",
+            "ga_prPs": "SC_2_2_3",
+            "ga_prPr": "488,800"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_3"
+          }
+        },
+        "alarmLinkAttr": "L_03_5005555474101",
+        "edate": "2027-01-01",
+        "soldOut": "N",
+        "goodsType": "00",
+        "price_orig": "498,800",
+        "ja_flag": "Y",
+        "img_url": "https://image2.lotteimall.com/goods/74/54/55/5005555474_13.jpg/dims/resizemc/640x360/optimize",
+        "byrAgeLmtCd": "0",
+        "etime": "11:35",
+        "name": "[정관장] ■[방송에서만 12박스!] 홍삼진고 데일리스틱 12박스(10gx30포x12박스)+쇼핑백12장 ",
+        "idx": 14,
+        "benefit7": "무이자"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_356995_R1",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5002151861101",
+      "product_name": "[정관장] ■[1박스] 홍삼진고 데일리스틱 1박스(10g x 30포x1박스)+쇼핑백1장",
+      "brand_name": "정관장",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 76000,
+      "sale_price": 76000,
+      "benefit_price": 76000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/61/18/15/5002151861_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5002151861101",
+      "raw": {
+        "goodsNo": 5002151861101,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5002151861101",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prName": "[정관장] ■[1박스] 홍삼진고 데일리스틱 1박스(10g x 30포x1박스)+쇼핑백1장 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[정관장] ■[1박스] 홍삼진고 데일리스틱 1박스(10g x 30포x1박스)+쇼핑백1장 ",
+            "ga_prPs": "SC_2_3_16",
+            "ga_prPr": "76,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_16"
+          }
+        },
+        "price_disc": "76,000",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "img_url": "https://image2.lotteimall.com/goods/61/18/15/5002151861_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[정관장] ■[1박스] 홍삼진고 데일리스틱 1박스(10g x 30포x1박스)+쇼핑백1장 "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_356995_R2",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12927293",
+      "product_name": "[정관장] ●[1박스] 홍삼진고 데일리스틱 (10g x 20포x1박스)",
+      "brand_name": "정관장",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 56000,
+      "sale_price": 56000,
+      "benefit_price": 56000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/93/72/92/12927293_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12927293",
+      "raw": {
+        "price_orig": "0",
+        "goodsNo": 12927293,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12927293",
+        "img_url": "https://image2.lotteimall.com/goods/93/72/92/12927293_1.jpg/dims/resizemc/280x280/optimize",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품17",
+            "eventCategory": "편성표",
+            "ga_prName": "[정관장] ●[1박스] 홍삼진고 데일리스틱 (10g x 20포x1박스) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품17",
+            "eventLabel": "[정관장] ●[1박스] 홍삼진고 데일리스틱 (10g x 20포x1박스) ",
+            "ga_prPs": "SC_2_4_17",
+            "ga_prPr": "56,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_17"
+          }
+        },
+        "name": "[정관장] ●[1박스] 홍삼진고 데일리스틱 (10g x 20포x1박스) ",
+        "price_disc": "56,000",
+        "soldOut": "N",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_356995_R3",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12764860",
+      "product_name": "[19병] 홍삼진고 (1병 : 100g)",
+      "brand_name": "정관장",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 380000,
+      "sale_price": 275000,
+      "benefit_price": 275000,
+      "discount_rate": 28,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/60/48/76/12764860_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12764860",
+      "raw": {
+        "price_orig": "380,000",
+        "goodsNo": 12764860,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12764860",
+        "img_url": "https://image2.lotteimall.com/goods/60/48/76/12764860_1.jpg/dims/resizemc/280x280/optimize",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품18",
+            "eventCategory": "편성표",
+            "ga_prName": "[19병] 홍삼진고 (1병 : 100g) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품18",
+            "eventLabel": "[19병] 홍삼진고 (1병 : 100g) ",
+            "ga_prPs": "SC_2_4_18",
+            "ga_prPr": "275,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_18"
+          }
+        },
+        "name": "[19병] 홍삼진고 (1병 : 100g) ",
+        "price_disc": "275,000",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_356995_R4",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12795067",
+      "product_name": "[정관장] ★[2병] 홍삼진고 (100g X 2병)",
+      "brand_name": "정관장",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 59800,
+      "sale_price": 44850,
+      "benefit_price": 44850,
+      "discount_rate": 25,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/67/50/79/12795067_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12795067",
+      "raw": {
+        "price_orig": "59,800",
+        "goodsNo": 12795067,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12795067",
+        "img_url": "https://image2.lotteimall.com/goods/67/50/79/12795067_1.jpg/dims/resizemc/280x280/optimize",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품19",
+            "eventCategory": "편성표",
+            "ga_prName": "[정관장] ★[2병] 홍삼진고 (100g X 2병) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품19",
+            "eventLabel": "[정관장] ★[2병] 홍삼진고 (100g X 2병) ",
+            "ga_prPs": "SC_2_4_19",
+            "ga_prPr": "44,850"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_19"
+          }
+        },
+        "name": "[정관장] ★[2병] 홍삼진고 (100g X 2병) ",
+        "price_disc": "44,850",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_356995_R5",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12891638",
+      "product_name": "[정관장] ●[비밀특가][2병] 홍삼진고 (100g X 2병)",
+      "brand_name": "정관장",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 59800,
+      "sale_price": 44850,
+      "benefit_price": 44850,
+      "discount_rate": 25,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/38/16/89/12891638_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12891638",
+      "raw": {
+        "price_orig": "59,800",
+        "goodsNo": 12891638,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12891638",
+        "img_url": "https://image2.lotteimall.com/goods/38/16/89/12891638_1.jpg/dims/resizemc/280x280/optimize",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품20",
+            "eventCategory": "편성표",
+            "ga_prName": "[정관장] ●[비밀특가][2병] 홍삼진고 (100g X 2병) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품20",
+            "eventLabel": "[정관장] ●[비밀특가][2병] 홍삼진고 (100g X 2병) ",
+            "ga_prPs": "SC_2_4_20",
+            "ga_prPr": "44,850"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_20"
+          }
+        },
+        "name": "[정관장] ●[비밀특가][2병] 홍삼진고 (100g X 2병) ",
+        "price_disc": "44,850",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_356995_R6",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12891639",
+      "product_name": "[정관장] ●[비밀특가][10병] 홍삼진고 (100g X 10병)",
+      "brand_name": "정관장",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 298800,
+      "sale_price": 214100,
+      "benefit_price": 214100,
+      "discount_rate": 28,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/39/16/89/12891639_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12891639",
+      "raw": {
+        "price_orig": "298,800",
+        "goodsNo": 12891639,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12891639",
+        "img_url": "https://image2.lotteimall.com/goods/39/16/89/12891639_1.jpg/dims/resizemc/280x280/optimize",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품21",
+            "eventCategory": "편성표",
+            "ga_prName": "[정관장] ●[비밀특가][10병] 홍삼진고 (100g X 10병) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품21",
+            "eventLabel": "[정관장] ●[비밀특가][10병] 홍삼진고 (100g X 10병) ",
+            "ga_prPs": "SC_2_4_21",
+            "ga_prPr": "214,100"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_21"
+          }
+        },
+        "name": "[정관장] ●[비밀특가][10병] 홍삼진고 (100g X 10병) ",
+        "price_disc": "214,100",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_356995_R7",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12795045",
+      "product_name": "[정관장] ★[10박스] 활기력 부스터 ((액상 20ml+정제 400mg)X14병X10박스))",
+      "brand_name": "정관장",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 398000,
+      "sale_price": 288500,
+      "benefit_price": 288500,
+      "discount_rate": 28,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/45/50/79/12795045_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12795045",
+      "raw": {
+        "price_orig": "398,000",
+        "goodsNo": 12795045,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12795045",
+        "img_url": "https://image2.lotteimall.com/goods/45/50/79/12795045_1.jpg/dims/resizemc/280x280/optimize",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품22",
+            "eventCategory": "편성표",
+            "ga_prName": "[정관장] ★[10박스] 활기력 부스터 ((액상 20ml+정제 400mg)X14병X10박스)) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품22",
+            "eventLabel": "[정관장] ★[10박스] 활기력 부스터 ((액상 20ml+정제 400mg)X14병X10박스)) ",
+            "ga_prPs": "SC_2_4_22",
+            "ga_prPr": "288,500"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_22"
+          }
+        },
+        "name": "[정관장] ★[10박스] 활기력 부스터 ((액상 20ml+정제 400mg)X14병X10박스)) ",
+        "price_disc": "288,500",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_356995_R8",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12819164",
+      "product_name": "[9박스] 홍삼천국 (40ml x 30포 x 9박스)",
+      "brand_name": "정관장",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 399000,
+      "sale_price": 289250,
+      "benefit_price": 289250,
+      "discount_rate": 28,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/64/91/81/12819164_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12819164",
+      "raw": {
+        "price_orig": "399,000",
+        "goodsNo": 12819164,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12819164",
+        "img_url": "https://image2.lotteimall.com/goods/64/91/81/12819164_1.jpg/dims/resizemc/280x280/optimize",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품23",
+            "eventCategory": "편성표",
+            "ga_prName": "[9박스] 홍삼천국 (40ml x 30포 x 9박스) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품23",
+            "eventLabel": "[9박스] 홍삼천국 (40ml x 30포 x 9박스) ",
+            "ga_prPs": "SC_2_4_23",
+            "ga_prPr": "289,250"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_23"
+          }
+        },
+        "name": "[9박스] 홍삼천국 (40ml x 30포 x 9박스) ",
+        "price_disc": "289,250",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_356995_R9",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12919578",
+      "product_name": "[정관장] ●[7박스] 화애락큐 토탈솔루션 7박스",
+      "brand_name": "정관장",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 390000,
+      "sale_price": 282500,
+      "benefit_price": 282500,
+      "discount_rate": 28,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/78/95/91/12919578_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12919578",
+      "raw": {
+        "price_orig": "390,000",
+        "goodsNo": 12919578,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12919578",
+        "img_url": "https://image2.lotteimall.com/goods/78/95/91/12919578_1.jpg/dims/resizemc/280x280/optimize",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품24",
+            "eventCategory": "편성표",
+            "ga_prName": "[정관장] ●[7박스] 화애락큐 토탈솔루션 7박스 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품24",
+            "eventLabel": "[정관장] ●[7박스] 화애락큐 토탈솔루션 7박스 ",
+            "ga_prPs": "SC_2_4_24",
+            "ga_prPr": "282,500"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_24"
+          }
+        },
+        "name": "[정관장] ●[7박스] 화애락큐 토탈솔루션 7박스 ",
+        "price_disc": "282,500",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_356995_R10",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12925118",
+      "product_name": "[정관장] ★비밀특가★ 홍삼정센스 10박스 (10ml x 30포 x 10박스)",
+      "brand_name": "정관장",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 428800,
+      "sale_price": 311600,
+      "benefit_price": 311600,
+      "discount_rate": 27,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/18/51/92/12925118_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12925118",
+      "raw": {
+        "price_orig": "428,800",
+        "goodsNo": 12925118,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12925118",
+        "img_url": "https://image2.lotteimall.com/goods/18/51/92/12925118_1.jpg/dims/resizemc/280x280/optimize",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품25",
+            "eventCategory": "편성표",
+            "ga_prName": "[정관장] ★비밀특가★ 홍삼정센스 10박스 (10ml x 30포 x 10박스) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품25",
+            "eventLabel": "[정관장] ★비밀특가★ 홍삼정센스 10박스 (10ml x 30포 x 10박스) ",
+            "ga_prPs": "SC_2_4_25",
+            "ga_prPr": "311,600"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_25"
+          }
+        },
+        "name": "[정관장] ★비밀특가★ 홍삼정센스 10박스 (10ml x 30포 x 10박스) ",
+        "price_disc": "311,600",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_356995_R11",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12886520",
+      "product_name": "[5+2박스]홍삼톤샷 5+2박스 + 쇼핑백 7장",
+      "brand_name": "정관장",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 455000,
+      "sale_price": 331250,
+      "benefit_price": 331250,
+      "discount_rate": 27,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/20/65/88/12886520_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12886520",
+      "raw": {
+        "price_orig": "455,000",
+        "goodsNo": 12886520,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12886520",
+        "img_url": "https://image2.lotteimall.com/goods/20/65/88/12886520_1.jpg/dims/resizemc/280x280/optimize",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께사면 좋은 상품26",
+            "eventCategory": "편성표",
+            "ga_prName": "[5+2박스]홍삼톤샷 5+2박스 + 쇼핑백 7장 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께사면 좋은 상품26",
+            "eventLabel": "[5+2박스]홍삼톤샷 5+2박스 + 쇼핑백 7장 ",
+            "ga_prPs": "SC_2_4_26",
+            "ga_prPr": "331,250"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_4_26"
+          }
+        },
+        "name": "[5+2박스]홍삼톤샷 5+2박스 + 쇼핑백 7장 ",
+        "price_disc": "331,250",
+        "soldOut": "N",
+        "goodsType": "00",
+        "orderBtnStr": "바로구매"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_356996_0",
+      "start_time": "11:35",
+      "end_time": "12:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5000191571101",
+      "product_name": "[이은영패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 4통+(방송에서만) 아이크림 본품 1통 더!",
+      "brand_name": "세르본",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 199000,
+      "sale_price": 199000,
+      "benefit_price": 199000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/71/15/19/5000191571_13.jpg/dims/resizemc/640x360/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5000191571101",
+      "raw": {
+        "gaStrRefresh": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_새로고침",
+            "eventCategory": "편성표",
+            "ga_prName": "[이은영패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 4통+(방송에서만) 아이크림 본품 1통 더!  ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_새로고침",
+            "eventLabel": "[이은영패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 4통+(방송에서만) 아이크림 본품 1통 더!  ",
+            "ga_prPs": "SC_2_5_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_1"
+          }
+        },
+        "gaStrSend": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_보내기",
+            "eventCategory": "편성표",
+            "ga_prName": "[이은영패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 4통+(방송에서만) 아이크림 본품 1통 더!  ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_보내기",
+            "eventLabel": "[이은영패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 4통+(방송에서만) 아이크림 본품 1통 더!  ",
+            "ga_prPs": "SC_2_5_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_2"
+          }
+        },
+        "talkViewYn": "N",
+        "benefit5": "무료배송",
+        "hae_flag": "N",
+        "gaStrAlarm": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_방송알림",
+            "eventCategory": "편성표",
+            "ga_prName": "[이은영패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 4통+(방송에서만) 아이크림 본품 1통 더!  ",
+            "eventType": "event",
+            "eventAction": "라이브TV_방송알림",
+            "eventLabel": "[이은영패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 4통+(방송에서만) 아이크림 본품 1통 더!  ",
+            "ga_prPs": "SC_2_2_5"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_5"
+          }
+        },
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로구매",
+            "eventCategory": "편성표",
+            "ga_prName": "[이은영패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 4통+(방송에서만) 아이크림 본품 1통 더!  ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로구매",
+            "eventLabel": "[이은영패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 4통+(방송에서만) 아이크림 본품 1통 더!  ",
+            "ga_prPs": "SC_2_2_6"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_6"
+          }
+        },
+        "mmsg": "방송 중 구매가능",
+        "soldOutLabel": "Y",
+        "discount": 0,
+        "price_disc": "199,000",
+        "stime": "11:35",
+        "gaStrTimeLine": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_타임테이블",
+            "eventCategory": "편성표",
+            "ga_prName": "[이은영패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 4통+(방송에서만) 아이크림 본품 1통 더!  ",
+            "eventType": "event",
+            "eventAction": "라이브TV_타임테이블",
+            "eventLabel": "[이은영패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 4통+(방송에서만) 아이크림 본품 1통 더!  ",
+            "ga_prPs": "SC_2_1_27"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_1_27"
+          }
+        },
+        "isInfoBd": false,
+        "gaStrDetail": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_더보기",
+            "eventCategory": "편성표",
+            "ga_prName": "더보기",
+            "eventType": "event",
+            "eventAction": "라이브TV_더보기",
+            "eventLabel": "더보기",
+            "ga_prPs": "SC_2_3_0"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_0"
+          }
+        },
+        "orderBtnStr": "바로구매",
+        "gaStrPlay": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_영상재생",
+            "eventCategory": "편성표",
+            "ga_prName": "[이은영패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 4통+(방송에서만) 아이크림 본품 1통 더!  ",
+            "eventType": "event",
+            "eventAction": "라이브TV_영상재생",
+            "eventLabel": "[이은영패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 4통+(방송에서만) 아이크림 본품 1통 더!  ",
+            "ga_prPs": "SC_2_2_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_2"
+          }
+        },
+        "soo_flag": "N",
+        "bdPrgmId": "356996",
+        "brand": "세르본",
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5000191571101",
+        "goodsNo": 5000191571101,
+        "sdate": "2027-01-01",
+        "gaStrTalk": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡",
+            "eventCategory": "편성표",
+            "ga_prName": "[이은영패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 4통+(방송에서만) 아이크림 본품 1통 더!  ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡",
+            "eventLabel": "[이은영패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 4통+(방송에서만) 아이크림 본품 1통 더!  ",
+            "ga_prPs": "SC_2_2_4"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_4"
+          }
+        },
+        "time_img_url": "https://image2.lotteimall.com/goods/71/15/19/5000191571_1.jpg/dims/resizemc/280x280/optimize",
+        "orderCount": 477,
+        "gaStrList": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_편성상품",
+            "eventCategory": "편성표",
+            "ga_prName": "[이은영패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 4통+(방송에서만) 아이크림 본품 1통 더!  ",
+            "eventType": "product",
+            "eventAction": "라이브TV_편성상품",
+            "eventLabel": "[이은영패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 4통+(방송에서만) 아이크림 본품 1통 더!  ",
+            "ga_prPs": "SC_2_2_3",
+            "ga_prPr": "199,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_3"
+          }
+        },
+        "alarmLinkAttr": "L_03_5000191571101",
+        "edate": "2027-01-01",
+        "soldOut": "Y",
+        "goodsType": "01",
+        "price_orig": "0",
+        "ja_flag": "Y",
+        "img_url": "https://image2.lotteimall.com/goods/71/15/19/5000191571_13.jpg/dims/resizemc/640x360/optimize",
+        "byrAgeLmtCd": "0",
+        "etime": "12:35",
+        "name": "[이은영패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 4통+(방송에서만) 아이크림 본품 1통 더!  ",
+        "idx": 26,
+        "benefit7": "무이자"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_356996_R1",
+      "start_time": "11:35",
+      "end_time": "12:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5000194677101",
+      "product_name": "[매니아패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 8통+(방송에서만) 아이크림 본품 2통 더!",
+      "brand_name": "세르본",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 368000,
+      "sale_price": 368000,
+      "benefit_price": 368000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/77/46/19/5000194677_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5000194677101",
+      "raw": {
+        "goodsNo": 5000194677101,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5000194677101",
+        "mmsg": "방송 중 구매가능",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prName": "[매니아패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 8통+(방송에서만) 아이크림 본품 2통 더!  ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[매니아패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 8통+(방송에서만) 아이크림 본품 2통 더!  ",
+            "ga_prPs": "SC_2_3_28",
+            "ga_prPr": "368,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_28"
+          }
+        },
+        "ignoreFlag": "Y",
+        "price_disc": "368,000",
+        "soldOut": "Y",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "mmsgTxt": "일시품절",
+        "img_url": "https://image2.lotteimall.com/goods/77/46/19/5000194677_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[매니아패키지]세르본 튜닝엑스 링클쉴드 아이크림 20g * 8통+(방송에서만) 아이크림 본품 2통 더!  "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_356996_R2",
+      "start_time": "11:35",
+      "end_time": "12:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "5000196136101",
+      "product_name": "[단품]세르본 튜닝엑스 링클쉴드 아이크림 20g * 1통",
+      "brand_name": "세르본",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 139000,
+      "sale_price": 139000,
+      "benefit_price": 139000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/36/61/19/5000196136_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=5000196136101",
+      "raw": {
+        "goodsNo": 5000196136101,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=5000196136101",
+        "mmsg": "방송 중 구매가능",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prName": "[단품]세르본 튜닝엑스 링클쉴드 아이크림 20g * 1통 ",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[단품]세르본 튜닝엑스 링클쉴드 아이크림 20g * 1통 ",
+            "ga_prPs": "SC_2_3_29",
+            "ga_prPr": "139,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_29"
+          }
+        },
+        "ignoreFlag": "Y",
+        "price_disc": "139,000",
+        "soldOut": "Y",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "mmsgTxt": "일시품절",
+        "img_url": "https://image2.lotteimall.com/goods/36/61/19/5000196136_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[단품]세르본 튜닝엑스 링클쉴드 아이크림 20g * 1통 "
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_357000_0",
+      "start_time": "16:35",
+      "end_time": "17:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12918730",
+      "product_name": "[폰타나 콘타리니] ★뜯지말고 지우세요★[이은영패키지]지우는 반전 72시간 립스테인*5개(리얼레드*2+로지핑크*2+방송중에만 랜덤*1) + (포토리뷰시) 캔버스백",
+      "brand_name": "폰타나 콘타리니",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/30/87/91/12918730_13.jpg/dims/resizemc/640x360/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12918730",
+      "raw": {
+        "gaStrRefresh": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_새로고침",
+            "eventCategory": "편성표",
+            "ga_prName": "[폰타나 콘타리니] ★뜯지말고 지우세요★[이은영패키지]지우는 반전 72시간 립스테인*5개(리얼레드*2+로지핑크*2+방송중에만 랜덤*1) + (포토리뷰시) 캔버스백",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_새로고침",
+            "eventLabel": "[폰타나 콘타리니] ★뜯지말고 지우세요★[이은영패키지]지우는 반전 72시간 립스테인*5개(리얼레드*2+로지핑크*2+방송중에만 랜덤*1) + (포토리뷰시) 캔버스백",
+            "ga_prPs": "SC_2_5_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_1"
+          }
+        },
+        "gaStrSend": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_보내기",
+            "eventCategory": "편성표",
+            "ga_prName": "[폰타나 콘타리니] ★뜯지말고 지우세요★[이은영패키지]지우는 반전 72시간 립스테인*5개(리얼레드*2+로지핑크*2+방송중에만 랜덤*1) + (포토리뷰시) 캔버스백",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_보내기",
+            "eventLabel": "[폰타나 콘타리니] ★뜯지말고 지우세요★[이은영패키지]지우는 반전 72시간 립스테인*5개(리얼레드*2+로지핑크*2+방송중에만 랜덤*1) + (포토리뷰시) 캔버스백",
+            "ga_prPs": "SC_2_5_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_2"
+          }
+        },
+        "talkViewYn": "N",
+        "benefit5": "무료배송",
+        "hae_flag": "N",
+        "gaStrAlarm": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_방송알림",
+            "eventCategory": "편성표",
+            "ga_prName": "[폰타나 콘타리니] ★뜯지말고 지우세요★[이은영패키지]지우는 반전 72시간 립스테인*5개(리얼레드*2+로지핑크*2+방송중에만 랜덤*1) + (포토리뷰시) 캔버스백",
+            "eventType": "event",
+            "eventAction": "라이브TV_방송알림",
+            "eventLabel": "[폰타나 콘타리니] ★뜯지말고 지우세요★[이은영패키지]지우는 반전 72시간 립스테인*5개(리얼레드*2+로지핑크*2+방송중에만 랜덤*1) + (포토리뷰시) 캔버스백",
+            "ga_prPs": "SC_2_2_5"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_5"
+          }
+        },
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로구매",
+            "eventCategory": "편성표",
+            "ga_prName": "[폰타나 콘타리니] ★뜯지말고 지우세요★[이은영패키지]지우는 반전 72시간 립스테인*5개(리얼레드*2+로지핑크*2+방송중에만 랜덤*1) + (포토리뷰시) 캔버스백",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로구매",
+            "eventLabel": "[폰타나 콘타리니] ★뜯지말고 지우세요★[이은영패키지]지우는 반전 72시간 립스테인*5개(리얼레드*2+로지핑크*2+방송중에만 랜덤*1) + (포토리뷰시) 캔버스백",
+            "ga_prPs": "SC_2_2_6"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_6"
+          }
+        },
+        "mmsg": "방송 중 구매가능",
+        "soldOutLabel": "Y",
+        "discount": 0,
+        "price_disc": "89,000",
+        "stime": "16:35",
+        "gaStrTimeLine": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_타임테이블",
+            "eventCategory": "편성표",
+            "ga_prName": "[폰타나 콘타리니] ★뜯지말고 지우세요★[이은영패키지]지우는 반전 72시간 립스테인*5개(리얼레드*2+로지핑크*2+방송중에만 랜덤*1) + (포토리뷰시) 캔버스백",
+            "eventType": "event",
+            "eventAction": "라이브TV_타임테이블",
+            "eventLabel": "[폰타나 콘타리니] ★뜯지말고 지우세요★[이은영패키지]지우는 반전 72시간 립스테인*5개(리얼레드*2+로지핑크*2+방송중에만 랜덤*1) + (포토리뷰시) 캔버스백",
+            "ga_prPs": "SC_2_1_30"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_1_30"
+          }
+        },
+        "isInfoBd": false,
+        "gaStrDetail": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_더보기",
+            "eventCategory": "편성표",
+            "ga_prName": "더보기",
+            "eventType": "event",
+            "eventAction": "라이브TV_더보기",
+            "eventLabel": "더보기",
+            "ga_prPs": "SC_2_3_0"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_0"
+          }
+        },
+        "orderBtnStr": "바로구매",
+        "gaStrPlay": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_영상재생",
+            "eventCategory": "편성표",
+            "ga_prName": "[폰타나 콘타리니] ★뜯지말고 지우세요★[이은영패키지]지우는 반전 72시간 립스테인*5개(리얼레드*2+로지핑크*2+방송중에만 랜덤*1) + (포토리뷰시) 캔버스백",
+            "eventType": "event",
+            "eventAction": "라이브TV_영상재생",
+            "eventLabel": "[폰타나 콘타리니] ★뜯지말고 지우세요★[이은영패키지]지우는 반전 72시간 립스테인*5개(리얼레드*2+로지핑크*2+방송중에만 랜덤*1) + (포토리뷰시) 캔버스백",
+            "ga_prPs": "SC_2_2_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_2"
+          }
+        },
+        "soo_flag": "N",
+        "bdPrgmId": "357000",
+        "brand": "폰타나 콘타리니",
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12918730",
+        "goodsNo": 12918730,
+        "sdate": "2027-01-01",
+        "gaStrTalk": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡",
+            "eventCategory": "편성표",
+            "ga_prName": "[폰타나 콘타리니] ★뜯지말고 지우세요★[이은영패키지]지우는 반전 72시간 립스테인*5개(리얼레드*2+로지핑크*2+방송중에만 랜덤*1) + (포토리뷰시) 캔버스백",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡",
+            "eventLabel": "[폰타나 콘타리니] ★뜯지말고 지우세요★[이은영패키지]지우는 반전 72시간 립스테인*5개(리얼레드*2+로지핑크*2+방송중에만 랜덤*1) + (포토리뷰시) 캔버스백",
+            "ga_prPs": "SC_2_2_4"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_4"
+          }
+        },
+        "time_img_url": "https://image2.lotteimall.com/goods/30/87/91/12918730_1.jpg/dims/resizemc/280x280/optimize",
+        "orderCount": 6045,
+        "gaStrList": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_편성상품",
+            "eventCategory": "편성표",
+            "ga_prName": "[폰타나 콘타리니] ★뜯지말고 지우세요★[이은영패키지]지우는 반전 72시간 립스테인*5개(리얼레드*2+로지핑크*2+방송중에만 랜덤*1) + (포토리뷰시) 캔버스백",
+            "eventType": "product",
+            "eventAction": "라이브TV_편성상품",
+            "eventLabel": "[폰타나 콘타리니] ★뜯지말고 지우세요★[이은영패키지]지우는 반전 72시간 립스테인*5개(리얼레드*2+로지핑크*2+방송중에만 랜덤*1) + (포토리뷰시) 캔버스백",
+            "ga_prPs": "SC_2_2_3",
+            "ga_prPr": "89,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_3"
+          }
+        },
+        "alarmLinkAttr": "L_03_12918730",
+        "edate": "2027-01-01",
+        "soldOut": "Y",
+        "goodsType": "01",
+        "price_orig": "0",
+        "ja_flag": "Y",
+        "img_url": "https://image2.lotteimall.com/goods/30/87/91/12918730_13.jpg/dims/resizemc/640x360/optimize",
+        "byrAgeLmtCd": "0",
+        "etime": "17:35",
+        "name": "[폰타나 콘타리니] ★뜯지말고 지우세요★[이은영패키지]지우는 반전 72시간 립스테인*5개(리얼레드*2+로지핑크*2+방송중에만 랜덤*1) + (포토리뷰시) 캔버스백",
+        "idx": 29,
+        "benefit7": "무이자"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_357000_R1",
+      "start_time": "16:35",
+      "end_time": "17:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12918724",
+      "product_name": "[폰타나 콘타리니] ★뜯지말고 지우세요★[반전패키지]지우는 반전 72시간 립스테인*9개(리얼레드*3+로지핑크*3+방송중에만 랜덤*3) + (포토리뷰시) 캔버스백",
+      "brand_name": "폰타나 콘타리니",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 149000,
+      "sale_price": 149000,
+      "benefit_price": 149000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/24/87/91/12918724_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12918724",
+      "raw": {
+        "goodsNo": 12918724,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12918724",
+        "mmsg": "방송 중 구매가능",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prName": "[폰타나 콘타리니] ★뜯지말고 지우세요★[반전패키지]지우는 반전 72시간 립스테인*9개(리얼레드*3+로지핑크*3+방송중에만 랜덤*3) + (포토리뷰시) 캔버스백",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[폰타나 콘타리니] ★뜯지말고 지우세요★[반전패키지]지우는 반전 72시간 립스테인*9개(리얼레드*3+로지핑크*3+방송중에만 랜덤*3) + (포토리뷰시) 캔버스백",
+            "ga_prPs": "SC_2_3_31",
+            "ga_prPr": "149,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_31"
+          }
+        },
+        "ignoreFlag": "Y",
+        "price_disc": "149,000",
+        "soldOut": "Y",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "mmsgTxt": "일시품절",
+        "img_url": "https://image2.lotteimall.com/goods/24/87/91/12918724_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[폰타나 콘타리니] ★뜯지말고 지우세요★[반전패키지]지우는 반전 72시간 립스테인*9개(리얼레드*3+로지핑크*3+방송중에만 랜덤*3) + (포토리뷰시) 캔버스백"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_357000_R2",
+      "start_time": "16:35",
+      "end_time": "17:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12920022",
+      "product_name": "[단품] 폰타나 콘타리니 립스테인 (로지핑크)",
+      "brand_name": "폰타나 콘타리니",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 58000,
+      "sale_price": 58000,
+      "benefit_price": 58000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/22/00/92/12920022_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12920022",
+      "raw": {
+        "goodsNo": 12920022,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12920022",
+        "mmsg": "방송 중 구매가능",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prName": "[단품] 폰타나 콘타리니 립스테인 (로지핑크)",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[단품] 폰타나 콘타리니 립스테인 (로지핑크)",
+            "ga_prPs": "SC_2_3_32",
+            "ga_prPr": "58,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_32"
+          }
+        },
+        "ignoreFlag": "Y",
+        "price_disc": "58,000",
+        "soldOut": "Y",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "mmsgTxt": "일시품절",
+        "img_url": "https://image2.lotteimall.com/goods/22/00/92/12920022_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[단품] 폰타나 콘타리니 립스테인 (로지핑크)"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_357000_R3",
+      "start_time": "16:35",
+      "end_time": "17:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12920021",
+      "product_name": "[단품] 폰타나 콘타리니 립스테인 (리얼레드)",
+      "brand_name": "폰타나 콘타리니",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 58000,
+      "sale_price": 58000,
+      "benefit_price": 58000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/21/00/92/12920021_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12920021",
+      "raw": {
+        "goodsNo": 12920021,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12920021",
+        "mmsg": "방송 중 구매가능",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prName": "[단품] 폰타나 콘타리니 립스테인 (리얼레드)",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[단품] 폰타나 콘타리니 립스테인 (리얼레드)",
+            "ga_prPs": "SC_2_3_33",
+            "ga_prPr": "58,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_33"
+          }
+        },
+        "ignoreFlag": "Y",
+        "price_disc": "58,000",
+        "soldOut": "Y",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "mmsgTxt": "일시품절",
+        "img_url": "https://image2.lotteimall.com/goods/21/00/92/12920021_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[단품] 폰타나 콘타리니 립스테인 (리얼레드)"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_357000_R4",
+      "start_time": "16:35",
+      "end_time": "17:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12920027",
+      "product_name": "[단품] 폰타나 캔버스백",
+      "brand_name": "폰타나 콘타리니",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 49000,
+      "sale_price": 49000,
+      "benefit_price": 49000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/27/00/92/12920027_1.jpg/dims/resizemc/280x280/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12920027",
+      "raw": {
+        "goodsNo": 12920027,
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12920027",
+        "mmsg": "방송 중 구매가능",
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_함께 방송하는 상품",
+            "eventCategory": "편성표",
+            "ga_prName": "[단품] 폰타나 캔버스백",
+            "eventType": "product",
+            "eventAction": "라이브TV_함께 방송하는 상품",
+            "eventLabel": "[단품] 폰타나 캔버스백",
+            "ga_prPs": "SC_2_3_34",
+            "ga_prPr": "49,000"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_3_34"
+          }
+        },
+        "ignoreFlag": "Y",
+        "price_disc": "49,000",
+        "soldOut": "Y",
+        "goodsType": "01",
+        "orderBtnStr": "바로구매",
+        "price_orig": "0",
+        "mmsgTxt": "일시품절",
+        "img_url": "https://image2.lotteimall.com/goods/27/00/92/12920027_1.jpg/dims/resizemc/280x280/optimize",
+        "byrAgeLmtCd": "0",
+        "name": "[단품] 폰타나 캔버스백"
+      }
+    },
+    {
+      "broadcast_id": "LOTTE_20270101_357008_0",
+      "start_time": "23:50",
+      "end_time": "01:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "12902026",
+      "product_name": "[사만사타바사] 시에나 양가죽 인트레치아토 숄더백 (+스카프, 미러참장식)",
+      "brand_name": "사만사타바사",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 158000,
+      "sale_price": 134300,
+      "benefit_price": 134300,
+      "discount_rate": 15,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자"
+      ],
+      "thumbnail_url": "https://image2.lotteimall.com/goods/26/20/90/12902026_13.jpg/dims/resizemc/640x360/optimize",
+      "product_url": "https://www.lotteimall.com/goods/viewGoodsDetail.lotte?goods_no=12902026",
+      "raw": {
+        "gaStrRefresh": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_새로고침",
+            "eventCategory": "편성표",
+            "ga_prName": "[사만사타바사] 시에나 양가죽 인트레치아토 숄더백 (+스카프, 미러참장식) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_새로고침",
+            "eventLabel": "[사만사타바사] 시에나 양가죽 인트레치아토 숄더백 (+스카프, 미러참장식) ",
+            "ga_prPs": "SC_2_5_1"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_1"
+          }
+        },
+        "gaStrSend": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡_보내기",
+            "eventCategory": "편성표",
+            "ga_prName": "[사만사타바사] 시에나 양가죽 인트레치아토 숄더백 (+스카프, 미러참장식) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡_보내기",
+            "eventLabel": "[사만사타바사] 시에나 양가죽 인트레치아토 숄더백 (+스카프, 미러참장식) ",
+            "ga_prPs": "SC_2_5_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_5_2"
+          }
+        },
+        "talkViewYn": "N",
+        "benefit5": "무료배송",
+        "hae_flag": "N",
+        "gaStrAlarm": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_방송알림",
+            "eventCategory": "편성표",
+            "ga_prName": "[사만사타바사] 시에나 양가죽 인트레치아토 숄더백 (+스카프, 미러참장식) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_방송알림",
+            "eventLabel": "[사만사타바사] 시에나 양가죽 인트레치아토 숄더백 (+스카프, 미러참장식) ",
+            "ga_prPs": "SC_2_2_5"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_5"
+          }
+        },
+        "gaStrProduct": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로구매",
+            "eventCategory": "편성표",
+            "ga_prName": "[사만사타바사] 시에나 양가죽 인트레치아토 숄더백 (+스카프, 미러참장식) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로구매",
+            "eventLabel": "[사만사타바사] 시에나 양가죽 인트레치아토 숄더백 (+스카프, 미러참장식) ",
+            "ga_prPs": "SC_2_2_6"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_6"
+          }
+        },
+        "discount": 15,
+        "price_disc": "134,300",
+        "stime": "23:50",
+        "gaStrTimeLine": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_타임테이블",
+            "eventCategory": "편성표",
+            "ga_prName": "[사만사타바사] 시에나 양가죽 인트레치아토 숄더백 (+스카프, 미러참장식) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_타임테이블",
+            "eventLabel": "[사만사타바사] 시에나 양가죽 인트레치아토 숄더백 (+스카프, 미러참장식) ",
+            "ga_prPs": "SC_2_1_35"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_1_35"
+          }
+        },
+        "isInfoBd": false,
+        "orderBtnStr": "바로구매",
+        "gaStrPlay": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_영상재생",
+            "eventCategory": "편성표",
+            "ga_prName": "[사만사타바사] 시에나 양가죽 인트레치아토 숄더백 (+스카프, 미러참장식) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_영상재생",
+            "eventLabel": "[사만사타바사] 시에나 양가죽 인트레치아토 숄더백 (+스카프, 미러참장식) ",
+            "ga_prPs": "SC_2_2_2"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_2"
+          }
+        },
+        "soo_flag": "N",
+        "bdPrgmId": "357008",
+        "brand": "사만사타바사",
+        "linkInfo": "/goods/viewGoodsDetail.lotte?goods_no=12902026",
+        "goodsNo": 12902026,
+        "sdate": "2027-01-01",
+        "gaStrTalk": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_바로TV톡",
+            "eventCategory": "편성표",
+            "ga_prName": "[사만사타바사] 시에나 양가죽 인트레치아토 숄더백 (+스카프, 미러참장식) ",
+            "eventType": "event",
+            "eventAction": "라이브TV_바로TV톡",
+            "eventLabel": "[사만사타바사] 시에나 양가죽 인트레치아토 숄더백 (+스카프, 미러참장식) ",
+            "ga_prPs": "SC_2_2_4"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_4"
+          }
+        },
+        "time_img_url": "https://image2.lotteimall.com/goods/26/20/90/12902026_1.jpg/dims/resizemc/280x280/optimize",
+        "orderCount": 31787,
+        "gaStrList": {
+          "ga": {
+            "ga_prList": "편성표_라이브TV_편성상품",
+            "eventCategory": "편성표",
+            "ga_prName": "[사만사타바사] 시에나 양가죽 인트레치아토 숄더백 (+스카프, 미러참장식) ",
+            "eventType": "product",
+            "eventAction": "라이브TV_편성상품",
+            "eventLabel": "[사만사타바사] 시에나 양가죽 인트레치아토 숄더백 (+스카프, 미러참장식) ",
+            "ga_prPs": "SC_2_2_3",
+            "ga_prPr": "134,300"
+          },
+          "webLog": {
+            "webLogName": "llog",
+            "webLogValue": "SC_2_2_3"
+          }
+        },
+        "alarmLinkAttr": "L_03_12902026",
+        "edate": "2027-01-02",
+        "soldOut": "N",
+        "goodsType": "00",
+        "price_orig": "158,000",
+        "ja_flag": "N",
+        "img_url": "https://image2.lotteimall.com/goods/26/20/90/12902026_13.jpg/dims/resizemc/640x360/optimize",
+        "byrAgeLmtCd": "0",
+        "etime": "01:00",
+        "name": "[사만사타바사] 시에나 양가죽 인트레치아토 숄더백 (+스카프, 미러참장식) ",
+        "idx": 34,
+        "benefit7": "무이자"
+      }
+    }
+  ],
+  "adapter_version": "1.2.0",
+  "crawled_at": "2026-12-25T13:24:10.496+09:00",
+  "completeness": "preview",
+  "total_items": 33
+}

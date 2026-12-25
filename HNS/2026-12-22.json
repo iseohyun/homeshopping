@@ -650,6 +650,37 @@
       }
     },
     {
+      "broadcast_id": "HNS_20261222_0715_7_1",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89120906",
+      "product_name": "[최신상] 컬러딥 메이크업이레이져 민트+핑크로즈에디션 매니아구성 (토트백+틴트1개)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 129900,
+      "sale_price": 129900,
+      "benefit_price": 129900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/906/89120906_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89120906",
+      "raw": {
+        "startTime": "07:15",
+        "endTime": "08:15",
+        "slotLabel": "컬러딥클렌징티슈",
+        "goodsCode": "89120906",
+        "title": "[최신상] 컬러딥 메이크업이레이져 민트+핑크로즈에디션 매니아구성 (토트백+틴트1개)",
+        "salePrice": 129900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/906/89120906_g.jpg"
+      }
+    },
+    {
       "broadcast_id": "HNS_20261222_0815_8_0",
       "start_time": "08:15",
       "end_time": "09:25",
@@ -1115,7 +1146,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261222_1240_12_1",
+      "broadcast_id": "HNS_20261222_1240_12_0",
       "start_time": "12:40",
       "end_time": "13:30",
       "program_name": "",
@@ -1124,7 +1155,7 @@
       "product_name": "델라고 IH오일마스터 28cm 프라이팬",
       "brand_name": null,
       "category": null,
-      "is_representative": false,
+      "is_representative": true,
       "is_consultation": false,
       "normal_price": 69000,
       "sale_price": 69000,
@@ -1134,7 +1165,7 @@
       "benefit_tags": [
         "5%적립"
       ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/530/85840530_g.jpg",
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/530/85840530_wide.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85840530",
       "raw": {
         "startTime": "12:40",
@@ -1146,11 +1177,11 @@
         "benefitMatches": [
           "5%적립"
         ],
-        "imgSrc": "//image.hnsmall.com/images/goods/530/85840530_g.jpg"
+        "imgSrc": "//image.hnsmall.com/images/goods/530/85840530_wide.jpg"
       }
     },
     {
-      "broadcast_id": "HNS_20261222_1240_12_2",
+      "broadcast_id": "HNS_20261222_1240_12_1",
       "start_time": "12:40",
       "end_time": "13:30",
       "program_name": "",
@@ -1185,7 +1216,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261222_1240_12_3",
+      "broadcast_id": "HNS_20261222_1240_12_2",
       "start_time": "12:40",
       "end_time": "13:30",
       "program_name": "",
@@ -1220,7 +1251,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261222_1240_12_4",
+      "broadcast_id": "HNS_20261222_1240_12_3",
       "start_time": "12:40",
       "end_time": "13:30",
       "program_name": "",
@@ -1484,6 +1515,68 @@
       }
     },
     {
+      "broadcast_id": "HNS_20261222_1840_19_1",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "84701313",
+      "product_name": "[칼만] 통3중 IH겸용 저압냄비 6L (냄비/뚜껑/스텐찜망)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 109000,
+      "sale_price": 109000,
+      "benefit_price": 109000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/313/84701313_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=84701313",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "칼만저압냄비",
+        "goodsCode": "84701313",
+        "title": "[칼만] 통3중 IH겸용 저압냄비 6L (냄비/뚜껑/스텐찜망)",
+        "salePrice": 109000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/313/84701313_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261222_1840_19_2",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "84700730",
+      "product_name": "[칼만] 통3중 IH겸용 저압냄비 4L (냄비/뚜껑/스텐찜망)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/730/84700730_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=84700730",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "칼만저압냄비",
+        "goodsCode": "84700730",
+        "title": "[칼만] 통3중 IH겸용 저압냄비 4L (냄비/뚜껑/스텐찜망)",
+        "salePrice": 89000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/730/84700730_g.jpg"
+      }
+    },
+    {
       "broadcast_id": "HNS_20261222_1935_20_0",
       "start_time": "19:35",
       "end_time": "20:45",
@@ -1720,9 +1813,9 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 149000,
-      "sale_price": 149000,
-      "benefit_price": 149000,
+      "normal_price": 159000,
+      "sale_price": 159000,
+      "benefit_price": 159000,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [],
@@ -1734,7 +1827,7 @@
         "slotLabel": "제이에스티나(은목걸이+은귀걸이+은팔찌+패션시계)",
         "goodsCode": "80795212",
         "title": "[제이에스티나] 듀블랑 귀걸이",
-        "salePrice": 149000,
+        "salePrice": 159000,
         "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/212/80795212_g.jpg"
       }
@@ -1751,9 +1844,9 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 159000,
-      "sale_price": 159000,
-      "benefit_price": 159000,
+      "normal_price": 169000,
+      "sale_price": 169000,
+      "benefit_price": 169000,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [],
@@ -1765,7 +1858,7 @@
         "slotLabel": "제이에스티나(은목걸이+은귀걸이+은팔찌+패션시계)",
         "goodsCode": "80795207",
         "title": "[제이에스티나] 듀블랑 미오엘로 목걸이",
-        "salePrice": 159000,
+        "salePrice": 169000,
         "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/207/80795207_g.jpg"
       }
@@ -1822,9 +1915,7 @@
       "benefit_price": 249000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/879/88318879_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88318879",
       "raw": {
@@ -1834,9 +1925,7 @@
         "goodsCode": "88318879",
         "title": "[제이에스티나] 테니스 팔찌(화이트/로즈골드)",
         "salePrice": 249000,
-        "benefitMatches": [
-          "5%적립"
-        ],
+        "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/879/88318879_g.jpg"
       }
     },
@@ -1904,282 +1993,6 @@
           "5%적립"
         ],
         "imgSrc": "//image.hnsmall.com/images/goods/728/13749728_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261222_2355_24_2",
-      "start_time": "23:55",
-      "end_time": "01:00",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "14001591",
-      "product_name": "[대천김] 재래 도시락김 총 54봉",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 23900,
-      "sale_price": 23900,
-      "benefit_price": 23900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/591/14001591_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=14001591",
-      "raw": {
-        "startTime": "23:55",
-        "endTime": "01:00",
-        "slotLabel": "대천김조미김",
-        "goodsCode": "14001591",
-        "title": "[대천김] 재래 도시락김 총 54봉",
-        "salePrice": 23900,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/591/14001591_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261222_2355_24_3",
-      "start_time": "23:55",
-      "end_time": "01:00",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "15955200",
-      "product_name": "[대천김] 재래김 전장 총 10봉",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 18500,
-      "sale_price": 18500,
-      "benefit_price": 18500,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/200/15955200_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=15955200",
-      "raw": {
-        "startTime": "23:55",
-        "endTime": "01:00",
-        "slotLabel": "대천김조미김",
-        "goodsCode": "15955200",
-        "title": "[대천김] 재래김 전장 총 10봉",
-        "salePrice": 18500,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/200/15955200_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261222_2355_24_4",
-      "start_time": "23:55",
-      "end_time": "01:00",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "15955251",
-      "product_name": "[대천김] 살짝구운김 전장 총 10봉",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 17900,
-      "sale_price": 17900,
-      "benefit_price": 17900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/251/15955251_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=15955251",
-      "raw": {
-        "startTime": "23:55",
-        "endTime": "01:00",
-        "slotLabel": "대천김조미김",
-        "goodsCode": "15955251",
-        "title": "[대천김] 살짝구운김 전장 총 10봉",
-        "salePrice": 17900,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/251/15955251_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261222_2355_24_5",
-      "start_time": "23:55",
-      "end_time": "01:00",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "44191937",
-      "product_name": "[대천김] 재래 도시락김 총 128봉",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 46900,
-      "sale_price": 46900,
-      "benefit_price": 46900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/937/44191937_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=44191937",
-      "raw": {
-        "startTime": "23:55",
-        "endTime": "01:00",
-        "slotLabel": "대천김조미김",
-        "goodsCode": "44191937",
-        "title": "[대천김] 재래 도시락김 총 128봉",
-        "salePrice": 46900,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/937/44191937_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261222_2355_24_6",
-      "start_time": "23:55",
-      "end_time": "01:00",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "49859559",
-      "product_name": "[대천김] 파래 도시락김 총 128봉",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 46900,
-      "sale_price": 46900,
-      "benefit_price": 46900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/559/49859559_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=49859559",
-      "raw": {
-        "startTime": "23:55",
-        "endTime": "01:00",
-        "slotLabel": "대천김조미김",
-        "goodsCode": "49859559",
-        "title": "[대천김] 파래 도시락김 총 128봉",
-        "salePrice": 46900,
-        "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/559/49859559_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261222_2355_24_7",
-      "start_time": "23:55",
-      "end_time": "01:00",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "67087821",
-      "product_name": "[대천 곱창김] 도시락김 총 96봉",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 56900,
-      "sale_price": 56900,
-      "benefit_price": 56900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/821/67087821_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=67087821",
-      "raw": {
-        "startTime": "23:55",
-        "endTime": "01:00",
-        "slotLabel": "대천김조미김",
-        "goodsCode": "67087821",
-        "title": "[대천 곱창김] 도시락김 총 96봉",
-        "salePrice": 56900,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/821/67087821_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261222_2355_24_8",
-      "start_time": "23:55",
-      "end_time": "01:00",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "46832999",
-      "product_name": "[대천김] 재래 도시락김 총 128봉",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 46900,
-      "sale_price": 46900,
-      "benefit_price": 46900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/999/46832999_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=46832999",
-      "raw": {
-        "startTime": "23:55",
-        "endTime": "01:00",
-        "slotLabel": "대천김조미김",
-        "goodsCode": "46832999",
-        "title": "[대천김] 재래 도시락김 총 128봉",
-        "salePrice": 46900,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/999/46832999_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261222_2355_24_9",
-      "start_time": "23:55",
-      "end_time": "01:00",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "46833046",
-      "product_name": "[대천김] 재래 도시락김 총 54봉",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 23900,
-      "sale_price": 23900,
-      "benefit_price": 23900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/046/46833046_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=46833046",
-      "raw": {
-        "startTime": "23:55",
-        "endTime": "01:00",
-        "slotLabel": "대천김조미김",
-        "goodsCode": "46833046",
-        "title": "[대천김] 재래 도시락김 총 54봉",
-        "salePrice": 23900,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/046/46833046_g.jpg"
       }
     },
     {
@@ -2493,6 +2306,41 @@
       }
     },
     {
+      "broadcast_id": "HNS_20261222_2355_24_2",
+      "start_time": "23:55",
+      "end_time": "01:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "14001591",
+      "product_name": "[대천김] 재래 도시락김 총 54봉",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 23900,
+      "sale_price": 23900,
+      "benefit_price": 23900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/591/14001591_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=14001591",
+      "raw": {
+        "startTime": "23:55",
+        "endTime": "01:00",
+        "slotLabel": "대천김조미김",
+        "goodsCode": "14001591",
+        "title": "[대천김] 재래 도시락김 총 54봉",
+        "salePrice": 23900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/591/14001591_g.jpg"
+      }
+    },
+    {
       "broadcast_id": "HNS_20261222_2355_24_20",
       "start_time": "23:55",
       "end_time": "01:00",
@@ -2588,9 +2436,251 @@
         ],
         "imgSrc": "//image.hnsmall.com/images/goods/245/15955245_g.jpg"
       }
+    },
+    {
+      "broadcast_id": "HNS_20261222_2355_24_3",
+      "start_time": "23:55",
+      "end_time": "01:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "15955200",
+      "product_name": "[대천김] 재래김 전장 총 10봉",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 18500,
+      "sale_price": 18500,
+      "benefit_price": 18500,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/200/15955200_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=15955200",
+      "raw": {
+        "startTime": "23:55",
+        "endTime": "01:00",
+        "slotLabel": "대천김조미김",
+        "goodsCode": "15955200",
+        "title": "[대천김] 재래김 전장 총 10봉",
+        "salePrice": 18500,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/200/15955200_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261222_2355_24_4",
+      "start_time": "23:55",
+      "end_time": "01:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "15955251",
+      "product_name": "[대천김] 살짝구운김 전장 총 10봉",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 17900,
+      "sale_price": 17900,
+      "benefit_price": 17900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/251/15955251_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=15955251",
+      "raw": {
+        "startTime": "23:55",
+        "endTime": "01:00",
+        "slotLabel": "대천김조미김",
+        "goodsCode": "15955251",
+        "title": "[대천김] 살짝구운김 전장 총 10봉",
+        "salePrice": 17900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/251/15955251_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261222_2355_24_5",
+      "start_time": "23:55",
+      "end_time": "01:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "44191937",
+      "product_name": "[대천김] 재래 도시락김 총 128봉",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 46900,
+      "sale_price": 46900,
+      "benefit_price": 46900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/937/44191937_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=44191937",
+      "raw": {
+        "startTime": "23:55",
+        "endTime": "01:00",
+        "slotLabel": "대천김조미김",
+        "goodsCode": "44191937",
+        "title": "[대천김] 재래 도시락김 총 128봉",
+        "salePrice": 46900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/937/44191937_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261222_2355_24_6",
+      "start_time": "23:55",
+      "end_time": "01:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "49859559",
+      "product_name": "[대천김] 파래 도시락김 총 128봉",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 46900,
+      "sale_price": 46900,
+      "benefit_price": 46900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/559/49859559_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=49859559",
+      "raw": {
+        "startTime": "23:55",
+        "endTime": "01:00",
+        "slotLabel": "대천김조미김",
+        "goodsCode": "49859559",
+        "title": "[대천김] 파래 도시락김 총 128봉",
+        "salePrice": 46900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/559/49859559_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261222_2355_24_7",
+      "start_time": "23:55",
+      "end_time": "01:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "67087821",
+      "product_name": "[대천 곱창김] 도시락김 총 96봉",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 56900,
+      "sale_price": 56900,
+      "benefit_price": 56900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/821/67087821_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=67087821",
+      "raw": {
+        "startTime": "23:55",
+        "endTime": "01:00",
+        "slotLabel": "대천김조미김",
+        "goodsCode": "67087821",
+        "title": "[대천 곱창김] 도시락김 총 96봉",
+        "salePrice": 56900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/821/67087821_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261222_2355_24_8",
+      "start_time": "23:55",
+      "end_time": "01:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "46832999",
+      "product_name": "[대천김] 재래 도시락김 총 128봉",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 46900,
+      "sale_price": 46900,
+      "benefit_price": 46900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/999/46832999_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=46832999",
+      "raw": {
+        "startTime": "23:55",
+        "endTime": "01:00",
+        "slotLabel": "대천김조미김",
+        "goodsCode": "46832999",
+        "title": "[대천김] 재래 도시락김 총 128봉",
+        "salePrice": 46900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/999/46832999_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261222_2355_24_9",
+      "start_time": "23:55",
+      "end_time": "01:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "46833046",
+      "product_name": "[대천김] 재래 도시락김 총 54봉",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 23900,
+      "sale_price": 23900,
+      "benefit_price": 23900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/046/46833046_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=46833046",
+      "raw": {
+        "startTime": "23:55",
+        "endTime": "01:00",
+        "slotLabel": "대천김조미김",
+        "goodsCode": "46833046",
+        "title": "[대천김] 재래 도시락김 총 54봉",
+        "salePrice": 23900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/046/46833046_g.jpg"
+      }
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-19T06:18:09.608+09:00",
-  "total_items": 80
+  "crawled_at": "2026-12-24T20:52:11.527+09:00",
+  "completeness": "final",
+  "total_items": 83
 }

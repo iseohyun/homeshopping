@@ -3,8 +3,70 @@
   "channel_name": "홈앤쇼핑",
   "broadcast_date": "2026-12-25",
   "source_url": "https://www.hnsmall.com/display/tvschedule-list?categoryCode=60000059&areaCode=8005369&broadDay=20261225",
-  "total_broadcasts": 26,
+  "total_broadcasts": 27,
   "items": [
+    {
+      "broadcast_id": "HNS_20261225__13_0",
+      "start_time": "",
+      "end_time": "",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "87896199",
+      "product_name": "[앱10%할인] 맥스클리닉 더블트러플 오일폼 (오일폼x9 + 바디워시1+파우치10매 + 무료체험2메)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 119800,
+      "sale_price": 119800,
+      "benefit_price": 119800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/199/87896199_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87896199",
+      "raw": {
+        "startTime": "",
+        "endTime": "",
+        "slotLabel": "맥스클리닉클렌징폼",
+        "goodsCode": "87896199",
+        "title": "[앱10%할인] 맥스클리닉 더블트러플 오일폼 (오일폼x9 + 바디워시1+파우치10매 + 무료체험2메)",
+        "salePrice": 119800,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/199/87896199_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225__13_1",
+      "start_time": "",
+      "end_time": "",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "81856649",
+      "product_name": "[맥스클리닉/5병] 더블트러플 바이옴 오일폼 110g 5개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89800,
+      "sale_price": 89800,
+      "benefit_price": 89800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/649/81856649_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=81856649",
+      "raw": {
+        "startTime": "",
+        "endTime": "",
+        "slotLabel": "맥스클리닉클렌징폼",
+        "goodsCode": "81856649",
+        "title": "[맥스클리닉/5병] 더블트러플 바이옴 오일폼 110g 5개",
+        "salePrice": 89800,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/649/81856649_g.jpg"
+      }
+    },
     {
       "broadcast_id": "HNS_20261225_0100_0_0",
       "start_time": "01:00",
@@ -495,9 +557,9 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225__6_0",
-      "start_time": "",
-      "end_time": "",
+      "broadcast_id": "HNS_20261225_0500_6_0",
+      "start_time": "05:00",
+      "end_time": "06:00",
       "program_name": "",
       "broadcaster": null,
       "product_id": "86091912",
@@ -517,8 +579,8 @@
       "thumbnail_url": "https://image.hnsmall.com/images/goods/912/86091912_wide.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86091912",
       "raw": {
-        "startTime": "",
-        "endTime": "",
+        "startTime": "05:00",
+        "endTime": "06:00",
         "slotLabel": "라디에스헤어에센스",
         "goodsCode": "86091912",
         "title": "[라디에스] 퍼펙트 컬&볼륨 헤어에센스 크림 100ml x 8개 완벽더블패키지",
@@ -530,9 +592,9 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225__6_1",
-      "start_time": "",
-      "end_time": "",
+      "broadcast_id": "HNS_20261225_0500_6_1",
+      "start_time": "05:00",
+      "end_time": "06:00",
       "program_name": "",
       "broadcaster": null,
       "product_id": "86091915",
@@ -552,8 +614,8 @@
       "thumbnail_url": "https://image.hnsmall.com/images/goods/915/86091915_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86091915",
       "raw": {
-        "startTime": "",
-        "endTime": "",
+        "startTime": "05:00",
+        "endTime": "06:00",
         "slotLabel": "라디에스헤어에센스",
         "goodsCode": "86091915",
         "title": "[라디에스] 퍼펙트 컬&볼륨 헤어에센스 크림 100ml x 4개 기본패키지",
@@ -1251,282 +1313,6 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1510_16_2",
-      "start_time": "15:10",
-      "end_time": "16:00",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "68497042",
-      "product_name": "NEW 퍼실 딥클린 디스크 라벤더 캡슐 5팩",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 81800,
-      "sale_price": 81800,
-      "benefit_price": 81800,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/042/68497042_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=68497042",
-      "raw": {
-        "startTime": "15:10",
-        "endTime": "16:00",
-        "slotLabel": "퍼실세탁세제",
-        "goodsCode": "68497042",
-        "title": "NEW 퍼실 딥클린 디스크 라벤더 캡슐 5팩",
-        "salePrice": 81800,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/042/68497042_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1510_16_3",
-      "start_time": "15:10",
-      "end_time": "16:00",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "48028161",
-      "product_name": "NEW 퍼실 딥클린 디스크 컬러/라벤더/실내건조 캡슐세제4팩+300ml2개",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 69800,
-      "sale_price": 69800,
-      "benefit_price": 69800,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/161/48028161_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=48028161",
-      "raw": {
-        "startTime": "15:10",
-        "endTime": "16:00",
-        "slotLabel": "퍼실세탁세제",
-        "goodsCode": "48028161",
-        "title": "NEW 퍼실 딥클린 디스크 컬러/라벤더/실내건조 캡슐세제4팩+300ml2개",
-        "salePrice": 69800,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/161/48028161_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1510_16_4",
-      "start_time": "15:10",
-      "end_time": "16:00",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "77536050",
-      "product_name": "퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 2통 + 1.8L 6팩 (일반&드럼 겸용)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 87800,
-      "sale_price": 87800,
-      "benefit_price": 87800,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/050/77536050_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=77536050",
-      "raw": {
-        "startTime": "15:10",
-        "endTime": "16:00",
-        "slotLabel": "퍼실세탁세제",
-        "goodsCode": "77536050",
-        "title": "퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 2통 + 1.8L 6팩 (일반&드럼 겸용)",
-        "salePrice": 87800,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/050/77536050_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1510_16_5",
-      "start_time": "15:10",
-      "end_time": "16:00",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "77536216",
-      "product_name": "퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 5통 + 1.8L 2팩 (일반&드럼 겸용)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 97800,
-      "sale_price": 97800,
-      "benefit_price": 97800,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/216/77536216_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=77536216",
-      "raw": {
-        "startTime": "15:10",
-        "endTime": "16:00",
-        "slotLabel": "퍼실세탁세제",
-        "goodsCode": "77536216",
-        "title": "퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 5통 + 1.8L 2팩 (일반&드럼 겸용)",
-        "salePrice": 97800,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/216/77536216_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1510_16_6",
-      "start_time": "15:10",
-      "end_time": "16:00",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "68497634",
-      "product_name": "NEW 퍼실 딥클린 디스크 컬러 플러스 캡슐 5팩",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 82900,
-      "sale_price": 82900,
-      "benefit_price": 82900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/634/68497634_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=68497634",
-      "raw": {
-        "startTime": "15:10",
-        "endTime": "16:00",
-        "slotLabel": "퍼실세탁세제",
-        "goodsCode": "68497634",
-        "title": "NEW 퍼실 딥클린 디스크 컬러 플러스 캡슐 5팩",
-        "salePrice": 82900,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/634/68497634_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1510_16_7",
-      "start_time": "15:10",
-      "end_time": "16:00",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "78734988",
-      "product_name": "퍼실 엑스퍼트 삶음파워 맥스 2.5L 4통 + 1.8L 4팩 (일반&드럼 겸용)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 99800,
-      "sale_price": 99800,
-      "benefit_price": 99800,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/988/78734988_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=78734988",
-      "raw": {
-        "startTime": "15:10",
-        "endTime": "16:00",
-        "slotLabel": "퍼실세탁세제",
-        "goodsCode": "78734988",
-        "title": "퍼실 엑스퍼트 삶음파워 맥스 2.5L 4통 + 1.8L 4팩 (일반&드럼 겸용)",
-        "salePrice": 99800,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/988/78734988_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1510_16_8",
-      "start_time": "15:10",
-      "end_time": "16:00",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "78932302",
-      "product_name": "[특가]퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 4통 + 1.8L 4팩 (일반&드럼 겸용)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 79840,
-      "sale_price": 79840,
-      "benefit_price": 79840,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/302/78932302_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=78932302",
-      "raw": {
-        "startTime": "15:10",
-        "endTime": "16:00",
-        "slotLabel": "퍼실세탁세제",
-        "goodsCode": "78932302",
-        "title": "[특가]퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 4통 + 1.8L 4팩 (일반&드럼 겸용)",
-        "salePrice": 79840,
-        "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/302/78932302_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1510_16_9",
-      "start_time": "15:10",
-      "end_time": "16:00",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "47837363",
-      "product_name": "NEW 퍼실 딥클린 디스크 컬러/라벤더/실내건조 캡슐세제4팩+버넬1개",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 72800,
-      "sale_price": 72800,
-      "benefit_price": 72800,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/363/47837363_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=47837363",
-      "raw": {
-        "startTime": "15:10",
-        "endTime": "16:00",
-        "slotLabel": "퍼실세탁세제",
-        "goodsCode": "47837363",
-        "title": "NEW 퍼실 딥클린 디스크 컬러/라벤더/실내건조 캡슐세제4팩+버넬1개",
-        "salePrice": 72800,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/363/47837363_g.jpg"
-      }
-    },
-    {
       "broadcast_id": "HNS_20261225_1510_16_10",
       "start_time": "15:10",
       "end_time": "16:00",
@@ -1873,6 +1659,41 @@
       }
     },
     {
+      "broadcast_id": "HNS_20261225_1510_16_2",
+      "start_time": "15:10",
+      "end_time": "16:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "68497042",
+      "product_name": "NEW 퍼실 딥클린 디스크 라벤더 캡슐 5팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 81800,
+      "sale_price": 81800,
+      "benefit_price": 81800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/042/68497042_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=68497042",
+      "raw": {
+        "startTime": "15:10",
+        "endTime": "16:00",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "68497042",
+        "title": "NEW 퍼실 딥클린 디스크 라벤더 캡슐 5팩",
+        "salePrice": 81800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/042/68497042_g.jpg"
+      }
+    },
+    {
       "broadcast_id": "HNS_20261225_1510_16_20",
       "start_time": "15:10",
       "end_time": "16:00",
@@ -2181,6 +2002,247 @@
         "salePrice": 17500,
         "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/808/73936808_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_1510_16_3",
+      "start_time": "15:10",
+      "end_time": "16:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "48028161",
+      "product_name": "NEW 퍼실 딥클린 디스크 컬러/라벤더/실내건조 캡슐세제4팩+300ml2개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 69800,
+      "sale_price": 69800,
+      "benefit_price": 69800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/161/48028161_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=48028161",
+      "raw": {
+        "startTime": "15:10",
+        "endTime": "16:00",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "48028161",
+        "title": "NEW 퍼실 딥클린 디스크 컬러/라벤더/실내건조 캡슐세제4팩+300ml2개",
+        "salePrice": 69800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/161/48028161_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_1510_16_4",
+      "start_time": "15:10",
+      "end_time": "16:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "77536050",
+      "product_name": "퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 2통 + 1.8L 6팩 (일반&드럼 겸용)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 87800,
+      "sale_price": 87800,
+      "benefit_price": 87800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/050/77536050_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=77536050",
+      "raw": {
+        "startTime": "15:10",
+        "endTime": "16:00",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "77536050",
+        "title": "퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 2통 + 1.8L 6팩 (일반&드럼 겸용)",
+        "salePrice": 87800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/050/77536050_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_1510_16_5",
+      "start_time": "15:10",
+      "end_time": "16:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "77536216",
+      "product_name": "퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 5통 + 1.8L 2팩 (일반&드럼 겸용)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 97800,
+      "sale_price": 97800,
+      "benefit_price": 97800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/216/77536216_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=77536216",
+      "raw": {
+        "startTime": "15:10",
+        "endTime": "16:00",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "77536216",
+        "title": "퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 5통 + 1.8L 2팩 (일반&드럼 겸용)",
+        "salePrice": 97800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/216/77536216_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_1510_16_6",
+      "start_time": "15:10",
+      "end_time": "16:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "68497634",
+      "product_name": "NEW 퍼실 딥클린 디스크 컬러 플러스 캡슐 5팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 82900,
+      "sale_price": 82900,
+      "benefit_price": 82900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/634/68497634_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=68497634",
+      "raw": {
+        "startTime": "15:10",
+        "endTime": "16:00",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "68497634",
+        "title": "NEW 퍼실 딥클린 디스크 컬러 플러스 캡슐 5팩",
+        "salePrice": 82900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/634/68497634_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_1510_16_7",
+      "start_time": "15:10",
+      "end_time": "16:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "78734988",
+      "product_name": "퍼실 엑스퍼트 삶음파워 맥스 2.5L 4통 + 1.8L 4팩 (일반&드럼 겸용)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 99800,
+      "sale_price": 99800,
+      "benefit_price": 99800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/988/78734988_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=78734988",
+      "raw": {
+        "startTime": "15:10",
+        "endTime": "16:00",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "78734988",
+        "title": "퍼실 엑스퍼트 삶음파워 맥스 2.5L 4통 + 1.8L 4팩 (일반&드럼 겸용)",
+        "salePrice": 99800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/988/78734988_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_1510_16_8",
+      "start_time": "15:10",
+      "end_time": "16:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "78932302",
+      "product_name": "[특가]퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 4통 + 1.8L 4팩 (일반&드럼 겸용)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 79840,
+      "sale_price": 79840,
+      "benefit_price": 79840,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/302/78932302_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=78932302",
+      "raw": {
+        "startTime": "15:10",
+        "endTime": "16:00",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "78932302",
+        "title": "[특가]퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 4통 + 1.8L 4팩 (일반&드럼 겸용)",
+        "salePrice": 79840,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/302/78932302_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_1510_16_9",
+      "start_time": "15:10",
+      "end_time": "16:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "47837363",
+      "product_name": "NEW 퍼실 딥클린 디스크 컬러/라벤더/실내건조 캡슐세제4팩+버넬1개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 72800,
+      "sale_price": 72800,
+      "benefit_price": 72800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/363/47837363_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=47837363",
+      "raw": {
+        "startTime": "15:10",
+        "endTime": "16:00",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "47837363",
+        "title": "NEW 퍼실 딥클린 디스크 컬러/라벤더/실내건조 캡슐세제4팩+버넬1개",
+        "salePrice": 72800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/363/47837363_g.jpg"
       }
     },
     {
@@ -2716,6 +2778,7 @@
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-25T05:29:55.486+09:00",
-  "total_items": 83
+  "crawled_at": "2026-12-25T13:23:57.526+09:00",
+  "completeness": "partial",
+  "total_items": 85
 }

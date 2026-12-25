@@ -36,7 +36,7 @@
         "pgmNm": "파워몬에어클라이머",
         "brdctOrd": "1",
         "goods": {
-          "sysDate": "2026-12-25 05:30:33",
+          "sysDate": "2026-12-25 13:23:47",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -139,7 +139,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-25 05:30:33",
+          "sysDate": "2026-12-25 13:23:47",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -242,7 +242,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-25 05:30:33",
+          "sysDate": "2026-12-25 13:23:47",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -345,7 +345,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-25 05:30:33",
+          "sysDate": "2026-12-25 13:23:47",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -448,7 +448,7 @@
         "pgmNm": "아이붐자동회전롤팬",
         "brdctOrd": "1",
         "goods": {
-          "sysDate": "2026-12-25 05:30:33",
+          "sysDate": "2026-12-25 13:23:47",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -551,7 +551,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-25 05:30:33",
+          "sysDate": "2026-12-25 13:23:47",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -625,6 +625,7 @@
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-25T05:30:59.970+09:00",
+  "crawled_at": "2026-12-25T13:24:13.566+09:00",
+  "completeness": "preview",
   "total_items": 6
 }

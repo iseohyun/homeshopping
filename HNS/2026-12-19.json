@@ -3,8 +3,70 @@
   "channel_name": "홈앤쇼핑",
   "broadcast_date": "2026-12-19",
   "source_url": "https://www.hnsmall.com/display/tvschedule-list?categoryCode=60000059&areaCode=8005369&broadDay=20261219",
-  "total_broadcasts": 25,
+  "total_broadcasts": 26,
   "items": [
+    {
+      "broadcast_id": "HNS_20261219__4_0",
+      "start_time": "",
+      "end_time": "",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "87311530",
+      "product_name": "[NEW/기본/2세트] NEW 스와니브 EGF 풀기초 로얄퍼플에디션 기본구성(4종x2세트+골드앰플4개+쇼핑백1개)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 59900,
+      "sale_price": 59900,
+      "benefit_price": 59900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/530/87311530_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87311530",
+      "raw": {
+        "startTime": "",
+        "endTime": "",
+        "slotLabel": "스와니브기초세트",
+        "goodsCode": "87311530",
+        "title": "[NEW/기본/2세트] NEW 스와니브 EGF 풀기초 로얄퍼플에디션 기본구성(4종x2세트+골드앰플4개+쇼핑백1개)",
+        "salePrice": 59900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/530/87311530_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261219__4_1",
+      "start_time": "",
+      "end_time": "",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "87311528",
+      "product_name": "[NEW/더블/4세트] NEW 스와니브 EGF 풀기초 로얄퍼플에디션 더블구성(4종x4세트+골드앰플8개+쇼핑백2개)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 109800,
+      "sale_price": 109800,
+      "benefit_price": 109800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/528/87311528_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87311528",
+      "raw": {
+        "startTime": "",
+        "endTime": "",
+        "slotLabel": "스와니브기초세트",
+        "goodsCode": "87311528",
+        "title": "[NEW/더블/4세트] NEW 스와니브 EGF 풀기초 로얄퍼플에디션 더블구성(4종x4세트+골드앰플8개+쇼핑백2개)",
+        "salePrice": 109800,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/528/87311528_g.jpg"
+      }
+    },
     {
       "broadcast_id": "HNS_20261219_0100_0_0",
       "start_time": "01:00",
@@ -92,9 +154,7 @@
       "benefit_price": 249000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/879/88318879_wide.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88318879",
       "raw": {
@@ -104,9 +164,7 @@
         "goodsCode": "88318879",
         "title": "[제이에스티나] 테니스 팔찌(화이트/로즈골드)",
         "salePrice": 249000,
-        "benefitMatches": [
-          "5%적립"
-        ],
+        "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/879/88318879_wide.jpg"
       }
     },
@@ -379,9 +437,9 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261219__4_0",
-      "start_time": "",
-      "end_time": "",
+      "broadcast_id": "HNS_20261219_0445_4_0",
+      "start_time": "04:45",
+      "end_time": "06:00",
       "program_name": "",
       "broadcaster": null,
       "product_id": "87311530",
@@ -399,8 +457,8 @@
       "thumbnail_url": "https://image.hnsmall.com/images/goods/530/87311530_wide.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87311530",
       "raw": {
-        "startTime": "",
-        "endTime": "",
+        "startTime": "04:45",
+        "endTime": "06:00",
         "slotLabel": "스와니브기초세트",
         "goodsCode": "87311530",
         "title": "[NEW/기본/2세트] NEW 스와니브 EGF 풀기초 로얄퍼플에디션 기본구성(4종x2세트+골드앰플4개+쇼핑백1개)",
@@ -410,9 +468,9 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261219__4_1",
-      "start_time": "",
-      "end_time": "",
+      "broadcast_id": "HNS_20261219_0445_4_1",
+      "start_time": "04:45",
+      "end_time": "06:00",
       "program_name": "",
       "broadcaster": null,
       "product_id": "87311528",
@@ -430,8 +488,8 @@
       "thumbnail_url": "https://image.hnsmall.com/images/goods/528/87311528_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87311528",
       "raw": {
-        "startTime": "",
-        "endTime": "",
+        "startTime": "04:45",
+        "endTime": "06:00",
         "slotLabel": "스와니브기초세트",
         "goodsCode": "87311528",
         "title": "[NEW/더블/4세트] NEW 스와니브 EGF 풀기초 로얄퍼플에디션 더블구성(4종x4세트+골드앰플8개+쇼핑백2개)",
@@ -1333,9 +1391,7 @@
       "benefit_price": 69900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/284/88368284_wide.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88368284",
       "raw": {
@@ -1345,9 +1401,7 @@
         "goodsCode": "88368284",
         "title": "[뷰티피플/초특가구성] 촉촉 볼륨 오브제 립스틱 5종 + 니트백 1종(블루밍에디션)",
         "salePrice": 69900,
-        "benefitMatches": [
-          "5%적립"
-        ],
+        "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/284/88368284_wide.jpg"
       }
     },
@@ -1966,6 +2020,7 @@
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-19T05:11:14.218+09:00",
-  "total_items": 61
+  "crawled_at": "2026-12-24T20:50:33.409+09:00",
+  "completeness": "final",
+  "total_items": 63
 }

@@ -1,82 +1,89 @@
 {
-  "updated_at": "2026-12-25T05:31:05.187+09:00",
+  "updated_at": "2026-12-25T13:24:16.583+09:00",
   "records": {
     "CJ:2026-12-19": {
       "channel_code": "CJ",
       "channel_name": "CJ온스타일",
       "broadcast_date": "2026-12-19",
       "status": "ok",
-      "scanned_at": "2026-12-19T05:11:11.256+09:00",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:50:06.168+09:00",
       "adapter_version": "1.0.0",
       "total_broadcasts": 21,
-      "total_items": 267,
-      "duration_ms": 146
+      "total_items": 274,
+      "duration_ms": 621
     },
     "HMALL:2026-12-19": {
       "channel_code": "HMALL",
       "channel_name": "현대홈쇼핑",
       "broadcast_date": "2026-12-19",
       "status": "ok",
-      "scanned_at": "2026-12-19T05:11:11.816+09:00",
-      "adapter_version": "1.1.0",
-      "total_broadcasts": 57,
-      "total_items": 64,
-      "duration_ms": 555
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:50:18.577+09:00",
+      "adapter_version": "1.2.0",
+      "total_broadcasts": 58,
+      "total_items": 713,
+      "duration_ms": 9607
     },
     "GS:2026-12-19": {
       "channel_code": "GS",
       "channel_name": "GS샵",
       "broadcast_date": "2026-12-19",
       "status": "ok",
-      "scanned_at": "2026-12-19T05:11:13.354+09:00",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:50:23.719+09:00",
       "adapter_version": "1.1.0",
-      "total_broadcasts": 57,
-      "total_items": 239,
-      "duration_ms": 1510
+      "total_broadcasts": 56,
+      "total_items": 242,
+      "duration_ms": 2319
     },
     "LOTTE:2026-12-19": {
       "channel_code": "LOTTE",
       "channel_name": "롯데홈쇼핑",
       "broadcast_date": "2026-12-19",
       "status": "ok",
-      "scanned_at": "2026-12-19T05:11:13.542+09:00",
-      "adapter_version": "1.1.0",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:50:27.234+09:00",
+      "adapter_version": "1.2.0",
       "total_broadcasts": 27,
       "total_items": 246,
-      "duration_ms": 184
+      "duration_ms": 690
     },
     "NS:2026-12-19": {
       "channel_code": "NS",
       "channel_name": "NS홈쇼핑",
       "broadcast_date": "2026-12-19",
       "status": "ok",
-      "scanned_at": "2026-12-19T05:11:13.676+09:00",
-      "adapter_version": "1.0.0",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:50:30.272+09:00",
+      "adapter_version": "1.1.0",
       "total_broadcasts": 22,
-      "total_items": 22,
-      "duration_ms": 127
+      "total_items": 96,
+      "duration_ms": 254
     },
     "HNS:2026-12-19": {
       "channel_code": "HNS",
       "channel_name": "홈앤쇼핑",
       "broadcast_date": "2026-12-19",
       "status": "ok",
-      "scanned_at": "2026-12-19T05:11:14.218+09:00",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:50:33.409+09:00",
       "adapter_version": "1.1.0",
-      "total_broadcasts": 25,
-      "total_items": 61,
-      "duration_ms": 537
+      "total_broadcasts": 26,
+      "total_items": 63,
+      "duration_ms": 406
     },
     "GONGYOUNG:2026-12-19": {
       "channel_code": "GONGYOUNG",
       "channel_name": "공영홈쇼핑",
       "broadcast_date": "2026-12-19",
       "status": "ok",
-      "scanned_at": "2026-12-19T05:11:14.385+09:00",
-      "adapter_version": "1.0.0",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:50:36.383+09:00",
+      "adapter_version": "1.1.0",
       "total_broadcasts": 23,
       "total_items": 70,
-      "duration_ms": 166
+      "duration_ms": 171
     },
     "CJ:2026-12-18": {
       "channel_code": "CJ",
@@ -8058,231 +8065,252 @@
       "channel_name": "CJ온스타일",
       "broadcast_date": "2026-12-20",
       "status": "ok",
-      "scanned_at": "2026-12-19T06:16:50.009+09:00",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:50:42.464+09:00",
       "adapter_version": "1.0.0",
       "total_broadcasts": 26,
-      "total_items": 160,
-      "duration_ms": 132
+      "total_items": 174,
+      "duration_ms": 489
     },
     "HMALL:2026-12-20": {
       "channel_code": "HMALL",
       "channel_name": "현대홈쇼핑",
       "broadcast_date": "2026-12-20",
       "status": "ok",
-      "scanned_at": "2026-12-19T06:16:53.948+09:00",
-      "adapter_version": "1.1.0",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:50:54.924+09:00",
+      "adapter_version": "1.2.0",
       "total_broadcasts": 64,
-      "total_items": 68,
-      "duration_ms": 559
+      "total_items": 725,
+      "duration_ms": 9583
     },
     "GS:2026-12-20": {
       "channel_code": "GS",
       "channel_name": "GS샵",
       "broadcast_date": "2026-12-20",
       "status": "ok",
-      "scanned_at": "2026-12-19T06:16:58.318+09:00",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:50:59.077+09:00",
       "adapter_version": "1.1.0",
-      "total_broadcasts": 54,
-      "total_items": 185,
-      "duration_ms": 1135
+      "total_broadcasts": 52,
+      "total_items": 188,
+      "duration_ms": 1361
     },
     "LOTTE:2026-12-20": {
       "channel_code": "LOTTE",
       "channel_name": "롯데홈쇼핑",
       "broadcast_date": "2026-12-20",
       "status": "ok",
-      "scanned_at": "2026-12-19T06:17:02.045+09:00",
-      "adapter_version": "1.1.0",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:51:02.429+09:00",
+      "adapter_version": "1.2.0",
       "total_broadcasts": 28,
       "total_items": 251,
-      "duration_ms": 485
+      "duration_ms": 634
     },
     "NS:2026-12-20": {
       "channel_code": "NS",
       "channel_name": "NS홈쇼핑",
       "broadcast_date": "2026-12-20",
       "status": "ok",
-      "scanned_at": "2026-12-19T06:17:05.543+09:00",
-      "adapter_version": "1.0.0",
-      "total_broadcasts": 23,
-      "total_items": 23,
-      "duration_ms": 278
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:51:05.587+09:00",
+      "adapter_version": "1.1.0",
+      "total_broadcasts": 24,
+      "total_items": 169,
+      "duration_ms": 288
     },
     "HNS:2026-12-20": {
       "channel_code": "HNS",
       "channel_name": "홈앤쇼핑",
       "broadcast_date": "2026-12-20",
       "status": "ok",
-      "scanned_at": "2026-12-19T06:17:09.199+09:00",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:51:08.799+09:00",
       "adapter_version": "1.1.0",
       "total_broadcasts": 22,
       "total_items": 73,
-      "duration_ms": 439
+      "duration_ms": 395
     },
     "GONGYOUNG:2026-12-20": {
       "channel_code": "GONGYOUNG",
       "channel_name": "공영홈쇼핑",
       "broadcast_date": "2026-12-20",
       "status": "ok",
-      "scanned_at": "2026-12-19T06:17:12.541+09:00",
-      "adapter_version": "1.0.0",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:51:11.804+09:00",
+      "adapter_version": "1.1.0",
       "total_broadcasts": 25,
       "total_items": 54,
-      "duration_ms": 114
+      "duration_ms": 299
     },
     "CJ:2026-12-21": {
       "channel_code": "CJ",
       "channel_name": "CJ온스타일",
       "broadcast_date": "2026-12-21",
       "status": "ok",
-      "scanned_at": "2026-12-19T06:17:18.812+09:00",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:51:17.468+09:00",
       "adapter_version": "1.0.0",
       "total_broadcasts": 25,
-      "total_items": 144,
-      "duration_ms": 201
+      "total_items": 145,
+      "duration_ms": 198
     },
     "HMALL:2026-12-21": {
       "channel_code": "HMALL",
       "channel_name": "현대홈쇼핑",
       "broadcast_date": "2026-12-21",
       "status": "ok",
-      "scanned_at": "2026-12-19T06:17:22.605+09:00",
-      "adapter_version": "1.1.0",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:51:24.593+09:00",
+      "adapter_version": "1.2.0",
       "total_broadcasts": 66,
-      "total_items": 79,
-      "duration_ms": 601
+      "total_items": 743,
+      "duration_ms": 4378
     },
     "GS:2026-12-21": {
       "channel_code": "GS",
       "channel_name": "GS샵",
       "broadcast_date": "2026-12-21",
       "status": "ok",
-      "scanned_at": "2026-12-19T06:17:27.134+09:00",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:51:28.796+09:00",
       "adapter_version": "1.1.0",
       "total_broadcasts": 57,
-      "total_items": 165,
-      "duration_ms": 1337
+      "total_items": 175,
+      "duration_ms": 1438
     },
     "LOTTE:2026-12-21": {
       "channel_code": "LOTTE",
       "channel_name": "롯데홈쇼핑",
       "broadcast_date": "2026-12-21",
       "status": "ok",
-      "scanned_at": "2026-12-19T06:17:31.189+09:00",
-      "adapter_version": "1.1.0",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:51:32.152+09:00",
+      "adapter_version": "1.2.0",
       "total_broadcasts": 28,
-      "total_items": 308,
-      "duration_ms": 653
+      "total_items": 341,
+      "duration_ms": 635
     },
     "NS:2026-12-21": {
       "channel_code": "NS",
       "channel_name": "NS홈쇼핑",
       "broadcast_date": "2026-12-21",
       "status": "ok",
-      "scanned_at": "2026-12-19T06:17:34.706+09:00",
-      "adapter_version": "1.0.0",
-      "total_broadcasts": 26,
-      "total_items": 26,
-      "duration_ms": 222
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:51:35.077+09:00",
+      "adapter_version": "1.1.0",
+      "total_broadcasts": 27,
+      "total_items": 108,
+      "duration_ms": 177
     },
     "HNS:2026-12-21": {
       "channel_code": "HNS",
       "channel_name": "홈앤쇼핑",
       "broadcast_date": "2026-12-21",
       "status": "ok",
-      "scanned_at": "2026-12-19T06:17:38.600+09:00",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:51:38.199+09:00",
       "adapter_version": "1.1.0",
       "total_broadcasts": 25,
       "total_items": 61,
-      "duration_ms": 475
+      "duration_ms": 395
     },
     "GONGYOUNG:2026-12-21": {
       "channel_code": "GONGYOUNG",
       "channel_name": "공영홈쇼핑",
       "broadcast_date": "2026-12-21",
       "status": "ok",
-      "scanned_at": "2026-12-19T06:17:42.167+09:00",
-      "adapter_version": "1.0.0",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:51:41.279+09:00",
+      "adapter_version": "1.1.0",
       "total_broadcasts": 26,
-      "total_items": 53,
-      "duration_ms": 151
+      "total_items": 54,
+      "duration_ms": 354
     },
     "CJ:2026-12-22": {
       "channel_code": "CJ",
       "channel_name": "CJ온스타일",
       "broadcast_date": "2026-12-22",
       "status": "ok",
-      "scanned_at": "2026-12-19T06:17:49.304+09:00",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:51:47.025+09:00",
       "adapter_version": "1.0.0",
-      "total_broadcasts": 20,
-      "total_items": 180,
-      "duration_ms": 616
+      "total_broadcasts": 24,
+      "total_items": 208,
+      "duration_ms": 243
     },
     "HMALL:2026-12-22": {
       "channel_code": "HMALL",
       "channel_name": "현대홈쇼핑",
       "broadcast_date": "2026-12-22",
       "status": "ok",
-      "scanned_at": "2026-12-19T06:17:53.152+09:00",
-      "adapter_version": "1.1.0",
-      "total_broadcasts": 56,
-      "total_items": 60,
-      "duration_ms": 470
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:51:57.883+09:00",
+      "adapter_version": "1.2.0",
+      "total_broadcasts": 69,
+      "total_items": 744,
+      "duration_ms": 8057
     },
     "GS:2026-12-22": {
       "channel_code": "GS",
       "channel_name": "GS샵",
       "broadcast_date": "2026-12-22",
       "status": "ok",
-      "scanned_at": "2026-12-19T06:17:57.808+09:00",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:52:01.933+09:00",
       "adapter_version": "1.1.0",
-      "total_broadcasts": 58,
-      "total_items": 174,
-      "duration_ms": 1438
+      "total_broadcasts": 66,
+      "total_items": 242,
+      "duration_ms": 1287
     },
     "LOTTE:2026-12-22": {
       "channel_code": "LOTTE",
       "channel_name": "롯데홈쇼핑",
       "broadcast_date": "2026-12-22",
       "status": "ok",
-      "scanned_at": "2026-12-19T06:18:01.511+09:00",
-      "adapter_version": "1.1.0",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:52:05.343+09:00",
+      "adapter_version": "1.2.0",
       "total_broadcasts": 26,
-      "total_items": 162,
-      "duration_ms": 405
+      "total_items": 234,
+      "duration_ms": 584
     },
     "NS:2026-12-22": {
       "channel_code": "NS",
       "channel_name": "NS홈쇼핑",
       "broadcast_date": "2026-12-22",
       "status": "ok",
-      "scanned_at": "2026-12-19T06:18:05.436+09:00",
-      "adapter_version": "1.0.0",
-      "total_broadcasts": 21,
-      "total_items": 21,
-      "duration_ms": 208
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:52:08.344+09:00",
+      "adapter_version": "1.1.0",
+      "total_broadcasts": 24,
+      "total_items": 143,
+      "duration_ms": 258
     },
     "HNS:2026-12-22": {
       "channel_code": "HNS",
       "channel_name": "홈앤쇼핑",
       "broadcast_date": "2026-12-22",
       "status": "ok",
-      "scanned_at": "2026-12-19T06:18:09.608+09:00",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:52:11.527+09:00",
       "adapter_version": "1.1.0",
       "total_broadcasts": 25,
-      "total_items": 80,
-      "duration_ms": 853
+      "total_items": 83,
+      "duration_ms": 335
     },
     "GONGYOUNG:2026-12-22": {
       "channel_code": "GONGYOUNG",
       "channel_name": "공영홈쇼핑",
       "broadcast_date": "2026-12-22",
       "status": "ok",
-      "scanned_at": "2026-12-19T06:18:12.923+09:00",
-      "adapter_version": "1.0.0",
-      "total_broadcasts": 23,
-      "total_items": 49,
-      "duration_ms": 121
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:52:14.449+09:00",
+      "adapter_version": "1.1.0",
+      "total_broadcasts": 25,
+      "total_items": 54,
+      "duration_ms": 143
     },
     "CJ:2026-12-23": {
       "channel_code": "CJ",
@@ -8310,21 +8338,25 @@
       "channel_code": "GS",
       "channel_name": "GS샵",
       "broadcast_date": "2026-12-23",
-      "status": "error",
-      "scanned_at": "2026-12-24T20:10:14.111+09:00",
+      "status": "ok",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:52:21.547+09:00",
       "adapter_version": "1.1.0",
-      "error": "GS HTTP 403",
-      "duration_ms": 146
+      "total_broadcasts": 63,
+      "total_items": 189,
+      "duration_ms": 1165
     },
     "LOTTE:2026-12-23": {
       "channel_code": "LOTTE",
       "channel_name": "롯데홈쇼핑",
       "broadcast_date": "2026-12-23",
-      "status": "error",
-      "scanned_at": "2026-12-24T20:10:14.359+09:00",
+      "status": "ok",
+      "completeness": "final",
+      "scanned_at": "2026-12-24T20:52:25.108+09:00",
       "adapter_version": "1.2.0",
-      "error": "LOTTE HTTP 403",
-      "duration_ms": 248
+      "total_broadcasts": 28,
+      "total_items": 355,
+      "duration_ms": 671
     },
     "NS:2026-12-23": {
       "channel_code": "NS",
@@ -8364,225 +8396,245 @@
       "channel_name": "CJ온스타일",
       "broadcast_date": "2026-12-24",
       "status": "ok",
-      "scanned_at": "2026-12-25T05:28:47.003+09:00",
+      "completeness": "final",
+      "scanned_at": "2026-12-25T13:23:11.486+09:00",
       "adapter_version": "1.0.0",
-      "total_broadcasts": 24,
-      "total_items": 129,
-      "duration_ms": 514
+      "total_broadcasts": 25,
+      "total_items": 136,
+      "duration_ms": 216
     },
     "HMALL:2026-12-24": {
       "channel_code": "HMALL",
       "channel_name": "현대홈쇼핑",
       "broadcast_date": "2026-12-24",
       "status": "ok",
-      "scanned_at": "2026-12-25T05:28:56.546+09:00",
+      "completeness": "final",
+      "scanned_at": "2026-12-25T13:23:15.182+09:00",
       "adapter_version": "1.2.0",
       "total_broadcasts": 69,
-      "total_items": 799,
-      "duration_ms": 4283
+      "total_items": 804,
+      "duration_ms": 732
     },
     "GS:2026-12-24": {
       "channel_code": "GS",
       "channel_name": "GS샵",
       "broadcast_date": "2026-12-24",
-      "status": "error",
-      "scanned_at": "2026-12-25T05:29:02.002+09:00",
+      "status": "ok",
+      "completeness": "final",
+      "scanned_at": "2026-12-25T13:23:19.552+09:00",
       "adapter_version": "1.1.0",
-      "error": "GS HTTP 403",
-      "duration_ms": 254
+      "total_broadcasts": 60,
+      "total_items": 258,
+      "duration_ms": 1459
     },
     "LOTTE:2026-12-24": {
       "channel_code": "LOTTE",
       "channel_name": "롯데홈쇼핑",
       "broadcast_date": "2026-12-24",
-      "status": "error",
-      "scanned_at": "2026-12-25T05:29:02.559+09:00",
+      "status": "ok",
+      "completeness": "final",
+      "scanned_at": "2026-12-25T13:23:23.037+09:00",
       "adapter_version": "1.2.0",
-      "error": "LOTTE HTTP 403",
-      "duration_ms": 557
+      "total_broadcasts": 26,
+      "total_items": 267,
+      "duration_ms": 621
     },
     "NS:2026-12-24": {
       "channel_code": "NS",
       "channel_name": "NS홈쇼핑",
       "broadcast_date": "2026-12-24",
       "status": "ok",
-      "scanned_at": "2026-12-25T05:29:03.651+09:00",
+      "completeness": "final",
+      "scanned_at": "2026-12-25T13:23:26.133+09:00",
       "adapter_version": "1.1.0",
       "total_broadcasts": 26,
       "total_items": 114,
-      "duration_ms": 1092
+      "duration_ms": 251
     },
     "HNS:2026-12-24": {
       "channel_code": "HNS",
       "channel_name": "홈앤쇼핑",
       "broadcast_date": "2026-12-24",
       "status": "ok",
-      "scanned_at": "2026-12-25T05:29:11.406+09:00",
+      "completeness": "final",
+      "scanned_at": "2026-12-25T13:23:29.575+09:00",
       "adapter_version": "1.1.0",
-      "total_broadcasts": 24,
-      "total_items": 69,
-      "duration_ms": 2620
+      "total_broadcasts": 25,
+      "total_items": 71,
+      "duration_ms": 502
     },
     "GONGYOUNG:2026-12-24": {
       "channel_code": "GONGYOUNG",
       "channel_name": "공영홈쇼핑",
       "broadcast_date": "2026-12-24",
       "status": "ok",
-      "scanned_at": "2026-12-25T05:29:22.134+09:00",
+      "completeness": "final",
+      "scanned_at": "2026-12-25T13:23:32.680+09:00",
       "adapter_version": "1.1.0",
       "total_broadcasts": 25,
       "total_items": 68,
-      "duration_ms": 5539
+      "duration_ms": 142
     },
     "CJ:2026-12-25": {
       "channel_code": "CJ",
       "channel_name": "CJ온스타일",
       "broadcast_date": "2026-12-25",
       "status": "ok",
-      "scanned_at": "2026-12-25T05:29:32.559+09:00",
+      "completeness": "partial",
+      "scanned_at": "2026-12-25T13:23:38.658+09:00",
       "adapter_version": "1.0.0",
       "total_broadcasts": 21,
-      "total_items": 128,
-      "duration_ms": 340
+      "total_items": 131,
+      "duration_ms": 201
     },
     "HMALL:2026-12-25": {
       "channel_code": "HMALL",
       "channel_name": "현대홈쇼핑",
       "broadcast_date": "2026-12-25",
       "status": "ok",
-      "scanned_at": "2026-12-25T05:29:41.359+09:00",
+      "completeness": "partial",
+      "scanned_at": "2026-12-25T13:23:42.458+09:00",
       "adapter_version": "1.2.0",
       "total_broadcasts": 63,
-      "total_items": 1004,
-      "duration_ms": 3577
+      "total_items": 1006,
+      "duration_ms": 888
     },
     "GS:2026-12-25": {
       "channel_code": "GS",
       "channel_name": "GS샵",
       "broadcast_date": "2026-12-25",
-      "status": "error",
-      "scanned_at": "2026-12-25T05:29:46.701+09:00",
+      "status": "ok",
+      "completeness": "partial",
+      "scanned_at": "2026-12-25T13:23:46.982+09:00",
       "adapter_version": "1.1.0",
-      "error": "GS HTTP 403",
-      "duration_ms": 113
+      "total_broadcasts": 58,
+      "total_items": 219,
+      "duration_ms": 1474
     },
     "LOTTE:2026-12-25": {
       "channel_code": "LOTTE",
       "channel_name": "롯데홈쇼핑",
       "broadcast_date": "2026-12-25",
-      "status": "error",
-      "scanned_at": "2026-12-25T05:29:46.746+09:00",
+      "status": "ok",
+      "completeness": "partial",
+      "scanned_at": "2026-12-25T13:23:50.503+09:00",
       "adapter_version": "1.2.0",
-      "error": "LOTTE HTTP 403",
-      "duration_ms": 45
+      "total_broadcasts": 26,
+      "total_items": 248,
+      "duration_ms": 642
     },
     "NS:2026-12-25": {
       "channel_code": "NS",
       "channel_name": "NS홈쇼핑",
       "broadcast_date": "2026-12-25",
       "status": "ok",
-      "scanned_at": "2026-12-25T05:29:47.768+09:00",
+      "completeness": "partial",
+      "scanned_at": "2026-12-25T13:23:53.783+09:00",
       "adapter_version": "1.1.0",
       "total_broadcasts": 24,
       "total_items": 165,
-      "duration_ms": 1022
+      "duration_ms": 141
     },
     "HNS:2026-12-25": {
       "channel_code": "HNS",
       "channel_name": "홈앤쇼핑",
       "broadcast_date": "2026-12-25",
       "status": "ok",
-      "scanned_at": "2026-12-25T05:29:55.486+09:00",
+      "completeness": "partial",
+      "scanned_at": "2026-12-25T13:23:57.526+09:00",
       "adapter_version": "1.1.0",
-      "total_broadcasts": 26,
-      "total_items": 83,
-      "duration_ms": 2561
+      "total_broadcasts": 27,
+      "total_items": 85,
+      "duration_ms": 506
     },
     "GONGYOUNG:2026-12-25": {
       "channel_code": "GONGYOUNG",
       "channel_name": "공영홈쇼핑",
       "broadcast_date": "2026-12-25",
       "status": "ok",
-      "scanned_at": "2026-12-25T05:30:02.139+09:00",
+      "completeness": "partial",
+      "scanned_at": "2026-12-25T13:24:00.648+09:00",
       "adapter_version": "1.1.0",
       "total_broadcasts": 25,
       "total_items": 52,
-      "duration_ms": 1493
+      "duration_ms": 124
     },
     "CJ:2026-12-26": {
       "channel_code": "CJ",
       "channel_name": "CJ온스타일",
       "broadcast_date": "2026-12-26",
       "status": "ok",
-      "scanned_at": "2026-12-25T05:30:13.061+09:00",
+      "scanned_at": "2026-12-19T06:19:55.734+09:00",
       "adapter_version": "1.0.0",
-      "total_broadcasts": 21,
-      "total_items": 191,
-      "duration_ms": 646
+      "total_broadcasts": 10,
+      "total_items": 76,
+      "duration_ms": 331
     },
     "HMALL:2026-12-26": {
       "channel_code": "HMALL",
       "channel_name": "현대홈쇼핑",
       "broadcast_date": "2026-12-26",
       "status": "ok",
-      "scanned_at": "2026-12-25T05:30:22.208+09:00",
-      "adapter_version": "1.2.0",
-      "total_broadcasts": 66,
-      "total_items": 824,
-      "duration_ms": 3947
+      "scanned_at": "2026-12-19T06:19:59.252+09:00",
+      "adapter_version": "1.1.0",
+      "total_broadcasts": 6,
+      "total_items": 6,
+      "duration_ms": 245
     },
     "GS:2026-12-26": {
       "channel_code": "GS",
       "channel_name": "GS샵",
       "broadcast_date": "2026-12-26",
-      "status": "error",
-      "scanned_at": "2026-12-25T05:30:27.743+09:00",
+      "status": "ok",
+      "scanned_at": "2026-12-19T06:20:03.346+09:00",
       "adapter_version": "1.1.0",
-      "error": "GS HTTP 403",
-      "duration_ms": 267
+      "total_broadcasts": 25,
+      "total_items": 85,
+      "duration_ms": 811
     },
     "LOTTE:2026-12-26": {
       "channel_code": "LOTTE",
       "channel_name": "롯데홈쇼핑",
       "broadcast_date": "2026-12-26",
-      "status": "error",
-      "scanned_at": "2026-12-25T05:30:27.778+09:00",
-      "adapter_version": "1.2.0",
-      "error": "LOTTE HTTP 403",
-      "duration_ms": 34
+      "status": "ok",
+      "scanned_at": "2026-12-19T06:20:07.022+09:00",
+      "adapter_version": "1.1.0",
+      "total_broadcasts": 14,
+      "total_items": 82,
+      "duration_ms": 291
     },
     "NS:2026-12-26": {
       "channel_code": "NS",
       "channel_name": "NS홈쇼핑",
       "broadcast_date": "2026-12-26",
       "status": "ok",
-      "scanned_at": "2026-12-25T05:30:28.782+09:00",
-      "adapter_version": "1.1.0",
-      "total_broadcasts": 21,
-      "total_items": 110,
-      "duration_ms": 1004
+      "scanned_at": "2026-12-19T06:20:10.518+09:00",
+      "adapter_version": "1.0.0",
+      "total_broadcasts": 7,
+      "total_items": 7,
+      "duration_ms": 159
     },
     "HNS:2026-12-26": {
       "channel_code": "HNS",
       "channel_name": "홈앤쇼핑",
       "broadcast_date": "2026-12-26",
       "status": "ok",
-      "scanned_at": "2026-12-25T05:30:36.092+09:00",
+      "scanned_at": "2026-12-19T06:20:14.844+09:00",
       "adapter_version": "1.1.0",
-      "total_broadcasts": 24,
-      "total_items": 63,
-      "duration_ms": 2085
+      "total_broadcasts": 7,
+      "total_items": 16,
+      "duration_ms": 285
     },
     "GONGYOUNG:2026-12-26": {
       "channel_code": "GONGYOUNG",
       "channel_name": "공영홈쇼핑",
       "broadcast_date": "2026-12-26",
       "status": "ok",
-      "scanned_at": "2026-12-25T05:30:42.817+09:00",
-      "adapter_version": "1.1.0",
-      "total_broadcasts": 24,
-      "total_items": 70,
-      "duration_ms": 1448
+      "scanned_at": "2026-12-19T06:20:19.626+09:00",
+      "adapter_version": "1.0.0",
+      "total_broadcasts": 15,
+      "total_items": 40,
+      "duration_ms": 127
     },
     "HMALL:2026-12-27": {
       "channel_code": "HMALL",
@@ -9117,49 +9169,61 @@
       "channel_name": "CJ온스타일",
       "broadcast_date": "2027-01-01",
       "status": "ok",
-      "scanned_at": "2026-12-25T05:30:53.729+09:00",
+      "completeness": "preview",
+      "scanned_at": "2026-12-25T13:24:07.287+09:00",
       "adapter_version": "1.0.0",
       "total_broadcasts": 9,
       "total_items": 69,
-      "duration_ms": 397
+      "duration_ms": 352
     },
     "LOTTE:2027-01-01": {
       "channel_code": "LOTTE",
       "channel_name": "롯데홈쇼핑",
       "broadcast_date": "2027-01-01",
-      "status": "error",
-      "scanned_at": "2026-12-25T05:30:59.021+09:00",
+      "status": "ok",
+      "completeness": "preview",
+      "scanned_at": "2026-12-25T13:24:10.496+09:00",
       "adapter_version": "1.2.0",
-      "error": "LOTTE HTTP 403",
-      "duration_ms": 39
+      "total_broadcasts": 8,
+      "total_items": 33,
+      "duration_ms": 237
     },
     "NS:2027-01-01": {
       "channel_code": "NS",
       "channel_name": "NS홈쇼핑",
       "broadcast_date": "2027-01-01",
       "status": "ok",
-      "scanned_at": "2026-12-25T05:30:59.970+09:00",
+      "completeness": "preview",
+      "scanned_at": "2026-12-25T13:24:13.566+09:00",
       "adapter_version": "1.1.0",
       "total_broadcasts": 2,
       "total_items": 6,
-      "duration_ms": 948
+      "duration_ms": 125
     }
   },
   "runs": [
     {
-      "run_at": "2026-12-25T05:30:53.326+09:00",
+      "run_at": "2026-12-25T13:24:06.931+09:00",
       "target_date": "2027-01-01",
       "force": false,
       "scanned": [
         {
           "code": "CJ",
           "items": 69,
-          "duration_ms": 397
+          "completeness": "preview",
+          "duration_ms": 352
+        },
+        {
+          "code": "LOTTE",
+          "items": 33,
+          "completeness": "preview",
+          "duration_ms": 237
         },
         {
           "code": "NS",
           "items": 6,
-          "duration_ms": 948
+          "completeness": "preview",
+          "duration_ms": 125
         }
       ],
       "skipped": [
@@ -9168,141 +9232,361 @@
         "HNS",
         "GONGYOUNG"
       ],
-      "failed": [
-        {
-          "code": "LOTTE",
-          "error": "LOTTE HTTP 403"
-        }
-      ]
+      "failed": []
     },
     {
-      "run_at": "2026-12-25T05:30:12.409+09:00",
-      "target_date": "2026-12-26",
-      "force": true,
-      "scanned": [
-        {
-          "code": "CJ",
-          "items": 191,
-          "duration_ms": 646
-        },
-        {
-          "code": "HMALL",
-          "items": 824,
-          "duration_ms": 3947
-        },
-        {
-          "code": "NS",
-          "items": 110,
-          "duration_ms": 1004
-        },
-        {
-          "code": "HNS",
-          "items": 63,
-          "duration_ms": 2085
-        },
-        {
-          "code": "GONGYOUNG",
-          "items": 70,
-          "duration_ms": 1448
-        }
-      ],
-      "skipped": [],
-      "failed": [
-        {
-          "code": "GS",
-          "error": "GS HTTP 403"
-        },
-        {
-          "code": "LOTTE",
-          "error": "LOTTE HTTP 403"
-        }
-      ]
-    },
-    {
-      "run_at": "2026-12-25T05:29:32.214+09:00",
+      "run_at": "2026-12-25T13:23:38.455+09:00",
       "target_date": "2026-12-25",
       "force": true,
       "scanned": [
         {
           "code": "CJ",
-          "items": 128,
-          "duration_ms": 340
+          "items": 131,
+          "completeness": "partial",
+          "duration_ms": 201
         },
         {
           "code": "HMALL",
-          "items": 1004,
-          "duration_ms": 3577
+          "items": 1006,
+          "completeness": "partial",
+          "duration_ms": 888
+        },
+        {
+          "code": "GS",
+          "items": 219,
+          "completeness": "partial",
+          "duration_ms": 1474
+        },
+        {
+          "code": "LOTTE",
+          "items": 248,
+          "completeness": "partial",
+          "duration_ms": 642
         },
         {
           "code": "NS",
           "items": 165,
-          "duration_ms": 1022
+          "completeness": "partial",
+          "duration_ms": 141
         },
         {
           "code": "HNS",
-          "items": 83,
-          "duration_ms": 2561
+          "items": 85,
+          "completeness": "partial",
+          "duration_ms": 506
         },
         {
           "code": "GONGYOUNG",
           "items": 52,
-          "duration_ms": 1493
+          "completeness": "partial",
+          "duration_ms": 124
         }
       ],
       "skipped": [],
-      "failed": [
-        {
-          "code": "GS",
-          "error": "GS HTTP 403"
-        },
-        {
-          "code": "LOTTE",
-          "error": "LOTTE HTTP 403"
-        }
-      ]
+      "failed": []
     },
     {
-      "run_at": "2026-12-25T05:28:46.484+09:00",
+      "run_at": "2026-12-25T13:23:11.268+09:00",
       "target_date": "2026-12-24",
       "force": true,
       "scanned": [
         {
           "code": "CJ",
-          "items": 129,
-          "duration_ms": 514
+          "items": 136,
+          "completeness": "final",
+          "duration_ms": 216
         },
         {
           "code": "HMALL",
-          "items": 799,
-          "duration_ms": 4283
+          "items": 804,
+          "completeness": "final",
+          "duration_ms": 732
+        },
+        {
+          "code": "GS",
+          "items": 258,
+          "completeness": "final",
+          "duration_ms": 1459
+        },
+        {
+          "code": "LOTTE",
+          "items": 267,
+          "completeness": "final",
+          "duration_ms": 621
         },
         {
           "code": "NS",
           "items": 114,
-          "duration_ms": 1092
+          "completeness": "final",
+          "duration_ms": 251
         },
         {
           "code": "HNS",
-          "items": 69,
-          "duration_ms": 2620
+          "items": 71,
+          "completeness": "final",
+          "duration_ms": 502
         },
         {
           "code": "GONGYOUNG",
           "items": 68,
-          "duration_ms": 5539
+          "completeness": "final",
+          "duration_ms": 142
         }
       ],
       "skipped": [],
-      "failed": [
+      "failed": []
+    },
+    {
+      "run_at": "2026-12-24T20:52:30.956+09:00",
+      "target_date": "2026-12-24",
+      "force": true,
+      "scanned": [
         {
           "code": "GS",
-          "error": "GS HTTP 403"
+          "items": 248,
+          "completeness": "partial",
+          "duration_ms": 1487
         },
         {
           "code": "LOTTE",
-          "error": "LOTTE HTTP 403"
+          "items": 267,
+          "completeness": "partial",
+          "duration_ms": 218
         }
-      ]
+      ],
+      "skipped": [],
+      "failed": []
+    },
+    {
+      "run_at": "2026-12-24T20:52:20.379+09:00",
+      "target_date": "2026-12-23",
+      "force": false,
+      "scanned": [
+        {
+          "code": "GS",
+          "items": 189,
+          "completeness": "final",
+          "duration_ms": 1165
+        },
+        {
+          "code": "LOTTE",
+          "items": 355,
+          "completeness": "final",
+          "duration_ms": 671
+        }
+      ],
+      "skipped": [
+        "CJ",
+        "HMALL",
+        "NS",
+        "HNS",
+        "GONGYOUNG"
+      ],
+      "failed": []
+    },
+    {
+      "run_at": "2026-12-24T20:51:46.779+09:00",
+      "target_date": "2026-12-22",
+      "force": false,
+      "scanned": [
+        {
+          "code": "CJ",
+          "items": 208,
+          "completeness": "final",
+          "duration_ms": 243
+        },
+        {
+          "code": "HMALL",
+          "items": 744,
+          "completeness": "final",
+          "duration_ms": 8057
+        },
+        {
+          "code": "GS",
+          "items": 242,
+          "completeness": "final",
+          "duration_ms": 1287
+        },
+        {
+          "code": "LOTTE",
+          "items": 234,
+          "completeness": "final",
+          "duration_ms": 584
+        },
+        {
+          "code": "NS",
+          "items": 143,
+          "completeness": "final",
+          "duration_ms": 258
+        },
+        {
+          "code": "HNS",
+          "items": 83,
+          "completeness": "final",
+          "duration_ms": 335
+        },
+        {
+          "code": "GONGYOUNG",
+          "items": 54,
+          "completeness": "final",
+          "duration_ms": 143
+        }
+      ],
+      "skipped": [],
+      "failed": []
+    },
+    {
+      "run_at": "2026-12-24T20:51:17.268+09:00",
+      "target_date": "2026-12-21",
+      "force": false,
+      "scanned": [
+        {
+          "code": "CJ",
+          "items": 145,
+          "completeness": "final",
+          "duration_ms": 198
+        },
+        {
+          "code": "HMALL",
+          "items": 743,
+          "completeness": "final",
+          "duration_ms": 4378
+        },
+        {
+          "code": "GS",
+          "items": 175,
+          "completeness": "final",
+          "duration_ms": 1438
+        },
+        {
+          "code": "LOTTE",
+          "items": 341,
+          "completeness": "final",
+          "duration_ms": 635
+        },
+        {
+          "code": "NS",
+          "items": 108,
+          "completeness": "final",
+          "duration_ms": 177
+        },
+        {
+          "code": "HNS",
+          "items": 61,
+          "completeness": "final",
+          "duration_ms": 395
+        },
+        {
+          "code": "GONGYOUNG",
+          "items": 54,
+          "completeness": "final",
+          "duration_ms": 354
+        }
+      ],
+      "skipped": [],
+      "failed": []
+    },
+    {
+      "run_at": "2026-12-24T20:50:41.972+09:00",
+      "target_date": "2026-12-20",
+      "force": false,
+      "scanned": [
+        {
+          "code": "CJ",
+          "items": 174,
+          "completeness": "final",
+          "duration_ms": 489
+        },
+        {
+          "code": "HMALL",
+          "items": 725,
+          "completeness": "final",
+          "duration_ms": 9583
+        },
+        {
+          "code": "GS",
+          "items": 188,
+          "completeness": "final",
+          "duration_ms": 1361
+        },
+        {
+          "code": "LOTTE",
+          "items": 251,
+          "completeness": "final",
+          "duration_ms": 634
+        },
+        {
+          "code": "NS",
+          "items": 169,
+          "completeness": "final",
+          "duration_ms": 288
+        },
+        {
+          "code": "HNS",
+          "items": 73,
+          "completeness": "final",
+          "duration_ms": 395
+        },
+        {
+          "code": "GONGYOUNG",
+          "items": 54,
+          "completeness": "final",
+          "duration_ms": 299
+        }
+      ],
+      "skipped": [],
+      "failed": []
+    },
+    {
+      "run_at": "2026-12-24T20:50:05.543+09:00",
+      "target_date": "2026-12-19",
+      "force": false,
+      "scanned": [
+        {
+          "code": "CJ",
+          "items": 274,
+          "completeness": "final",
+          "duration_ms": 621
+        },
+        {
+          "code": "HMALL",
+          "items": 713,
+          "completeness": "final",
+          "duration_ms": 9607
+        },
+        {
+          "code": "GS",
+          "items": 242,
+          "completeness": "final",
+          "duration_ms": 2319
+        },
+        {
+          "code": "LOTTE",
+          "items": 246,
+          "completeness": "final",
+          "duration_ms": 690
+        },
+        {
+          "code": "NS",
+          "items": 96,
+          "completeness": "final",
+          "duration_ms": 254
+        },
+        {
+          "code": "HNS",
+          "items": 63,
+          "completeness": "final",
+          "duration_ms": 406
+        },
+        {
+          "code": "GONGYOUNG",
+          "items": 70,
+          "completeness": "final",
+          "duration_ms": 171
+        }
+      ],
+      "skipped": [],
+      "failed": []
     },
     {
       "run_at": "2026-12-24T20:12:43.985+09:00",

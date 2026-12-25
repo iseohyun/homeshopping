@@ -3,7 +3,7 @@
   "channel_name": "GS샵",
   "broadcast_date": "2026-12-20",
   "source_url": "https://www.gsshop.com/main/broadSchedule?mseq=W00323&mainYn=Y&naviId=323&broadDate=20261220",
-  "total_broadcasts": 54,
+  "total_broadcasts": 52,
   "items": [
     {
       "broadcast_id": "GS_20261220_0005_0",
@@ -18,9 +18,9 @@
       "is_representative": true,
       "is_consultation": false,
       "normal_price": 99900,
-      "sale_price": 99900,
-      "benefit_price": 99900,
-      "discount_rate": null,
+      "sale_price": 89990,
+      "benefit_price": 89990,
+      "discount_rate": 10,
       "free_shipping": true,
       "benefit_tags": [
         "무료배송",
@@ -35,47 +35,8 @@
         "startAttr": "20261220000500",
         "endAttr": "20261220020000",
         "prdCd": "1127029930",
-        "rating": "4.2점",
-        "reviewCnt": "24건",
-        "benefits": [
-          "무료배송",
-          "무이자",
-          "카드/앱 할인"
-        ]
-      }
-    },
-    {
-      "broadcast_id": "GS_20261220_0005_1",
-      "start_time": "00:05",
-      "end_time": "02:00",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "1134643881",
-      "product_name": "26FW 기모 코듀로이 세미 부츠컷 팬츠",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 59900,
-      "sale_price": 59900,
-      "benefit_price": 59900,
-      "discount_rate": null,
-      "free_shipping": true,
-      "benefit_tags": [
-        "무료배송",
-        "무이자",
-        "카드/앱 할인"
-      ],
-      "thumbnail_url": "https://asset.m-gs.kr/prod/1134643881/1/370",
-      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1134643881&lseq=397375&pgmID=665611&mseq=W00323-C_ALL_LIVE-SUB_PRD",
-      "raw": {
-        "pgmInfo": "",
-        "broadType": "LIVE",
-        "startAttr": "20261220000500",
-        "endAttr": "20261220020000",
-        "prdCd": "1134643881",
-        "rating": "4.5점",
-        "reviewCnt": "336건",
+        "rating": "4.3점",
+        "reviewCnt": "28건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -114,7 +75,124 @@
         "endAttr": "20261220020000",
         "prdCd": "1134261664",
         "rating": "4.5점",
-        "reviewCnt": "121건",
+        "reviewCnt": "150건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261220_0005_0",
+      "start_time": "00:05",
+      "end_time": "02:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1127028062",
+      "product_name": "26FW 울 실크 캐시미어 맥시 코트 [런칭 가격 179,900원]",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 129900,
+      "sale_price": 119900,
+      "benefit_price": 119900,
+      "discount_rate": 8,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/27/02/1127028062_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1127028062&lseq=397375&pgmID=665611&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "",
+        "broadType": "LIVE",
+        "startAttr": "20261220000500",
+        "endAttr": "20261220020000",
+        "prdCd": "1127028062",
+        "rating": "4.6점",
+        "reviewCnt": "66건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261220_0005_0",
+      "start_time": "00:05",
+      "end_time": "02:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1137130813",
+      "product_name": "26FW 양모 100% 더블 코트",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 149900,
+      "sale_price": 129900,
+      "benefit_price": 129900,
+      "discount_rate": 13,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/37/13/1137130813_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1137130813&lseq=397375&pgmID=665611&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "",
+        "broadType": "LIVE",
+        "startAttr": "20261220000500",
+        "endAttr": "20261220020000",
+        "prdCd": "1137130813",
+        "rating": "4.6점",
+        "reviewCnt": "243건",
+        "benefits": [
+          "무료배송",
+          "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261220_0005_1",
+      "start_time": "00:05",
+      "end_time": "02:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1134643881",
+      "product_name": "26FW 기모 코듀로이 세미 부츠컷 팬츠",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 59900,
+      "sale_price": 59900,
+      "benefit_price": 59900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "무이자",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1134643881/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1134643881&lseq=397375&pgmID=665611&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "",
+        "broadType": "LIVE",
+        "startAttr": "20261220000500",
+        "endAttr": "20261220020000",
+        "prdCd": "1134643881",
+        "rating": "4.5점",
+        "reviewCnt": "355건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -153,46 +231,7 @@
         "endAttr": "20261220020000",
         "prdCd": "1134535366",
         "rating": "4.3점",
-        "reviewCnt": "90건",
-        "benefits": [
-          "무료배송",
-          "무이자",
-          "카드/앱 할인"
-        ]
-      }
-    },
-    {
-      "broadcast_id": "GS_20261220_0005_0",
-      "start_time": "00:05",
-      "end_time": "02:00",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "1127028062",
-      "product_name": "26FW 울 실크 캐시미어 맥시 코트 [런칭 가격 179,900원]",
-      "brand_name": null,
-      "category": null,
-      "is_representative": true,
-      "is_consultation": false,
-      "normal_price": 129900,
-      "sale_price": 129900,
-      "benefit_price": 129900,
-      "discount_rate": null,
-      "free_shipping": true,
-      "benefit_tags": [
-        "무료배송",
-        "무이자",
-        "카드/앱 할인"
-      ],
-      "thumbnail_url": "https://static.m-gs.kr/image/11/27/02/1127028062_B1.jpg",
-      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1127028062&lseq=397375&pgmID=665611&mseq=W00323-C_ALL_LIVE-PRD",
-      "raw": {
-        "pgmInfo": "",
-        "broadType": "LIVE",
-        "startAttr": "20261220000500",
-        "endAttr": "20261220020000",
-        "prdCd": "1127028062",
-        "rating": "4.6점",
-        "reviewCnt": "53건",
+        "reviewCnt": "105건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -213,9 +252,9 @@
       "is_representative": false,
       "is_consultation": false,
       "normal_price": 199900,
-      "sale_price": 199900,
-      "benefit_price": 199900,
-      "discount_rate": null,
+      "sale_price": 179900,
+      "benefit_price": 179900,
+      "discount_rate": 10,
       "free_shipping": true,
       "benefit_tags": [
         "무료배송",
@@ -240,6 +279,43 @@
       }
     },
     {
+      "broadcast_id": "GS_20261220_0005_1",
+      "start_time": "00:05",
+      "end_time": "02:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1132359499",
+      "product_name": "26FW 라쿤 하이넥 풀오버 [런칭 가격 69,900원]",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1132359499/1/370",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1132359499&lseq=397375&pgmID=665611&mseq=W00323-C_ALL_LIVE-SUB_PRD",
+      "raw": {
+        "pgmInfo": "",
+        "broadType": "LIVE",
+        "startAttr": "20261220000500",
+        "endAttr": "20261220020000",
+        "prdCd": "1132359499",
+        "rating": "4.1점",
+        "reviewCnt": "126건",
+        "benefits": [
+          "무료배송",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
       "broadcast_id": "GS_20261220_0005_2",
       "start_time": "00:05",
       "end_time": "02:00",
@@ -252,9 +328,9 @@
       "is_representative": false,
       "is_consultation": false,
       "normal_price": 179900,
-      "sale_price": 179900,
-      "benefit_price": 179900,
-      "discount_rate": null,
+      "sale_price": 159900,
+      "benefit_price": 159900,
+      "discount_rate": 11,
       "free_shipping": true,
       "benefit_tags": [
         "무료배송",
@@ -271,84 +347,6 @@
         "prdCd": "1127032049",
         "rating": "4.8점",
         "reviewCnt": "16건",
-        "benefits": [
-          "무료배송",
-          "무이자",
-          "카드/앱 할인"
-        ]
-      }
-    },
-    {
-      "broadcast_id": "GS_20261220_0005_0",
-      "start_time": "00:05",
-      "end_time": "02:00",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "1137130813",
-      "product_name": "26FW 양모 100% 더블 코트",
-      "brand_name": null,
-      "category": null,
-      "is_representative": true,
-      "is_consultation": false,
-      "normal_price": 149900,
-      "sale_price": 149900,
-      "benefit_price": 149900,
-      "discount_rate": null,
-      "free_shipping": true,
-      "benefit_tags": [
-        "무료배송",
-        "무이자",
-        "카드/앱 할인"
-      ],
-      "thumbnail_url": "https://static.m-gs.kr/image/11/37/13/1137130813_B1.jpg",
-      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1137130813&lseq=397375&pgmID=665611&mseq=W00323-C_ALL_LIVE-PRD",
-      "raw": {
-        "pgmInfo": "",
-        "broadType": "LIVE",
-        "startAttr": "20261220000500",
-        "endAttr": "20261220020000",
-        "prdCd": "1137130813",
-        "rating": "4.6점",
-        "reviewCnt": "173건",
-        "benefits": [
-          "무료배송",
-          "무이자",
-          "카드/앱 할인"
-        ]
-      }
-    },
-    {
-      "broadcast_id": "GS_20261220_0005_1",
-      "start_time": "00:05",
-      "end_time": "02:00",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "1132359499",
-      "product_name": "26FW 라쿤 하이넥 풀오버 [런칭 가격 69,900원]",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 59900,
-      "sale_price": 59900,
-      "benefit_price": 59900,
-      "discount_rate": null,
-      "free_shipping": true,
-      "benefit_tags": [
-        "무료배송",
-        "무이자",
-        "카드/앱 할인"
-      ],
-      "thumbnail_url": "https://asset.m-gs.kr/prod/1132359499/1/370",
-      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1132359499&lseq=397375&pgmID=665611&mseq=W00323-C_ALL_LIVE-SUB_PRD",
-      "raw": {
-        "pgmInfo": "",
-        "broadType": "LIVE",
-        "startAttr": "20261220000500",
-        "endAttr": "20261220020000",
-        "prdCd": "1132359499",
-        "rating": "4.2점",
-        "reviewCnt": "115건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -387,7 +385,7 @@
         "endAttr": "20261220013800",
         "prdCd": "1115760436",
         "rating": "4.7점",
-        "reviewCnt": "219건",
+        "reviewCnt": "220건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -426,7 +424,7 @@
         "endAttr": "20261220013800",
         "prdCd": "1119929565",
         "rating": "4.7점",
-        "reviewCnt": "111건",
+        "reviewCnt": "112건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -447,9 +445,9 @@
       "is_representative": true,
       "is_consultation": false,
       "normal_price": 99900,
-      "sale_price": 99900,
-      "benefit_price": 99900,
-      "discount_rate": null,
+      "sale_price": 59940,
+      "benefit_price": 59940,
+      "discount_rate": 40,
       "free_shipping": true,
       "benefit_tags": [
         "무료배송",
@@ -465,7 +463,7 @@
         "endAttr": "20261220014900",
         "prdCd": "1133788225",
         "rating": "4.1점",
-        "reviewCnt": "175건",
+        "reviewCnt": "184건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -542,7 +540,7 @@
         "endAttr": "20261220030000",
         "prdCd": "1132742837",
         "rating": "4.6점",
-        "reviewCnt": "86건",
+        "reviewCnt": "141건",
         "benefits": [
           "무료배송",
           "카드/앱 할인"
@@ -580,7 +578,7 @@
         "endAttr": "20261220030000",
         "prdCd": "1132744044",
         "rating": "4.4점",
-        "reviewCnt": "196건",
+        "reviewCnt": "212건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -617,8 +615,8 @@
         "startAttr": "20261220020000",
         "endAttr": "20261220030000",
         "prdCd": "1132746591",
-        "rating": "4.7점",
-        "reviewCnt": "23건",
+        "rating": "4.6점",
+        "reviewCnt": "31건",
         "benefits": [
           "무료배송",
           "카드/앱 할인"
@@ -655,8 +653,8 @@
         "startAttr": "20261220023100",
         "endAttr": "20261220031100",
         "prdCd": "1138670002",
-        "rating": "4.3점",
-        "reviewCnt": "72건",
+        "rating": "4.2점",
+        "reviewCnt": "77건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -694,8 +692,8 @@
         "startAttr": "20261220023100",
         "endAttr": "20261220031100",
         "prdCd": "1141044881",
-        "rating": "4.1점",
-        "reviewCnt": "57건",
+        "rating": "4.0점",
+        "reviewCnt": "62건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -733,8 +731,8 @@
         "startAttr": "20261220023100",
         "endAttr": "20261220031100",
         "prdCd": "1138678651",
-        "rating": "4.1점",
-        "reviewCnt": "55건",
+        "rating": "4.0점",
+        "reviewCnt": "59건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -771,8 +769,8 @@
         "startAttr": "20261220023100",
         "endAttr": "20261220031100",
         "prdCd": "1138682673",
-        "rating": "4.3점",
-        "reviewCnt": "69건",
+        "rating": "4.2점",
+        "reviewCnt": "73건",
         "benefits": [
           "무료배송",
           "카드/앱 할인"
@@ -849,7 +847,7 @@
         "endAttr": "20261220033000",
         "prdCd": "1133570349",
         "rating": "4.5점",
-        "reviewCnt": "143건",
+        "reviewCnt": "163건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -887,8 +885,8 @@
         "startAttr": "20261220030000",
         "endAttr": "20261220033000",
         "prdCd": "1133582114",
-        "rating": "4.2점",
-        "reviewCnt": "35건",
+        "rating": "4.1점",
+        "reviewCnt": "38건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -927,7 +925,7 @@
         "endAttr": "20261220033000",
         "prdCd": "1133585463",
         "rating": "4.5점",
-        "reviewCnt": "202건",
+        "reviewCnt": "235건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -966,7 +964,7 @@
         "endAttr": "20261220033000",
         "prdCd": "1133584505",
         "rating": "4.6점",
-        "reviewCnt": "117건",
+        "reviewCnt": "137건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -1003,8 +1001,8 @@
         "startAttr": "20261220030000",
         "endAttr": "20261220033000",
         "prdCd": "1137832450",
-        "rating": "4.7점",
-        "reviewCnt": "46건",
+        "rating": "4.6점",
+        "reviewCnt": "54건",
         "benefits": [
           "무료배송",
           "카드/앱 할인"
@@ -1042,7 +1040,7 @@
         "endAttr": "20261220033200",
         "prdCd": "1130925558",
         "rating": "4.6점",
-        "reviewCnt": "209건",
+        "reviewCnt": "261건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -1080,8 +1078,8 @@
         "startAttr": "20261220031200",
         "endAttr": "20261220033200",
         "prdCd": "1133267024",
-        "rating": "4.7점",
-        "reviewCnt": "71건",
+        "rating": "4.6점",
+        "reviewCnt": "80건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -1119,8 +1117,8 @@
         "startAttr": "20261220031200",
         "endAttr": "20261220033200",
         "prdCd": "1133203660",
-        "rating": "4.4점",
-        "reviewCnt": "48건",
+        "rating": "4.3점",
+        "reviewCnt": "52건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -1158,7 +1156,7 @@
         "endAttr": "20261220033200",
         "prdCd": "1133201851",
         "rating": "4.5점",
-        "reviewCnt": "29건",
+        "reviewCnt": "31건",
         "benefits": [
           "무료배송",
           "카드/앱 할인"
@@ -1178,9 +1176,9 @@
       "is_representative": true,
       "is_consultation": false,
       "normal_price": 69900,
-      "sale_price": 49900,
-      "benefit_price": 49900,
-      "discount_rate": 29,
+      "sale_price": 69900,
+      "benefit_price": 69900,
+      "discount_rate": null,
       "free_shipping": true,
       "benefit_tags": [
         "무료배송",
@@ -1196,7 +1194,7 @@
         "endAttr": "20261220040000",
         "prdCd": "1133552008",
         "rating": "4.6점",
-        "reviewCnt": "148건",
+        "reviewCnt": "163건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -1235,7 +1233,7 @@
         "endAttr": "20261220040000",
         "prdCd": "1133518068",
         "rating": "4.4점",
-        "reviewCnt": "78건",
+        "reviewCnt": "91건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -1273,8 +1271,8 @@
         "startAttr": "20261220033200",
         "endAttr": "20261220035200",
         "prdCd": "1138250785",
-        "rating": "4.7점",
-        "reviewCnt": "30건",
+        "rating": "4.6점",
+        "reviewCnt": "34건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -1312,8 +1310,8 @@
         "startAttr": "20261220033200",
         "endAttr": "20261220035200",
         "prdCd": "1138252770",
-        "rating": "4.2점",
-        "reviewCnt": "15건",
+        "rating": "4.1점",
+        "reviewCnt": "18건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -1390,8 +1388,8 @@
         "startAttr": "20261220033200",
         "endAttr": "20261220035200",
         "prdCd": "1138253587",
-        "rating": "4.6점",
-        "reviewCnt": "5건",
+        "rating": "4.4점",
+        "reviewCnt": "6건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -1412,9 +1410,9 @@
       "is_representative": true,
       "is_consultation": false,
       "normal_price": 69000,
-      "sale_price": 69000,
-      "benefit_price": 69000,
-      "discount_rate": null,
+      "sale_price": 55200,
+      "benefit_price": 55200,
+      "discount_rate": 20,
       "free_shipping": true,
       "benefit_tags": [
         "무료배송",
@@ -1429,8 +1427,8 @@
         "startAttr": "20261220035300",
         "endAttr": "20261220043300",
         "prdCd": "1096184252",
-        "rating": "4.8점",
-        "reviewCnt": "88건",
+        "rating": "4.7점",
+        "reviewCnt": "93건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -1451,9 +1449,9 @@
       "is_representative": false,
       "is_consultation": false,
       "normal_price": 69000,
-      "sale_price": 69000,
-      "benefit_price": 69000,
-      "discount_rate": null,
+      "sale_price": 55200,
+      "benefit_price": 55200,
+      "discount_rate": 20,
       "free_shipping": true,
       "benefit_tags": [
         "무료배송",
@@ -1469,7 +1467,7 @@
         "endAttr": "20261220043300",
         "prdCd": "1096184663",
         "rating": "4.7점",
-        "reviewCnt": "91건",
+        "reviewCnt": "93건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -1508,7 +1506,7 @@
         "endAttr": "20261220043000",
         "prdCd": "1137141757",
         "rating": "4.4점",
-        "reviewCnt": "35건",
+        "reviewCnt": "41건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -1528,9 +1526,9 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 449900,
-      "sale_price": 449900,
-      "benefit_price": 449900,
+      "normal_price": 599900,
+      "sale_price": 599900,
+      "benefit_price": 599900,
       "discount_rate": null,
       "free_shipping": true,
       "benefit_tags": [
@@ -1547,7 +1545,7 @@
         "endAttr": "20261220043000",
         "prdCd": "1135752951",
         "rating": "4.4점",
-        "reviewCnt": "30건",
+        "reviewCnt": "36건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -1567,9 +1565,9 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 59900,
-      "sale_price": 59900,
-      "benefit_price": 59900,
+      "normal_price": 79900,
+      "sale_price": 79900,
+      "benefit_price": 79900,
       "discount_rate": null,
       "free_shipping": true,
       "benefit_tags": [
@@ -1586,7 +1584,7 @@
         "endAttr": "20261220043000",
         "prdCd": "1135375880",
         "rating": "4.5점",
-        "reviewCnt": "41건",
+        "reviewCnt": "49건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -1607,9 +1605,9 @@
       "is_representative": false,
       "is_consultation": false,
       "normal_price": 79900,
-      "sale_price": 79900,
-      "benefit_price": 79900,
-      "discount_rate": null,
+      "sale_price": 55930,
+      "benefit_price": 55930,
+      "discount_rate": 30,
       "free_shipping": true,
       "benefit_tags": [
         "무료배송",
@@ -1664,7 +1662,7 @@
         "endAttr": "20261220043000",
         "prdCd": "1128891191",
         "rating": "4.5점",
-        "reviewCnt": "61건",
+        "reviewCnt": "65건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -1701,8 +1699,8 @@
         "startAttr": "20261220043000",
         "endAttr": "20261220050000",
         "prdCd": "1142028880",
-        "rating": null,
-        "reviewCnt": null,
+        "rating": "5.0점",
+        "reviewCnt": "1건",
         "benefits": [
           "무료배송",
           "무이자"
@@ -1737,8 +1735,8 @@
         "startAttr": "20261220043000",
         "endAttr": "20261220050000",
         "prdCd": "1143555986",
-        "rating": null,
-        "reviewCnt": null,
+        "rating": "5.0점",
+        "reviewCnt": "1건",
         "benefits": [
           "무료배송"
         ]
@@ -1773,7 +1771,7 @@
         "endAttr": "20261220051400",
         "prdCd": "1141223658",
         "rating": "3.9점",
-        "reviewCnt": "181건",
+        "reviewCnt": "187건",
         "benefits": [
           "무료배송"
         ]
@@ -1810,7 +1808,7 @@
         "endAttr": "20261220060000",
         "prdCd": "1128107985",
         "rating": "4.6점",
-        "reviewCnt": "417건",
+        "reviewCnt": "424건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -1849,7 +1847,7 @@
         "endAttr": "20261220060000",
         "prdCd": "1128108459",
         "rating": "4.6점",
-        "reviewCnt": "436건",
+        "reviewCnt": "448건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -1887,8 +1885,8 @@
         "startAttr": "20261220050000",
         "endAttr": "20261220060000",
         "prdCd": "1133203660",
-        "rating": "4.4점",
-        "reviewCnt": "48건",
+        "rating": "4.3점",
+        "reviewCnt": "52건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -1926,7 +1924,7 @@
         "endAttr": "20261220060000",
         "prdCd": "1133201851",
         "rating": "4.5점",
-        "reviewCnt": "29건",
+        "reviewCnt": "31건",
         "benefits": [
           "무료배송",
           "카드/앱 할인"
@@ -1964,7 +1962,7 @@
         "endAttr": "20261220060000",
         "prdCd": "1128106166",
         "rating": "4.4점",
-        "reviewCnt": "41건",
+        "reviewCnt": "42건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -2081,7 +2079,7 @@
         "endAttr": "20261220055500",
         "prdCd": "1137832841",
         "rating": "4.7점",
-        "reviewCnt": "77건",
+        "reviewCnt": "86건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -2119,7 +2117,7 @@
         "endAttr": "20261220055500",
         "prdCd": "1138351918",
         "rating": "4.7점",
-        "reviewCnt": "72건",
+        "reviewCnt": "81건",
         "benefits": [
           "무료배송",
           "카드/앱 할인"
@@ -2157,7 +2155,7 @@
         "endAttr": "20261220063500",
         "prdCd": "1138173987",
         "rating": "4.6점",
-        "reviewCnt": "90건",
+        "reviewCnt": "102건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -2226,8 +2224,8 @@
         "startAttr": "20261220063600",
         "endAttr": "20261220073600",
         "prdCd": "1142205308",
-        "rating": "4.8점",
-        "reviewCnt": "5건",
+        "rating": "4.5점",
+        "reviewCnt": "7건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -2266,7 +2264,7 @@
         "endAttr": "20261220075000",
         "prdCd": "1129034101",
         "rating": "4.6점",
-        "reviewCnt": "305건",
+        "reviewCnt": "313건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -2305,7 +2303,7 @@
         "endAttr": "20261220075000",
         "prdCd": "1129034303",
         "rating": "4.6점",
-        "reviewCnt": "54건",
+        "reviewCnt": "55건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -2394,9 +2392,9 @@
       "is_representative": false,
       "is_consultation": false,
       "normal_price": 129000,
-      "sale_price": 116100,
-      "benefit_price": 116100,
-      "discount_rate": 10,
+      "sale_price": 129000,
+      "benefit_price": 129000,
+      "discount_rate": null,
       "free_shipping": true,
       "benefit_tags": [
         "무료배송",
@@ -2450,7 +2448,7 @@
         "endAttr": "20261220083600",
         "prdCd": "1142481273",
         "rating": "4.2점",
-        "reviewCnt": "16건",
+        "reviewCnt": "17건",
         "benefits": [
           "무료배송",
           "무이자"
@@ -2710,7 +2708,7 @@
         "endAttr": "20261220085000",
         "prdCd": "1107928676",
         "rating": "4.8점",
-        "reviewCnt": "6,110건",
+        "reviewCnt": "6,136건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -2749,7 +2747,7 @@
         "endAttr": "20261220085000",
         "prdCd": "1048083327",
         "rating": "4.7점",
-        "reviewCnt": "15,411건",
+        "reviewCnt": "15,426건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -2788,7 +2786,7 @@
         "endAttr": "20261220085000",
         "prdCd": "1048082713",
         "rating": "4.7점",
-        "reviewCnt": "12,556건",
+        "reviewCnt": "12,571건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -2827,7 +2825,7 @@
         "endAttr": "20261220085000",
         "prdCd": "91022677",
         "rating": "4.7점",
-        "reviewCnt": "10,794건",
+        "reviewCnt": "10,807건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -3049,7 +3047,7 @@
         "endAttr": "20261220100000",
         "prdCd": "1141665407",
         "rating": "4.7점",
-        "reviewCnt": "2,371건",
+        "reviewCnt": "2,405건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -3088,7 +3086,7 @@
         "endAttr": "20261220100000",
         "prdCd": "1061229354",
         "rating": "4.7점",
-        "reviewCnt": "5,599건",
+        "reviewCnt": "5,604건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -3127,7 +3125,7 @@
         "endAttr": "20261220100000",
         "prdCd": "1061229467",
         "rating": "4.6점",
-        "reviewCnt": "29,535건",
+        "reviewCnt": "29,549건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -3189,7 +3187,8 @@
       "free_shipping": true,
       "benefit_tags": [
         "무료배송",
-        "무이자"
+        "무이자",
+        "카드/앱 할인"
       ],
       "thumbnail_url": "https://asset.m-gs.kr/prod/1143364331/1/200",
       "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1143364331&mseq=W00323-C_ALL_MLIVE-PRD-1",
@@ -3203,7 +3202,8 @@
         "reviewCnt": null,
         "benefits": [
           "무료배송",
-          "무이자"
+          "무이자",
+          "카드/앱 할인"
         ]
       }
     },
@@ -3251,9 +3251,9 @@
       "is_representative": false,
       "is_consultation": false,
       "normal_price": 27800,
-      "sale_price": 16900,
-      "benefit_price": 16900,
-      "discount_rate": 39,
+      "sale_price": 15900,
+      "benefit_price": 15900,
+      "discount_rate": 43,
       "free_shipping": true,
       "benefit_tags": [
         "무료배송",
@@ -3288,9 +3288,9 @@
       "is_representative": true,
       "is_consultation": false,
       "normal_price": 149000,
-      "sale_price": 134100,
-      "benefit_price": 134100,
-      "discount_rate": 10,
+      "sale_price": 149000,
+      "benefit_price": 149000,
+      "discount_rate": null,
       "free_shipping": true,
       "benefit_tags": [
         "무료배송",
@@ -3305,8 +3305,8 @@
         "startAttr": "20261220093600",
         "endAttr": "20261220103600",
         "prdCd": "1116909977",
-        "rating": "4.7점",
-        "reviewCnt": "326건",
+        "rating": "4.6점",
+        "reviewCnt": "354건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -3327,9 +3327,9 @@
       "is_representative": false,
       "is_consultation": false,
       "normal_price": 139000,
-      "sale_price": 125100,
-      "benefit_price": 125100,
-      "discount_rate": 10,
+      "sale_price": 139000,
+      "benefit_price": 139000,
+      "discount_rate": null,
       "free_shipping": true,
       "benefit_tags": [
         "무료배송",
@@ -3345,7 +3345,7 @@
         "endAttr": "20261220103600",
         "prdCd": "1116910274",
         "rating": "4.6점",
-        "reviewCnt": "212건",
+        "reviewCnt": "233건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -3384,7 +3384,7 @@
         "endAttr": "20261220111500",
         "prdCd": "1134214959",
         "rating": "4.7점",
-        "reviewCnt": "209건",
+        "reviewCnt": "232건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -3423,7 +3423,7 @@
         "endAttr": "20261220111500",
         "prdCd": "1132423060",
         "rating": "4.5점",
-        "reviewCnt": "79건",
+        "reviewCnt": "82건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -3567,7 +3567,7 @@
         "endAttr": "20261220113600",
         "prdCd": "1138930960",
         "rating": "4.5점",
-        "reviewCnt": "743건",
+        "reviewCnt": "831건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -3588,9 +3588,9 @@
       "is_representative": false,
       "is_consultation": false,
       "normal_price": 69900,
-      "sale_price": 69900,
-      "benefit_price": 69900,
-      "discount_rate": null,
+      "sale_price": 59420,
+      "benefit_price": 59420,
+      "discount_rate": 15,
       "free_shipping": true,
       "benefit_tags": [
         "무료배송",
@@ -3606,7 +3606,7 @@
         "endAttr": "20261220113600",
         "prdCd": "1130822547",
         "rating": "4.6점",
-        "reviewCnt": "189건",
+        "reviewCnt": "208건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -3626,10 +3626,10 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 74900,
-      "sale_price": 74900,
-      "benefit_price": 74900,
-      "discount_rate": null,
+      "normal_price": 69900,
+      "sale_price": 59420,
+      "benefit_price": 59420,
+      "discount_rate": 15,
       "free_shipping": true,
       "benefit_tags": [
         "무료배송",
@@ -3645,7 +3645,7 @@
         "endAttr": "20261220113600",
         "prdCd": "1130823074",
         "rating": "4.5점",
-        "reviewCnt": "47건",
+        "reviewCnt": "49건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -3703,6 +3703,7 @@
       "free_shipping": true,
       "benefit_tags": [
         "무료배송",
+        "무이자",
         "카드/앱 할인"
       ],
       "thumbnail_url": "https://asset.m-gs.kr/prod/1143222073/1/200",
@@ -3717,6 +3718,7 @@
         "reviewCnt": null,
         "benefits": [
           "무료배송",
+          "무이자",
           "카드/앱 할인"
         ]
       }
@@ -3819,7 +3821,7 @@
         "endAttr": "20261220123000",
         "prdCd": "1133193713",
         "rating": "4.7점",
-        "reviewCnt": "1,222건",
+        "reviewCnt": "1,245건",
         "benefits": [
           "무료배송",
           "카드/앱 할인"
@@ -3856,7 +3858,7 @@
         "endAttr": "20261220123000",
         "prdCd": "1091687255",
         "rating": "4.5점",
-        "reviewCnt": "6,663건",
+        "reviewCnt": "6,681건",
         "benefits": [
           "무료배송",
           "카드/앱 할인"
@@ -3894,7 +3896,7 @@
         "endAttr": "20261220123000",
         "prdCd": "1133073257",
         "rating": "4.6점",
-        "reviewCnt": "314건",
+        "reviewCnt": "341건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -3932,7 +3934,7 @@
         "endAttr": "20261220123000",
         "prdCd": "1133194033",
         "rating": "4.7점",
-        "reviewCnt": "307건",
+        "reviewCnt": "315건",
         "benefits": [
           "무료배송",
           "카드/앱 할인"
@@ -3969,8 +3971,8 @@
         "startAttr": "20261220113600",
         "endAttr": "20261220123600",
         "prdCd": "1131699273",
-        "rating": "4.6점",
-        "reviewCnt": "35건",
+        "rating": "4.5점",
+        "reviewCnt": "42건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -4009,7 +4011,7 @@
         "endAttr": "20261220123600",
         "prdCd": "1131710187",
         "rating": "4.6점",
-        "reviewCnt": "208건",
+        "reviewCnt": "266건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -4048,7 +4050,7 @@
         "endAttr": "20261220123600",
         "prdCd": "1130692453",
         "rating": "4.5점",
-        "reviewCnt": "104건",
+        "reviewCnt": "120건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -4087,7 +4089,7 @@
         "endAttr": "20261220123600",
         "prdCd": "1131709946",
         "rating": "4.4점",
-        "reviewCnt": "49건",
+        "reviewCnt": "50건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -4145,9 +4147,9 @@
       "is_representative": false,
       "is_consultation": false,
       "normal_price": 48900,
-      "sale_price": 19900,
-      "benefit_price": 19900,
-      "discount_rate": 59,
+      "sale_price": 17900,
+      "benefit_price": 17900,
+      "discount_rate": 63,
       "free_shipping": true,
       "benefit_tags": [
         "무료배송",
@@ -4278,7 +4280,7 @@
         "endAttr": "20261220133600",
         "prdCd": "1133518666",
         "rating": "4.6점",
-        "reviewCnt": "259건",
+        "reviewCnt": "282건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -4317,7 +4319,7 @@
         "endAttr": "20261220133600",
         "prdCd": "1133517044",
         "rating": "4.3점",
-        "reviewCnt": "34건",
+        "reviewCnt": "41건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -4356,7 +4358,7 @@
         "endAttr": "20261220133600",
         "prdCd": "1133585463",
         "rating": "4.5점",
-        "reviewCnt": "202건",
+        "reviewCnt": "235건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -4470,7 +4472,7 @@
         "endAttr": "20261220143700",
         "prdCd": "1110896300",
         "rating": "4.6점",
-        "reviewCnt": "2,885건",
+        "reviewCnt": "2,976건",
         "benefits": [
           "무료배송",
           "카드/앱 할인"
@@ -4544,8 +4546,8 @@
         "startAttr": "20261220134500",
         "endAttr": "20261220145500",
         "prdCd": "1143055035",
-        "rating": "4.5점",
-        "reviewCnt": "21건",
+        "rating": "4.6점",
+        "reviewCnt": "28건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -4634,8 +4636,8 @@
       "program_name": "",
       "broadcaster": null,
       "product_id": "1130924203",
-      "product_name": "[방송중 앱할인 1만원] 26FW 플리스 기모 데님",
-      "brand_name": "방송중 앱할인 1만원",
+      "product_name": "26FW 플리스 기모 데님",
+      "brand_name": null,
       "category": null,
       "is_representative": false,
       "is_consultation": false,
@@ -4697,7 +4699,7 @@
         "endAttr": "20261220153700",
         "prdCd": "1141375689",
         "rating": "4.8점",
-        "reviewCnt": "14,718건",
+        "reviewCnt": "14,756건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -4732,7 +4734,7 @@
         "endAttr": "20261220160500",
         "prdCd": "1105928479",
         "rating": "4.6점",
-        "reviewCnt": "698건",
+        "reviewCnt": "699건",
         "benefits": []
       }
     },
@@ -4837,7 +4839,7 @@
         "endAttr": "20261220163800",
         "prdCd": "1130691984",
         "rating": "4.3점",
-        "reviewCnt": "43건",
+        "reviewCnt": "51건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -4876,7 +4878,7 @@
         "endAttr": "20261220163800",
         "prdCd": "1130692124",
         "rating": "4.6점",
-        "reviewCnt": "261건",
+        "reviewCnt": "274건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -4915,7 +4917,7 @@
         "endAttr": "20261220163800",
         "prdCd": "1130692335",
         "rating": "4.5점",
-        "reviewCnt": "60건",
+        "reviewCnt": "67건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -4966,7 +4968,7 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 117200,
+      "normal_price": 118000,
       "sale_price": 59000,
       "benefit_price": 59000,
       "discount_rate": 50,
@@ -5022,7 +5024,7 @@
         "endAttr": "20261220171500",
         "prdCd": "1095501320",
         "rating": "4.6점",
-        "reviewCnt": "8,260건",
+        "reviewCnt": "8,403건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -5061,7 +5063,7 @@
         "endAttr": "20261220173800",
         "prdCd": "1132414745",
         "rating": "4.6점",
-        "reviewCnt": "1,969건",
+        "reviewCnt": "1,992건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -5173,7 +5175,7 @@
         "endAttr": "20261220182000",
         "prdCd": "1141665424",
         "rating": "4.6점",
-        "reviewCnt": "402건",
+        "reviewCnt": "444건",
         "benefits": [
           "무료배송",
           "무이자"
@@ -5210,7 +5212,7 @@
         "endAttr": "20261220183800",
         "prdCd": "1091185250",
         "rating": "4.2점",
-        "reviewCnt": "2,634건",
+        "reviewCnt": "2,665건",
         "benefits": [
           "무료배송",
           "무이자"
@@ -5351,7 +5353,7 @@
         "endAttr": "20261220193800",
         "prdCd": "1071537779",
         "rating": "4.4점",
-        "reviewCnt": "549건",
+        "reviewCnt": "555건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -5390,7 +5392,7 @@
         "endAttr": "20261220193800",
         "prdCd": "1071686268",
         "rating": "4.4점",
-        "reviewCnt": "398건",
+        "reviewCnt": "400건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -5569,10 +5571,78 @@
         "endAttr": "20261220203000",
         "prdCd": "1143398947",
         "rating": "4.7점",
-        "reviewCnt": "8건",
+        "reviewCnt": "25건",
         "benefits": [
           "무료배송",
           "무이자",
+          "카드/앱 할인"
+        ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261220_20261220192500_665625_1",
+      "start_time": "19:25",
+      "end_time": "20:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "",
+      "product_name": "[릴리이브] 채정안PICK! 두피관리 골드앰플 최대혜택",
+      "brand_name": "릴리이브",
+      "category": null,
+      "is_representative": false,
+      "is_consultation": true,
+      "normal_price": null,
+      "sale_price": null,
+      "benefit_price": null,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://static.m-gs.kr/mi09/livedeal/82429fadfdae4a668d85c644df660531_0.jpg",
+      "product_url": "",
+      "raw": {
+        "pgmInfo": "20261220192500_665625",
+        "broadType": "LIVE",
+        "startAttr": "20261220192500",
+        "endAttr": "20261220203000",
+        "prdCd": "",
+        "rating": null,
+        "reviewCnt": null,
+        "benefits": []
+      }
+    },
+    {
+      "broadcast_id": "GS_20261220_20261220192500_665625_2",
+      "start_time": "19:25",
+      "end_time": "20:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1141055759",
+      "product_name": "그로우턴 엑소좀 브러쉬 샷 골드 앰플 3X 특대용량(140ml) 4개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 179000,
+      "sale_price": 179000,
+      "benefit_price": 179000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "무료배송",
+        "카드/앱 할인"
+      ],
+      "thumbnail_url": "https://asset.m-gs.kr/prod/1141055759/1/200",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1141055759&mseq=W00323-C_ALL_MLIVE-PRD-1",
+      "raw": {
+        "pgmInfo": "20261220192500_665625",
+        "broadType": "LIVE",
+        "startAttr": "20261220192500",
+        "endAttr": "20261220203000",
+        "prdCd": "1141055759",
+        "rating": null,
+        "reviewCnt": null,
+        "benefits": [
+          "무료배송",
           "카드/앱 할인"
         ]
       }
@@ -5707,7 +5777,7 @@
         "endAttr": "20261220213500",
         "prdCd": "1139190280",
         "rating": "4.5점",
-        "reviewCnt": "153건",
+        "reviewCnt": "223건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -5734,6 +5804,7 @@
       "free_shipping": true,
       "benefit_tags": [
         "무료배송",
+        "무이자",
         "카드/앱 할인"
       ],
       "thumbnail_url": "https://asset.m-gs.kr/prod/1136739153/1/370",
@@ -5744,10 +5815,11 @@
         "startAttr": "20261220203000",
         "endAttr": "20261220213500",
         "prdCd": "1136739153",
-        "rating": "4.7점",
-        "reviewCnt": "193건",
+        "rating": "4.6점",
+        "reviewCnt": "282건",
         "benefits": [
           "무료배송",
+          "무이자",
           "카드/앱 할인"
         ]
       }
@@ -5783,7 +5855,7 @@
         "endAttr": "20261220213500",
         "prdCd": "1136738961",
         "rating": "4.6점",
-        "reviewCnt": "278건",
+        "reviewCnt": "293건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -5822,7 +5894,7 @@
         "endAttr": "20261220213500",
         "prdCd": "1139198195",
         "rating": "4.8점",
-        "reviewCnt": "11건",
+        "reviewCnt": "13건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -5939,7 +6011,7 @@
         "endAttr": "20261220213500",
         "prdCd": "1097314396",
         "rating": "4.5점",
-        "reviewCnt": "680건",
+        "reviewCnt": "683건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -5978,7 +6050,7 @@
         "endAttr": "20261220213800",
         "prdCd": "1133203863",
         "rating": "4.3점",
-        "reviewCnt": "152건",
+        "reviewCnt": "162건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -6017,7 +6089,7 @@
         "endAttr": "20261220213800",
         "prdCd": "1127682057",
         "rating": "4.5점",
-        "reviewCnt": "333건",
+        "reviewCnt": "365건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -6056,7 +6128,7 @@
         "endAttr": "20261220213800",
         "prdCd": "1127685026",
         "rating": "4.5점",
-        "reviewCnt": "55건",
+        "reviewCnt": "57건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -6094,8 +6166,8 @@
         "startAttr": "20261220203800",
         "endAttr": "20261220213800",
         "prdCd": "1131616245",
-        "rating": "4.5점",
-        "reviewCnt": "126건",
+        "rating": "4.4점",
+        "reviewCnt": "132건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -6223,9 +6295,9 @@
       "is_representative": false,
       "is_consultation": false,
       "normal_price": 25800,
-      "sale_price": 15900,
-      "benefit_price": 15900,
-      "discount_rate": 38,
+      "sale_price": 14900,
+      "benefit_price": 14900,
+      "discount_rate": 42,
       "free_shipping": true,
       "benefit_tags": [
         "무료배송",
@@ -6245,6 +6317,37 @@
           "무료배송",
           "카드/앱 할인"
         ]
+      }
+    },
+    {
+      "broadcast_id": "GS_20261220_20261220213500_665627_0",
+      "start_time": "21:35",
+      "end_time": "22:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "1142771084",
+      "product_name": "[하이클래스] 모두투어 북유럽, 피오르드 뷰 호텔과 5성급 호텔, 비즈니스석 항공, 자택 송영서비스까지 프리미엄한 여행",
+      "brand_name": "하이클래스",
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 9990000,
+      "sale_price": 9990000,
+      "benefit_price": 9990000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://static.m-gs.kr/image/11/42/77/1142771084_B1.jpg",
+      "product_url": "https://www.gsshop.com/prd/prd.gs?prdid=1142771084&lseq=397375&pgmID=665627&mseq=W00323-C_ALL_LIVE-PRD",
+      "raw": {
+        "pgmInfo": "20261220213500_665627",
+        "broadType": "LIVE",
+        "startAttr": "20261220213500",
+        "endAttr": "20261220224000",
+        "prdCd": "1142771084",
+        "rating": null,
+        "reviewCnt": null,
+        "benefits": []
       }
     },
     {
@@ -6379,7 +6482,7 @@
         "endAttr": "20261220233800",
         "prdCd": "1135124159",
         "rating": "4.6점",
-        "reviewCnt": "777건",
+        "reviewCnt": "796건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -6417,7 +6520,7 @@
         "endAttr": "20261220233800",
         "prdCd": "1070775697",
         "rating": "4.4점",
-        "reviewCnt": "4,801건",
+        "reviewCnt": "4,808건",
         "benefits": [
           "무료배송",
           "카드/앱 할인"
@@ -6455,7 +6558,7 @@
         "endAttr": "20261220235000",
         "prdCd": "1138223423",
         "rating": "4.7점",
-        "reviewCnt": "351건",
+        "reviewCnt": "396건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -6494,7 +6597,7 @@
         "endAttr": "20261220235000",
         "prdCd": "1138223452",
         "rating": "4.7점",
-        "reviewCnt": "351건",
+        "reviewCnt": "396건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -6532,7 +6635,7 @@
         "endAttr": "20261220235000",
         "prdCd": "1138223398",
         "rating": "4.7점",
-        "reviewCnt": "351건",
+        "reviewCnt": "396건",
         "benefits": [
           "무료배송",
           "카드/앱 할인"
@@ -6642,7 +6745,7 @@
         "endAttr": "20261221003800",
         "prdCd": "1137123130",
         "rating": "4.8점",
-        "reviewCnt": "920건",
+        "reviewCnt": "943건",
         "benefits": [
           "무료배송"
         ]
@@ -6676,8 +6779,8 @@
         "startAttr": "20261220233800",
         "endAttr": "20261221003800",
         "prdCd": "1137123752",
-        "rating": "4.8점",
-        "reviewCnt": "427건",
+        "rating": "4.7점",
+        "reviewCnt": "433건",
         "benefits": [
           "무료배송"
         ]
@@ -6712,7 +6815,7 @@
         "endAttr": "20261221003800",
         "prdCd": "1137123954",
         "rating": "4.8점",
-        "reviewCnt": "150건",
+        "reviewCnt": "152건",
         "benefits": [
           "무료배송"
         ]
@@ -6819,7 +6922,7 @@
         "endAttr": "20261221004000",
         "prdCd": "1133196144",
         "rating": "4.7점",
-        "reviewCnt": "902건",
+        "reviewCnt": "1,136건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -6858,7 +6961,7 @@
         "endAttr": "20261221004000",
         "prdCd": "1134253533",
         "rating": "4.7점",
-        "reviewCnt": "902건",
+        "reviewCnt": "1,136건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -6897,7 +7000,7 @@
         "endAttr": "20261221004000",
         "prdCd": "1134254156",
         "rating": "4.7점",
-        "reviewCnt": "564건",
+        "reviewCnt": "708건",
         "benefits": [
           "무료배송",
           "무이자",
@@ -6944,6 +7047,7 @@
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-19T06:16:58.318+09:00",
-  "total_items": 185
+  "crawled_at": "2026-12-24T20:50:59.077+09:00",
+  "completeness": "final",
+  "total_items": 188
 }
