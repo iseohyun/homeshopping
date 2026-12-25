@@ -23,6 +23,7 @@ export type FontFamilyId = 'default' | 'gothic' | 'serif';
 export type RailSide = 'left' | 'right';
 export type AccentId = 'base' | 'blue' | 'orange' | 'purple' | 'red';
 export type SortOrder = 'asc' | 'desc';
+export type HolidayStyle = 'bottom' | 'square';
 
 export interface CustomThemeColors {
   bg: string;
@@ -33,7 +34,10 @@ export interface CustomThemeColors {
 export interface GrassDisplaySettings {
   showDow: boolean;
   showMonthUnit: boolean;
+  showToday: boolean;
   showHolidays: boolean;
+  showHolidayChar: boolean;
+  holidayStyle: HolidayStyle;
 }
 
 export interface VisibleColumns {
@@ -117,7 +121,10 @@ export const DEFAULT_CUSTOM_THEME: CustomThemeColors = {
 export const DEFAULT_GRASS_DISPLAY: GrassDisplaySettings = {
   showDow: true,
   showMonthUnit: true,
+  showToday: true,
   showHolidays: true,
+  showHolidayChar: true,
+  holidayStyle: 'bottom',
 };
 
 export const DEFAULT_SETTINGS: AppSettings = {

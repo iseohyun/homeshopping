@@ -12,6 +12,7 @@ import { formatBytes } from '../utils/collectionFormat';
 import { downloadUrlAsFile } from '../utils/exportData';
 import { CollectionCompletenessMatrix } from './CollectionCompletenessMatrix';
 import { CollectionTrendChart } from './CollectionTrendChart';
+import { LoadingStage } from './LoadingStage';
 import { YearNavigator, getLogHeatLevel } from './YearNavigator';
 
 export type CollectionSubView = 'dashboard' | 'details';
@@ -316,9 +317,13 @@ export function CollectionDataView({
   if (!scheduleIndex) {
     return (
       <div className="main-inner">
-        <div className="card-box">
-          <p style={{ margin: 0, color: 'var(--muted)' }}>수집 데이터 인덱스를 불러오는 중입니다…</p>
-        </div>
+        <LoadingStage
+          messages={[
+            '수집 데이터 인덱스를 불러오는 중입니다...',
+            '7개 홈쇼핑 일별 수집 현황을 정리하고 있습니다...',
+          ]}
+          subtitle="홈쇼핑 DB · 수집데이터"
+        />
       </div>
     );
   }

@@ -1759,7 +1759,7 @@ button.grass-cell {
   display: inline-flex;
   align-items: stretch;
   border: 1px solid var(--border);
-  border-radius: var(--r-sm);
+  border-radius: 999px;
   overflow: hidden;
   background: var(--bg);
 }
@@ -1770,7 +1770,7 @@ button.grass-cell {
   gap: 4px;
   border: 0;
   border-radius: 0;
-  padding: 4px 10px;
+  padding: 4px 11px;
   background: transparent;
   color: var(--fg);
   font: inherit;
@@ -1780,6 +1780,14 @@ button.grass-cell {
   white-space: nowrap;
   cursor: pointer;
   transition: background 0.12s ease, color 0.12s ease;
+}
+
+.trend-seg-btn:first-child {
+  padding-left: 13px;
+}
+
+.trend-seg-btn:last-child {
+  padding-right: 13px;
 }
 
 .trend-seg-btn + .trend-seg-btn {
@@ -2731,9 +2739,8 @@ button.grass-cell {
 
 .cm-table {
   border-collapse: separate;
-  border-spacing: 3px;
+  border-spacing: 2px 3px;
   width: max-content;
-  min-width: 100%;
 }
 
 .cm-ch-th,
@@ -2757,39 +2764,48 @@ button.grass-cell {
   vertical-align: bottom;
 }
 
-.cm-date-th {
-  padding: 0 1px 4px;
-  text-align: center;
+.cm-month-th {
+  padding: 0 1px 1px;
+  text-align: left;
   vertical-align: bottom;
-  min-width: 24px;
-  font-weight: 500;
+  font-size: 0.64rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--muted);
+  white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
 
-.cm-date-top {
-  display: block;
-  font-size: 0.62rem;
-  line-height: 1.1;
-  color: var(--muted);
-  white-space: nowrap;
-}
-
-.cm-date-day {
-  display: block;
-  font-size: 0.72rem;
-  font-weight: 700;
-  line-height: 1.2;
+.cm-day-th {
+  padding: 0 0 3px;
+  text-align: center;
+  vertical-align: bottom;
+  min-width: 15px;
+  font-size: 0.64rem;
+  font-weight: 600;
+  line-height: 1.15;
   color: var(--fg);
+  font-variant-numeric: tabular-nums;
 }
 
 .cm-ellipsis-th {
-  min-width: 34px;
+  min-width: 0;
+  padding: 0 3px 3px;
+  vertical-align: bottom;
+}
+
+.cm-ellipsis-day-th {
+  padding: 0 3px 3px;
+}
+
+.cm-ellipsis-td {
+  padding: 0 3px;
 }
 
 .cm-ellipsis-head-btn {
   border: 0;
   background: transparent;
-  padding: 0 2px;
+  padding: 0;
   cursor: pointer;
   display: flex;
   flex-direction: column;
@@ -2803,14 +2819,14 @@ button.grass-cell {
 }
 
 .cm-ellipsis-dots {
-  font-size: 0.85rem;
+  font-size: 0.78rem;
   font-weight: 700;
   line-height: 1;
-  letter-spacing: 1px;
+  letter-spacing: 0.5px;
 }
 
 .cm-ellipsis-days {
-  font-size: 0.62rem;
+  font-size: 0.6rem;
   line-height: 1.15;
   white-space: nowrap;
 }
@@ -2822,7 +2838,7 @@ button.grass-cell {
 }
 
 .cm-cell {
-  width: 22px;
+  width: 14px;
   height: 22px;
   border: 0;
   border-radius: 3px;
@@ -2844,43 +2860,232 @@ button.grass-cell {
 }
 
 .cm-ellipsis-cell {
-  width: 32px;
+  width: auto;
+  min-width: 14px;
   height: 22px;
-  border: 1px dashed var(--border);
-  border-radius: 3px;
+  border: 0;
+  border-radius: 0;
   padding: 0;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 700;
-  letter-spacing: 1px;
+  letter-spacing: 0.5px;
   cursor: pointer;
   color: var(--muted);
-  background: var(--sunken);
+  background: transparent;
 }
 
-.cm-ellipsis-cell.is-preview {
-  background: color-mix(in srgb, var(--heat) 18%, var(--bg));
-  border-color: color-mix(in srgb, var(--heat) 45%, var(--border));
-  color: var(--fg);
-}
-
-.cm-ellipsis-cell.is-partial {
-  background: color-mix(in srgb, var(--heat) 36%, var(--bg));
-  border-color: color-mix(in srgb, var(--heat) 66%, var(--border));
-  color: var(--fg);
-}
-
+.cm-ellipsis-cell.is-preview,
+.cm-ellipsis-cell.is-partial,
 .cm-ellipsis-cell.is-final {
-  background: color-mix(in srgb, var(--heat) 55%, var(--bg));
-  border-color: var(--heat);
-  color: var(--fg);
+  background: transparent;
+  border: 0;
+  color: var(--muted);
 }
 
 .cm-ellipsis-cell:hover {
-  outline: 1.5px solid var(--fg);
-  outline-offset: 1px;
+  color: var(--fg);
+}
+
+.cm-merged-ellipsis-td {
+  position: relative;
+  padding: 0;
+  vertical-align: middle;
+}
+
+.cm-merged-ellipsis-btn {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-size: 0.66rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.5px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.cm-merged-ellipsis-btn:hover {
+  color: var(--fg);
+}
+
+/* 전체 화면 중앙 로딩 스테이지 (애니메이션 로고 + 타이핑 멘트) */
+.loading-stage {
+  min-height: calc(100dvh - 130px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 32px 16px;
+  text-align: center;
+  user-select: none;
+}
+
+.loading-logo-wrap {
+  position: relative;
+  width: 84px;
+  height: 84px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loading-logo-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid color-mix(in srgb, var(--heat) 45%, transparent);
+  animation: hs-logo-ring 2.2s cubic-bezier(0.2, 0.7, 0.3, 1) infinite;
+}
+
+.loading-logo-ring.is-delayed {
+  animation-delay: 1.1s;
+}
+
+.loading-logo-badge {
+  position: relative;
+  z-index: 1;
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  box-shadow: 0 8px 24px color-mix(in srgb, var(--fg) 8%, transparent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--fg);
+  animation: hs-logo-float 2.4s ease-in-out infinite;
+}
+
+.loading-logo-svg {
+  width: 40px;
+  height: 40px;
+}
+
+.loading-eq-bar {
+  fill: var(--heat);
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  animation: hs-bar-pulse 1.1s ease-in-out infinite;
+}
+
+.loading-eq-bar.bar-2 {
+  animation-delay: 0.2s;
+}
+
+.loading-eq-bar.bar-3 {
+  animation-delay: 0.4s;
+}
+
+.loading-typing-line {
+  position: relative;
+  margin: 0;
+  min-height: 1.5em;
+  display: inline-block;
+  text-align: left;
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--fg);
+  letter-spacing: -0.01em;
+  white-space: pre-wrap;
+}
+
+.loading-typing-ghost {
+  visibility: hidden;
+  padding-right: 6px;
+}
+
+.loading-typing-live {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.loading-typing-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1.05em;
+  margin-left: 3px;
+  background: var(--heat);
+  border-radius: 1px;
+  animation: hs-cursor-blink 0.85s steps(1, end) infinite;
+}
+
+.loading-subtitle {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+}
+
+@keyframes hs-logo-ring {
+  0% {
+    transform: scale(0.76);
+    opacity: 0.75;
+  }
+  100% {
+    transform: scale(1.38);
+    opacity: 0;
+  }
+}
+
+@keyframes hs-logo-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes hs-bar-pulse {
+  0%,
+  100% {
+    transform: scaleY(0.45);
+    opacity: 0.65;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+@keyframes hs-cursor-blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loading-logo-ring,
+  .loading-logo-badge,
+  .loading-eq-bar,
+  .loading-typing-cursor {
+    animation: none;
+  }
 }
 
 @media (max-width: 600px) {
@@ -3191,8 +3396,12 @@ button.grass-cell {
   border: 0;
   border-radius: 2px;
   position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
   background: var(--sunken);
+  overflow: hidden;
 }
 
 .grass-cell-fit.is-empty {
@@ -3222,29 +3431,54 @@ button.grass-cell {
   background: var(--heat);
 }
 
-.grass-cell-fit.is-holiday.heat-0 {
-  background: color-mix(in srgb, var(--day-sun, var(--alert)) 22%, var(--bg));
-}
-
 .grass-cell-fit.is-sunday.heat-0 {
   background: color-mix(in srgb, var(--day-sun, var(--alert)) 12%, var(--bg));
 }
 
-.grass-cell-fit.is-holiday:not(.heat-0)::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 2.5px;
-  border-radius: 0 0 2px 2px;
-  background: var(--day-sun, var(--alert));
+/* Common GUI year-holiday-bottom-bar-default: 공휴일은 평일·일요일 무관하게 기본 휴일색(--day-sun) 바탕 + 아래변(기본)/정사각형 */
+.grass-cell-fit.is-holiday.heat-0 {
+  background: color-mix(in srgb, var(--day-sun, var(--alert)) 22%, var(--bg));
+}
+
+.grass-cell-fit.is-holiday.is-hol-bottom {
+  box-shadow: inset 0 -2px 0 0 var(--day-sun, var(--alert));
+}
+
+.grass-cell-fit.is-holiday.is-hol-bottom.heat-0 {
+  box-shadow:
+    inset 0 0 0 1px color-mix(in srgb, var(--line) 55%, transparent),
+    inset 0 -2px 0 0 var(--day-sun, var(--alert));
+}
+
+.grass-cell-fit.is-holiday.is-hol-square {
+  box-shadow: inset 0 0 0 1.5px var(--day-sun, var(--alert));
+}
+
+.grass-hol-char {
+  font-size: 8px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--day-sun, var(--alert));
+  pointer-events: none;
+  user-select: none;
+}
+
+.grass-cell-fit.heat-3 .grass-hol-char,
+.grass-cell-fit.heat-4 .grass-hol-char {
+  color: var(--bg);
+}
+
+/* 오늘 날짜 칸 바깥 2px 알림 색 테두리 */
+.grass-cell-fit.is-today {
+  outline: 2px solid var(--alert);
+  outline-offset: 0;
+  z-index: 2;
 }
 
 .grass-cell-fit.is-picked {
   outline: 2px solid var(--fg);
   outline-offset: 1px;
-  z-index: 1;
+  z-index: 3;
 }
 
 /* QnA · 도움말 · 수동 버전 확인 */

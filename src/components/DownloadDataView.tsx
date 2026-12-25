@@ -878,11 +878,11 @@ export function DownloadDataView({
               onClick={() => setFieldScope('full')}
             >
               <div className="download-option-top">
-                <strong>전체 필드 (원본 raw 포함)</strong>
-                <span className="badge">원본 보존</span>
+                <strong>전체 필드 (쇼핑몰별 세부 항목 확장)</strong>
+                <span className="badge">전체 열 확장</span>
               </div>
               <p className="download-option-desc">
-                공통 22개 필드와 각 쇼핑몰 API 원본(<code>raw</code>)까지 모두 포함합니다. ZIP은 수집된 원본 JSON 파일을 원문 그대로 압축하며, CSV·엑셀은 <code>원본JSON(raw)</code> 열이 추가됩니다.
+                공통 22개 필드 외에 각 쇼핑몰이 제공하는 모든 세부 항목을 JSON 원문 대신 <strong>독립된 열</strong>로 펼쳐 엑셀·CSV로 저장합니다. (쇼핑몰별 시트는 해당 쇼핑몰 항목만 열로 구성 · JSON/ZIP은 원본 구조 유지)
               </p>
             </button>
           </div>

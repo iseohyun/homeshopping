@@ -223,10 +223,20 @@ function loadSettings(): AppSettings {
         typeof gd?.showMonthUnit === 'boolean'
           ? gd.showMonthUnit
           : DEFAULT_GRASS_DISPLAY.showMonthUnit,
+      showToday:
+        typeof gd?.showToday === 'boolean' ? gd.showToday : DEFAULT_GRASS_DISPLAY.showToday,
       showHolidays:
         typeof gd?.showHolidays === 'boolean'
           ? gd.showHolidays
           : DEFAULT_GRASS_DISPLAY.showHolidays,
+      showHolidayChar:
+        typeof gd?.showHolidayChar === 'boolean'
+          ? gd.showHolidayChar
+          : DEFAULT_GRASS_DISPLAY.showHolidayChar,
+      holidayStyle:
+        gd?.holidayStyle === 'square' || gd?.holidayStyle === 'bottom'
+          ? gd.holidayStyle
+          : DEFAULT_GRASS_DISPLAY.holidayStyle,
     };
 
     const rawOverrides = parsed.keywordOverrides;
@@ -1186,9 +1196,11 @@ export function App() {
               {activePage === 'analysis' && analysisTab === 'grass' && (
                 <AnalysisView
                   axis={axis}
-                  totalRecordCount={analysis.records.length}
+                  totalRecordCount={analysis.totalRecordCount}
                   scopedRecords={analysis.scopedRecords}
+                  summary={analysis.summary}
                   loading={analysis.loading}
+                  detailLoading={analysis.detailLoading}
                   channelFilter={analysis.channelFilter}
                   onChangeChannelFilter={analysis.setChannelFilter}
                   graphs={analysis.graphs}

@@ -15,6 +15,8 @@
 
 | 항목 ID | 판 | 결정 | 날짜 | 메모 |
 | :--- | :--- | :--- | :--- | :--- |
+| year-holiday-bottom-bar-default | 다음 판(미정) | 적용 | 2026-12-25 | 잔디 상단·전체 설정에 `오늘표시`(기본 켜짐, `outline: 2px solid var(--alert)`) · `휴일 글자`(기본 켜짐, `3·1절`=`31`, 대체공휴일 본래 첫 글자) · `휴일 모양`(`아래변` 기본 / `정사각형` 선택, `휴일표시` 해제 시 비활성화) 동기화 적용 |
+| loading-stage-typing-and-logo | 다음 판(미정) | 적용 | 2026-12-25 | `LoadingStage.tsx` 구현: 화면 정중앙 홈쇼핑 TV/신호 애니메이션 로고 + 완성 길이 사전 확보(`visibility: hidden` ghost) 좌→우 타이핑 멘트(지우기 없이 1.6초 대기 후 다음 문구 시작, `prefers-reduced-motion` 대응) |
 | css-gzip-budget-and-surface-header | v0.8.0 | 적용 | 2026-12-24 | `tokens.css`(v0.6.5) · `shell.css`(v0.7.3) · `theme-icon.css`(v0.7.1) · `assets/icons.svg`(v0.7.1) 동기화, 헤더 `--surface` · 패널 `--sunken` 표준화, `theme-color` 동적 동기화, `768px` 비표준 경계 `600px`로 통일 |
 | bottom-sheet-and-dialog | v0.8.0 | 적용 | 2026-12-24 | `window.confirm`/`alert`/`prompt` 미사용, LIFO `Esc` 닫기(검색어 → 서랍 → 고정해제 패널) 적용 |
 | install-button-opt-in-and-device-wipe | v0.8.0 | 해당 없음 | 2026-12-24 | PWA 설치 단추 및 개인 로그인 데이터 캐시 미사용 |

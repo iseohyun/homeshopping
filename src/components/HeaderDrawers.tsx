@@ -284,46 +284,107 @@ export function HeaderDrawers({
                 </div>
               </>
             ) : activePage === 'analysis' && analysisTab === 'grass' ? (
-              <div className="topic-row">
-                <div className="topic-label">잔디 표시</div>
-                <div className="controls-line">
-                  <button
-                    type="button"
-                    className={`ctrl-btn ${settings.grassDisplay.showDow ? 'is-active' : ''}`}
-                    aria-pressed={settings.grassDisplay.showDow}
-                    onClick={() =>
-                      onChangeGrassDisplay({ showDow: !settings.grassDisplay.showDow })
-                    }
-                  >
-                    요일표시
-                  </button>
-                  <button
-                    type="button"
-                    className={`ctrl-btn ${settings.grassDisplay.showMonthUnit ? 'is-active' : ''}`}
-                    aria-pressed={settings.grassDisplay.showMonthUnit}
-                    title="체크 해제 시 월 라벨을 숫자만(6월 → 6) 표시"
-                    onClick={() =>
-                      onChangeGrassDisplay({
-                        showMonthUnit: !settings.grassDisplay.showMonthUnit,
-                      })
-                    }
-                  >
-                    월 표시
-                  </button>
-                  <button
-                    type="button"
-                    className={`ctrl-btn ${settings.grassDisplay.showHolidays ? 'is-active' : ''}`}
-                    aria-pressed={settings.grassDisplay.showHolidays}
-                    onClick={() =>
-                      onChangeGrassDisplay({
-                        showHolidays: !settings.grassDisplay.showHolidays,
-                      })
-                    }
-                  >
-                    휴일표시
-                  </button>
+              <>
+                <div className="topic-row">
+                  <div className="topic-label">잔디 표시</div>
+                  <div className="controls-line">
+                    <button
+                      type="button"
+                      className={`ctrl-btn ${settings.grassDisplay.showDow ? 'is-active' : ''}`}
+                      aria-pressed={settings.grassDisplay.showDow}
+                      onClick={() =>
+                        onChangeGrassDisplay({ showDow: !settings.grassDisplay.showDow })
+                      }
+                    >
+                      요일표시
+                    </button>
+                    <button
+                      type="button"
+                      className={`ctrl-btn ${settings.grassDisplay.showMonthUnit ? 'is-active' : ''}`}
+                      aria-pressed={settings.grassDisplay.showMonthUnit}
+                      title="체크 해제 시 월 라벨을 숫자만(6월 → 6) 표시"
+                      onClick={() =>
+                        onChangeGrassDisplay({
+                          showMonthUnit: !settings.grassDisplay.showMonthUnit,
+                        })
+                      }
+                    >
+                      월 표시
+                    </button>
+                    <button
+                      type="button"
+                      className={`ctrl-btn ${settings.grassDisplay.showToday ? 'is-active' : ''}`}
+                      aria-pressed={settings.grassDisplay.showToday}
+                      title="오늘 날짜 칸 바깥에 2px 알림 색 테두리 표시"
+                      onClick={() =>
+                        onChangeGrassDisplay({ showToday: !settings.grassDisplay.showToday })
+                      }
+                    >
+                      오늘표시
+                    </button>
+                    <button
+                      type="button"
+                      className={`ctrl-btn ${settings.grassDisplay.showHolidays ? 'is-active' : ''}`}
+                      aria-pressed={settings.grassDisplay.showHolidays}
+                      onClick={() =>
+                        onChangeGrassDisplay({
+                          showHolidays: !settings.grassDisplay.showHolidays,
+                        })
+                      }
+                    >
+                      휴일표시
+                    </button>
+                  </div>
                 </div>
-              </div>
+
+                <div className="topic-row">
+                  <div className="topic-label">휴일 옵션</div>
+                  <div className="controls-line">
+                    <button
+                      type="button"
+                      className={`ctrl-btn ${
+                        settings.grassDisplay.showHolidays && settings.grassDisplay.showHolidayChar
+                          ? 'is-active'
+                          : ''
+                      }`}
+                      disabled={!settings.grassDisplay.showHolidays}
+                      aria-pressed={settings.grassDisplay.showHolidayChar}
+                      title="공휴일 칸에 첫 글자 표기 (3·1절=31, 대체공휴일은 본래 공휴일 첫 글자)"
+                      onClick={() =>
+                        onChangeGrassDisplay({
+                          showHolidayChar: !settings.grassDisplay.showHolidayChar,
+                        })
+                      }
+                    >
+                      휴일 글자
+                    </button>
+                    <div className="trend-seg-group" role="group" aria-label="휴일 표시 모양">
+                      <button
+                        type="button"
+                        className={`trend-seg-btn ${
+                          settings.grassDisplay.holidayStyle === 'bottom' ? 'is-active' : ''
+                        }`}
+                        disabled={!settings.grassDisplay.showHolidays}
+                        aria-pressed={settings.grassDisplay.holidayStyle === 'bottom'}
+                        onClick={() => onChangeGrassDisplay({ holidayStyle: 'bottom' })}
+                      >
+                        아래변
+                      </button>
+                      <button
+                        type="button"
+                        className={`trend-seg-btn ${
+                          settings.grassDisplay.holidayStyle === 'square' ? 'is-active' : ''
+                        }`}
+                        disabled={!settings.grassDisplay.showHolidays}
+                        aria-pressed={settings.grassDisplay.holidayStyle === 'square'}
+                        onClick={() => onChangeGrassDisplay({ holidayStyle: 'square' })}
+                      >
+                        정사각형
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </>
             ) : (
               <div className="topic-row">
                 <div className="topic-label">화면 설정</div>

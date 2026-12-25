@@ -13,15 +13,19 @@ import {
   type VisibleKeywordCategory,
 } from '../types/keyword';
 import type { GrassDisplaySettings } from '../types/settings';
-import { getKoreanHoliday, isSundayIso } from '../utils/koreanHolidays';
+import type { AnalysisSummaryPayload } from '../utils/dataSource';
+import { getKoreanHoliday, getKstTodayIso, isSundayIso } from '../utils/koreanHolidays';
 import { GRASS_TUTORIAL_SEEN_KEY, GrassTutorialModal } from './GrassTutorialModal';
+import { LoadingStage } from './LoadingStage';
 import { YearNavigator, getLogHeatLevel } from './YearNavigator';
 
 interface AnalysisViewProps {
   axis: Axis;
   totalRecordCount: number;
   scopedRecords: FlatAnalysisRecord[];
+  summary: AnalysisSummaryPayload | null;
   loading: boolean;
+  detailLoading: boolean;
   channelFilter: string;
   onChangeChannelFilter: (code: string) => void;
   graphs: GrassGraphState[];
@@ -94,9 +98,10 @@ function recordMatchesKeywords(rec: FlatAnalysisRecord, keywords: string[]): boo
 interface GrassSectionGridProps {
   weeks: GrassGridCell[][];
   monthStarts: Array<{ weekIdx: number; monthNum: number }>;
-  dayCountMap: Map<string, FlatAnalysisRecord[]>;
+  getDayCount: (date: string) => number;
   maxDayCount: number;
   selectedDay: string | null;
+  todayIso: string;
   kwSummary: string;
   grassDisplay: GrassDisplaySettings;
   onPickDay: (date: string) => void;
@@ -105,9 +110,10 @@ interface GrassSectionGridProps {
 function GrassSectionGrid({
   weeks,
   monthStarts,
-  dayCountMap,
+  getDayCount,
   maxDayCount,
   selectedDay,
+  todayIso,
   kwSummary,
   grassDisplay,
   onPickDay,
@@ -149,26 +155,35 @@ function GrassSectionGrid({
               if (!cell.date) {
                 return <span key={dIdx} className="grass-cell-fit is-empty" />;
               }
-              const cnt = dayCountMap.get(cell.date)?.length || 0;
+              const cnt = getDayCount(cell.date);
               const lv = getLogHeatLevel(cnt, maxDayCount);
               const isPicked = selectedDay === cell.date;
+              const isToday = grassDisplay.showToday && cell.date === todayIso;
               const holiday = grassDisplay.showHolidays ? getKoreanHoliday(cell.date) : null;
               const isSun = grassDisplay.showHolidays && isSundayIso(cell.date);
               const holTag = holiday ? ` · ${holiday.name}` : '';
+              const todayTag = cell.date === todayIso ? ' · 오늘' : '';
+              const holStyleClass = holiday ? `is-holiday is-hol-${grassDisplay.holidayStyle}` : '';
               return (
                 <button
                   key={cell.date}
                   type="button"
                   className={`grass-cell-fit heat-${lv} ${isPicked ? 'is-picked' : ''} ${
-                    holiday ? 'is-holiday' : isSun ? 'is-sunday' : ''
-                  }`}
-                  title={`${cell.date}${holTag} · ${kwSummary} · ${cnt}건`}
-                  aria-label={`${cell.date}${holTag} ${cnt}건`}
+                    isToday ? 'is-today' : ''
+                  } ${holStyleClass} ${isSun ? 'is-sunday' : ''}`}
+                  title={`${cell.date}${todayTag}${holTag} · ${kwSummary} · ${cnt}건`}
+                  aria-label={`${cell.date}${todayTag}${holTag} ${cnt}건`}
                   onClick={(e) => {
                     e.stopPropagation();
                     onPickDay(cell.date!);
                   }}
-                />
+                >
+                  {holiday && grassDisplay.showHolidayChar && (
+                    <span className="grass-hol-char" aria-hidden="true">
+                      {holiday.badge}
+                    </span>
+                  )}
+                </button>
               );
             })}
           </div>
@@ -195,6 +210,9 @@ interface SingleGrassGraphProps {
   };
   grassDisplay: GrassDisplaySettings;
   scopedRecords: FlatAnalysisRecord[];
+  summary: AnalysisSummaryPayload | null;
+  channelFilter: string;
+  detailLoading: boolean;
   onSelect: () => void;
   onRemove: () => void;
   onRemoveKeyword: (word: string) => void;
@@ -213,14 +231,20 @@ function SingleGrassGraph({
   secondHalfGrid,
   grassDisplay,
   scopedRecords,
+  summary,
+  channelFilter,
+  detailLoading,
   onSelect,
   onRemove,
   onRemoveKeyword,
   onClearKeywords,
   onSelectDay,
 }: SingleGrassGraphProps) {
+  const useSummaryFallback = scopedRecords.length === 0 && summary !== null;
+
   const dayCountMap = useMemo(() => {
     const map = new Map<string, FlatAnalysisRecord[]>();
+    if (useSummaryFallback) return map;
     for (const rec of scopedRecords) {
       if (!recordMatchesKeywords(rec, graph.keywords)) continue;
       const arr = map.get(rec.date);
@@ -228,20 +252,63 @@ function SingleGrassGraph({
       else map.set(rec.date, [rec]);
     }
     return map;
-  }, [scopedRecords, graph.keywords]);
+  }, [scopedRecords, graph.keywords, useSummaryFallback]);
+
+  const summaryCountMap = useMemo(() => {
+    const map = new Map<string, number>();
+    if (!useSummaryFallback || !summary) return map;
+
+    if (graph.keywords.length === 0) {
+      const arr = summary.daily_totals[channelFilter] || summary.daily_totals.ALL || [];
+      for (let i = 0; i < summary.dates.length; i++) {
+        const cnt = arr[i] || 0;
+        if (cnt > 0) map.set(summary.dates[i], cnt);
+      }
+      return map;
+    }
+
+    const chIdx =
+      channelFilter === 'ALL'
+        ? -1
+        : summary.channels.findIndex((c) => c.code === channelFilter);
+
+    for (const kw of graph.keywords) {
+      const tuples = summary.keyword_daily[kw];
+      if (!tuples) continue;
+      for (const [dIdx, cIdx, cnt] of tuples) {
+        if (chIdx >= 0 && cIdx !== chIdx) continue;
+        const date = summary.dates[dIdx];
+        if (!date) continue;
+        map.set(date, (map.get(date) || 0) + cnt);
+      }
+    }
+    return map;
+  }, [useSummaryFallback, summary, channelFilter, graph.keywords]);
+
+  const getDayCount = (date: string) =>
+    useSummaryFallback ? (summaryCountMap.get(date) ?? 0) : (dayCountMap.get(date)?.length ?? 0);
 
   const { maxDayCount, totalMatched } = useMemo(() => {
     const yearPrefix = `${targetYear}-`;
     let max = 0;
     let total = 0;
-    for (const [date, list] of dayCountMap.entries()) {
-      if (!date.startsWith(yearPrefix)) continue;
-      if (list.length > max) max = list.length;
-      total += list.length;
+    if (useSummaryFallback) {
+      for (const [date, cnt] of summaryCountMap.entries()) {
+        if (!date.startsWith(yearPrefix)) continue;
+        if (cnt > max) max = cnt;
+        total += cnt;
+      }
+    } else {
+      for (const [date, list] of dayCountMap.entries()) {
+        if (!date.startsWith(yearPrefix)) continue;
+        if (list.length > max) max = list.length;
+        total += list.length;
+      }
     }
     return { maxDayCount: max, totalMatched: total };
-  }, [dayCountMap, targetYear]);
+  }, [useSummaryFallback, summaryCountMap, dayCountMap, targetYear]);
 
+  const todayIso = useMemo(() => getKstTodayIso(), []);
   const dayItems = graph.selectedDay ? dayCountMap.get(graph.selectedDay) || [] : [];
   const selectedHoliday = graph.selectedDay ? getKoreanHoliday(graph.selectedDay) : null;
   const kwSummary =
@@ -327,9 +394,10 @@ function SingleGrassGraph({
           <GrassSectionGrid
             weeks={firstHalfGrid.weeks}
             monthStarts={firstHalfGrid.monthStarts}
-            dayCountMap={dayCountMap}
+            getDayCount={getDayCount}
             maxDayCount={maxDayCount}
             selectedDay={graph.selectedDay}
+            todayIso={todayIso}
             kwSummary={kwSummary}
             grassDisplay={grassDisplay}
             onPickDay={handlePickDay}
@@ -337,9 +405,10 @@ function SingleGrassGraph({
           <GrassSectionGrid
             weeks={secondHalfGrid.weeks}
             monthStarts={secondHalfGrid.monthStarts}
-            dayCountMap={dayCountMap}
+            getDayCount={getDayCount}
             maxDayCount={maxDayCount}
             selectedDay={graph.selectedDay}
+            todayIso={todayIso}
             kwSummary={kwSummary}
             grassDisplay={grassDisplay}
             onPickDay={handlePickDay}
@@ -349,9 +418,10 @@ function SingleGrassGraph({
         <GrassSectionGrid
           weeks={fullGrid.weeks}
           monthStarts={fullGrid.monthStarts}
-          dayCountMap={dayCountMap}
+          getDayCount={getDayCount}
           maxDayCount={maxDayCount}
           selectedDay={graph.selectedDay}
+          todayIso={todayIso}
           kwSummary={kwSummary}
           grassDisplay={grassDisplay}
           onPickDay={handlePickDay}
@@ -363,13 +433,20 @@ function SingleGrassGraph({
           <div className="section-head-inline" style={{ marginBottom: '8px' }}>
             <strong>
               {graph.selectedDay}
-              {selectedHoliday ? ` (${selectedHoliday.name})` : ''} · {kwSummary} · {dayItems.length}건
+              {selectedHoliday ? ` (${selectedHoliday.name})` : ''} · {kwSummary} ·{' '}
+              {useSummaryFallback && detailLoading
+                ? `${getDayCount(graph.selectedDay)}건 (상세 불러오는 중…)`
+                : `${dayItems.length}건`}
             </strong>
             <button type="button" className="ctrl-btn" onClick={() => onSelectDay(null)}>
               닫기
             </button>
           </div>
-          {dayItems.length === 0 ? (
+          {useSummaryFallback && detailLoading ? (
+            <p style={{ margin: 0, color: 'var(--muted)', fontSize: '0.84rem' }}>
+              선택한 날짜의 상세 방송 목록을 백그라운드에서 불러오는 중입니다…
+            </p>
+          ) : dayItems.length === 0 ? (
             <p style={{ margin: 0, color: 'var(--muted)', fontSize: '0.84rem' }}>
               해당 날짜에는 조건에 맞는 방송 기록이 없습니다.
             </p>
@@ -432,7 +509,9 @@ export function AnalysisView({
   axis,
   totalRecordCount,
   scopedRecords,
+  summary,
   loading,
+  detailLoading,
   channelFilter,
   onChangeChannelFilter,
   graphs,
@@ -477,12 +556,19 @@ export function AnalysisView({
 
   const availableYears = useMemo(() => {
     const years = new Set<number>([currentYear]);
-    for (const r of scopedRecords) {
-      const y = Number(r.date.slice(0, 4));
-      if (Number.isFinite(y) && y > 2000) years.add(y);
+    if (scopedRecords.length > 0) {
+      for (const r of scopedRecords) {
+        const y = Number(r.date.slice(0, 4));
+        if (Number.isFinite(y) && y > 2000) years.add(y);
+      }
+    } else if (summary) {
+      for (const d of summary.dates) {
+        const y = Number(d.slice(0, 4));
+        if (Number.isFinite(y) && y > 2000) years.add(y);
+      }
     }
     return [...years].sort((a, b) => b - a);
-  }, [scopedRecords, currentYear]);
+  }, [scopedRecords, summary, currentYear]);
 
   const targetYear = pickedYear ?? currentYear;
 
@@ -571,9 +657,14 @@ export function AnalysisView({
       </div>
 
       {loading ? (
-        <div className="card-box">
-          <p style={{ margin: 0, color: 'var(--muted)' }}>누적 데이터를 분석하는 중입니다…</p>
-        </div>
+        <LoadingStage
+          messages={[
+            '7개 홈쇼핑 누적 편성표를 불러오는 중입니다...',
+            '방송 상품 키워드와 잔디 데이터를 분석하고 있습니다...',
+            '잠시만 기다려 주세요, 곧 화면이 열립니다...',
+          ]}
+          subtitle="홈쇼핑 DB · 키워드 분석"
+        />
       ) : (
         <div className="grass-graph-stack">
           {graphs.map((graph) => (
@@ -589,6 +680,9 @@ export function AnalysisView({
               secondHalfGrid={secondHalfGrid}
               grassDisplay={grassDisplay}
               scopedRecords={scopedRecords}
+              summary={summary}
+              channelFilter={channelFilter}
+              detailLoading={detailLoading}
               onSelect={() => onSelectGraph(graph.id)}
               onRemove={() => onRemoveGraph(graph.id)}
               onRemoveKeyword={(word) => onRemoveGraphKeyword(graph.id, word)}

@@ -7,6 +7,7 @@ import { ArrowUpDown, ExternalLink, X } from 'lucide-react';
 import type { HomeShoppingChannel } from '../data/channels';
 import type { ChannelDailySchedule } from '../types/schedule';
 import type { FilterState, SortOrder, VisibleColumns } from '../types/settings';
+import { LoadingStage } from './LoadingStage';
 
 interface ScheduleDbViewProps {
   channel: HomeShoppingChannel;
@@ -86,9 +87,13 @@ export function ScheduleDbView({
   if (loading) {
     return (
       <div className="main-inner">
-        <div className="card-box">
-          <p style={{ margin: 0, color: 'var(--muted)' }}>편성표 데이터를 불러오는 중입니다…</p>
-        </div>
+        <LoadingStage
+          messages={[
+            `${channel.name} 편성표 데이터를 불러오는 중입니다...`,
+            '방송 상품과 가격 정보를 정리하고 있습니다...',
+          ]}
+          subtitle={`홈쇼핑 DB · ${channel.name}`}
+        />
       </div>
     );
   }

@@ -171,6 +171,45 @@ export interface AnalysisCachePayload {
 }
 
 /**
+ * 00:30 사전 집계된 경량 키워드·잔디 요약 캐시(analysis-summary.json) 페이로드 타입
+ * - keywords: [word, aiCatCode(0=product,1=brand,2=general), totalCount, perChannelCounts[]]
+ * - keyword_daily: { [word]: [dateIdx, chIdx, count][] }
+ */
+export interface AnalysisSummaryPayload {
+  version: number;
+  generated_at: string;
+  source_index_updated_at: string | null;
+  total_records: number;
+  channels: Array<{ code: string; name: string }>;
+  dates: string[];
+  daily_totals: Record<string, number[]>;
+  keywords: Array<[word: string, aiCatCode: number, total: number, byChannel: number[]]>;
+  keyword_daily: Record<string, Array<[dateIdx: number, chIdx: number, count: number]>>;
+}
+
+/**
+ * 사전 집계된 경량 analysis-summary.json (~360KB)을 단일 요청으로 조회한다.
+ */
+export async function fetchAnalysisSummary(
+  mode: DataSourceMode,
+  cacheKey?: string
+): Promise<AnalysisSummaryPayload | null> {
+  const base = getDataBaseUrl(mode);
+  const v = encodeURIComponent(cacheKey || BUILD_TAG);
+  try {
+    const res = await fetch(`${base}/analysis-summary.json?v=${v}`, {
+      cache: mode === 'local' ? 'no-store' : 'default',
+    });
+    if (!res.ok) return null;
+    const data = (await res.json()) as AnalysisSummaryPayload;
+    if (!data || data.version !== 1 || !Array.isArray(data.keywords)) return null;
+    return data;
+  } catch {
+    return null;
+  }
+}
+
+/**
  * 사전 빌드된 analysis-cache.json을 단일 요청으로 조회한다.
  * 캐시가 아직 생성되지 않았거나 오류 시 null을 반환해 개별 파일 폴백을 허용한다.
  */

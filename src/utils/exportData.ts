@@ -115,12 +115,6 @@ export const STANDARD_FIELD_COLUMNS: Array<XlsxColumnDef & { key: keyof Standard
   { key: 'product_url', header: '상품URL', width: 38, type: 'string' },
 ];
 
-const RAW_JSON_COLUMN: XlsxColumnDef = {
-  header: '원본JSON(raw)',
-  width: 48,
-  type: 'string',
-};
-
 const FETCH_CONCURRENCY = 6;
 
 function yieldToMain(): Promise<void> {
@@ -313,8 +307,8 @@ function toFlatItem(
   return base;
 }
 
-function flatItemToRow(item: FullFlatItem, includeRaw: boolean): XlsxCellValue[] {
-  const row: XlsxCellValue[] = [
+function flatItemToStandardRow(item: StandardFlatItem): XlsxCellValue[] {
+  return [
     item.broadcast_date,
     item.channel_code,
     item.channel_name,
@@ -338,10 +332,106 @@ function flatItemToRow(item: FullFlatItem, includeRaw: boolean): XlsxCellValue[]
     item.thumbnail_url,
     item.product_url,
   ];
-  if (includeRaw) {
-    row.push(item.raw !== undefined && item.raw !== null ? JSON.stringify(item.raw) : '');
+}
+
+/**
+ * 채널 API 원본(raw) 객체를 엑셀/CSV 열로 펼칠 수 있도록 평탄화한다.
+ * - 중첩 객체는 점(.) 표기법으로 전개 (예: program.pgmNm, goods.busChnId)
+ * - 원시 값 배열은 ' | '로 연결, null/빈 문자열은 생략
+ */
+function flattenRawObject(
+  value: unknown,
+  prefix = '',
+  out: Record<string, XlsxCellValue> = {},
+  depth = 0
+): Record<string, XlsxCellValue> {
+  if (value === null || value === undefined || typeof value !== 'object' || depth > 5) {
+    return out;
   }
-  return row;
+
+  for (const [k, v] of Object.entries(value as Record<string, unknown>)) {
+    if (v === null || v === undefined || v === '') continue;
+    const key = prefix ? `${prefix}.${k}` : k;
+
+    if (Array.isArray(v)) {
+      if (v.length === 0) continue;
+      const allPrimitive = v.every(
+        (el) => el === null || el === undefined || typeof el !== 'object'
+      );
+      if (allPrimitive) {
+        const joined = v
+          .filter((el) => el !== null && el !== undefined && String(el).trim() !== '')
+          .map((el) => String(el).trim())
+          .join(' | ');
+        if (joined) out[key] = joined;
+      } else {
+        out[key] = JSON.stringify(v);
+      }
+    } else if (typeof v === 'object') {
+      flattenRawObject(v, key, out, depth + 1);
+    } else if (typeof v === 'number') {
+      if (Number.isFinite(v)) out[key] = v;
+    } else if (typeof v === 'boolean') {
+      out[key] = v;
+    } else {
+      const trimmed = String(v).trim();
+      if (trimmed) out[key] = trimmed;
+    }
+  }
+
+  return out;
+}
+
+/**
+ * 표준 22개 열 + (전체 필드일 때) raw 평탄화 독립 열을 조합해 표 데이터셋을 생성한다.
+ * 쇼핑몰별 시트에서는 해당 쇼핑몰에 존재하는 raw 키만 독립 열로 추가된다.
+ */
+function buildTabularDataset(
+  items: FullFlatItem[],
+  includeRaw: boolean
+): { columns: XlsxColumnDef[]; rows: XlsxCellValue[][] } {
+  if (!includeRaw) {
+    return {
+      columns: STANDARD_FIELD_COLUMNS,
+      rows: items.map((it) => flatItemToStandardRow(it)),
+    };
+  }
+
+  const flatRawList: Array<Record<string, XlsxCellValue>> = new Array(items.length);
+  const rawKeyOrder: string[] = [];
+  const rawKeyType = new Map<string, 'number' | 'string'>();
+
+  for (let i = 0; i < items.length; i++) {
+    const flattened = items[i].raw ? flattenRawObject(items[i].raw) : {};
+    flatRawList[i] = flattened;
+    for (const [k, v] of Object.entries(flattened)) {
+      if (!rawKeyType.has(k)) {
+        rawKeyOrder.push(k);
+        rawKeyType.set(k, typeof v === 'number' ? 'number' : 'string');
+      } else if (rawKeyType.get(k) === 'number' && typeof v !== 'number') {
+        rawKeyType.set(k, 'string');
+      }
+    }
+  }
+
+  const rawColumns: XlsxColumnDef[] = rawKeyOrder.map((key) => ({
+    header: key,
+    width: Math.min(36, Math.max(12, key.length + 2)),
+    type: rawKeyType.get(key) ?? 'string',
+  }));
+
+  const columns: XlsxColumnDef[] = [...STANDARD_FIELD_COLUMNS, ...rawColumns];
+  const rows: XlsxCellValue[][] = items.map((it, idx) => {
+    const base = flatItemToStandardRow(it);
+    const flatRaw = flatRawList[idx];
+    for (let k = 0; k < rawKeyOrder.length; k++) {
+      const val = flatRaw[rawKeyOrder[k]];
+      base.push(val !== undefined ? val : '');
+    }
+    return base;
+  });
+
+  return { columns, rows };
 }
 
 function escapeCsvCell(val: XlsxCellValue): string {
@@ -547,17 +637,15 @@ export async function exportCollectedData(req: ExportRequest): Promise<ExportRes
   if (req.format === 'csv') {
     notify('building', `CSV 파일 생성 중 (${allItems.length.toLocaleString()}건)…`);
     await yieldToMain();
-    const columns: XlsxColumnDef[] = includeRaw
-      ? [...STANDARD_FIELD_COLUMNS, RAW_JSON_COLUMN]
-      : STANDARD_FIELD_COLUMNS;
+    const { columns, rows } = buildTabularDataset(allItems, includeRaw);
 
     const parts: BlobPart[] = ['\uFEFF', columns.map((c) => escapeCsvCell(c.header)).join(',') + '\r\n'];
     const CHUNK = 500;
-    for (let i = 0; i < allItems.length; i += CHUNK) {
-      const end = Math.min(i + CHUNK, allItems.length);
+    for (let i = 0; i < rows.length; i += CHUNK) {
+      const end = Math.min(i + CHUNK, rows.length);
       const lines: string[] = [];
       for (let j = i; j < end; j++) {
-        lines.push(flatItemToRow(allItems[j], includeRaw).map(escapeCsvCell).join(','));
+        lines.push(rows[j].map(escapeCsvCell).join(','));
       }
       parts.push(lines.join('\r\n') + '\r\n');
     }
@@ -597,10 +685,7 @@ export async function exportCollectedData(req: ExportRequest): Promise<ExportRes
   } else if (req.format === 'xlsx_single') {
     notify('building', `엑셀(통합 1시트) 생성 중 (${allItems.length.toLocaleString()}건)…`);
     await yieldToMain();
-    const columns: XlsxColumnDef[] = includeRaw
-      ? [...STANDARD_FIELD_COLUMNS, RAW_JSON_COLUMN]
-      : STANDARD_FIELD_COLUMNS;
-    const rows = allItems.map((it) => flatItemToRow(it, includeRaw));
+    const { columns, rows } = buildTabularDataset(allItems, includeRaw);
     blob = await buildXlsxBlobAsync([{ name: '전체편성표', columns, rows }], {
       signal: req.signal,
       onProgress: (written, total) =>
@@ -612,22 +697,19 @@ export async function exportCollectedData(req: ExportRequest): Promise<ExportRes
   } else {
     notify('building', `엑셀(쇼핑몰별 시트) 생성 중 (${allItems.length.toLocaleString()}건)…`);
     await yieldToMain();
-    const columns: XlsxColumnDef[] = includeRaw
-      ? [...STANDARD_FIELD_COLUMNS, RAW_JSON_COLUMN]
-      : STANDARD_FIELD_COLUMNS;
 
-    const grouped = new Map<string, XlsxCellValue[][]>();
+    const grouped = new Map<string, FullFlatItem[]>();
     for (const item of allItems) {
       const list = grouped.get(item.channel_code);
-      const row = flatItemToRow(item, includeRaw);
-      if (list) list.push(row);
-      else grouped.set(item.channel_code, [row]);
+      if (list) list.push(item);
+      else grouped.set(item.channel_code, [item]);
     }
 
     const sheets: XlsxSheetInput[] = [];
     for (const ch of CHANNELS) {
-      const rows = grouped.get(ch.code);
-      if (rows && rows.length > 0) {
+      const chItems = grouped.get(ch.code);
+      if (chItems && chItems.length > 0) {
+        const { columns, rows } = buildTabularDataset(chItems, includeRaw);
         sheets.push({
           name: ch.name,
           columns,

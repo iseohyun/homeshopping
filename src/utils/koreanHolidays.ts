@@ -21,7 +21,7 @@ const YEAR_SPECIFIC_HOLIDAYS: Record<string, { name: string; badge: string }> = 
   '2025-01-30': { name: '설날 연휴', badge: '설' },
   '2025-03-03': { name: '삼일절 대체공휴일', badge: '31' },
   '2025-05-05': { name: '어린이날 · 부처님오신날', badge: '어' },
-  '2025-05-06': { name: '대체공휴일', badge: '대' },
+  '2025-05-06': { name: '어린이날 대체공휴일', badge: '어' },
   '2025-10-05': { name: '추석 연휴', badge: '추' },
   '2025-10-06': { name: '추석', badge: '추' },
   '2025-10-07': { name: '추석 연휴', badge: '추' },
@@ -71,4 +71,11 @@ export function isSundayIso(isoDate: string): boolean {
   const [y, m, d] = isoDate.split('-').map(Number);
   if (!y || !m || !d) return false;
   return new Date(Date.UTC(y, m - 1, d)).getUTCDay() === 0;
+}
+
+/** KST(UTC+9) 기준 오늘 날짜(YYYY-MM-DD)를 반환한다. */
+export function getKstTodayIso(): string {
+  const now = new Date();
+  const kst = new Date(now.getTime() + 9 * 60 * 60 * 1000);
+  return kst.toISOString().slice(0, 10);
 }
