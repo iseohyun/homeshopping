@@ -1066,11 +1066,42 @@
       "end_time": "14:20",
       "program_name": "",
       "broadcaster": null,
+      "product_id": "85795231",
+      "product_name": "[CK스포츠] 여성 NEW 컬러패딩 1종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 77000,
+      "sale_price": 77000,
+      "benefit_price": 77000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/231/85795231_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85795231",
+      "raw": {
+        "startTime": "13:30",
+        "endTime": "14:20",
+        "slotLabel": "CK(점퍼FW(패딩)+트랙수트)",
+        "goodsCode": "85795231",
+        "title": "[CK스포츠] 여성 NEW 컬러패딩 1종",
+        "salePrice": 77000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/231/85795231_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261225_1330_14_1",
+      "start_time": "13:30",
+      "end_time": "14:20",
+      "program_name": "",
+      "broadcaster": null,
       "product_id": "85346609",
       "product_name": "[CK스포츠] 여성 26FW 소프트 플리스 기모 후드 셋업 2종",
       "brand_name": null,
       "category": null,
-      "is_representative": true,
+      "is_representative": false,
       "is_consultation": false,
       "normal_price": 88000,
       "sale_price": 88000,
@@ -1078,7 +1109,7 @@
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/609/85346609_wide.jpg",
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/609/85346609_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85346609",
       "raw": {
         "startTime": "13:30",
@@ -1088,11 +1119,11 @@
         "title": "[CK스포츠] 여성 26FW 소프트 플리스 기모 후드 셋업 2종",
         "salePrice": 88000,
         "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/609/85346609_wide.jpg"
+        "imgSrc": "//image.hnsmall.com/images/goods/609/85346609_g.jpg"
       }
     },
     {
-      "broadcast_id": "HNS_20261225_1330_14_1",
+      "broadcast_id": "HNS_20261225_1330_14_2",
       "start_time": "13:30",
       "end_time": "14:20",
       "program_name": "",
@@ -1120,37 +1151,6 @@
         "salePrice": 88000,
         "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/830/85346830_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261225_1330_14_2",
-      "start_time": "13:30",
-      "end_time": "14:20",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "85795231",
-      "product_name": "[CK스포츠] 여성 NEW 컬러패딩 1종",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 77000,
-      "sale_price": 77000,
-      "benefit_price": 77000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/231/85795231_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85795231",
-      "raw": {
-        "startTime": "13:30",
-        "endTime": "14:20",
-        "slotLabel": "CK(점퍼FW(패딩)+트랙수트)",
-        "goodsCode": "85795231",
-        "title": "[CK스포츠] 여성 NEW 컬러패딩 1종",
-        "salePrice": 77000,
-        "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/231/85795231_g.jpg"
       }
     },
     {
@@ -2778,7 +2778,7 @@
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-25T13:23:57.526+09:00",
-  "completeness": "partial",
+  "crawled_at": "2026-12-26T05:25:40.317+09:00",
+  "completeness": "final",
   "total_items": 85
 }
