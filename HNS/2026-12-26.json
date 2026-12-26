@@ -3,7 +3,7 @@
   "channel_name": "홈앤쇼핑",
   "broadcast_date": "2026-12-26",
   "source_url": "https://www.hnsmall.com/display/tvschedule-list?categoryCode=60000059&areaCode=8005369&broadDay=20261226",
-  "total_broadcasts": 24,
+  "total_broadcasts": 25,
   "items": [
     {
       "broadcast_id": "HNS_20261226__4_0",
@@ -344,6 +344,37 @@
         "salePrice": 55000,
         "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/216/70192216_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261226_0432_4_0",
+      "start_time": "04:32",
+      "end_time": "05:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86611375",
+      "product_name": "[2026 NEW] TAF 무선 헤어스타일러(+탈모샴푸 500ml)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 109000,
+      "sale_price": 109000,
+      "benefit_price": 109000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/375/86611375_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86611375",
+      "raw": {
+        "startTime": "04:32",
+        "endTime": "05:30",
+        "slotLabel": "TAF무선고데기",
+        "goodsCode": "86611375",
+        "title": "[2026 NEW] TAF 무선 헤어스타일러(+탈모샴푸 500ml)",
+        "salePrice": 109000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/375/86611375_wide.jpg"
       }
     },
     {
@@ -1031,11 +1062,42 @@
       "end_time": "14:55",
       "program_name": "",
       "broadcaster": null,
+      "product_id": "88850291",
+      "product_name": "[우노카테네] 24K 플로라 나비 귀걸이(전고객 24K 에뚜알 펜던트 목걸이 + 24K 행운 거북이 반지(블랙, 레드 중 랜덤)+천연석 팔찌1EA(레드, 그린 중 1 랜덤)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 599000,
+      "sale_price": 599000,
+      "benefit_price": 599000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/291/88850291_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88850291",
+      "raw": {
+        "startTime": "13:50",
+        "endTime": "14:55",
+        "slotLabel": "우노까테네순금컬렉션",
+        "goodsCode": "88850291",
+        "title": "[우노카테네] 24K 플로라 나비 귀걸이(전고객 24K 에뚜알 펜던트 목걸이 + 24K 행운 거북이 반지(블랙, 레드 중 랜덤)+천연석 팔찌1EA(레드, 그린 중 1 랜덤)",
+        "salePrice": 599000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/291/88850291_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261226_1350_13_1",
+      "start_time": "13:50",
+      "end_time": "14:55",
+      "program_name": "",
+      "broadcaster": null,
       "product_id": "88848947",
       "product_name": "[우노카테네] 24K 빅볼륨 클로버 목걸이(선택1번 목걸이 구매시 24K 행운열쇠 목걸이)(전고객 24K 에뚜알 펜던트 목걸이 + 24K 행운 거북이 반지(블랙, 레드 중 랜덤)+천연석 팔찌1EA(레드, 그린 중 1 랜덤)",
       "brand_name": null,
       "category": null,
-      "is_representative": true,
+      "is_representative": false,
       "is_consultation": false,
       "normal_price": 890000,
       "sale_price": 890000,
@@ -1043,7 +1105,7 @@
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/947/88848947_wide.jpg",
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/947/88848947_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88848947",
       "raw": {
         "startTime": "13:50",
@@ -1053,11 +1115,11 @@
         "title": "[우노카테네] 24K 빅볼륨 클로버 목걸이(선택1번 목걸이 구매시 24K 행운열쇠 목걸이)(전고객 24K 에뚜알 펜던트 목걸이 + 24K 행운 거북이 반지(블랙, 레드 중 랜덤)+천연석 팔찌1EA(레드, 그린 중 1 랜덤)",
         "salePrice": 890000,
         "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/947/88848947_wide.jpg"
+        "imgSrc": "//image.hnsmall.com/images/goods/947/88848947_g.jpg"
       }
     },
     {
-      "broadcast_id": "HNS_20261226_1350_13_1",
+      "broadcast_id": "HNS_20261226_1350_13_2",
       "start_time": "13:50",
       "end_time": "14:55",
       "program_name": "",
@@ -1088,7 +1150,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261226_1350_13_2",
+      "broadcast_id": "HNS_20261226_1350_13_3",
       "start_time": "13:50",
       "end_time": "14:55",
       "program_name": "",
@@ -1116,37 +1178,6 @@
         "salePrice": 990000,
         "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/928/88849928_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261226_1350_13_3",
-      "start_time": "13:50",
-      "end_time": "14:55",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "88850291",
-      "product_name": "[우노카테네] 24K 플로라 나비 귀걸이(전고객 24K 에뚜알 펜던트 목걸이 + 24K 행운 거북이 반지(블랙, 레드 중 랜덤)+천연석 팔찌1EA(레드, 그린 중 1 랜덤)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 599000,
-      "sale_price": 599000,
-      "benefit_price": 599000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/291/88850291_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88850291",
-      "raw": {
-        "startTime": "13:50",
-        "endTime": "14:55",
-        "slotLabel": "우노까테네순금컬렉션",
-        "goodsCode": "88850291",
-        "title": "[우노카테네] 24K 플로라 나비 귀걸이(전고객 24K 에뚜알 펜던트 목걸이 + 24K 행운 거북이 반지(블랙, 레드 중 랜덤)+천연석 팔찌1EA(레드, 그린 중 1 랜덤)",
-        "salePrice": 599000,
-        "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/291/88850291_g.jpg"
       }
     },
     {
@@ -2098,7 +2129,7 @@
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-26T05:26:17.162+09:00",
-  "completeness": "partial",
-  "total_items": 65
+  "crawled_at": "2026-12-27T04:17:56.013+09:00",
+  "completeness": "final",
+  "total_items": 66
 }

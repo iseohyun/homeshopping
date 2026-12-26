@@ -613,10 +613,10 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 116100,
+      "normal_price": 109000,
       "sale_price": 129000,
       "benefit_price": 129000,
-      "discount_rate": 10,
+      "discount_rate": 16,
       "free_shipping": false,
       "benefit_tags": [
         "쿠폰",
@@ -633,16 +633,16 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 10,
+          "discountRate": 16,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 129000,
           "benefitList": [
             {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 10,
+              "amount": 20000,
+              "dcCls": "1",
+              "rate": 0,
               "name": "쿠폰",
               "type": "coupon"
             },
@@ -658,7 +658,7 @@
           "itemCd": "2091184321",
           "generalItemYn": "0",
           "itemNm": "[U.S POLO ASSN.] 26FW 뉴욕 FAUX스웨이드 자켓 1종 여성",
-          "customerPrice": 116100,
+          "customerPrice": 109000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -757,12 +757,15 @@
       "category": null,
       "is_representative": true,
       "is_consultation": false,
-      "normal_price": 54900,
-      "sale_price": 54900,
+      "normal_price": 99000,
+      "sale_price": 119000,
       "benefit_price": 119000,
-      "discount_rate": null,
+      "discount_rate": 17,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "쿠폰",
+        "무이자"
+      ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/229/2078630229L.jpg?timestamp=20260323162450",
       "product_url": "https://display.cjonstyle.com/p/item/2078630229",
       "raw": {
@@ -774,17 +777,32 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 0,
+          "discountRate": 17,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 54900,
-          "benefitList": [],
+          "salePrice": 119000,
+          "benefitList": [
+            {
+              "amount": 20000,
+              "dcCls": "1",
+              "rate": 0,
+              "name": "쿠폰",
+              "type": "coupon"
+            },
+            {
+              "amount": 3,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2078630229",
           "generalItemYn": "0",
           "itemNm": "[최초가 119,000원] 26SS 투웨이 아일렛 원피스",
-          "customerPrice": 54900,
+          "customerPrice": 99000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -811,8 +829,8 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 73900,
-      "sale_price": 73900,
+      "normal_price": 159000,
+      "sale_price": 159000,
       "benefit_price": 159000,
       "discount_rate": null,
       "free_shipping": false,
@@ -834,10 +852,10 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 73900,
+          "salePrice": 159000,
           "benefitList": [
             {
-              "amount": 6,
+              "amount": 10,
               "dcCls": "1",
               "rate": null,
               "name": "무이자",
@@ -848,7 +866,7 @@
           "itemCd": "2083657794",
           "generalItemYn": "0",
           "itemNm": "[최초가 159,000원] 26SS 램스킨 스웨이드 플랫폼 샌들",
-          "customerPrice": 73900,
+          "customerPrice": 159000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -875,10 +893,10 @@
       "category": null,
       "is_representative": true,
       "is_consultation": false,
-      "normal_price": 109900,
+      "normal_price": 99900,
       "sale_price": 109900,
       "benefit_price": 109900,
-      "discount_rate": null,
+      "discount_rate": 9,
       "free_shipping": false,
       "benefit_tags": [
         "무이자"
@@ -894,14 +912,14 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 0,
+          "discountRate": 9,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 109900,
           "benefitList": [
             {
-              "amount": 3,
+              "amount": 6,
               "dcCls": "1",
               "rate": null,
               "name": "무이자",
@@ -912,7 +930,7 @@
           "itemCd": "2082673200",
           "generalItemYn": "0",
           "itemNm": "골지 서포트 브라팬티 4세트(어깨끈 조절형)",
-          "customerPrice": 109900,
+          "customerPrice": 99900,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -1022,7 +1040,7 @@
           "itemNm": "[방송 중 상담만 받아도 혜택]새로담는 간편건강보험_3대질병(암2CI)진단금",
           "customerPrice": 0,
           "chnCd": 30002002,
-          "limitYn": "0",
+          "limitYn": "1",
           "pgmOpenGrdCd": "01",
           "vodYn": "0",
           "contact2ndYn": true,
@@ -1101,12 +1119,13 @@
       "category": null,
       "is_representative": true,
       "is_consultation": false,
-      "normal_price": 418800,
+      "normal_price": 375920,
       "sale_price": 428800,
       "benefit_price": 398800,
-      "discount_rate": 2,
+      "discount_rate": 12,
       "free_shipping": false,
       "benefit_tags": [
+        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/041/2092732041L.jpg?timestamp=20261112140936",
@@ -1120,12 +1139,19 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 2,
+          "discountRate": 12,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 428800,
           "benefitList": [
+            {
+              "amount": 0,
+              "dcCls": "2",
+              "rate": 10,
+              "name": "쿠폰",
+              "type": "coupon"
+            },
             {
               "amount": 12,
               "dcCls": "1",
@@ -1138,7 +1164,7 @@
           "itemCd": "2092732041",
           "generalItemYn": "0",
           "itemNm": "홍삼진고 데일리스틱(10g*30포) 10박스",
-          "customerPrice": 418800,
+          "customerPrice": 375920,
           "chnCd": 30002002,
           "limitYn": "0",
           "pgmOpenGrdCd": "01",
@@ -2222,7 +2248,7 @@
       "program_name": "화장품 2부",
       "broadcaster": null,
       "product_id": "2102359349",
-      "product_name": "시그니처 155ml 5병+100ml 1병 +로션80ml+썬세럼50ml",
+      "product_name": "[방송/세트]시그니처 155ml 5병+100ml 1병 +로션80ml+썬세럼50ml",
       "brand_name": null,
       "category": null,
       "is_representative": true,
@@ -2243,7 +2269,7 @@
           "pgmNm": "화장품 2부",
           "bdStrDtm": 1798333200000,
           "bdEndDtm": 1798337700000,
-          "moreYn": "0"
+          "moreYn": "1"
         },
         "item": {
           "discountRate": 0,
@@ -2263,10 +2289,10 @@
           "nanumDelivTpCd": null,
           "itemCd": "2102359349",
           "generalItemYn": "0",
-          "itemNm": "시그니처 155ml 5병+100ml 1병 +로션80ml+썬세럼50ml",
+          "itemNm": "[방송/세트]시그니처 155ml 5병+100ml 1병 +로션80ml+썬세럼50ml",
           "customerPrice": 299000,
           "chnCd": 30002002,
-          "limitYn": "0",
+          "limitYn": "1",
           "pgmOpenGrdCd": "01",
           "vodYn": "0",
           "contact2ndYn": false,
@@ -2276,6 +2302,124 @@
           "itemTypeCd": "08010103",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/21/349/2102359349L.jpg?timestamp=20261217172309"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261227_561173_1",
+      "start_time": "10:00",
+      "end_time": "11:15",
+      "program_name": "화장품 2부",
+      "broadcaster": null,
+      "product_id": "2010514241",
+      "product_name": "[방송/싱글] 155ml 1병+30ml 1병",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 129000,
+      "sale_price": 129000,
+      "benefit_price": 129000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/241/2010514241L.jpg?timestamp=20250704172456",
+      "product_url": "https://display.cjonstyle.com/p/item/2010514241",
+      "raw": {
+        "program": {
+          "pgmCd": "561173",
+          "pgmNm": "화장품 2부",
+          "bdStrDtm": 1798333200000,
+          "bdEndDtm": 1798337700000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 129000,
+          "benefitList": [
+            {
+              "amount": 5,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2010514241",
+          "generalItemYn": "0",
+          "itemNm": "[방송/싱글] 155ml 1병+30ml 1병",
+          "customerPrice": 129000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 129000,
+          "itemTypeCd": "08010103",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/241/2010514241L.jpg?timestamp=20250704172456"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261227_561173_2",
+      "start_time": "10:00",
+      "end_time": "11:15",
+      "program_name": "화장품 2부",
+      "broadcaster": null,
+      "product_id": "2079637429",
+      "product_name": "[시그니처 에센스만 패키지] 155ml 4병+30ml 4병+100ml 1",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 289000,
+      "sale_price": 289000,
+      "benefit_price": 289000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/429/2079637429L.jpg?timestamp=20260423104917",
+      "product_url": "https://display.cjonstyle.com/p/item/2079637429",
+      "raw": {
+        "program": {
+          "pgmCd": "561173",
+          "pgmNm": "화장품 2부",
+          "bdStrDtm": 1798333200000,
+          "bdEndDtm": 1798337700000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 289000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2079637429",
+          "generalItemYn": "1",
+          "itemNm": "[시그니처 에센스만 패키지] 155ml 4병+30ml 4병+100ml 1",
+          "customerPrice": 289000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 289000,
+          "itemTypeCd": "08010103",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/429/2079637429L.jpg?timestamp=20260423104917"
         }
       }
     },
@@ -2291,12 +2435,13 @@
       "category": null,
       "is_representative": true,
       "is_consultation": false,
-      "normal_price": 418800,
+      "normal_price": 375920,
       "sale_price": 428800,
       "benefit_price": 398800,
-      "discount_rate": 2,
+      "discount_rate": 12,
       "free_shipping": false,
       "benefit_tags": [
+        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/041/2092732041L.jpg?timestamp=20261112140936",
@@ -2310,12 +2455,19 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 2,
+          "discountRate": 12,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 428800,
           "benefitList": [
+            {
+              "amount": 0,
+              "dcCls": "2",
+              "rate": 10,
+              "name": "쿠폰",
+              "type": "coupon"
+            },
             {
               "amount": 12,
               "dcCls": "1",
@@ -2328,7 +2480,7 @@
           "itemCd": "2092732041",
           "generalItemYn": "0",
           "itemNm": "홍삼진고 데일리스틱(10g*30포) 10박스",
-          "customerPrice": 418800,
+          "customerPrice": 375920,
           "chnCd": 30002002,
           "limitYn": "0",
           "pgmOpenGrdCd": "01",
@@ -2993,6 +3145,124 @@
       "end_time": "17:40",
       "program_name": "패션의류 1부",
       "broadcaster": null,
+      "product_id": "2090862853",
+      "product_name": "26FW 캐시미어울100 프릴 니트탑 1종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 79900,
+      "sale_price": 79900,
+      "benefit_price": 79900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/853/2090862853L.jpg?timestamp=20260812154713",
+      "product_url": "https://display.cjonstyle.com/p/item/2090862853",
+      "raw": {
+        "program": {
+          "pgmCd": "561215",
+          "pgmNm": "패션의류 1부",
+          "bdStrDtm": 1798353600000,
+          "bdEndDtm": 1798360800000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 79900,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2090862853",
+          "generalItemYn": "0",
+          "itemNm": "26FW 캐시미어울100 프릴 니트탑 1종",
+          "customerPrice": 79900,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 79900,
+          "itemTypeCd": "00010110",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/853/2090862853L.jpg?timestamp=20260812154713"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261227_561215_11",
+      "start_time": "15:40",
+      "end_time": "17:40",
+      "program_name": "패션의류 1부",
+      "broadcaster": null,
+      "product_id": "2096726471",
+      "product_name": "[방송중 앱2만] 26FW 캐시울실크 홀가먼트 타이레이스업 풀오버",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89900,
+      "sale_price": 89900,
+      "benefit_price": 89900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/471/2096726471L.jpg?timestamp=20261026164750",
+      "product_url": "https://display.cjonstyle.com/p/item/2096726471",
+      "raw": {
+        "program": {
+          "pgmCd": "561215",
+          "pgmNm": "패션의류 1부",
+          "bdStrDtm": 1798353600000,
+          "bdEndDtm": 1798360800000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 89900,
+          "benefitList": [
+            {
+              "amount": 3,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2096726471",
+          "generalItemYn": "0",
+          "itemNm": "[방송중 앱2만] 26FW 캐시울실크 홀가먼트 타이레이스업 풀오버",
+          "customerPrice": 89900,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 89900,
+          "itemTypeCd": "00010205",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/471/2096726471L.jpg?timestamp=20261026164750"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261227_561215_12",
+      "start_time": "15:40",
+      "end_time": "17:40",
+      "program_name": "패션의류 1부",
+      "broadcaster": null,
       "product_id": "2091086458",
       "product_name": "26FW 캐시미어울100 니팅 머플러 1종",
       "brand_name": null,
@@ -3042,7 +3312,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261227_561215_11",
+      "broadcast_id": "CJ_20261227_561215_13",
       "start_time": "15:40",
       "end_time": "17:40",
       "program_name": "패션의류 1부",
@@ -3106,61 +3376,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261227_561215_12",
-      "start_time": "15:40",
-      "end_time": "17:40",
-      "program_name": "패션의류 1부",
-      "broadcaster": null,
-      "product_id": "2075282621",
-      "product_name": "시퀸 글리터 니트 풀오버 3종",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 39900,
-      "sale_price": 39900,
-      "benefit_price": 89900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/621/2075282621L.jpg?timestamp=20261224084444",
-      "product_url": "https://display.cjonstyle.com/p/item/2075282621",
-      "raw": {
-        "program": {
-          "pgmCd": "561215",
-          "pgmNm": "패션의류 1부",
-          "bdStrDtm": 1798353600000,
-          "bdEndDtm": 1798360800000,
-          "moreYn": "0"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 39900,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2075282621",
-          "generalItemYn": "0",
-          "itemNm": "시퀸 글리터 니트 풀오버 3종",
-          "customerPrice": 39900,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 89900,
-          "itemTypeCd": "00010207",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/621/2075282621L.jpg?timestamp=20261224084444"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261227_561215_13",
+      "broadcast_id": "CJ_20261227_561215_14",
       "start_time": "15:40",
       "end_time": "17:40",
       "program_name": "패션의류 1부",
@@ -3171,13 +3387,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 59900,
+      "normal_price": 79900,
       "sale_price": 79900,
       "benefit_price": 79900,
-      "discount_rate": 25,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/861/2094651861L.jpg?timestamp=20261021105456",
@@ -3191,19 +3406,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 25,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 79900,
           "benefitList": [
-            {
-              "amount": 20000,
-              "dcCls": "1",
-              "rate": 0,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 3,
               "dcCls": "1",
@@ -3216,7 +3424,7 @@
           "itemCd": "2094651861",
           "generalItemYn": "0",
           "itemNm": "[최초가 79,900원] 26FW 큐롯 패딩 팬츠 2종",
-          "customerPrice": 59900,
+          "customerPrice": 79900,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -3232,7 +3440,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261227_561215_14",
+      "broadcast_id": "CJ_20261227_561215_15",
       "start_time": "15:40",
       "end_time": "17:40",
       "program_name": "패션의류 1부",
@@ -3286,7 +3494,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261227_561215_15",
+      "broadcast_id": "CJ_20261227_561215_16",
       "start_time": "15:40",
       "end_time": "17:40",
       "program_name": "패션의류 1부",
@@ -3297,13 +3505,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 59900,
+      "normal_price": 79900,
       "sale_price": 79900,
       "benefit_price": 79900,
-      "discount_rate": 25,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/872/2092557872L.jpg?timestamp=20260921154003",
@@ -3317,19 +3524,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 25,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 79900,
           "benefitList": [
-            {
-              "amount": 20000,
-              "dcCls": "1",
-              "rate": 0,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 3,
               "dcCls": "1",
@@ -3342,7 +3542,7 @@
           "itemCd": "2092557872",
           "generalItemYn": "0",
           "itemNm": "[최초가 79,900원] 26FW 자카드 골지 기모 데님팬츠 2종",
-          "customerPrice": 59900,
+          "customerPrice": 79900,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -3358,7 +3558,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261227_561215_16",
+      "broadcast_id": "CJ_20261227_561215_17",
       "start_time": "15:40",
       "end_time": "17:40",
       "program_name": "패션의류 1부",
@@ -3422,7 +3622,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261227_561215_17",
+      "broadcast_id": "CJ_20261227_561215_18",
       "start_time": "15:40",
       "end_time": "17:40",
       "program_name": "패션의류 1부",
@@ -3486,7 +3686,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261227_561215_18",
+      "broadcast_id": "CJ_20261227_561215_19",
       "start_time": "15:40",
       "end_time": "17:40",
       "program_name": "패션의류 1부",
@@ -3536,60 +3736,6 @@
           "itemTypeCd": "00010207",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/286/2096011286L.jpg?timestamp=20261214122059"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261227_561215_19",
-      "start_time": "15:40",
-      "end_time": "17:40",
-      "program_name": "패션의류 1부",
-      "broadcaster": null,
-      "product_id": "2070018297",
-      "product_name": "캐시미어 100 장갑 1종",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 79900,
-      "sale_price": 79900,
-      "benefit_price": 79900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/297/2070018297L.jpg?timestamp=20251030111401",
-      "product_url": "https://display.cjonstyle.com/p/item/2070018297",
-      "raw": {
-        "program": {
-          "pgmCd": "561215",
-          "pgmNm": "패션의류 1부",
-          "bdStrDtm": 1798353600000,
-          "bdEndDtm": 1798360800000,
-          "moreYn": "0"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 79900,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2070018297",
-          "generalItemYn": "0",
-          "itemNm": "캐시미어 100 장갑 1종",
-          "customerPrice": 79900,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 79900,
-          "itemTypeCd": "01010606",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/297/2070018297L.jpg?timestamp=20251030111401"
         }
       }
     },
@@ -3648,27 +3794,25 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261227_561215_3",
+      "broadcast_id": "CJ_20261227_561215_20",
       "start_time": "15:40",
       "end_time": "17:40",
       "program_name": "패션의류 1부",
       "broadcaster": null,
-      "product_id": "2069738729",
-      "product_name": "[상시가 189,000원] 라쿤 울 메탈 트위드 자켓",
+      "product_id": "2070018297",
+      "product_name": "캐시미어 100 장갑 1종",
       "brand_name": null,
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 189000,
-      "sale_price": 189000,
-      "benefit_price": 189000,
+      "normal_price": 79900,
+      "sale_price": 79900,
+      "benefit_price": 79900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "무이자"
-      ],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/729/2069738729L.jpg?timestamp=20251023114449",
-      "product_url": "https://display.cjonstyle.com/p/item/2069738729",
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/297/2070018297L.jpg?timestamp=20251030111401",
+      "product_url": "https://display.cjonstyle.com/p/item/2070018297",
       "raw": {
         "program": {
           "pgmCd": "561215",
@@ -3682,21 +3826,13 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 189000,
-          "benefitList": [
-            {
-              "amount": 3,
-              "dcCls": "1",
-              "rate": null,
-              "name": "무이자",
-              "type": "promotion"
-            }
-          ],
+          "salePrice": 79900,
+          "benefitList": [],
           "nanumDelivTpCd": null,
-          "itemCd": "2069738729",
+          "itemCd": "2070018297",
           "generalItemYn": "0",
-          "itemNm": "[상시가 189,000원] 라쿤 울 메탈 트위드 자켓",
-          "customerPrice": 189000,
+          "itemNm": "캐시미어 100 장갑 1종",
+          "customerPrice": 79900,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -3704,10 +3840,64 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": false,
-          "hpSalePrice": 189000,
+          "hpSalePrice": 79900,
+          "itemTypeCd": "01010606",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/297/2070018297L.jpg?timestamp=20251030111401"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261227_561215_3",
+      "start_time": "15:40",
+      "end_time": "17:40",
+      "program_name": "패션의류 1부",
+      "broadcaster": null,
+      "product_id": "2075282621",
+      "product_name": "시퀸 글리터 니트 풀오버 3종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 39900,
+      "sale_price": 39900,
+      "benefit_price": 89900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/621/2075282621L.jpg?timestamp=20261224084444",
+      "product_url": "https://display.cjonstyle.com/p/item/2075282621",
+      "raw": {
+        "program": {
+          "pgmCd": "561215",
+          "pgmNm": "패션의류 1부",
+          "bdStrDtm": 1798353600000,
+          "bdEndDtm": 1798360800000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 39900,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2075282621",
+          "generalItemYn": "0",
+          "itemNm": "시퀸 글리터 니트 풀오버 3종",
+          "customerPrice": 39900,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 89900,
           "itemTypeCd": "00010207",
           "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/729/2069738729L.jpg?timestamp=20251023114449"
+          "itemImgUrl": "goods_images/20/621/2075282621L.jpg?timestamp=20261224084444"
         }
       }
     },
@@ -3781,60 +3971,6 @@
       "end_time": "17:40",
       "program_name": "패션의류 1부",
       "broadcaster": null,
-      "product_id": "2065424243",
-      "product_name": "[최초가 139,000원] 파인 메리노울 100% 와이드 슬랙스",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 99000,
-      "sale_price": 99000,
-      "benefit_price": 139000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/243/2065424243L.jpg?timestamp=20251021114455",
-      "product_url": "https://display.cjonstyle.com/p/item/2065424243",
-      "raw": {
-        "program": {
-          "pgmCd": "561215",
-          "pgmNm": "패션의류 1부",
-          "bdStrDtm": 1798353600000,
-          "bdEndDtm": 1798360800000,
-          "moreYn": "0"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 99000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2065424243",
-          "generalItemYn": "0",
-          "itemNm": "[최초가 139,000원] 파인 메리노울 100% 와이드 슬랙스",
-          "customerPrice": 99000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 139000,
-          "itemTypeCd": "00010301",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/243/2065424243L.jpg?timestamp=20251021114455"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261227_561215_6",
-      "start_time": "15:40",
-      "end_time": "17:40",
-      "program_name": "패션의류 1부",
-      "broadcaster": null,
       "product_id": "2091953050",
       "product_name": "키스 해링 26FW 모달 러플 약기모 터틀티 4종",
       "brand_name": null,
@@ -3894,7 +4030,125 @@
       }
     },
     {
+      "broadcast_id": "CJ_20261227_561215_6",
+      "start_time": "15:40",
+      "end_time": "17:40",
+      "program_name": "패션의류 1부",
+      "broadcaster": null,
+      "product_id": "2065424243",
+      "product_name": "[최초가 139,000원] 파인 메리노울 100% 와이드 슬랙스",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 99000,
+      "sale_price": 99000,
+      "benefit_price": 139000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/243/2065424243L.jpg?timestamp=20251021114455",
+      "product_url": "https://display.cjonstyle.com/p/item/2065424243",
+      "raw": {
+        "program": {
+          "pgmCd": "561215",
+          "pgmNm": "패션의류 1부",
+          "bdStrDtm": 1798353600000,
+          "bdEndDtm": 1798360800000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 99000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2065424243",
+          "generalItemYn": "0",
+          "itemNm": "[최초가 139,000원] 파인 메리노울 100% 와이드 슬랙스",
+          "customerPrice": 99000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 139000,
+          "itemTypeCd": "00010301",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/243/2065424243L.jpg?timestamp=20251021114455"
+        }
+      }
+    },
+    {
       "broadcast_id": "CJ_20261227_561215_7",
+      "start_time": "15:40",
+      "end_time": "17:40",
+      "program_name": "패션의류 1부",
+      "broadcaster": null,
+      "product_id": "2069738729",
+      "product_name": "[상시가 189,000원] 라쿤 울 메탈 트위드 자켓",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 189000,
+      "sale_price": 189000,
+      "benefit_price": 189000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/729/2069738729L.jpg?timestamp=20251023114449",
+      "product_url": "https://display.cjonstyle.com/p/item/2069738729",
+      "raw": {
+        "program": {
+          "pgmCd": "561215",
+          "pgmNm": "패션의류 1부",
+          "bdStrDtm": 1798353600000,
+          "bdEndDtm": 1798360800000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 189000,
+          "benefitList": [
+            {
+              "amount": 3,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2069738729",
+          "generalItemYn": "0",
+          "itemNm": "[상시가 189,000원] 라쿤 울 메탈 트위드 자켓",
+          "customerPrice": 189000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 189000,
+          "itemTypeCd": "00010207",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/729/2069738729L.jpg?timestamp=20251023114449"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261227_561215_8",
       "start_time": "15:40",
       "end_time": "17:40",
       "program_name": "패션의류 1부",
@@ -3905,13 +4159,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 161100,
+      "normal_price": 179000,
       "sale_price": 179000,
       "benefit_price": 179000,
-      "discount_rate": 10,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/873/2091802873L.jpg?timestamp=20260917093620",
@@ -3925,19 +4178,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 10,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 179000,
           "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 10,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 6,
               "dcCls": "1",
@@ -3950,7 +4196,7 @@
           "itemCd": "2091802873",
           "generalItemYn": "0",
           "itemNm": "26FW 프랑스DEVEAUX社 퀼팅 패디드 자켓",
-          "customerPrice": 161100,
+          "customerPrice": 179000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -3966,7 +4212,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261227_561215_8",
+      "broadcast_id": "CJ_20261227_561215_9",
       "start_time": "15:40",
       "end_time": "17:40",
       "program_name": "패션의류 1부",
@@ -4026,60 +4272,6 @@
           "itemTypeCd": "00010207",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/936/2091086936L.jpg?timestamp=20260814161524"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261227_561215_9",
-      "start_time": "15:40",
-      "end_time": "17:40",
-      "program_name": "패션의류 1부",
-      "broadcaster": null,
-      "product_id": "2090862853",
-      "product_name": "26FW 캐시미어울100 프릴 니트탑 1종",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 79900,
-      "sale_price": 79900,
-      "benefit_price": 79900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/853/2090862853L.jpg?timestamp=20260812154713",
-      "product_url": "https://display.cjonstyle.com/p/item/2090862853",
-      "raw": {
-        "program": {
-          "pgmCd": "561215",
-          "pgmNm": "패션의류 1부",
-          "bdStrDtm": 1798353600000,
-          "bdEndDtm": 1798360800000,
-          "moreYn": "0"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 79900,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2090862853",
-          "generalItemYn": "0",
-          "itemNm": "26FW 캐시미어울100 프릴 니트탑 1종",
-          "customerPrice": 79900,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 79900,
-          "itemTypeCd": "00010110",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/853/2090862853L.jpg?timestamp=20260812154713"
         }
       }
     },
@@ -4764,7 +4956,7 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": false,
-          "hpSalePrice": 0,
+          "hpSalePrice": 169000,
           "itemTypeCd": "01010104",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/21/436/2102767436L.jpg?timestamp=20261222194828"
@@ -4778,7 +4970,7 @@
       "program_name": "화장품 4부",
       "broadcaster": null,
       "product_id": "2102359349",
-      "product_name": "시그니처 155ml 5병+100ml 1병 +로션80ml+썬세럼50ml",
+      "product_name": "[방송/세트]시그니처 155ml 5병+100ml 1병 +로션80ml+썬세럼50ml",
       "brand_name": null,
       "category": null,
       "is_representative": true,
@@ -4819,7 +5011,7 @@
           "nanumDelivTpCd": null,
           "itemCd": "2102359349",
           "generalItemYn": "0",
-          "itemNm": "시그니처 155ml 5병+100ml 1병 +로션80ml+썬세럼50ml",
+          "itemNm": "[방송/세트]시그니처 155ml 5병+100ml 1병 +로션80ml+썬세럼50ml",
           "customerPrice": 299000,
           "chnCd": 30002002,
           "limitYn": "1",
@@ -4832,6 +5024,70 @@
           "itemTypeCd": "08010103",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/21/349/2102359349L.jpg?timestamp=20261217172309"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261227_561434_1",
+      "start_time": "20:30",
+      "end_time": "21:35",
+      "program_name": "화장품 4부",
+      "broadcaster": null,
+      "product_id": "2010514241",
+      "product_name": "[방송/싱글] 155ml 1병+30ml 1병",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 129000,
+      "sale_price": 129000,
+      "benefit_price": 129000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/241/2010514241L.jpg?timestamp=20250704172456",
+      "product_url": "https://display.cjonstyle.com/p/item/2010514241",
+      "raw": {
+        "program": {
+          "pgmCd": "561434",
+          "pgmNm": "화장품 4부",
+          "bdStrDtm": 1798371000000,
+          "bdEndDtm": 1798374900000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 129000,
+          "benefitList": [
+            {
+              "amount": 5,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2010514241",
+          "generalItemYn": "0",
+          "itemNm": "[방송/싱글] 155ml 1병+30ml 1병",
+          "customerPrice": 129000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 129000,
+          "itemTypeCd": "08010103",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/241/2010514241L.jpg?timestamp=20250704172456"
         }
       }
     },
@@ -5048,7 +5304,7 @@
           "itemNm": "[역대 최저가 찬스/ 2026 마지막 / CJ 1등] EOA 풀써마 PRO + 부스팅젤 2개 + 포토리뷰시 부스팅젤 1개",
           "customerPrice": 429000,
           "chnCd": 30002002,
-          "limitYn": "0",
+          "limitYn": "1",
           "pgmOpenGrdCd": "01",
           "vodYn": "0",
           "contact2ndYn": false,
@@ -5937,7 +6193,7 @@
     }
   ],
   "adapter_version": "1.0.0",
-  "crawled_at": "2026-12-26T05:26:33.298+09:00",
-  "completeness": "preview",
-  "total_items": 101
+  "crawled_at": "2026-12-27T04:18:12.310+09:00",
+  "completeness": "partial",
+  "total_items": 105
 }

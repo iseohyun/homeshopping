@@ -3,8 +3,105 @@
   "channel_name": "홈앤쇼핑",
   "broadcast_date": "2026-12-27",
   "source_url": "https://www.hnsmall.com/display/tvschedule-list?categoryCode=60000059&areaCode=8005369&broadDay=20261227",
-  "total_broadcasts": 23,
+  "total_broadcasts": 24,
   "items": [
+    {
+      "broadcast_id": "HNS_20261227__3_0",
+      "start_time": "",
+      "end_time": "",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "82656056",
+      "product_name": "컬러딥 오 매직 파우더 레드에디션 기본구성",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 69900,
+      "sale_price": 69900,
+      "benefit_price": 69900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/056/82656056_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=82656056",
+      "raw": {
+        "startTime": "",
+        "endTime": "",
+        "slotLabel": "컬러딥파운데이션",
+        "goodsCode": "82656056",
+        "title": "컬러딥 오 매직 파우더 레드에디션 기본구성",
+        "salePrice": 69900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/056/82656056_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261227__3_1",
+      "start_time": "",
+      "end_time": "",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "82656067",
+      "product_name": "컬러딥 오 매직 파우더 레드에디션 매니아구성",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 129900,
+      "sale_price": 129900,
+      "benefit_price": 129900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/067/82656067_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=82656067",
+      "raw": {
+        "startTime": "",
+        "endTime": "",
+        "slotLabel": "컬러딥파운데이션",
+        "goodsCode": "82656067",
+        "title": "컬러딥 오 매직 파우더 레드에디션 매니아구성",
+        "salePrice": 129900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/067/82656067_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261227__3_2",
+      "start_time": "",
+      "end_time": "",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "67426120",
+      "product_name": "[컬러딥] 오매직파우더 레드에디션 팩트 1개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 38000,
+      "sale_price": 38000,
+      "benefit_price": 38000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/120/67426120_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=67426120",
+      "raw": {
+        "startTime": "",
+        "endTime": "",
+        "slotLabel": "컬러딥파운데이션",
+        "goodsCode": "67426120",
+        "title": "[컬러딥] 오매직파우더 레드에디션 팩트 1개",
+        "salePrice": 38000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/120/67426120_g.jpg"
+      }
+    },
     {
       "broadcast_id": "HNS_20261227_0100_0_0",
       "start_time": "01:00",
@@ -53,9 +150,7 @@
       "benefit_price": 420000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/724/88318724_wide.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88318724",
       "raw": {
@@ -65,9 +160,7 @@
         "goodsCode": "88318724",
         "title": "[제이에스티나] JE 스퀘어 테니스 팔찌 시계 (화이트/로즈골드)",
         "salePrice": 420000,
-        "benefitMatches": [
-          "5%적립"
-        ],
+        "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/724/88318724_wide.jpg"
       }
     },
@@ -119,9 +212,7 @@
       "benefit_price": 199000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/952/87717952_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87717952",
       "raw": {
@@ -131,9 +222,7 @@
         "goodsCode": "87717952",
         "title": "[제이에스티나] 헤일로 미오엘로 목걸이",
         "salePrice": 199000,
-        "benefitMatches": [
-          "5%적립"
-        ],
+        "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/952/87717952_g.jpg"
       }
     },
@@ -154,9 +243,7 @@
       "benefit_price": 189000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/970/87717970_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87717970",
       "raw": {
@@ -166,9 +253,7 @@
         "goodsCode": "87717970",
         "title": "[제이에스티나] 헤일로 미오엘로 귀걸이",
         "salePrice": 189000,
-        "benefitMatches": [
-          "5%적립"
-        ],
+        "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/970/87717970_g.jpg"
       }
     },
@@ -189,9 +274,7 @@
       "benefit_price": 189000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/813/86465813_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86465813",
       "raw": {
@@ -201,9 +284,7 @@
         "goodsCode": "86465813",
         "title": "[제이에스티나] 조엘 미오엘로 목걸이",
         "salePrice": 189000,
-        "benefitMatches": [
-          "5%적립"
-        ],
+        "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/813/86465813_g.jpg"
       }
     },
@@ -224,9 +305,7 @@
       "benefit_price": 169000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/809/86465809_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86465809",
       "raw": {
@@ -236,9 +315,7 @@
         "goodsCode": "86465809",
         "title": "[제이에스티나] 조엘 귀걸이",
         "salePrice": 169000,
-        "benefitMatches": [
-          "5%적립"
-        ],
+        "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/809/86465809_g.jpg"
       }
     },
@@ -957,9 +1034,9 @@
       "category": null,
       "is_representative": true,
       "is_consultation": false,
-      "normal_price": 299000,
-      "sale_price": 299000,
-      "benefit_price": 299000,
+      "normal_price": 199000,
+      "sale_price": 199000,
+      "benefit_price": 199000,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [],
@@ -971,7 +1048,7 @@
         "slotLabel": "케이수(다운코트FW(구스)+팬츠FW(패딩)+니트류FW)",
         "goodsCode": "87421623",
         "title": "[케이수] 26FW 후드 트렌치 헝가리 구스 롱코트 1종",
-        "salePrice": 299000,
+        "salePrice": 199000,
         "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/623/87421623_wide.png"
       }
@@ -1019,9 +1096,9 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 55000,
-      "sale_price": 55000,
-      "benefit_price": 55000,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [],
@@ -1033,7 +1110,7 @@
         "slotLabel": "케이수(다운코트FW(구스)+팬츠FW(패딩)+니트류FW)",
         "goodsCode": "83751076",
         "title": "[케이수] 26FW 멜로우 레이어드 니트 풀오버 3종",
-        "salePrice": 55000,
+        "salePrice": 49900,
         "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/076/83751076_g.png"
       }
@@ -3480,7 +3557,7 @@
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-26T05:26:54.115+09:00",
-  "completeness": "preview",
-  "total_items": 107
+  "crawled_at": "2026-12-27T04:18:32.672+09:00",
+  "completeness": "partial",
+  "total_items": 110
 }
