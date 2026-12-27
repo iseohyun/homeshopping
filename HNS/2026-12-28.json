@@ -3,8 +3,74 @@
   "channel_name": "홈앤쇼핑",
   "broadcast_date": "2026-12-28",
   "source_url": "https://www.hnsmall.com/display/tvschedule-list?categoryCode=60000059&areaCode=8005369&broadDay=20261228",
-  "total_broadcasts": 25,
+  "total_broadcasts": 26,
   "items": [
+    {
+      "broadcast_id": "HNS_20261228__3_0",
+      "start_time": "",
+      "end_time": "",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86597376",
+      "product_name": "[뷰티피플] 24h 프로 피디알엔 리페어 래쉬앰플(다크테라피 3개+리치테라피 2개+목도리 1종)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 79900,
+      "sale_price": 79900,
+      "benefit_price": 79900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/376/86597376_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86597376",
+      "raw": {
+        "startTime": "",
+        "endTime": "",
+        "slotLabel": "뷰티피플속눈썹영양제",
+        "goodsCode": "86597376",
+        "title": "[뷰티피플] 24h 프로 피디알엔 리페어 래쉬앰플(다크테라피 3개+리치테라피 2개+목도리 1종)",
+        "salePrice": 79900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/376/86597376_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261228__3_1",
+      "start_time": "",
+      "end_time": "",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "83746909",
+      "product_name": "[최신상/시즌17] 뷰티피플 철벽녀-에이징 리커버리 밀착리프팅쿠션 3개+리필 3개+립스틱 1개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89900,
+      "sale_price": 89900,
+      "benefit_price": 89900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/909/83746909_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=83746909",
+      "raw": {
+        "startTime": "",
+        "endTime": "",
+        "slotLabel": "뷰티피플속눈썹영양제",
+        "goodsCode": "83746909",
+        "title": "[최신상/시즌17] 뷰티피플 철벽녀-에이징 리커버리 밀착리프팅쿠션 3개+리필 3개+립스틱 1개",
+        "salePrice": 89900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/909/83746909_g.jpg"
+      }
+    },
     {
       "broadcast_id": "HNS_20261228_0100_0_0",
       "start_time": "01:00",
@@ -305,7 +371,9 @@
       "benefit_price": 79900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/100/86205100_wide.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86205100",
       "raw": {
@@ -315,7 +383,9 @@
         "goodsCode": "86205100",
         "title": "[꼼빠니아] 26FW FAUX 밍크퍼 하프코트 1종",
         "salePrice": 79900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/100/86205100_wide.jpg"
       }
     },
@@ -2692,9 +2762,9 @@
       "category": null,
       "is_representative": true,
       "is_consultation": false,
-      "normal_price": 199000,
-      "sale_price": 199000,
-      "benefit_price": 199000,
+      "normal_price": 177000,
+      "sale_price": 177000,
+      "benefit_price": 177000,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [],
@@ -2706,7 +2776,7 @@
         "slotLabel": "데미안(가디건FW(캐시미어)+머플러/목도리)",
         "goodsCode": "86344704",
         "title": "[방송에서만][데미안(DEMIAN)] 26WINTER 내몽고산 캐시미어 100% 누벨 가디건 2종",
-        "salePrice": 199000,
+        "salePrice": 177000,
         "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/704/86344704_wide.jpg"
       }
@@ -2903,7 +2973,7 @@
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-27T04:19:09.747+09:00",
-  "completeness": "preview",
-  "total_items": 88
+  "crawled_at": "2026-12-28T04:28:32.671+09:00",
+  "completeness": "partial",
+  "total_items": 90
 }

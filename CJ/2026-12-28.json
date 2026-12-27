@@ -199,10 +199,10 @@
       "category": null,
       "is_representative": true,
       "is_consultation": false,
-      "normal_price": 49900,
-      "sale_price": 49900,
+      "normal_price": 89900,
+      "sale_price": 89900,
       "benefit_price": 49900,
-      "discount_rate": null,
+      "discount_rate": 44,
       "free_shipping": false,
       "benefit_tags": [],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/070/2076453070L.jpg?timestamp=20260202165825",
@@ -220,13 +220,13 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 49900,
+          "salePrice": 89900,
           "benefitList": [],
           "nanumDelivTpCd": null,
           "itemCd": "2076453070",
           "generalItemYn": "0",
           "itemNm": "[최초가 89,900원] 26SS 블루밍 아플리케 자수 블라우스",
-          "customerPrice": 49900,
+          "customerPrice": 89900,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -258,7 +258,9 @@
       "benefit_price": 149000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "무이자"
+      ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/826/2097034826L.jpg?timestamp=20261120081300",
       "product_url": "https://display.cjonstyle.com/p/item/2097034826",
       "raw": {
@@ -275,7 +277,15 @@
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 149000,
-          "benefitList": [],
+          "benefitList": [
+            {
+              "amount": 7,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2097034826",
           "generalItemYn": "0",
@@ -312,7 +322,9 @@
       "benefit_price": 129000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "무이자"
+      ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/421/2097044421L.jpg?timestamp=20261120081352",
       "product_url": "https://display.cjonstyle.com/p/item/2097044421",
       "raw": {
@@ -329,7 +341,15 @@
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 129000,
-          "benefitList": [],
+          "benefitList": [
+            {
+              "amount": 7,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2097044421",
           "generalItemYn": "0",
@@ -366,7 +386,9 @@
       "benefit_price": 1690000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "무이자"
+      ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/171/2097289171L.jpg?timestamp=20261104114342",
       "product_url": "https://display.cjonstyle.com/p/item/2097289171",
       "raw": {
@@ -383,7 +405,15 @@
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 1690000,
-          "benefitList": [],
+          "benefitList": [
+            {
+              "amount": 12,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2097289171",
           "generalItemYn": "0",
@@ -518,7 +548,7 @@
           "itemNm": "[무료체험] 쌩쌩세트 트리플구성+추가구성 2세트 (울애기쌩쌩5병+이너플러스5병)",
           "customerPrice": 193000,
           "chnCd": 30002002,
-          "limitYn": "0",
+          "limitYn": "1",
           "pgmOpenGrdCd": "01",
           "vodYn": "0",
           "contact2ndYn": false,
@@ -582,7 +612,7 @@
           "itemNm": "[무료체험] 울애기쌩쌩 강아지 프리미엄 연어 스팀베이크드 사료 트리플+추가2kg, 5kg (눈, 피부, 관절, 체중조절)",
           "customerPrice": 123000,
           "chnCd": 30002002,
-          "limitYn": "0",
+          "limitYn": "1",
           "pgmOpenGrdCd": "01",
           "vodYn": "0",
           "contact2ndYn": false,
@@ -636,7 +666,7 @@
           "itemNm": "쌩쌩세트 더블구성+추가구성 1세트(울애기쌩쌩 3병+이너플러스 3병)",
           "customerPrice": 124000,
           "chnCd": 30002002,
-          "limitYn": "0",
+          "limitYn": "1",
           "pgmOpenGrdCd": "01",
           "vodYn": "0",
           "contact2ndYn": false,
@@ -690,7 +720,7 @@
           "itemNm": "울애기쌩쌩 강아지 프리미엄 연어 스팀베이크드 사료 더블+추가1kg, 3kg (눈, 피부, 관절, 체중조절)",
           "customerPrice": 79000,
           "chnCd": 30002002,
-          "limitYn": "0",
+          "limitYn": "1",
           "pgmOpenGrdCd": "01",
           "vodYn": "0",
           "contact2ndYn": false,
@@ -744,7 +774,7 @@
           "itemNm": "[울애기쌩쌩] 쌩쌩세트 싱글구성 (울애기쌩쌩 1병+이너플러스 1병)",
           "customerPrice": 67000,
           "chnCd": 30002002,
-          "limitYn": "0",
+          "limitYn": "1",
           "pgmOpenGrdCd": "01",
           "vodYn": "0",
           "contact2ndYn": false,
@@ -798,7 +828,7 @@
           "itemNm": "[울애기쌩쌩] 강아지 프리미엄 연어 스팀베이크드 사료 싱글 1kg (눈, 피부, 관절, 체중조절)",
           "customerPrice": 37000,
           "chnCd": 30002002,
-          "limitYn": "0",
+          "limitYn": "1",
           "pgmOpenGrdCd": "01",
           "vodYn": "0",
           "contact2ndYn": false,
@@ -852,7 +882,7 @@
           "itemNm": "울애기쌩쌩 (눈물/피부/관절/장/면역 케어) 1개",
           "customerPrice": 34700,
           "chnCd": 30002002,
-          "limitYn": "0",
+          "limitYn": "1",
           "pgmOpenGrdCd": "01",
           "vodYn": "0",
           "contact2ndYn": false,
@@ -906,7 +936,7 @@
           "itemNm": "울애기쌩쌩 이너플러스 (기관지/심장/신장/간 케어) 1개",
           "customerPrice": 34700,
           "chnCd": 30002002,
-          "limitYn": "0",
+          "limitYn": "1",
           "pgmOpenGrdCd": "01",
           "vodYn": "0",
           "contact2ndYn": false,
@@ -960,7 +990,7 @@
           "itemNm": "DB손보 여성올케어플랜 (무)프로미라이프 나에게맞춘 플러스 간편건강보험",
           "customerPrice": 0,
           "chnCd": 30002002,
-          "limitYn": "0",
+          "limitYn": "1",
           "pgmOpenGrdCd": "01",
           "vodYn": "0",
           "contact2ndYn": true,
@@ -1353,11 +1383,83 @@
       "end_time": "09:20",
       "program_name": "Weekly Best 1부",
       "broadcaster": null,
+      "product_id": "2102244806",
+      "product_name": "[역대최저가/CJ단독] 에어랩 오리진 블루코퍼+라운드 볼륨 브러시+트래블 파우치",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 465300,
+      "sale_price": 517000,
+      "benefit_price": 517000,
+      "discount_rate": 10,
+      "free_shipping": false,
+      "benefit_tags": [
+        "쿠폰",
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/806/2102244806L.jpg?timestamp=20261216160906",
+      "product_url": "https://display.cjonstyle.com/p/item/2102244806",
+      "raw": {
+        "program": {
+          "pgmCd": "562491",
+          "pgmNm": "Weekly Best 1부",
+          "bdStrDtm": 1798413300000,
+          "bdEndDtm": 1798417200000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 10,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 517000,
+          "benefitList": [
+            {
+              "amount": 0,
+              "dcCls": "2",
+              "rate": 10,
+              "name": "쿠폰",
+              "type": "coupon"
+            },
+            {
+              "amount": 10,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2102244806",
+          "generalItemYn": "0",
+          "itemNm": "[역대최저가/CJ단독] 에어랩 오리진 블루코퍼+라운드 볼륨 브러시+트래블 파우치",
+          "customerPrice": 465300,
+          "chnCd": 30002002,
+          "limitYn": "0",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 517000,
+          "itemTypeCd": "08140101",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/21/806/2102244806L.jpg?timestamp=20261216160906"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261228_562491_1",
+      "start_time": "08:15",
+      "end_time": "09:20",
+      "program_name": "Weekly Best 1부",
+      "broadcaster": null,
       "product_id": "2088019020",
       "product_name": "[다이슨 공식] 클린앤워시 하이진 물청소기+롤러추가",
       "brand_name": null,
       "category": null,
-      "is_representative": true,
+      "is_representative": false,
       "is_consultation": false,
       "normal_price": 438000,
       "sale_price": 699000,
@@ -1412,7 +1514,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261228_562491_1",
+      "broadcast_id": "CJ_20261228_562491_2",
       "start_time": "08:15",
       "end_time": "09:20",
       "program_name": "Weekly Best 1부",
@@ -1985,14 +2087,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 47410,
+      "normal_price": 49900,
       "sale_price": 49900,
       "benefit_price": 59900,
-      "discount_rate": 5,
+      "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "쿠폰"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/175/2092139175L.jpg?timestamp=20261006130204",
       "product_url": "https://display.cjonstyle.com/p/item/2092139175",
       "raw": {
@@ -2004,25 +2104,17 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 5,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 49900,
-          "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 5,
-              "name": "쿠폰",
-              "type": "coupon"
-            }
-          ],
+          "benefitList": [],
           "nanumDelivTpCd": null,
           "itemCd": "2092139175",
           "generalItemYn": "0",
           "itemNm": "[최초가69,900원]26F/W 폭스울블렌드 바부슈카",
-          "customerPrice": 47410,
+          "customerPrice": 49900,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -2329,10 +2421,10 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 89000,
+      "normal_price": 79000,
       "sale_price": 109000,
       "benefit_price": 109000,
-      "discount_rate": 18,
+      "discount_rate": 28,
       "free_shipping": false,
       "benefit_tags": [
         "쿠폰",
@@ -2349,14 +2441,14 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 18,
+          "discountRate": 28,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 109000,
           "benefitList": [
             {
-              "amount": 20000,
+              "amount": 30000,
               "dcCls": "1",
               "rate": 0,
               "name": "쿠폰",
@@ -2374,7 +2466,7 @@
           "itemCd": "2091190867",
           "generalItemYn": "0",
           "itemNm": "[U.S POLO ASSN.] 26FW 메리노울100 가디건 1종 남성",
-          "customerPrice": 89000,
+          "customerPrice": 79000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -2401,10 +2493,10 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 89000,
+      "normal_price": 79000,
       "sale_price": 109000,
       "benefit_price": 109000,
-      "discount_rate": 18,
+      "discount_rate": 28,
       "free_shipping": false,
       "benefit_tags": [
         "쿠폰",
@@ -2421,14 +2513,14 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 18,
+          "discountRate": 28,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 109000,
           "benefitList": [
             {
-              "amount": 20000,
+              "amount": 30000,
               "dcCls": "1",
               "rate": 0,
               "name": "쿠폰",
@@ -2446,7 +2538,7 @@
           "itemCd": "2091191024",
           "generalItemYn": "0",
           "itemNm": "[U.S POLO ASSN.] 26FW 메리노울 100 가디건 1종 여성",
-          "customerPrice": 89000,
+          "customerPrice": 79000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -2537,8 +2629,8 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 129000,
-      "sale_price": 129000,
+      "normal_price": 109000,
+      "sale_price": 109000,
       "benefit_price": 129000,
       "discount_rate": null,
       "free_shipping": false,
@@ -2560,7 +2652,7 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 129000,
+          "salePrice": 109000,
           "benefitList": [
             {
               "amount": 3,
@@ -2574,7 +2666,7 @@
           "itemCd": "2095261206",
           "generalItemYn": "0",
           "itemNm": "[U.S POLO ASSN.] 26FW 퀼팅점퍼 1종 남성",
-          "customerPrice": 129000,
+          "customerPrice": 109000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -2601,8 +2693,8 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 129000,
-      "sale_price": 129000,
+      "normal_price": 109000,
+      "sale_price": 109000,
       "benefit_price": 129000,
       "discount_rate": null,
       "free_shipping": false,
@@ -2624,7 +2716,7 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 129000,
+          "salePrice": 109000,
           "benefitList": [
             {
               "amount": 3,
@@ -2638,7 +2730,7 @@
           "itemCd": "2095262348",
           "generalItemYn": "0",
           "itemNm": "[U.S POLO ASSN.] 26FW 퀼팅점퍼 1종 여성",
-          "customerPrice": 129000,
+          "customerPrice": 109000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -2955,8 +3047,8 @@
       "category": null,
       "is_representative": true,
       "is_consultation": false,
-      "normal_price": 398000,
-      "sale_price": 398000,
+      "normal_price": 199000,
+      "sale_price": 199000,
       "benefit_price": 398000,
       "discount_rate": null,
       "free_shipping": false,
@@ -2978,7 +3070,7 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 398000,
+          "salePrice": 199000,
           "benefitList": [
             {
               "amount": 10,
@@ -2992,7 +3084,7 @@
           "itemCd": "2093286753",
           "generalItemYn": "0",
           "itemNm": "50%마지막 LK_코튼모달 차렵 이불 풀세트",
-          "customerPrice": 398000,
+          "customerPrice": 199000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -3019,8 +3111,8 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 378000,
-      "sale_price": 378000,
+      "normal_price": 189000,
+      "sale_price": 189000,
       "benefit_price": 378000,
       "discount_rate": null,
       "free_shipping": false,
@@ -3042,7 +3134,7 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 378000,
+          "salePrice": 189000,
           "benefitList": [
             {
               "amount": 10,
@@ -3056,7 +3148,7 @@
           "itemCd": "2093286790",
           "generalItemYn": "0",
           "itemNm": "SK_코튼모달 차렵이불 풀세트",
-          "customerPrice": 378000,
+          "customerPrice": 189000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -3137,8 +3229,8 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 358000,
-      "sale_price": 358000,
+      "normal_price": 179000,
+      "sale_price": 179000,
       "benefit_price": 358000,
       "discount_rate": null,
       "free_shipping": false,
@@ -3160,7 +3252,7 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 358000,
+          "salePrice": 179000,
           "benefitList": [
             {
               "amount": 10,
@@ -3174,7 +3266,7 @@
           "itemCd": "2093286990",
           "generalItemYn": "0",
           "itemNm": "50%마지막 Q_코튼모달  차렵이불 풀세트",
-          "customerPrice": 358000,
+          "customerPrice": 179000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -3201,8 +3293,8 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 338000,
-      "sale_price": 338000,
+      "normal_price": 169000,
+      "sale_price": 169000,
       "benefit_price": 338000,
       "discount_rate": null,
       "free_shipping": false,
@@ -3224,7 +3316,7 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 338000,
+          "salePrice": 169000,
           "benefitList": [
             {
               "amount": 10,
@@ -3238,7 +3330,7 @@
           "itemCd": "2093286943",
           "generalItemYn": "0",
           "itemNm": "SS_코튼모달 차렵이불 풀세트",
-          "customerPrice": 338000,
+          "customerPrice": 169000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -8627,7 +8719,7 @@
     }
   ],
   "adapter_version": "1.0.0",
-  "crawled_at": "2026-12-27T04:18:48.754+09:00",
-  "completeness": "preview",
-  "total_items": 148
+  "crawled_at": "2026-12-28T04:28:11.401+09:00",
+  "completeness": "partial",
+  "total_items": 149
 }

@@ -1,0 +1,44 @@
+{
+  "channel_code": "HNS",
+  "channel_name": "홈앤쇼핑",
+  "broadcast_date": "2027-01-04",
+  "source_url": "https://www.hnsmall.com/display/tvschedule-list?categoryCode=60000059&areaCode=8005369&broadDay=20270104",
+  "total_broadcasts": 1,
+  "items": [
+    {
+      "broadcast_id": "HNS_20270104_1840_0_0",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85151600",
+      "product_name": "[트라이엄프] 텐셀 모달 블랜딩 컴포트 팬티 7종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 59900,
+      "sale_price": 59900,
+      "benefit_price": 59900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/600/85151600_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85151600",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "트라이엄프팬티+슬로기보정웨어세트",
+        "goodsCode": "85151600",
+        "title": "[트라이엄프] 텐셀 모달 블랜딩 컴포트 팬티 7종",
+        "salePrice": 59900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/600/85151600_wide.jpg"
+      }
+    }
+  ],
+  "adapter_version": "1.1.0",
+  "crawled_at": "2026-12-28T04:29:39.078+09:00",
+  "completeness": "preview",
+  "total_items": 1
+}
