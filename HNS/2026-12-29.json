@@ -3,7 +3,7 @@
   "channel_name": "홈앤쇼핑",
   "broadcast_date": "2026-12-29",
   "source_url": "https://www.hnsmall.com/display/tvschedule-list?categoryCode=60000059&areaCode=8005369&broadDay=20261229",
-  "total_broadcasts": 26,
+  "total_broadcasts": 27,
   "items": [
     {
       "broadcast_id": "HNS_20261229__8_0",
@@ -1178,7 +1178,69 @@
       }
     },
     {
+      "broadcast_id": "HNS_20261229_0815_8_1",
+      "start_time": "08:15",
+      "end_time": "09:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86562798",
+      "product_name": "[방송에서만][데미안(DEMIAN)] 26WINTER 내몽고산 캐시미어 100% 아망떼 하이넥 니트 1종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 109000,
+      "sale_price": 109000,
+      "benefit_price": 109000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/798/86562798_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86562798",
+      "raw": {
+        "startTime": "08:15",
+        "endTime": "09:25",
+        "slotLabel": "데미안(점퍼FW+니트류FW(캐시미어)+베스트/조끼FW(캐시미어)+머플러/목도리)",
+        "goodsCode": "86562798",
+        "title": "[방송에서만][데미안(DEMIAN)] 26WINTER 내몽고산 캐시미어 100% 아망떼 하이넥 니트 1종",
+        "salePrice": 109000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/798/86562798_g.jpg"
+      }
+    },
+    {
       "broadcast_id": "HNS_20261229_0815_8_2",
+      "start_time": "08:15",
+      "end_time": "09:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86562856",
+      "product_name": "[방송에서만][데미안(DEMIAN)] 26WINTER 내몽고산 캐시미어 100% 케이블 베스트 1종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 139000,
+      "sale_price": 139000,
+      "benefit_price": 139000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/856/86562856_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86562856",
+      "raw": {
+        "startTime": "08:15",
+        "endTime": "09:25",
+        "slotLabel": "데미안(점퍼FW+니트류FW(캐시미어)+베스트/조끼FW(캐시미어)+머플러/목도리)",
+        "goodsCode": "86562856",
+        "title": "[방송에서만][데미안(DEMIAN)] 26WINTER 내몽고산 캐시미어 100% 케이블 베스트 1종",
+        "salePrice": 139000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/856/86562856_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261229_0815_8_3",
       "start_time": "08:15",
       "end_time": "09:25",
       "program_name": "",
@@ -1876,9 +1938,7 @@
       "benefit_price": 158000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/767/89263767_wide.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89263767",
       "raw": {
@@ -1888,9 +1948,7 @@
         "goodsCode": "89263767",
         "title": "[수려한] 발효 효윤진 기초세트 (효윤6종+아이크림3개+화윤3종+상품평시 화윤3종)",
         "salePrice": 158000,
-        "benefitMatches": [
-          "5%적립"
-        ],
+        "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/767/89263767_wide.jpg"
       }
     },
@@ -2024,8 +2082,8 @@
       "end_time": "16:40",
       "program_name": "",
       "broadcaster": null,
-      "product_id": "35360383",
-      "product_name": "C[헬로키티 골드라벨] 더블데코 4겹 프리미엄 화장지 24롤 3팩",
+      "product_id": "87413122",
+      "product_name": "(뽑화 9팩더)(연말결산특집) 헬로키티 골드라벨 4겹 24롤2팩+팝업티슈6팩+ 키친타올6팩+뽑아쓰는화장지9팩",
       "brand_name": null,
       "category": null,
       "is_representative": true,
@@ -2038,7 +2096,42 @@
       "benefit_tags": [
         "5%적립"
       ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/383/35360383_wide.jpg",
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/122/87413122_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87413122",
+      "raw": {
+        "startTime": "16:00",
+        "endTime": "16:40",
+        "slotLabel": "헬로키티화장지",
+        "goodsCode": "87413122",
+        "title": "(뽑화 9팩더)(연말결산특집) 헬로키티 골드라벨 4겹 24롤2팩+팝업티슈6팩+ 키친타올6팩+뽑아쓰는화장지9팩",
+        "salePrice": 49900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/122/87413122_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261229_1600_16_1",
+      "start_time": "16:00",
+      "end_time": "16:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "35360383",
+      "product_name": "C[헬로키티 골드라벨] 더블데코 4겹 프리미엄 화장지 24롤 3팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/383/35360383_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=35360383",
       "raw": {
         "startTime": "16:00",
@@ -2050,7 +2143,7 @@
         "benefitMatches": [
           "5%적립"
         ],
-        "imgSrc": "//image.hnsmall.com/images/goods/383/35360383_wide.jpg"
+        "imgSrc": "//image.hnsmall.com/images/goods/383/35360383_g.jpg"
       }
     },
     {
@@ -2085,7 +2178,38 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261229_1840_18_0",
+      "broadcast_id": "HNS_20261229_1740_18_0",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "67046644",
+      "product_name": "[NEW]안문숙 뼈없는 갈비곰탕 800g X 8팩+2팩 더",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 59900,
+      "sale_price": 59900,
+      "benefit_price": 59900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/644/67046644_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=67046644",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "안문숙갈비곰탕",
+        "goodsCode": "67046644",
+        "title": "[NEW]안문숙 뼈없는 갈비곰탕 800g X 8팩+2팩 더",
+        "salePrice": 59900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/644/67046644_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261229_1840_19_0",
       "start_time": "18:40",
       "end_time": "19:35",
       "program_name": "",
@@ -2147,7 +2271,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261229_1935_19_0",
+      "broadcast_id": "HNS_20261229_1935_20_0",
       "start_time": "19:35",
       "end_time": "20:45",
       "program_name": "",
@@ -2163,9 +2287,7 @@
       "benefit_price": 158000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/972/89265972_wide.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89265972",
       "raw": {
@@ -2175,14 +2297,12 @@
         "goodsCode": "89265972",
         "title": "[수려한 완벽 풀라인] 발효 효윤진 기초세트 (효윤진4종X 완벽3세트+상품평시 화윤3종)",
         "salePrice": 158000,
-        "benefitMatches": [
-          "5%적립"
-        ],
+        "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/972/89265972_wide.jpg"
       }
     },
     {
-      "broadcast_id": "HNS_20261229_2045_20_0",
+      "broadcast_id": "HNS_20261229_2045_21_0",
       "start_time": "20:45",
       "end_time": "21:45",
       "program_name": "",
@@ -2244,7 +2364,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261229_2145_21_0",
+      "broadcast_id": "HNS_20261229_2145_22_0",
       "start_time": "21:45",
       "end_time": "22:55",
       "program_name": "",
@@ -2275,7 +2395,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261229_2145_21_1",
+      "broadcast_id": "HNS_20261229_2145_22_1",
       "start_time": "21:45",
       "end_time": "22:55",
       "program_name": "",
@@ -2306,7 +2426,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261229_2145_21_2",
+      "broadcast_id": "HNS_20261229_2145_22_2",
       "start_time": "21:45",
       "end_time": "22:55",
       "program_name": "",
@@ -2337,7 +2457,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261229_2145_21_3",
+      "broadcast_id": "HNS_20261229_2145_22_3",
       "start_time": "21:45",
       "end_time": "22:55",
       "program_name": "",
@@ -2368,7 +2488,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261229_2145_21_4",
+      "broadcast_id": "HNS_20261229_2145_22_4",
       "start_time": "21:45",
       "end_time": "22:55",
       "program_name": "",
@@ -2399,7 +2519,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261229_2255_22_0",
+      "broadcast_id": "HNS_20261229_2255_23_0",
       "start_time": "22:55",
       "end_time": "23:55",
       "program_name": "",
@@ -2430,7 +2550,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261229_2255_22_1",
+      "broadcast_id": "HNS_20261229_2255_23_1",
       "start_time": "22:55",
       "end_time": "23:55",
       "program_name": "",
@@ -2461,7 +2581,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261229_2355_23_0",
+      "broadcast_id": "HNS_20261229_2355_24_0",
       "start_time": "23:55",
       "end_time": "01:00",
       "program_name": "",
@@ -2492,7 +2612,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261229_2355_23_1",
+      "broadcast_id": "HNS_20261229_2355_24_1",
       "start_time": "23:55",
       "end_time": "01:00",
       "program_name": "",
@@ -2523,7 +2643,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261229_2355_23_2",
+      "broadcast_id": "HNS_20261229_2355_24_2",
       "start_time": "23:55",
       "end_time": "01:00",
       "program_name": "",
@@ -2554,7 +2674,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261229_2355_23_3",
+      "broadcast_id": "HNS_20261229_2355_24_3",
       "start_time": "23:55",
       "end_time": "01:00",
       "program_name": "",
@@ -2586,7 +2706,7 @@
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-29T09:06:43.157+09:00",
-  "completeness": "partial",
-  "total_items": 81
+  "crawled_at": "2026-12-30T06:46:08.242+09:00",
+  "completeness": "final",
+  "total_items": 85
 }

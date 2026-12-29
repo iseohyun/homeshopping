@@ -3,8 +3,39 @@
   "channel_name": "홈앤쇼핑",
   "broadcast_date": "2026-12-30",
   "source_url": "https://www.hnsmall.com/display/tvschedule-list?categoryCode=60000059&areaCode=8005369&broadDay=20261230",
-  "total_broadcasts": 23,
+  "total_broadcasts": 24,
   "items": [
+    {
+      "broadcast_id": "HNS_20261230__5_0",
+      "start_time": "",
+      "end_time": "",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86729030",
+      "product_name": "[꼼빠니아] 26FW FAUX 밍크퍼 나염 베스트+머플러 2종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 69900,
+      "sale_price": 69900,
+      "benefit_price": 69900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/030/86729030_wide.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86729030",
+      "raw": {
+        "startTime": "",
+        "endTime": "",
+        "slotLabel": "꼼빠니아베스트/조끼FW",
+        "goodsCode": "86729030",
+        "title": "[꼼빠니아] 26FW FAUX 밍크퍼 나염 베스트+머플러 2종",
+        "salePrice": 69900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/030/86729030_wide.png"
+      }
+    },
     {
       "broadcast_id": "HNS_20261230_0100_0_0",
       "start_time": "01:00",
@@ -270,7 +301,9 @@
       "benefit_price": 279000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/406/88959406_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88959406",
       "raw": {
@@ -280,7 +313,9 @@
         "goodsCode": "88959406",
         "title": "[방송에서만] 바엘 파로쌀 광채 앰플 점보 완벽더블패키지(앰플 50mlX12병+광채크림 70mlX4+점보앰플 150mlX2)",
         "salePrice": 279000,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/406/88959406_g.jpg"
       }
     },
@@ -3740,6 +3775,41 @@
       }
     },
     {
+      "broadcast_id": "HNS_20261230_1935_19_0",
+      "start_time": "19:35",
+      "end_time": "20:45",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89369457",
+      "product_name": "[방송에서만]우드 오브제 케이스 증정[퓨레어] 뉴 퍼퓸 탈취제 더블구성 20개(미드나잇체리8+유칼립포레스트8+무향4)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 89800,
+      "sale_price": 89800,
+      "benefit_price": 89800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/457/89369457_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89369457",
+      "raw": {
+        "startTime": "19:35",
+        "endTime": "20:45",
+        "slotLabel": "퓨레어퍼퓸탈취제",
+        "goodsCode": "89369457",
+        "title": "[방송에서만]우드 오브제 케이스 증정[퓨레어] 뉴 퍼퓸 탈취제 더블구성 20개(미드나잇체리8+유칼립포레스트8+무향4)",
+        "salePrice": 89800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/457/89369457_wide.jpg"
+      }
+    },
+    {
       "broadcast_id": "HNS_20261230_1935_19_1",
       "start_time": "19:35",
       "end_time": "20:45",
@@ -3857,7 +3927,9 @@
       "benefit_price": 79000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/950/89320950_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89320950",
       "raw": {
@@ -3867,7 +3939,9 @@
         "goodsCode": "89320950",
         "title": "[라디에스] 퍼펙트 컬&볼륨 헤어에센스 크림 기본패키지 (100ml x 4개)",
         "salePrice": 79000,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/950/89320950_g.jpg"
       }
     },
@@ -3935,7 +4009,7 @@
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-29T09:07:18.197+09:00",
-  "completeness": "preview",
-  "total_items": 116
+  "crawled_at": "2026-12-30T06:46:31.290+09:00",
+  "completeness": "partial",
+  "total_items": 118
 }
