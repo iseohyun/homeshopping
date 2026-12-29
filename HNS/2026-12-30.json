@@ -3,10 +3,992 @@
   "channel_name": "홈앤쇼핑",
   "broadcast_date": "2026-12-30",
   "source_url": "https://www.hnsmall.com/display/tvschedule-list?categoryCode=60000059&areaCode=8005369&broadDay=20261230",
-  "total_broadcasts": 3,
+  "total_broadcasts": 23,
   "items": [
     {
-      "broadcast_id": "HNS_20261230_1420_0_0",
+      "broadcast_id": "HNS_20261230_0100_0_0",
+      "start_time": "01:00",
+      "end_time": "02:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89021712",
+      "product_name": "[방송에서만 30%]락토핏 당케어프로 10통 (10개월분, 1통/1개월분)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 108500,
+      "sale_price": 108500,
+      "benefit_price": 108500,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/712/89021712_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89021712",
+      "raw": {
+        "startTime": "01:00",
+        "endTime": "02:00",
+        "slotLabel": "락토핏당케어유산균",
+        "goodsCode": "89021712",
+        "title": "[방송에서만 30%]락토핏 당케어프로 10통 (10개월분, 1통/1개월분)",
+        "salePrice": 108500,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/712/89021712_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_0200_1_0",
+      "start_time": "02:00",
+      "end_time": "03:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "87184112",
+      "product_name": "[꼼빠니아] 26FW FAUX 밍크퍼 후드 롱 코트 1종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 99000,
+      "sale_price": 99000,
+      "benefit_price": 99000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/112/87184112_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87184112",
+      "raw": {
+        "startTime": "02:00",
+        "endTime": "03:10",
+        "slotLabel": "꼼빠니아롱코트FW",
+        "goodsCode": "87184112",
+        "title": "[꼼빠니아] 26FW FAUX 밍크퍼 후드 롱 코트 1종",
+        "salePrice": 99000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/112/87184112_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_0310_2_0",
+      "start_time": "03:10",
+      "end_time": "04:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "87295557",
+      "product_name": "[FINAL최대용량] 매스티나 화이트매스틱 기미관리 앰플 4배패키지 (앰플 30ml x 12병 + 무료체험 1ml x 4매)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 159000,
+      "sale_price": 159000,
+      "benefit_price": 159000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/557/87295557_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87295557",
+      "raw": {
+        "startTime": "03:10",
+        "endTime": "04:10",
+        "slotLabel": "매스티나앰플",
+        "goodsCode": "87295557",
+        "title": "[FINAL최대용량] 매스티나 화이트매스틱 기미관리 앰플 4배패키지 (앰플 30ml x 12병 + 무료체험 1ml x 4매)",
+        "salePrice": 159000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/557/87295557_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_0310_2_1",
+      "start_time": "03:10",
+      "end_time": "04:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "84621161",
+      "product_name": "[역대급진화 시즌4]매스티나 화이트매스틱 기미관리 앰플 기본패키지(앰플 30ml x 3병)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 109000,
+      "sale_price": 109000,
+      "benefit_price": 109000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/161/84621161_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=84621161",
+      "raw": {
+        "startTime": "03:10",
+        "endTime": "04:10",
+        "slotLabel": "매스티나앰플",
+        "goodsCode": "84621161",
+        "title": "[역대급진화 시즌4]매스티나 화이트매스틱 기미관리 앰플 기본패키지(앰플 30ml x 3병)",
+        "salePrice": 109000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/161/84621161_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_0410_3_0",
+      "start_time": "04:10",
+      "end_time": "05:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88176576",
+      "product_name": "[공룡별미] 100%국내산 쌀로 만든 쌀국수 20개 (해물맛10개 + 멸치맛10개)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 26900,
+      "sale_price": 26900,
+      "benefit_price": 26900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/576/88176576_wide.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88176576",
+      "raw": {
+        "startTime": "04:10",
+        "endTime": "05:00",
+        "slotLabel": "공룡별미쌀국수",
+        "goodsCode": "88176576",
+        "title": "[공룡별미] 100%국내산 쌀로 만든 쌀국수 20개 (해물맛10개 + 멸치맛10개)",
+        "salePrice": 26900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/576/88176576_wide.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_0500_4_0",
+      "start_time": "05:00",
+      "end_time": "06:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89305650",
+      "product_name": "[5만원대초특가/단독]동국제약 센텔리안24 마데카크림 시즌8 에이징포커스 초특가패키지(바이탈캡슐세럼)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 59000,
+      "sale_price": 59000,
+      "benefit_price": 59000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/650/89305650_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89305650",
+      "raw": {
+        "startTime": "05:00",
+        "endTime": "06:00",
+        "slotLabel": "센텔리안24크림",
+        "goodsCode": "89305650",
+        "title": "[5만원대초특가/단독]동국제약 센텔리안24 마데카크림 시즌8 에이징포커스 초특가패키지(바이탈캡슐세럼)",
+        "salePrice": 59000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/650/89305650_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_0600_5_0",
+      "start_time": "06:00",
+      "end_time": "07:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86729030",
+      "product_name": "[꼼빠니아] 26FW FAUX 밍크퍼 나염 베스트+머플러 2종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 69900,
+      "sale_price": 69900,
+      "benefit_price": 69900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/030/86729030_wide.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86729030",
+      "raw": {
+        "startTime": "06:00",
+        "endTime": "07:15",
+        "slotLabel": "꼼빠니아베스트/조끼FW",
+        "goodsCode": "86729030",
+        "title": "[꼼빠니아] 26FW FAUX 밍크퍼 나염 베스트+머플러 2종",
+        "salePrice": 69900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/030/86729030_wide.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_0715_6_0",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88959466",
+      "product_name": "[방송에서만] 바엘 파로쌀 광채 앰플 항산화점보패키지(앰플 50mlX6병+광채크림 70mlX2+점보앰플 150mlX1)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 189000,
+      "sale_price": 189000,
+      "benefit_price": 189000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/466/88959466_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88959466",
+      "raw": {
+        "startTime": "07:15",
+        "endTime": "08:15",
+        "slotLabel": "바엘앰플",
+        "goodsCode": "88959466",
+        "title": "[방송에서만] 바엘 파로쌀 광채 앰플 항산화점보패키지(앰플 50mlX6병+광채크림 70mlX2+점보앰플 150mlX1)",
+        "salePrice": 189000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/466/88959466_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_0715_6_1",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88959406",
+      "product_name": "[방송에서만] 바엘 파로쌀 광채 앰플 점보 완벽더블패키지(앰플 50mlX12병+광채크림 70mlX4+점보앰플 150mlX2)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 279000,
+      "sale_price": 279000,
+      "benefit_price": 279000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/406/88959406_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88959406",
+      "raw": {
+        "startTime": "07:15",
+        "endTime": "08:15",
+        "slotLabel": "바엘앰플",
+        "goodsCode": "88959406",
+        "title": "[방송에서만] 바엘 파로쌀 광채 앰플 점보 완벽더블패키지(앰플 50mlX12병+광채크림 70mlX4+점보앰플 150mlX2)",
+        "salePrice": 279000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/406/88959406_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_0815_7_0",
+      "start_time": "08:15",
+      "end_time": "09:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88325981",
+      "product_name": "[단독][50%세일][그레인온]골드 파로효소 캡슐레이션 13박스+골드카무트효소 1박스+카무트효소G 선물세트",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 225000,
+      "sale_price": 225000,
+      "benefit_price": 225000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/981/88325981_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88325981",
+      "raw": {
+        "startTime": "08:15",
+        "endTime": "09:25",
+        "slotLabel": "그레인온캡슐레이션파로효소",
+        "goodsCode": "88325981",
+        "title": "[단독][50%세일][그레인온]골드 파로효소 캡슐레이션 13박스+골드카무트효소 1박스+카무트효소G 선물세트",
+        "salePrice": 225000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/981/88325981_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_0925_8_0",
+      "start_time": "09:25",
+      "end_time": "10:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86578405",
+      "product_name": "(방송한정장기무이자)[진도] 26FW 풀스킨 휘메일 밍크 하이넥 자켓(블랙)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 1990000,
+      "sale_price": 1990000,
+      "benefit_price": 1990000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/405/86578405_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86578405",
+      "raw": {
+        "startTime": "09:25",
+        "endTime": "10:25",
+        "slotLabel": "진도엘페풀스킨모피",
+        "goodsCode": "86578405",
+        "title": "(방송한정장기무이자)[진도] 26FW 풀스킨 휘메일 밍크 하이넥 자켓(블랙)",
+        "salePrice": 1990000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/405/86578405_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_0925_8_1",
+      "start_time": "09:25",
+      "end_time": "10:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86578419",
+      "product_name": "(방송한정장기무이자)[진도] 26FW 풀스킨 휘메일 밍크 하이넥 자켓(유색)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 2190000,
+      "sale_price": 2190000,
+      "benefit_price": 2190000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/419/86578419_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86578419",
+      "raw": {
+        "startTime": "09:25",
+        "endTime": "10:25",
+        "slotLabel": "진도엘페풀스킨모피",
+        "goodsCode": "86578419",
+        "title": "(방송한정장기무이자)[진도] 26FW 풀스킨 휘메일 밍크 하이넥 자켓(유색)",
+        "salePrice": 2190000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/419/86578419_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_0925_8_2",
+      "start_time": "09:25",
+      "end_time": "10:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86584830",
+      "product_name": "(방송한정장기무이자)[진도] 26FW 풀스킨 휘메일 밍크 롱 코트(블랙)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 2990000,
+      "sale_price": 2990000,
+      "benefit_price": 2990000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/830/86584830_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86584830",
+      "raw": {
+        "startTime": "09:25",
+        "endTime": "10:25",
+        "slotLabel": "진도엘페풀스킨모피",
+        "goodsCode": "86584830",
+        "title": "(방송한정장기무이자)[진도] 26FW 풀스킨 휘메일 밍크 롱 코트(블랙)",
+        "salePrice": 2990000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/830/86584830_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_0925_8_3",
+      "start_time": "09:25",
+      "end_time": "10:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86584840",
+      "product_name": "(방송한정장기무이자)[진도] 26FW 풀스킨 휘메일 밍크 롱 코트(유색)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 3190000,
+      "sale_price": 3190000,
+      "benefit_price": 3190000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/840/86584840_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86584840",
+      "raw": {
+        "startTime": "09:25",
+        "endTime": "10:25",
+        "slotLabel": "진도엘페풀스킨모피",
+        "goodsCode": "86584840",
+        "title": "(방송한정장기무이자)[진도] 26FW 풀스킨 휘메일 밍크 롱 코트(유색)",
+        "salePrice": 3190000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/840/86584840_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_0925_8_4",
+      "start_time": "09:25",
+      "end_time": "10:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86222638",
+      "product_name": "[진도] 26FW 풀스킨 휘메일 밍크 하프 후드 자켓(블랙)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 2390000,
+      "sale_price": 2390000,
+      "benefit_price": 2390000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/638/86222638_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86222638",
+      "raw": {
+        "startTime": "09:25",
+        "endTime": "10:25",
+        "slotLabel": "진도엘페풀스킨모피",
+        "goodsCode": "86222638",
+        "title": "[진도] 26FW 풀스킨 휘메일 밍크 하프 후드 자켓(블랙)",
+        "salePrice": 2390000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/638/86222638_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_0925_8_5",
+      "start_time": "09:25",
+      "end_time": "10:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "87367855",
+      "product_name": "[진도] 26FW 풀스킨 휘메일 밍크 하이넥 자켓(블랙)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 2190000,
+      "sale_price": 2190000,
+      "benefit_price": 2190000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/855/87367855_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87367855",
+      "raw": {
+        "startTime": "09:25",
+        "endTime": "10:25",
+        "slotLabel": "진도엘페풀스킨모피",
+        "goodsCode": "87367855",
+        "title": "[진도] 26FW 풀스킨 휘메일 밍크 하이넥 자켓(블랙)",
+        "salePrice": 2190000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/855/87367855_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_0925_8_6",
+      "start_time": "09:25",
+      "end_time": "10:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86222646",
+      "product_name": "[진도] 26FW 풀스킨 휘메일 밍크 하프 후드 자켓(유색)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 2590000,
+      "sale_price": 2590000,
+      "benefit_price": 2590000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/646/86222646_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86222646",
+      "raw": {
+        "startTime": "09:25",
+        "endTime": "10:25",
+        "slotLabel": "진도엘페풀스킨모피",
+        "goodsCode": "86222646",
+        "title": "[진도] 26FW 풀스킨 휘메일 밍크 하프 후드 자켓(유색)",
+        "salePrice": 2590000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/646/86222646_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_0925_8_7",
+      "start_time": "09:25",
+      "end_time": "10:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "87367857",
+      "product_name": "[진도] 26FW 풀스킨 휘메일 밍크 롱 코트(블랙)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 2990000,
+      "sale_price": 2990000,
+      "benefit_price": 2990000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/857/87367857_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87367857",
+      "raw": {
+        "startTime": "09:25",
+        "endTime": "10:25",
+        "slotLabel": "진도엘페풀스킨모피",
+        "goodsCode": "87367857",
+        "title": "[진도] 26FW 풀스킨 휘메일 밍크 롱 코트(블랙)",
+        "salePrice": 2990000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/857/87367857_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_0925_8_8",
+      "start_time": "09:25",
+      "end_time": "10:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "87367856",
+      "product_name": "[진도] 26FW 풀스킨 휘메일 밍크 하이넥 자켓(유색)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 2390000,
+      "sale_price": 2390000,
+      "benefit_price": 2390000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/856/87367856_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87367856",
+      "raw": {
+        "startTime": "09:25",
+        "endTime": "10:25",
+        "slotLabel": "진도엘페풀스킨모피",
+        "goodsCode": "87367856",
+        "title": "[진도] 26FW 풀스킨 휘메일 밍크 하이넥 자켓(유색)",
+        "salePrice": 2390000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/856/87367856_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_0925_8_9",
+      "start_time": "09:25",
+      "end_time": "10:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "87367858",
+      "product_name": "[진도] 26FW 풀스킨 휘메일 밍크 롱 코트(유색)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 3190000,
+      "sale_price": 3190000,
+      "benefit_price": 3190000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/858/87367858_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87367858",
+      "raw": {
+        "startTime": "09:25",
+        "endTime": "10:25",
+        "slotLabel": "진도엘페풀스킨모피",
+        "goodsCode": "87367858",
+        "title": "[진도] 26FW 풀스킨 휘메일 밍크 롱 코트(유색)",
+        "salePrice": 3190000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/858/87367858_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1025_9_0",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": "한창서",
+      "product_id": "89176851",
+      "product_name": "[최초11통/한창서패키지] 대웅제약 이지듀 EGF 코어 이펙트 스칼프 탈모앰플 80ml x 11통",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 328000,
+      "sale_price": 328000,
+      "benefit_price": 328000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/851/89176851_wide.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89176851",
+      "raw": {
+        "startTime": "10:25",
+        "endTime": "11:35",
+        "slotLabel": "이지듀탈모앰플",
+        "goodsCode": "89176851",
+        "title": "[최초11통/한창서패키지] 대웅제약 이지듀 EGF 코어 이펙트 스칼프 탈모앰플 80ml x 11통",
+        "salePrice": 328000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/851/89176851_wide.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1025_9_1",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86560010",
+      "product_name": "[입문패키지] 대웅제약 이지듀 EGF 코어 이펙트 스칼프 탈모앰플 80ml x 5통",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 219000,
+      "sale_price": 219000,
+      "benefit_price": 219000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/010/86560010_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86560010",
+      "raw": {
+        "startTime": "10:25",
+        "endTime": "11:35",
+        "slotLabel": "이지듀탈모앰플",
+        "goodsCode": "86560010",
+        "title": "[입문패키지] 대웅제약 이지듀 EGF 코어 이펙트 스칼프 탈모앰플 80ml x 5통",
+        "salePrice": 219000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/010/86560010_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1135_10_0",
+      "start_time": "11:35",
+      "end_time": "12:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89021331",
+      "product_name": "[방송에서만] [닥터파이토] 파이토블락 코엔삼백초 9박스+3박스",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 449000,
+      "sale_price": 449000,
+      "benefit_price": 449000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/331/89021331_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89021331",
+      "raw": {
+        "startTime": "11:35",
+        "endTime": "12:40",
+        "slotLabel": "코엔삼백초",
+        "goodsCode": "89021331",
+        "title": "[방송에서만] [닥터파이토] 파이토블락 코엔삼백초 9박스+3박스",
+        "salePrice": 449000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/331/89021331_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1135_10_1",
+      "start_time": "11:35",
+      "end_time": "12:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "81854607",
+      "product_name": "[닥터파이토] 파이토블락 코엔삼백초 6개월분",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 349000,
+      "sale_price": 349000,
+      "benefit_price": 349000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/607/81854607_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=81854607",
+      "raw": {
+        "startTime": "11:35",
+        "endTime": "12:40",
+        "slotLabel": "코엔삼백초",
+        "goodsCode": "81854607",
+        "title": "[닥터파이토] 파이토블락 코엔삼백초 6개월분",
+        "salePrice": 349000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/607/81854607_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1135_10_2",
+      "start_time": "11:35",
+      "end_time": "12:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "81854605",
+      "product_name": "[닥터파이토] 파이토블락 코엔삼백초 3개월분",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 189000,
+      "sale_price": 189000,
+      "benefit_price": 189000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/605/81854605_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=81854605",
+      "raw": {
+        "startTime": "11:35",
+        "endTime": "12:40",
+        "slotLabel": "코엔삼백초",
+        "goodsCode": "81854605",
+        "title": "[닥터파이토] 파이토블락 코엔삼백초 3개월분",
+        "salePrice": 189000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/605/81854605_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1240_11_0",
+      "start_time": "12:40",
+      "end_time": "13:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88175612",
+      "product_name": "[4만원 SALE/SK]10%앱적립/ 에어룸 고밀도 순면 밍크터치퍼 풀베딩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 139900,
+      "sale_price": 139900,
+      "benefit_price": 139900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/612/88175612_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88175612",
+      "raw": {
+        "startTime": "12:40",
+        "endTime": "13:30",
+        "slotLabel": "에어룸수면온감극세사침구",
+        "goodsCode": "88175612",
+        "title": "[4만원 SALE/SK]10%앱적립/ 에어룸 고밀도 순면 밍크터치퍼 풀베딩",
+        "salePrice": 139900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/612/88175612_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1240_11_1",
+      "start_time": "12:40",
+      "end_time": "13:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88175724",
+      "product_name": "[4만원 SALE/Q]10%앱적립/ 에어룸 고밀도 순면 밍크터치퍼 풀베딩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 119900,
+      "sale_price": 119900,
+      "benefit_price": 119900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/724/88175724_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88175724",
+      "raw": {
+        "startTime": "12:40",
+        "endTime": "13:30",
+        "slotLabel": "에어룸수면온감극세사침구",
+        "goodsCode": "88175724",
+        "title": "[4만원 SALE/Q]10%앱적립/ 에어룸 고밀도 순면 밍크터치퍼 풀베딩",
+        "salePrice": 119900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/724/88175724_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1240_11_2",
+      "start_time": "12:40",
+      "end_time": "13:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88175811",
+      "product_name": "[4만원 SALE/SS]10%앱적립/ 에어룸 고밀도 순면 밍크터치퍼 풀베딩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 99900,
+      "sale_price": 99900,
+      "benefit_price": 99900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/811/88175811_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88175811",
+      "raw": {
+        "startTime": "12:40",
+        "endTime": "13:30",
+        "slotLabel": "에어룸수면온감극세사침구",
+        "goodsCode": "88175811",
+        "title": "[4만원 SALE/SS]10%앱적립/ 에어룸 고밀도 순면 밍크터치퍼 풀베딩",
+        "salePrice": 99900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/811/88175811_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1330_12_0",
+      "start_time": "13:30",
+      "end_time": "14:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "87154681",
+      "product_name": "[안동맛자반/왕특대][무료체험1팩] 안동간고등어 왕특대 170g x 15팩 (총2.55kg)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 43900,
+      "sale_price": 43900,
+      "benefit_price": 43900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/681/87154681_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87154681",
+      "raw": {
+        "startTime": "13:30",
+        "endTime": "14:20",
+        "slotLabel": "안동맛자반국내산고등어",
+        "goodsCode": "87154681",
+        "title": "[안동맛자반/왕특대][무료체험1팩] 안동간고등어 왕특대 170g x 15팩 (총2.55kg)",
+        "salePrice": 43900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/681/87154681_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1330_12_1",
+      "start_time": "13:30",
+      "end_time": "14:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "83747377",
+      "product_name": "[안동맛자반][무료체험1팩] 안동간고등어 특대 사이즈 120g x 20팩 (총2.4kg)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 39900,
+      "sale_price": 39900,
+      "benefit_price": 39900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/377/83747377_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=83747377",
+      "raw": {
+        "startTime": "13:30",
+        "endTime": "14:20",
+        "slotLabel": "안동맛자반국내산고등어",
+        "goodsCode": "83747377",
+        "title": "[안동맛자반][무료체험1팩] 안동간고등어 특대 사이즈 120g x 20팩 (총2.4kg)",
+        "salePrice": 39900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/377/83747377_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1420_13_0",
       "start_time": "14:20",
       "end_time": "15:10",
       "program_name": "",
@@ -41,302 +1023,42 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261230_1420_0_1",
+      "broadcast_id": "HNS_20261230_1420_13_1",
       "start_time": "14:20",
       "end_time": "15:10",
       "program_name": "",
       "broadcaster": null,
-      "product_id": "25793497",
-      "product_name": "[깨끗한나라] NEW 순수소프트 30롤x3팩",
+      "product_id": "89005477",
+      "product_name": "[깨끗한나라] 깨끗한화장지 천연펄프 3겹 30롤 3팩(90롤) + 뽑아쓰는 키친타올 6팩(600매)",
       "brand_name": null,
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 47900,
-      "sale_price": 47900,
-      "benefit_price": 47900,
+      "normal_price": 48700,
+      "sale_price": 48700,
+      "benefit_price": 48700,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
         "5%적립"
       ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/497/25793497_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=25793497",
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/477/89005477_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89005477",
       "raw": {
         "startTime": "14:20",
         "endTime": "15:10",
         "slotLabel": "깨끗한나라화장지",
-        "goodsCode": "25793497",
-        "title": "[깨끗한나라] NEW 순수소프트 30롤x3팩",
-        "salePrice": 47900,
+        "goodsCode": "89005477",
+        "title": "[깨끗한나라] 깨끗한화장지 천연펄프 3겹 30롤 3팩(90롤) + 뽑아쓰는 키친타올 6팩(600매)",
+        "salePrice": 48700,
         "benefitMatches": [
           "5%적립"
         ],
-        "imgSrc": "//image.hnsmall.com/images/goods/497/25793497_g.jpg"
+        "imgSrc": "//image.hnsmall.com/images/goods/477/89005477_g.jpg"
       }
     },
     {
-      "broadcast_id": "HNS_20261230_1420_0_2",
-      "start_time": "14:20",
-      "end_time": "15:10",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "85999195",
-      "product_name": "[깨끗한나라] 순수 프리미엄 3겹화장지 더클래스 30m 30롤 x 2팩",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 30900,
-      "sale_price": 30900,
-      "benefit_price": 30900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/195/85999195_g.jpeg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85999195",
-      "raw": {
-        "startTime": "14:20",
-        "endTime": "15:10",
-        "slotLabel": "깨끗한나라화장지",
-        "goodsCode": "85999195",
-        "title": "[깨끗한나라] 순수 프리미엄 3겹화장지 더클래스 30m 30롤 x 2팩",
-        "salePrice": 30900,
-        "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/195/85999195_g.jpeg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261230_1420_0_3",
-      "start_time": "14:20",
-      "end_time": "15:10",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "85999880",
-      "product_name": "[깨끗한나라] 니가 필요해 천연펄프 3겹 22M 30롤 3팩",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 43900,
-      "sale_price": 43900,
-      "benefit_price": 43900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/880/85999880_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85999880",
-      "raw": {
-        "startTime": "14:20",
-        "endTime": "15:10",
-        "slotLabel": "깨끗한나라화장지",
-        "goodsCode": "85999880",
-        "title": "[깨끗한나라] 니가 필요해 천연펄프 3겹 22M 30롤 3팩",
-        "salePrice": 43900,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/880/85999880_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261230_1420_0_4",
-      "start_time": "14:20",
-      "end_time": "15:10",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "44870724",
-      "product_name": "[깨끗한나라] 허브가든 벚꽃 프리미엄 28m 30롤x3팩",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 56700,
-      "sale_price": 56700,
-      "benefit_price": 56700,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/724/44870724_g.jpg",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=44870724",
-      "raw": {
-        "startTime": "14:20",
-        "endTime": "15:10",
-        "slotLabel": "깨끗한나라화장지",
-        "goodsCode": "44870724",
-        "title": "[깨끗한나라] 허브가든 벚꽃 프리미엄 28m 30롤x3팩",
-        "salePrice": 56700,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/724/44870724_g.jpg"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261230_1420_0_5",
-      "start_time": "14:20",
-      "end_time": "15:10",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "26267365",
-      "product_name": "[리필형] 깨끗한나라 페퍼민트 물티슈 (70매X10팩)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 17000,
-      "sale_price": 17000,
-      "benefit_price": 17000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/365/26267365_g.png",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=26267365",
-      "raw": {
-        "startTime": "14:20",
-        "endTime": "15:10",
-        "slotLabel": "깨끗한나라화장지",
-        "goodsCode": "26267365",
-        "title": "[리필형] 깨끗한나라 페퍼민트 물티슈 (70매X10팩)",
-        "salePrice": 17000,
-        "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/365/26267365_g.png"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261230_1420_0_6",
-      "start_time": "14:20",
-      "end_time": "15:10",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "26267395",
-      "product_name": "[캡형] 깨끗한나라 페퍼민트 물티슈 (70매X20팩)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 34900,
-      "sale_price": 34900,
-      "benefit_price": 34900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/395/26267395_g.png",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=26267395",
-      "raw": {
-        "startTime": "14:20",
-        "endTime": "15:10",
-        "slotLabel": "깨끗한나라화장지",
-        "goodsCode": "26267395",
-        "title": "[캡형] 깨끗한나라 페퍼민트 물티슈 (70매X20팩)",
-        "salePrice": 34900,
-        "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/395/26267395_g.png"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261230_1420_0_7",
-      "start_time": "14:20",
-      "end_time": "15:10",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "50737865",
-      "product_name": "[깨끗한나라]톡톡 뽑아쓰는 무표백 키친타올 100매 6입(소프트팩)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 13200,
-      "sale_price": 13200,
-      "benefit_price": 13200,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/865/50737865_g.png",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=50737865",
-      "raw": {
-        "startTime": "14:20",
-        "endTime": "15:10",
-        "slotLabel": "깨끗한나라화장지",
-        "goodsCode": "50737865",
-        "title": "[깨끗한나라]톡톡 뽑아쓰는 무표백 키친타올 100매 6입(소프트팩)",
-        "salePrice": 13200,
-        "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/865/50737865_g.png"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261230_1420_0_8",
-      "start_time": "14:20",
-      "end_time": "15:10",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "50753124",
-      "product_name": "[깨끗한나라]메디프렌즈 디럭스 테이프 대형 10개입6bag(AJ)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 50400,
-      "sale_price": 50400,
-      "benefit_price": 50400,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/124/50753124_g.png",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=50753124",
-      "raw": {
-        "startTime": "14:20",
-        "endTime": "15:10",
-        "slotLabel": "깨끗한나라화장지",
-        "goodsCode": "50753124",
-        "title": "[깨끗한나라]메디프렌즈 디럭스 테이프 대형 10개입6bag(AJ)",
-        "salePrice": 50400,
-        "benefitMatches": [],
-        "imgSrc": "//image.hnsmall.com/images/goods/124/50753124_g.png"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261230_1420_0_9",
-      "start_time": "14:20",
-      "end_time": "15:10",
-      "program_name": "",
-      "broadcaster": null,
-      "product_id": "86806811",
-      "product_name": "깨끗한나라 허브가든 가드니아 화장지 27m 30롤 2팩",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 37900,
-      "sale_price": 37900,
-      "benefit_price": 37900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
-      "thumbnail_url": "https://image.hnsmall.com/images/goods/811/86806811_g.png",
-      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86806811",
-      "raw": {
-        "startTime": "14:20",
-        "endTime": "15:10",
-        "slotLabel": "깨끗한나라화장지",
-        "goodsCode": "86806811",
-        "title": "깨끗한나라 허브가든 가드니아 화장지 27m 30롤 2팩",
-        "salePrice": 37900,
-        "benefitMatches": [
-          "5%적립"
-        ],
-        "imgSrc": "//image.hnsmall.com/images/goods/811/86806811_g.png"
-      }
-    },
-    {
-      "broadcast_id": "HNS_20261230_1420_0_10",
+      "broadcast_id": "HNS_20261230_1420_13_10",
       "start_time": "14:20",
       "end_time": "15:10",
       "program_name": "",
@@ -371,7 +1093,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261230_1420_0_11",
+      "broadcast_id": "HNS_20261230_1420_13_11",
       "start_time": "14:20",
       "end_time": "15:10",
       "program_name": "",
@@ -406,7 +1128,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261230_1420_0_12",
+      "broadcast_id": "HNS_20261230_1420_13_12",
       "start_time": "14:20",
       "end_time": "15:10",
       "program_name": "",
@@ -441,7 +1163,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261230_1420_0_13",
+      "broadcast_id": "HNS_20261230_1420_13_13",
       "start_time": "14:20",
       "end_time": "15:10",
       "program_name": "",
@@ -476,7 +1198,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261230_1420_0_14",
+      "broadcast_id": "HNS_20261230_1420_13_14",
       "start_time": "14:20",
       "end_time": "15:10",
       "program_name": "",
@@ -507,7 +1229,403 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261230_1600_1_0",
+      "broadcast_id": "HNS_20261230_1420_13_15",
+      "start_time": "14:20",
+      "end_time": "15:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "50753124",
+      "product_name": "[깨끗한나라]메디프렌즈 디럭스 테이프 대형 10개입6bag(AJ)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 50400,
+      "sale_price": 50400,
+      "benefit_price": 50400,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/124/50753124_g.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=50753124",
+      "raw": {
+        "startTime": "14:20",
+        "endTime": "15:10",
+        "slotLabel": "깨끗한나라화장지",
+        "goodsCode": "50753124",
+        "title": "[깨끗한나라]메디프렌즈 디럭스 테이프 대형 10개입6bag(AJ)",
+        "salePrice": 50400,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/124/50753124_g.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1420_13_16",
+      "start_time": "14:20",
+      "end_time": "15:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89305608",
+      "product_name": "[깨끗한나라] 톡톡 뽑아쓰는 무표백 키친타월 (100매x6팩)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 8800,
+      "sale_price": 8800,
+      "benefit_price": 8800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/608/89305608_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89305608",
+      "raw": {
+        "startTime": "14:20",
+        "endTime": "15:10",
+        "slotLabel": "깨끗한나라화장지",
+        "goodsCode": "89305608",
+        "title": "[깨끗한나라] 톡톡 뽑아쓰는 무표백 키친타월 (100매x6팩)",
+        "salePrice": 8800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/608/89305608_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1420_13_17",
+      "start_time": "14:20",
+      "end_time": "15:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89304632",
+      "product_name": "[깨끗한나라] 아껴쓰는 키친타월(140매x8롤x3팩)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 18800,
+      "sale_price": 18800,
+      "benefit_price": 18800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/632/89304632_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89304632",
+      "raw": {
+        "startTime": "14:20",
+        "endTime": "15:10",
+        "slotLabel": "깨끗한나라화장지",
+        "goodsCode": "89304632",
+        "title": "[깨끗한나라] 아껴쓰는 키친타월(140매x8롤x3팩)",
+        "salePrice": 18800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/632/89304632_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1420_13_2",
+      "start_time": "14:20",
+      "end_time": "15:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "25793497",
+      "product_name": "[깨끗한나라] NEW 순수소프트 30롤x3팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 47900,
+      "sale_price": 47900,
+      "benefit_price": 47900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/497/25793497_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=25793497",
+      "raw": {
+        "startTime": "14:20",
+        "endTime": "15:10",
+        "slotLabel": "깨끗한나라화장지",
+        "goodsCode": "25793497",
+        "title": "[깨끗한나라] NEW 순수소프트 30롤x3팩",
+        "salePrice": 47900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/497/25793497_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1420_13_3",
+      "start_time": "14:20",
+      "end_time": "15:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85999195",
+      "product_name": "[깨끗한나라] 순수 프리미엄 3겹화장지 더클래스 30m 30롤 x 2팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 30900,
+      "sale_price": 30900,
+      "benefit_price": 30900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/195/85999195_g.jpeg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85999195",
+      "raw": {
+        "startTime": "14:20",
+        "endTime": "15:10",
+        "slotLabel": "깨끗한나라화장지",
+        "goodsCode": "85999195",
+        "title": "[깨끗한나라] 순수 프리미엄 3겹화장지 더클래스 30m 30롤 x 2팩",
+        "salePrice": 30900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/195/85999195_g.jpeg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1420_13_4",
+      "start_time": "14:20",
+      "end_time": "15:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85999880",
+      "product_name": "[깨끗한나라] 니가 필요해 천연펄프 3겹 22M 30롤 3팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 43900,
+      "sale_price": 43900,
+      "benefit_price": 43900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/880/85999880_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85999880",
+      "raw": {
+        "startTime": "14:20",
+        "endTime": "15:10",
+        "slotLabel": "깨끗한나라화장지",
+        "goodsCode": "85999880",
+        "title": "[깨끗한나라] 니가 필요해 천연펄프 3겹 22M 30롤 3팩",
+        "salePrice": 43900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/880/85999880_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1420_13_5",
+      "start_time": "14:20",
+      "end_time": "15:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "44870724",
+      "product_name": "[깨끗한나라] 허브가든 벚꽃 프리미엄 28m 30롤x3팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 56700,
+      "sale_price": 56700,
+      "benefit_price": 56700,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/724/44870724_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=44870724",
+      "raw": {
+        "startTime": "14:20",
+        "endTime": "15:10",
+        "slotLabel": "깨끗한나라화장지",
+        "goodsCode": "44870724",
+        "title": "[깨끗한나라] 허브가든 벚꽃 프리미엄 28m 30롤x3팩",
+        "salePrice": 56700,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/724/44870724_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1420_13_6",
+      "start_time": "14:20",
+      "end_time": "15:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "26267365",
+      "product_name": "[리필형] 깨끗한나라 페퍼민트 물티슈 (70매X10팩)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 17000,
+      "sale_price": 17000,
+      "benefit_price": 17000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/365/26267365_g.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=26267365",
+      "raw": {
+        "startTime": "14:20",
+        "endTime": "15:10",
+        "slotLabel": "깨끗한나라화장지",
+        "goodsCode": "26267365",
+        "title": "[리필형] 깨끗한나라 페퍼민트 물티슈 (70매X10팩)",
+        "salePrice": 17000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/365/26267365_g.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1420_13_7",
+      "start_time": "14:20",
+      "end_time": "15:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "26267395",
+      "product_name": "[캡형] 깨끗한나라 페퍼민트 물티슈 (70매X20팩)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 34900,
+      "sale_price": 34900,
+      "benefit_price": 34900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/395/26267395_g.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=26267395",
+      "raw": {
+        "startTime": "14:20",
+        "endTime": "15:10",
+        "slotLabel": "깨끗한나라화장지",
+        "goodsCode": "26267395",
+        "title": "[캡형] 깨끗한나라 페퍼민트 물티슈 (70매X20팩)",
+        "salePrice": 34900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/395/26267395_g.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1420_13_8",
+      "start_time": "14:20",
+      "end_time": "15:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "50737865",
+      "product_name": "[깨끗한나라]톡톡 뽑아쓰는 무표백 키친타올 100매 6입(소프트팩)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 13200,
+      "sale_price": 13200,
+      "benefit_price": 13200,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/865/50737865_g.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=50737865",
+      "raw": {
+        "startTime": "14:20",
+        "endTime": "15:10",
+        "slotLabel": "깨끗한나라화장지",
+        "goodsCode": "50737865",
+        "title": "[깨끗한나라]톡톡 뽑아쓰는 무표백 키친타올 100매 6입(소프트팩)",
+        "salePrice": 13200,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/865/50737865_g.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1420_13_9",
+      "start_time": "14:20",
+      "end_time": "15:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86806811",
+      "product_name": "깨끗한나라 허브가든 가드니아 화장지 27m 30롤 2팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 37900,
+      "sale_price": 37900,
+      "benefit_price": 37900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/811/86806811_g.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86806811",
+      "raw": {
+        "startTime": "14:20",
+        "endTime": "15:10",
+        "slotLabel": "깨끗한나라화장지",
+        "goodsCode": "86806811",
+        "title": "깨끗한나라 허브가든 가드니아 화장지 27m 30롤 2팩",
+        "salePrice": 37900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/811/86806811_g.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1510_14_0",
+      "start_time": "15:10",
+      "end_time": "16:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86199055",
+      "product_name": "[대도수산] 알곤이동태탕 570g x 5팩(2.85kg)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 32900,
+      "sale_price": 32900,
+      "benefit_price": 32900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/055/86199055_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86199055",
+      "raw": {
+        "startTime": "15:10",
+        "endTime": "16:00",
+        "slotLabel": "대도수산알곤이동태탕",
+        "goodsCode": "86199055",
+        "title": "[대도수산] 알곤이동태탕 570g x 5팩(2.85kg)",
+        "salePrice": 32900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/055/86199055_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1600_15_0",
       "start_time": "16:00",
       "end_time": "16:50",
       "program_name": "",
@@ -538,7 +1656,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261230_1600_1_1",
+      "broadcast_id": "HNS_20261230_1600_15_1",
       "start_time": "16:00",
       "end_time": "16:50",
       "program_name": "",
@@ -573,7 +1691,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261230_1600_1_2",
+      "broadcast_id": "HNS_20261230_1600_15_2",
       "start_time": "16:00",
       "end_time": "16:50",
       "program_name": "",
@@ -608,7 +1726,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261230_1600_1_3",
+      "broadcast_id": "HNS_20261230_1600_15_3",
       "start_time": "16:00",
       "end_time": "16:50",
       "program_name": "",
@@ -643,7 +1761,2118 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261230_2355_2_0",
+      "broadcast_id": "HNS_20261230_1650_16_0",
+      "start_time": "16:50",
+      "end_time": "17:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85346020",
+      "product_name": "[국민영양] 여에스더 칼슘마그네슘D 10박스 + 맥주효모 1박스",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/020/85346020_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85346020",
+      "raw": {
+        "startTime": "16:50",
+        "endTime": "17:40",
+        "slotLabel": "여에스더국민영양",
+        "goodsCode": "85346020",
+        "title": "[국민영양] 여에스더 칼슘마그네슘D 10박스 + 맥주효모 1박스",
+        "salePrice": 89000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/020/85346020_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1650_16_1",
+      "start_time": "16:50",
+      "end_time": "17:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85346032",
+      "product_name": "[국민영양] 여에스더 PS 포스파티딜세린 10박스(20주분) + 맥주효모 1박스",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/032/85346032_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85346032",
+      "raw": {
+        "startTime": "16:50",
+        "endTime": "17:40",
+        "slotLabel": "여에스더국민영양",
+        "goodsCode": "85346032",
+        "title": "[국민영양] 여에스더 PS 포스파티딜세린 10박스(20주분) + 맥주효모 1박스",
+        "salePrice": 89000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/032/85346032_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1650_16_2",
+      "start_time": "16:50",
+      "end_time": "17:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85345996",
+      "product_name": "[국민영양] 여에스더 알티지오메가 10박스 + 맥주효모 1박스",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/996/85345996_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85345996",
+      "raw": {
+        "startTime": "16:50",
+        "endTime": "17:40",
+        "slotLabel": "여에스더국민영양",
+        "goodsCode": "85345996",
+        "title": "[국민영양] 여에스더 알티지오메가 10박스 + 맥주효모 1박스",
+        "salePrice": 89000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/996/85345996_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1650_16_3",
+      "start_time": "16:50",
+      "end_time": "17:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85346096",
+      "product_name": "[국민영양] 여에스더 리포좀 비타민C 10박스 + 맥주효모 1박스",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/096/85346096_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85346096",
+      "raw": {
+        "startTime": "16:50",
+        "endTime": "17:40",
+        "slotLabel": "여에스더국민영양",
+        "goodsCode": "85346096",
+        "title": "[국민영양] 여에스더 리포좀 비타민C 10박스 + 맥주효모 1박스",
+        "salePrice": 89000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/096/85346096_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1650_16_4",
+      "start_time": "16:50",
+      "end_time": "17:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85346106",
+      "product_name": "[국민영양] 여에스더 루테인지아잔틴 10박스 + 맥주효모 1박스",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/106/85346106_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85346106",
+      "raw": {
+        "startTime": "16:50",
+        "endTime": "17:40",
+        "slotLabel": "여에스더국민영양",
+        "goodsCode": "85346106",
+        "title": "[국민영양] 여에스더 루테인지아잔틴 10박스 + 맥주효모 1박스",
+        "salePrice": 89000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/106/85346106_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1650_16_5",
+      "start_time": "16:50",
+      "end_time": "17:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86480589",
+      "product_name": "[국민영양] 여에스더 유산균 클래식 8개월분(4병) + 맥주효모 1박스",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/589/86480589_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86480589",
+      "raw": {
+        "startTime": "16:50",
+        "endTime": "17:40",
+        "slotLabel": "여에스더국민영양",
+        "goodsCode": "86480589",
+        "title": "[국민영양] 여에스더 유산균 클래식 8개월분(4병) + 맥주효모 1박스",
+        "salePrice": 89000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/589/86480589_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1650_16_6",
+      "start_time": "16:50",
+      "end_time": "17:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85346109",
+      "product_name": "[국민영양] 여에스더 콜라겐 10박스(20주분) + 맥주효모 1박스",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/109/85346109_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85346109",
+      "raw": {
+        "startTime": "16:50",
+        "endTime": "17:40",
+        "slotLabel": "여에스더국민영양",
+        "goodsCode": "85346109",
+        "title": "[국민영양] 여에스더 콜라겐 10박스(20주분) + 맥주효모 1박스",
+        "salePrice": 89000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/109/85346109_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1650_16_7",
+      "start_time": "16:50",
+      "end_time": "17:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85346108",
+      "product_name": "[국민영양] 여에스더 코엔자임Q10 10박스 + 맥주효모 1박스",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/108/85346108_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85346108",
+      "raw": {
+        "startTime": "16:50",
+        "endTime": "17:40",
+        "slotLabel": "여에스더국민영양",
+        "goodsCode": "85346108",
+        "title": "[국민영양] 여에스더 코엔자임Q10 10박스 + 맥주효모 1박스",
+        "salePrice": 89000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/108/85346108_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1650_16_8",
+      "start_time": "16:50",
+      "end_time": "17:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85346110",
+      "product_name": "[국민영양] 여에스더 다이어트 유산균 6박스(12주분) + 맥주효모 1박스",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/110/85346110_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85346110",
+      "raw": {
+        "startTime": "16:50",
+        "endTime": "17:40",
+        "slotLabel": "여에스더국민영양",
+        "goodsCode": "85346110",
+        "title": "[국민영양] 여에스더 다이어트 유산균 6박스(12주분) + 맥주효모 1박스",
+        "salePrice": 89000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/110/85346110_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1740_17_0",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "84980548",
+      "product_name": "(방송한정 소스증정)수산대로 국내산 손질 낙지 200g 6팩 (1.2kg)+볶음소스(250g)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/548/84980548_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=84980548",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로낙지",
+        "goodsCode": "84980548",
+        "title": "(방송한정 소스증정)수산대로 국내산 손질 낙지 200g 6팩 (1.2kg)+볶음소스(250g)",
+        "salePrice": 49900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/548/84980548_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1740_17_1",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85838377",
+      "product_name": "수산대로 국내산 손질 낙지 200g 6팩 (1.2kg)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/377/85838377_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85838377",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로낙지",
+        "goodsCode": "85838377",
+        "title": "수산대로 국내산 손질 낙지 200g 6팩 (1.2kg)",
+        "salePrice": 49900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/377/85838377_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1740_17_10",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85851651",
+      "product_name": "[통영직배송] 새담 반건조박대 10미(31-33cm내외)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 37900,
+      "sale_price": 37900,
+      "benefit_price": 37900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/651/85851651_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85851651",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로낙지",
+        "goodsCode": "85851651",
+        "title": "[통영직배송] 새담 반건조박대 10미(31-33cm내외)",
+        "salePrice": 37900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/651/85851651_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1740_17_11",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85851716",
+      "product_name": "[새담] 천연벌꿀 꿀스틱 세트 3호(10g x 24개/아카시아,밤)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 22900,
+      "sale_price": 22900,
+      "benefit_price": 22900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/716/85851716_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85851716",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로낙지",
+        "goodsCode": "85851716",
+        "title": "[새담] 천연벌꿀 꿀스틱 세트 3호(10g x 24개/아카시아,밤)",
+        "salePrice": 22900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/716/85851716_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1740_17_12",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85851797",
+      "product_name": "[스마일벌꿀] 국내산 사양벌꿀 2.4kg",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 24900,
+      "sale_price": 24900,
+      "benefit_price": 24900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/797/85851797_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85851797",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로낙지",
+        "goodsCode": "85851797",
+        "title": "[스마일벌꿀] 국내산 사양벌꿀 2.4kg",
+        "salePrice": 24900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/797/85851797_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1740_17_13",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85851880",
+      "product_name": "[새담] 한우사골담은 도가니탕 500g x 5팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 23900,
+      "sale_price": 23900,
+      "benefit_price": 23900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/880/85851880_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85851880",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로낙지",
+        "goodsCode": "85851880",
+        "title": "[새담] 한우사골담은 도가니탕 500g x 5팩",
+        "salePrice": 23900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/880/85851880_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1740_17_14",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85852117",
+      "product_name": "[새담] 우거지 소고기국밥 500g x 4팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 27900,
+      "sale_price": 27900,
+      "benefit_price": 27900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/117/85852117_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85852117",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로낙지",
+        "goodsCode": "85852117",
+        "title": "[새담] 우거지 소고기국밥 500g x 4팩",
+        "salePrice": 27900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/117/85852117_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1740_17_15",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85852183",
+      "product_name": "[남해촌놈들] 조개의여왕 제철 백합조개 3kg",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 21900,
+      "sale_price": 21900,
+      "benefit_price": 21900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/183/85852183_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85852183",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로낙지",
+        "goodsCode": "85852183",
+        "title": "[남해촌놈들] 조개의여왕 제철 백합조개 3kg",
+        "salePrice": 21900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/183/85852183_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1740_17_16",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85853099",
+      "product_name": "[영광떡공방] 우리쌀로 빚은 생모시 송편 10개입 x 6팩(동부 3팩+검정깨 3팩)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 29900,
+      "sale_price": 29900,
+      "benefit_price": 29900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/099/85853099_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85853099",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로낙지",
+        "goodsCode": "85853099",
+        "title": "[영광떡공방] 우리쌀로 빚은 생모시 송편 10개입 x 6팩(동부 3팩+검정깨 3팩)",
+        "salePrice": 29900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/099/85853099_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1740_17_17",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88449987",
+      "product_name": "[올바른가] 국내산 명품 뼈없는 순살 갈비탕 500g x 7팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 37900,
+      "sale_price": 37900,
+      "benefit_price": 37900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/987/88449987_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88449987",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로낙지",
+        "goodsCode": "88449987",
+        "title": "[올바른가] 국내산 명품 뼈없는 순살 갈비탕 500g x 7팩",
+        "salePrice": 37900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/987/88449987_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1740_17_2",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85809129",
+      "product_name": "왕특대 훈제 점보 통닭다리 250g이상 X 5팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 21500,
+      "sale_price": 21500,
+      "benefit_price": 21500,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/129/85809129_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85809129",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로낙지",
+        "goodsCode": "85809129",
+        "title": "왕특대 훈제 점보 통닭다리 250g이상 X 5팩",
+        "salePrice": 21500,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/129/85809129_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1740_17_3",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85809156",
+      "product_name": "[새담] 흑마늘 오리훈제 슬라이스 200g x 5팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 29900,
+      "sale_price": 29900,
+      "benefit_price": 29900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/156/85809156_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85809156",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로낙지",
+        "goodsCode": "85809156",
+        "title": "[새담] 흑마늘 오리훈제 슬라이스 200g x 5팩",
+        "salePrice": 29900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/156/85809156_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1740_17_4",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85809183",
+      "product_name": "[새담] 흑마늘 오리주물럭 200g x 5팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 28900,
+      "sale_price": 28900,
+      "benefit_price": 28900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/183/85809183_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85809183",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로낙지",
+        "goodsCode": "85809183",
+        "title": "[새담] 흑마늘 오리주물럭 200g x 5팩",
+        "salePrice": 28900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/183/85809183_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1740_17_5",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85809193",
+      "product_name": "[새담] 춘천직송 순살 춘천닭갈비 500g x 3팩 + 간장닭갈비 500g x 1팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 22900,
+      "sale_price": 22900,
+      "benefit_price": 22900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/193/85809193_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85809193",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로낙지",
+        "goodsCode": "85809193",
+        "title": "[새담] 춘천직송 순살 춘천닭갈비 500g x 3팩 + 간장닭갈비 500g x 1팩",
+        "salePrice": 22900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/193/85809193_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1740_17_6",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85809202",
+      "product_name": "[새담] 국내산 한돈 불향가득 연탄불고기 250g x 5팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 24900,
+      "sale_price": 24900,
+      "benefit_price": 24900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/202/85809202_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85809202",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로낙지",
+        "goodsCode": "85809202",
+        "title": "[새담] 국내산 한돈 불향가득 연탄불고기 250g x 5팩",
+        "salePrice": 24900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/202/85809202_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1740_17_7",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85850922",
+      "product_name": "[상등급] 황금들녘 명품 신동진쌀 10kg",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 50900,
+      "sale_price": 50900,
+      "benefit_price": 50900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/922/85850922_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85850922",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로낙지",
+        "goodsCode": "85850922",
+        "title": "[상등급] 황금들녘 명품 신동진쌀 10kg",
+        "salePrice": 50900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/922/85850922_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1740_17_8",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85851560",
+      "product_name": "[정성담은] 전라도 나주배로 알타리 총각김치 5kg",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 39900,
+      "sale_price": 39900,
+      "benefit_price": 39900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/560/85851560_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85851560",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로낙지",
+        "goodsCode": "85851560",
+        "title": "[정성담은] 전라도 나주배로 알타리 총각김치 5kg",
+        "salePrice": 39900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/560/85851560_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1740_17_9",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85851600",
+      "product_name": "[정성담은] 전자레인지2분 순살 고등어구이 60g x 6팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 33900,
+      "sale_price": 33900,
+      "benefit_price": 33900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/600/85851600_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85851600",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "수산대로낙지",
+        "goodsCode": "85851600",
+        "title": "[정성담은] 전자레인지2분 순살 고등어구이 60g x 6팩",
+        "salePrice": 33900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/600/85851600_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_0",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89125813",
+      "product_name": "퍼실 디스크 라벤더 맥스 5팩+퍼울세제1.7L 1팩+퍼실300ml 1팩+프릴1통+브레프1개+세탁바구니1개+에코백1개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 79800,
+      "sale_price": 79800,
+      "benefit_price": 79800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/813/89125813_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89125813",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "89125813",
+        "title": "퍼실 디스크 라벤더 맥스 5팩+퍼울세제1.7L 1팩+퍼실300ml 1팩+프릴1통+브레프1개+세탁바구니1개+에코백1개",
+        "salePrice": 79800,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/813/89125813_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_1",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "77535987",
+      "product_name": "퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 4통 + 1.8L 4팩 (일반&드럼 겸용)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 99800,
+      "sale_price": 99800,
+      "benefit_price": 99800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/987/77535987_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=77535987",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "77535987",
+        "title": "퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 4통 + 1.8L 4팩 (일반&드럼 겸용)",
+        "salePrice": 99800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/987/77535987_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_10",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "48028490",
+      "product_name": "NEW 퍼실 딥클린 디스크 컬러/라벤더/실내건조 캡슐세제4팩+브레프1개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 68800,
+      "sale_price": 68800,
+      "benefit_price": 68800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/490/48028490_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=48028490",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "48028490",
+        "title": "NEW 퍼실 딥클린 디스크 컬러/라벤더/실내건조 캡슐세제4팩+브레프1개",
+        "salePrice": 68800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/490/48028490_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_11",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "77536428",
+      "product_name": "퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 2통 + 1.8L 6팩 + 프릴주방세제1통 (일반&드럼 겸용)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 91800,
+      "sale_price": 91800,
+      "benefit_price": 91800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/428/77536428_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=77536428",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "77536428",
+        "title": "퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 2통 + 1.8L 6팩 + 프릴주방세제1통 (일반&드럼 겸용)",
+        "salePrice": 91800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/428/77536428_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_12",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "68496675",
+      "product_name": "NEW 퍼실 딥클린 디스크 라벤더 캡슐세제5팩+(버넬1/브레프2 중 택)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 85800,
+      "sale_price": 85800,
+      "benefit_price": 85800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/675/68496675_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=68496675",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "68496675",
+        "title": "NEW 퍼실 딥클린 디스크 라벤더 캡슐세제5팩+(버넬1/브레프2 중 택)",
+        "salePrice": 85800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/675/68496675_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_13",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88115288",
+      "product_name": "퍼실 디스크 라벤더 맥스 1팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 32900,
+      "sale_price": 32900,
+      "benefit_price": 32900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/288/88115288_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88115288",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "88115288",
+        "title": "퍼실 디스크 라벤더 맥스 1팩",
+        "salePrice": 32900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/288/88115288_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_14",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "68496677",
+      "product_name": "NEW 퍼실 딥클린 디스크 컬러 캡슐세제5팩+(버넬1/브레프2 중 택)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 85800,
+      "sale_price": 85800,
+      "benefit_price": 85800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/677/68496677_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=68496677",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "68496677",
+        "title": "NEW 퍼실 딥클린 디스크 컬러 캡슐세제5팩+(버넬1/브레프2 중 택)",
+        "salePrice": 85800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/677/68496677_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_15",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "78735186",
+      "product_name": "퍼실 엑스퍼트 실내건조 맥스 2.5L 4통 + 1.8L 4팩 (일반&드럼 겸용)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 99800,
+      "sale_price": 99800,
+      "benefit_price": 99800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/186/78735186_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=78735186",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "78735186",
+        "title": "퍼실 엑스퍼트 실내건조 맥스 2.5L 4통 + 1.8L 4팩 (일반&드럼 겸용)",
+        "salePrice": 99800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/186/78735186_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_16",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "68496448",
+      "product_name": "NEW 퍼실 딥클린 디스크 실내건조 캡슐세제5팩+(버넬1/브레프2 중 택)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 85800,
+      "sale_price": 85800,
+      "benefit_price": 85800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/448/68496448_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=68496448",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "68496448",
+        "title": "NEW 퍼실 딥클린 디스크 실내건조 캡슐세제5팩+(버넬1/브레프2 중 택)",
+        "salePrice": 85800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/448/68496448_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_17",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "61028426",
+      "product_name": "[비밀특가] NEW 퍼실 딥클린 디스크 컬러 캡슐세제3팩+버넬1개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 43800,
+      "sale_price": 43800,
+      "benefit_price": 43800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/426/61028426_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=61028426",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "61028426",
+        "title": "[비밀특가] NEW 퍼실 딥클린 디스크 컬러 캡슐세제3팩+버넬1개",
+        "salePrice": 43800,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/426/61028426_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_18",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "78735054",
+      "product_name": "퍼실 엑스퍼트 삶음파워 맥스 2.5L 5통 + 1.8L 2팩 (일반&드럼 겸용)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 97800,
+      "sale_price": 97800,
+      "benefit_price": 97800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/054/78735054_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=78735054",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "78735054",
+        "title": "퍼실 엑스퍼트 삶음파워 맥스 2.5L 5통 + 1.8L 2팩 (일반&드럼 겸용)",
+        "salePrice": 97800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/054/78735054_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_19",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "79912895",
+      "product_name": "퍼실 엑스퍼트 베이비젤 맥스 1.5L 8통 (일반/드럼 겸용)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 77700,
+      "sale_price": 77700,
+      "benefit_price": 77700,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/895/79912895_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=79912895",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "79912895",
+        "title": "퍼실 엑스퍼트 베이비젤 맥스 1.5L 8통 (일반/드럼 겸용)",
+        "salePrice": 77700,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/895/79912895_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_2",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "68497042",
+      "product_name": "NEW 퍼실 딥클린 디스크 라벤더 캡슐 5팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 81800,
+      "sale_price": 81800,
+      "benefit_price": 81800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/042/68497042_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=68497042",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "68497042",
+        "title": "NEW 퍼실 딥클린 디스크 라벤더 캡슐 5팩",
+        "salePrice": 81800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/042/68497042_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_20",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "78734933",
+      "product_name": "퍼실 엑스퍼트 삶음파워 맥스 2.5L 2통 + 1.8L 6팩 (일반&드럼 겸용)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 87800,
+      "sale_price": 87800,
+      "benefit_price": 87800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/933/78734933_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=78734933",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "78734933",
+        "title": "퍼실 엑스퍼트 삶음파워 맥스 2.5L 2통 + 1.8L 6팩 (일반&드럼 겸용)",
+        "salePrice": 87800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/933/78734933_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_21",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "77536359",
+      "product_name": "퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 4통 + 1.8L 4팩 + 프릴주방세제1통 (일반&드럼 겸용)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 105800,
+      "sale_price": 105800,
+      "benefit_price": 105800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/359/77536359_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=77536359",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "77536359",
+        "title": "퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 4통 + 1.8L 4팩 + 프릴주방세제1통 (일반&드럼 겸용)",
+        "salePrice": 105800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/359/77536359_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_22",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "78735256",
+      "product_name": "퍼실 엑스퍼트 실내건조 맥스 2.5L 5통 + 1.8L 2팩 (일반&드럼 겸용)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 97800,
+      "sale_price": 97800,
+      "benefit_price": 97800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/256/78735256_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=78735256",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "78735256",
+        "title": "퍼실 엑스퍼트 실내건조 맥스 2.5L 5통 + 1.8L 2팩 (일반&드럼 겸용)",
+        "salePrice": 97800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/256/78735256_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_23",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88115211",
+      "product_name": "퍼실 디스크 라벤더 맥스 5팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 79800,
+      "sale_price": 79800,
+      "benefit_price": 79800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/211/88115211_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88115211",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "88115211",
+        "title": "퍼실 디스크 라벤더 맥스 5팩",
+        "salePrice": 79800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/211/88115211_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_24",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "79912797",
+      "product_name": "퍼실 엑스퍼트 베이비젤 맥스 1.5L 10통 (일반/드럼 겸용)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 96700,
+      "sale_price": 96700,
+      "benefit_price": 96700,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/797/79912797_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=79912797",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "79912797",
+        "title": "퍼실 엑스퍼트 베이비젤 맥스 1.5L 10통 (일반/드럼 겸용)",
+        "salePrice": 96700,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/797/79912797_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_25",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "79911459",
+      "product_name": "퍼실 엑스퍼트 그린파워 맥스 2.5L 4통 + 1.8L 4팩 (일반/드럼 겸용)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 98800,
+      "sale_price": 98800,
+      "benefit_price": 98800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/459/79911459_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=79911459",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "79911459",
+        "title": "퍼실 엑스퍼트 그린파워 맥스 2.5L 4통 + 1.8L 4팩 (일반/드럼 겸용)",
+        "salePrice": 98800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/459/79911459_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_26",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "79912446",
+      "product_name": "퍼실 엑스퍼트 그린파워 맥스 2.5L 5통 + 1.8L 2팩 (일반/드럼 겸용)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 96800,
+      "sale_price": 96800,
+      "benefit_price": 96800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/446/79912446_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=79912446",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "79912446",
+        "title": "퍼실 엑스퍼트 그린파워 맥스 2.5L 5통 + 1.8L 2팩 (일반/드럼 겸용)",
+        "salePrice": 96800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/446/79912446_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_27",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "79911421",
+      "product_name": "퍼실 엑스퍼트 그린파워 맥스 2.5L 2통 + 1.8L 6팩 (일반/드럼 겸용)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 86800,
+      "sale_price": 86800,
+      "benefit_price": 86800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/421/79911421_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=79911421",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "79911421",
+        "title": "퍼실 엑스퍼트 그린파워 맥스 2.5L 2통 + 1.8L 6팩 (일반/드럼 겸용)",
+        "salePrice": 86800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/421/79911421_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_28",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "73936808",
+      "product_name": "퍼울세탁세제 1.7리터 1팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 17500,
+      "sale_price": 17500,
+      "benefit_price": 17500,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/808/73936808_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=73936808",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "73936808",
+        "title": "퍼울세탁세제 1.7리터 1팩",
+        "salePrice": 17500,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/808/73936808_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_3",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "48028161",
+      "product_name": "NEW 퍼실 딥클린 디스크 컬러/라벤더/실내건조 캡슐세제4팩+300ml2개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 69800,
+      "sale_price": 69800,
+      "benefit_price": 69800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/161/48028161_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=48028161",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "48028161",
+        "title": "NEW 퍼실 딥클린 디스크 컬러/라벤더/실내건조 캡슐세제4팩+300ml2개",
+        "salePrice": 69800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/161/48028161_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_4",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "77536050",
+      "product_name": "퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 2통 + 1.8L 6팩 (일반&드럼 겸용)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 87800,
+      "sale_price": 87800,
+      "benefit_price": 87800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/050/77536050_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=77536050",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "77536050",
+        "title": "퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 2통 + 1.8L 6팩 (일반&드럼 겸용)",
+        "salePrice": 87800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/050/77536050_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_5",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "77536216",
+      "product_name": "퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 5통 + 1.8L 2팩 (일반&드럼 겸용)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 97800,
+      "sale_price": 97800,
+      "benefit_price": 97800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/216/77536216_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=77536216",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "77536216",
+        "title": "퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 5통 + 1.8L 2팩 (일반&드럼 겸용)",
+        "salePrice": 97800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/216/77536216_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_6",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "68497634",
+      "product_name": "NEW 퍼실 딥클린 디스크 컬러 플러스 캡슐 5팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 82900,
+      "sale_price": 82900,
+      "benefit_price": 82900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/634/68497634_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=68497634",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "68497634",
+        "title": "NEW 퍼실 딥클린 디스크 컬러 플러스 캡슐 5팩",
+        "salePrice": 82900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/634/68497634_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_7",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "78734988",
+      "product_name": "퍼실 엑스퍼트 삶음파워 맥스 2.5L 4통 + 1.8L 4팩 (일반&드럼 겸용)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 99800,
+      "sale_price": 99800,
+      "benefit_price": 99800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/988/78734988_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=78734988",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "78734988",
+        "title": "퍼실 엑스퍼트 삶음파워 맥스 2.5L 4통 + 1.8L 4팩 (일반&드럼 겸용)",
+        "salePrice": 99800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/988/78734988_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_8",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "78932302",
+      "product_name": "[특가]퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 4통 + 1.8L 4팩 (일반&드럼 겸용)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 79840,
+      "sale_price": 79840,
+      "benefit_price": 79840,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/302/78932302_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=78932302",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "78932302",
+        "title": "[특가]퍼실 엑스퍼트 실내건조 라벤더 맥스 2.5L 4통 + 1.8L 4팩 (일반&드럼 겸용)",
+        "salePrice": 79840,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/302/78932302_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1840_18_9",
+      "start_time": "18:40",
+      "end_time": "19:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "47837363",
+      "product_name": "NEW 퍼실 딥클린 디스크 컬러/라벤더/실내건조 캡슐세제4팩+버넬1개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 72800,
+      "sale_price": 72800,
+      "benefit_price": 72800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/363/47837363_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=47837363",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:35",
+        "slotLabel": "퍼실세탁세제",
+        "goodsCode": "47837363",
+        "title": "NEW 퍼실 딥클린 디스크 컬러/라벤더/실내건조 캡슐세제4팩+버넬1개",
+        "salePrice": 72800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/363/47837363_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1935_19_0",
+      "start_time": "19:35",
+      "end_time": "20:45",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "83262545",
+      "product_name": "[방송에서만][퓨레어] 뉴 퍼퓸 탈취제 더블구성 20개(미드나잇체리8+유칼립포레스트8+무향4)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 89800,
+      "sale_price": 89800,
+      "benefit_price": 89800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/545/83262545_wide.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=83262545",
+      "raw": {
+        "startTime": "19:35",
+        "endTime": "20:45",
+        "slotLabel": "퓨레어퍼퓸탈취제",
+        "goodsCode": "83262545",
+        "title": "[방송에서만][퓨레어] 뉴 퍼퓸 탈취제 더블구성 20개(미드나잇체리8+유칼립포레스트8+무향4)",
+        "salePrice": 89800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/545/83262545_wide.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_1935_19_1",
+      "start_time": "19:35",
+      "end_time": "20:45",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "83263908",
+      "product_name": "[퓨레어] 뉴 퍼퓸 탈취제 싱글구성 10개(미드나잇체리4+유칼립포레스트4+무향2)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 69800,
+      "sale_price": 69800,
+      "benefit_price": 69800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/908/83263908_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=83263908",
+      "raw": {
+        "startTime": "19:35",
+        "endTime": "20:45",
+        "slotLabel": "퓨레어퍼퓸탈취제",
+        "goodsCode": "83263908",
+        "title": "[퓨레어] 뉴 퍼퓸 탈취제 싱글구성 10개(미드나잇체리4+유칼립포레스트4+무향2)",
+        "salePrice": 69800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/908/83263908_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_2045_20_0",
+      "start_time": "20:45",
+      "end_time": "21:45",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86213986",
+      "product_name": "[꼼빠니아] 26FW 로장지 자수 퀼팅 후드베스트+팬츠",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 99000,
+      "sale_price": 99000,
+      "benefit_price": 99000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/986/86213986_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86213986",
+      "raw": {
+        "startTime": "20:45",
+        "endTime": "21:45",
+        "slotLabel": "꼼빠니아코디세트상/하의FW(패딩)",
+        "goodsCode": "86213986",
+        "title": "[꼼빠니아] 26FW 로장지 자수 퀼팅 후드베스트+팬츠",
+        "salePrice": 99000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/986/86213986_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_2145_21_0",
+      "start_time": "21:45",
+      "end_time": "22:55",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89320901",
+      "product_name": "[라디에스] 퍼펙트 컬&볼륨 헤어에센스 크림 단독더블패키지 (100ml x 8개)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 119000,
+      "sale_price": 119000,
+      "benefit_price": 119000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/901/89320901_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89320901",
+      "raw": {
+        "startTime": "21:45",
+        "endTime": "22:55",
+        "slotLabel": "라디에스헤어에센스",
+        "goodsCode": "89320901",
+        "title": "[라디에스] 퍼펙트 컬&볼륨 헤어에센스 크림 단독더블패키지 (100ml x 8개)",
+        "salePrice": 119000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/901/89320901_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_2145_21_1",
+      "start_time": "21:45",
+      "end_time": "22:55",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89320950",
+      "product_name": "[라디에스] 퍼펙트 컬&볼륨 헤어에센스 크림 기본패키지 (100ml x 4개)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 79000,
+      "sale_price": 79000,
+      "benefit_price": 79000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/950/89320950_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89320950",
+      "raw": {
+        "startTime": "21:45",
+        "endTime": "22:55",
+        "slotLabel": "라디에스헤어에센스",
+        "goodsCode": "89320950",
+        "title": "[라디에스] 퍼펙트 컬&볼륨 헤어에센스 크림 기본패키지 (100ml x 4개)",
+        "salePrice": 79000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/950/89320950_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_2355_22_0",
       "start_time": "23:55",
       "end_time": "01:00",
       "program_name": "",
@@ -674,7 +3903,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261230_2355_2_1",
+      "broadcast_id": "HNS_20261230_2355_22_1",
       "start_time": "23:55",
       "end_time": "01:00",
       "program_name": "",
@@ -706,6 +3935,7 @@
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-19T06:21:52.490+09:00",
-  "total_items": 21
+  "crawled_at": "2026-12-29T09:07:18.197+09:00",
+  "completeness": "preview",
+  "total_items": 116
 }

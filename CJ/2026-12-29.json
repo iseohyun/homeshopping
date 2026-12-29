@@ -3,7 +3,7 @@
   "channel_name": "CJ온스타일",
   "broadcast_date": "2026-12-29",
   "source_url": "https://display.cjonstyle.com/c/rest/tv/tvSchedule?bdDt=20261229&isMobile=false&broadType=live&isEmployee=false",
-  "total_broadcasts": 23,
+  "total_broadcasts": 25,
   "items": [
     {
       "broadcast_id": "CJ_20261229_562430_0",
@@ -188,6 +188,70 @@
       }
     },
     {
+      "broadcast_id": "CJ_20261229_563596_0",
+      "start_time": "02:30",
+      "end_time": "03:00",
+      "program_name": "심야재방 베스트 2부",
+      "broadcaster": null,
+      "product_id": "2097851451",
+      "product_name": "[공식정품]26FW 리얼 양모 풀스킨 무스탕 부츠",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 239000,
+      "sale_price": 239000,
+      "benefit_price": 239000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/451/2097851451L.jpg?timestamp=20261201102313",
+      "product_url": "https://display.cjonstyle.com/p/item/2097851451",
+      "raw": {
+        "program": {
+          "pgmCd": "563596",
+          "pgmNm": "심야재방 베스트 2부",
+          "bdStrDtm": 1798479000000,
+          "bdEndDtm": 1798480800000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 239000,
+          "benefitList": [
+            {
+              "amount": 6,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2097851451",
+          "generalItemYn": "0",
+          "itemNm": "[공식정품]26FW 리얼 양모 풀스킨 무스탕 부츠",
+          "customerPrice": 239000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 239000,
+          "itemTypeCd": "01010209",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/451/2097851451L.jpg?timestamp=20261201102313"
+        }
+      }
+    },
+    {
       "broadcast_id": "CJ_20261229_563802_0",
       "start_time": "03:00",
       "end_time": "03:15",
@@ -316,6 +380,134 @@
       }
     },
     {
+      "broadcast_id": "CJ_20261229_563800_0",
+      "start_time": "04:20",
+      "end_time": "05:15",
+      "program_name": "심야재방 베스트 5부",
+      "broadcaster": null,
+      "product_id": "2088529229",
+      "product_name": "[생리대역대최다구성] 대형*10+중형*10+입오버*8+라이너*2+쿨링생리대*2",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 188000,
+      "sale_price": 188000,
+      "benefit_price": 188000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/229/2088529229L.jpg?timestamp=20261210095343",
+      "product_url": "https://display.cjonstyle.com/p/item/2088529229",
+      "raw": {
+        "program": {
+          "pgmCd": "563800",
+          "pgmNm": "심야재방 베스트 5부",
+          "bdStrDtm": 1798485600000,
+          "bdEndDtm": 1798488900000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 188000,
+          "benefitList": [
+            {
+              "amount": 10,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2088529229",
+          "generalItemYn": "0",
+          "itemNm": "[생리대역대최다구성] 대형*10+중형*10+입오버*8+라이너*2+쿨링생리대*2",
+          "customerPrice": 188000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 188000,
+          "itemTypeCd": "07030116",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/229/2088529229L.jpg?timestamp=20261210095343"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261229_563800_1",
+      "start_time": "04:20",
+      "end_time": "05:15",
+      "program_name": "심야재방 베스트 5부",
+      "broadcaster": null,
+      "product_id": "2076535375",
+      "product_name": "[기본구성] 생리대 대형*5+중형*5+입오버*4+라이너*1",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 99000,
+      "sale_price": 99000,
+      "benefit_price": 99000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/375/2076535375L.jpg?timestamp=20261223001209",
+      "product_url": "https://display.cjonstyle.com/p/item/2076535375",
+      "raw": {
+        "program": {
+          "pgmCd": "563800",
+          "pgmNm": "심야재방 베스트 5부",
+          "bdStrDtm": 1798485600000,
+          "bdEndDtm": 1798488900000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 99000,
+          "benefitList": [
+            {
+              "amount": 10,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2076535375",
+          "generalItemYn": "0",
+          "itemNm": "[기본구성] 생리대 대형*5+중형*5+입오버*4+라이너*1",
+          "customerPrice": 99000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 99000,
+          "itemTypeCd": "07030116",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/375/2076535375L.jpg?timestamp=20261223001209"
+        }
+      }
+    },
+    {
       "broadcast_id": "CJ_20261229_563831_0",
       "start_time": "05:15",
       "end_time": "06:15",
@@ -327,10 +519,10 @@
       "category": null,
       "is_representative": true,
       "is_consultation": false,
-      "normal_price": 80340,
+      "normal_price": 95920,
       "sale_price": 119900,
       "benefit_price": 119900,
-      "discount_rate": 33,
+      "discount_rate": 20,
       "free_shipping": false,
       "benefit_tags": [
         "쿠폰"
@@ -346,7 +538,7 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 33,
+          "discountRate": 20,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
@@ -355,7 +547,7 @@
             {
               "amount": 0,
               "dcCls": "2",
-              "rate": 33,
+              "rate": 20,
               "name": "쿠폰",
               "type": "coupon"
             }
@@ -364,7 +556,7 @@
           "itemCd": "2078927493",
           "generalItemYn": "0",
           "itemNm": "젤리브라 26신상 코어 젤리 슬리머 패키지 8종",
-          "customerPrice": 80340,
+          "customerPrice": 95920,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -373,7 +565,7 @@
           "soldOutYn": "0",
           "onlyUnitYn": false,
           "hpSalePrice": 119900,
-          "itemTypeCd": "00040508",
+          "itemTypeCd": "00040206",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/493/2078927493L.jpg?timestamp=20261105100445"
         }
@@ -503,11 +695,75 @@
       "end_time": "08:15",
       "program_name": "건강식품 1부",
       "broadcaster": null,
+      "product_id": "2085497412",
+      "product_name": "여에스더 리포좀 글루타치온 다이렉트 12X 알파 네트워크 12박스+본품 1박스 더",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 374000,
+      "sale_price": 394000,
+      "benefit_price": 394000,
+      "discount_rate": 5,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/412/2085497412L.jpg?timestamp=20261125145945",
+      "product_url": "https://display.cjonstyle.com/p/item/2085497412",
+      "raw": {
+        "program": {
+          "pgmCd": "561239",
+          "pgmNm": "건강식품 1부",
+          "bdStrDtm": 1798496100000,
+          "bdEndDtm": 1798499700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 5,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 394000,
+          "benefitList": [
+            {
+              "amount": 18,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2085497412",
+          "generalItemYn": "0",
+          "itemNm": "여에스더 리포좀 글루타치온 다이렉트 12X 알파 네트워크 12박스+본품 1박스 더",
+          "customerPrice": 374000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 394000,
+          "itemTypeCd": "06070801",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/412/2085497412L.jpg?timestamp=20261125145945"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261229_561239_1",
+      "start_time": "07:15",
+      "end_time": "08:15",
+      "program_name": "건강식품 1부",
+      "broadcaster": null,
       "product_id": "2085497484",
       "product_name": "여에스더 리포좀 글루타치온 다이렉트 12X 알파 네트워크 6박스",
       "brand_name": null,
       "category": null,
-      "is_representative": true,
+      "is_representative": false,
       "is_consultation": false,
       "normal_price": 259000,
       "sale_price": 259000,
@@ -634,31 +890,33 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261229_561108_0",
-      "start_time": "09:20",
-      "end_time": "10:25",
-      "program_name": "패션잡화 1부",
+      "broadcast_id": "CJ_20261229_562493_0",
+      "start_time": "08:15",
+      "end_time": "09:20",
+      "program_name": "Weekly Best 3부",
       "broadcaster": null,
-      "product_id": "2102929296",
-      "product_name": "체크 벨트 하프롱 패딩",
+      "product_id": "2102359681",
+      "product_name": "[시그니처 에센스만 패키지] 155ml 4병+30ml 5병+100ml 1",
       "brand_name": null,
       "category": null,
       "is_representative": true,
       "is_consultation": false,
-      "normal_price": 1880000,
-      "sale_price": 1880000,
-      "benefit_price": 1880000,
+      "normal_price": 289000,
+      "sale_price": 289000,
+      "benefit_price": 289000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/296/2102929296L.jpg?timestamp=20261222100107",
-      "product_url": "https://display.cjonstyle.com/p/item/2102929296",
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/681/2102359681L.jpg?timestamp=20261217173139",
+      "product_url": "https://display.cjonstyle.com/p/item/2102359681",
       "raw": {
         "program": {
-          "pgmCd": "561108",
-          "pgmNm": "패션잡화 1부",
-          "bdStrDtm": 1798503600000,
-          "bdEndDtm": 1798507500000,
+          "pgmCd": "562493",
+          "pgmNm": "Weekly Best 3부",
+          "bdStrDtm": 1798499700000,
+          "bdEndDtm": 1798503600000,
           "moreYn": "0"
         },
         "item": {
@@ -666,13 +924,149 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 1880000,
-          "benefitList": [],
+          "salePrice": 289000,
+          "benefitList": [
+            {
+              "amount": 20,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2102359681",
+          "generalItemYn": "0",
+          "itemNm": "[시그니처 에센스만 패키지] 155ml 4병+30ml 5병+100ml 1",
+          "customerPrice": 289000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 289000,
+          "itemTypeCd": "08010103",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/21/681/2102359681L.jpg?timestamp=20261217173139"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261229_562493_1",
+      "start_time": "08:15",
+      "end_time": "09:20",
+      "program_name": "Weekly Best 3부",
+      "broadcaster": null,
+      "product_id": "2010514241",
+      "product_name": "[방송/싱글] 155ml 1병+30ml 1병",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 129000,
+      "sale_price": 129000,
+      "benefit_price": 129000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/241/2010514241L.jpg?timestamp=20250704172456",
+      "product_url": "https://display.cjonstyle.com/p/item/2010514241",
+      "raw": {
+        "program": {
+          "pgmCd": "562493",
+          "pgmNm": "Weekly Best 3부",
+          "bdStrDtm": 1798499700000,
+          "bdEndDtm": 1798503600000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 129000,
+          "benefitList": [
+            {
+              "amount": 5,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2010514241",
+          "generalItemYn": "0",
+          "itemNm": "[방송/싱글] 155ml 1병+30ml 1병",
+          "customerPrice": 129000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 129000,
+          "itemTypeCd": "08010103",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/241/2010514241L.jpg?timestamp=20250704172456"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261229_563983_0",
+      "start_time": "09:20",
+      "end_time": "11:35",
+      "program_name": "수정샵VIP라운지",
+      "broadcaster": null,
+      "product_id": "2102929296",
+      "product_name": "체크 벨트 하프롱 패딩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 1780000,
+      "sale_price": 1780000,
+      "benefit_price": 1880000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/296/2102929296L.jpg?timestamp=20261222100107",
+      "product_url": "https://display.cjonstyle.com/p/item/2102929296",
+      "raw": {
+        "program": {
+          "pgmCd": "563983",
+          "pgmNm": "수정샵VIP라운지",
+          "bdStrDtm": 1798503600000,
+          "bdEndDtm": 1798511700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 1780000,
+          "benefitList": [
+            {
+              "amount": 20,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2102929296",
           "generalItemYn": "0",
           "itemNm": "체크 벨트 하프롱 패딩",
-          "customerPrice": 1880000,
+          "customerPrice": 1780000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -688,10 +1082,10 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261229_561108_1",
+      "broadcast_id": "CJ_20261229_563983_1",
       "start_time": "09:20",
-      "end_time": "10:25",
-      "program_name": "패션잡화 1부",
+      "end_time": "11:35",
+      "program_name": "수정샵VIP라운지",
       "broadcaster": null,
       "product_id": "2072709705",
       "product_name": "다운 후드 패딩 코트",
@@ -699,34 +1093,52 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 1880000,
+      "normal_price": 1830000,
       "sale_price": 1880000,
       "benefit_price": 1790000,
-      "discount_rate": 5,
+      "discount_rate": 3,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "쿠폰",
+        "무이자"
+      ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/705/2072709705L.jpg?timestamp=20261218094640",
       "product_url": "https://display.cjonstyle.com/p/item/2072709705",
       "raw": {
         "program": {
-          "pgmCd": "561108",
-          "pgmNm": "패션잡화 1부",
+          "pgmCd": "563983",
+          "pgmNm": "수정샵VIP라운지",
           "bdStrDtm": 1798503600000,
-          "bdEndDtm": 1798507500000,
+          "bdEndDtm": 1798511700000,
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 0,
+          "discountRate": 3,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 1880000,
-          "benefitList": [],
+          "benefitList": [
+            {
+              "amount": 50000,
+              "dcCls": "1",
+              "rate": 0,
+              "name": "쿠폰",
+              "type": "coupon"
+            },
+            {
+              "amount": 20,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2072709705",
           "generalItemYn": "0",
           "itemNm": "다운 후드 패딩 코트",
-          "customerPrice": 1880000,
+          "customerPrice": 1830000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -742,10 +1154,202 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261229_561108_2",
+      "broadcast_id": "CJ_20261229_563983_10",
       "start_time": "09:20",
-      "end_time": "10:25",
-      "program_name": "패션잡화 1부",
+      "end_time": "11:35",
+      "program_name": "수정샵VIP라운지",
+      "broadcaster": null,
+      "product_id": "2097034826",
+      "product_name": "3만원 인하 [공식정품] 26FW 천연램스킨 기모 스판부츠",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 119000,
+      "sale_price": 119000,
+      "benefit_price": 149000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/826/2097034826L.jpg?timestamp=20261120081300",
+      "product_url": "https://display.cjonstyle.com/p/item/2097034826",
+      "raw": {
+        "program": {
+          "pgmCd": "563983",
+          "pgmNm": "수정샵VIP라운지",
+          "bdStrDtm": 1798503600000,
+          "bdEndDtm": 1798511700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 119000,
+          "benefitList": [
+            {
+              "amount": 3,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2097034826",
+          "generalItemYn": "0",
+          "itemNm": "3만원 인하 [공식정품] 26FW 천연램스킨 기모 스판부츠",
+          "customerPrice": 119000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 149000,
+          "itemTypeCd": "01010213",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/826/2097034826L.jpg?timestamp=20261120081300"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261229_563983_11",
+      "start_time": "09:20",
+      "end_time": "11:35",
+      "program_name": "수정샵VIP라운지",
+      "broadcaster": null,
+      "product_id": "2097044421",
+      "product_name": "3만원 인하 [공식정품] 26FW 캐시미어울 레이스 머플러",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 99000,
+      "sale_price": 99000,
+      "benefit_price": 129000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/421/2097044421L.jpg?timestamp=20261120081352",
+      "product_url": "https://display.cjonstyle.com/p/item/2097044421",
+      "raw": {
+        "program": {
+          "pgmCd": "563983",
+          "pgmNm": "수정샵VIP라운지",
+          "bdStrDtm": 1798503600000,
+          "bdEndDtm": 1798511700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 99000,
+          "benefitList": [
+            {
+              "amount": 3,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2097044421",
+          "generalItemYn": "0",
+          "itemNm": "3만원 인하 [공식정품] 26FW 캐시미어울 레이스 머플러",
+          "customerPrice": 99000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 129000,
+          "itemTypeCd": "01010601",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/421/2097044421L.jpg?timestamp=20261120081352"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261229_563983_12",
+      "start_time": "09:20",
+      "end_time": "11:35",
+      "program_name": "수정샵VIP라운지",
+      "broadcaster": null,
+      "product_id": "2097045173",
+      "product_name": "[공식정품] 26FW 울캐시미어 버킷햇+장갑",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 59000,
+      "sale_price": 59000,
+      "benefit_price": 79000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/173/2097045173L.jpg?timestamp=20261113104326",
+      "product_url": "https://display.cjonstyle.com/p/item/2097045173",
+      "raw": {
+        "program": {
+          "pgmCd": "563983",
+          "pgmNm": "수정샵VIP라운지",
+          "bdStrDtm": 1798503600000,
+          "bdEndDtm": 1798511700000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 59000,
+          "benefitList": [
+            {
+              "amount": 3,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2097045173",
+          "generalItemYn": "0",
+          "itemNm": "[공식정품] 26FW 울캐시미어 버킷햇+장갑",
+          "customerPrice": 59000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 79000,
+          "itemTypeCd": "01010605",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/173/2097045173L.jpg?timestamp=20261113104326"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261229_563983_2",
+      "start_time": "09:20",
+      "end_time": "11:35",
+      "program_name": "수정샵VIP라운지",
       "broadcaster": null,
       "product_id": "2098531428",
       "product_name": "롱 퀼팅코트",
@@ -758,15 +1362,17 @@
       "benefit_price": 1780000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "무이자"
+      ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/428/2098531428L.jpg?timestamp=20261119142851",
       "product_url": "https://display.cjonstyle.com/p/item/2098531428",
       "raw": {
         "program": {
-          "pgmCd": "561108",
-          "pgmNm": "패션잡화 1부",
+          "pgmCd": "563983",
+          "pgmNm": "수정샵VIP라운지",
           "bdStrDtm": 1798503600000,
-          "bdEndDtm": 1798507500000,
+          "bdEndDtm": 1798511700000,
           "moreYn": "0"
         },
         "item": {
@@ -775,7 +1381,15 @@
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 1780000,
-          "benefitList": [],
+          "benefitList": [
+            {
+              "amount": 20,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2098531428",
           "generalItemYn": "0",
@@ -796,10 +1410,10 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261229_561108_3",
+      "broadcast_id": "CJ_20261229_563983_3",
       "start_time": "09:20",
-      "end_time": "10:25",
-      "program_name": "패션잡화 1부",
+      "end_time": "11:35",
+      "program_name": "수정샵VIP라운지",
       "broadcaster": null,
       "product_id": "2101350930",
       "product_name": "체크 벨트 다운 패딩",
@@ -807,20 +1421,22 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 1880000,
-      "sale_price": 1880000,
+      "normal_price": 1780000,
+      "sale_price": 1780000,
       "benefit_price": 1680000,
-      "discount_rate": 11,
+      "discount_rate": 6,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "무이자"
+      ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/930/2101350930L.jpg?timestamp=20261208173335",
       "product_url": "https://display.cjonstyle.com/p/item/2101350930",
       "raw": {
         "program": {
-          "pgmCd": "561108",
-          "pgmNm": "패션잡화 1부",
+          "pgmCd": "563983",
+          "pgmNm": "수정샵VIP라운지",
           "bdStrDtm": 1798503600000,
-          "bdEndDtm": 1798507500000,
+          "bdEndDtm": 1798511700000,
           "moreYn": "0"
         },
         "item": {
@@ -828,13 +1444,21 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 1880000,
-          "benefitList": [],
+          "salePrice": 1780000,
+          "benefitList": [
+            {
+              "amount": 20,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2101350930",
           "generalItemYn": "0",
           "itemNm": "체크 벨트 다운 패딩",
-          "customerPrice": 1880000,
+          "customerPrice": 1780000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -850,10 +1474,10 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261229_561108_4",
+      "broadcast_id": "CJ_20261229_563983_4",
       "start_time": "09:20",
-      "end_time": "10:25",
-      "program_name": "패션잡화 1부",
+      "end_time": "11:35",
+      "program_name": "수정샵VIP라운지",
       "broadcaster": null,
       "product_id": "2098532160",
       "product_name": "벨티드 롱 다운패딩",
@@ -861,20 +1485,22 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 2280000,
-      "sale_price": 2280000,
+      "normal_price": 1980000,
+      "sale_price": 1980000,
       "benefit_price": 2280000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "무이자"
+      ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/160/2098532160L.jpg?timestamp=20261218095155",
       "product_url": "https://display.cjonstyle.com/p/item/2098532160",
       "raw": {
         "program": {
-          "pgmCd": "561108",
-          "pgmNm": "패션잡화 1부",
+          "pgmCd": "563983",
+          "pgmNm": "수정샵VIP라운지",
           "bdStrDtm": 1798503600000,
-          "bdEndDtm": 1798507500000,
+          "bdEndDtm": 1798511700000,
           "moreYn": "0"
         },
         "item": {
@@ -882,13 +1508,21 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 2280000,
-          "benefitList": [],
+          "salePrice": 1980000,
+          "benefitList": [
+            {
+              "amount": 20,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2098532160",
           "generalItemYn": "0",
           "itemNm": "벨티드 롱 다운패딩",
-          "customerPrice": 2280000,
+          "customerPrice": 1980000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -904,10 +1538,10 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261229_561108_5",
+      "broadcast_id": "CJ_20261229_563983_5",
       "start_time": "09:20",
-      "end_time": "10:25",
-      "program_name": "패션잡화 1부",
+      "end_time": "11:35",
+      "program_name": "수정샵VIP라운지",
       "broadcaster": null,
       "product_id": "2097016488",
       "product_name": "몽타주 체인 프린트 실크 스퀘어 스카프",
@@ -915,20 +1549,22 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 398000,
-      "sale_price": 398000,
+      "normal_price": 298000,
+      "sale_price": 298000,
       "benefit_price": 398000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "무이자"
+      ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/488/2097016488L.jpg?timestamp=20261222132728",
       "product_url": "https://display.cjonstyle.com/p/item/2097016488",
       "raw": {
         "program": {
-          "pgmCd": "561108",
-          "pgmNm": "패션잡화 1부",
+          "pgmCd": "563983",
+          "pgmNm": "수정샵VIP라운지",
           "bdStrDtm": 1798503600000,
-          "bdEndDtm": 1798507500000,
+          "bdEndDtm": 1798511700000,
           "moreYn": "0"
         },
         "item": {
@@ -936,13 +1572,21 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 398000,
-          "benefitList": [],
+          "salePrice": 298000,
+          "benefitList": [
+            {
+              "amount": 12,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2097016488",
           "generalItemYn": "0",
           "itemNm": "몽타주 체인 프린트 실크 스퀘어 스카프",
-          "customerPrice": 398000,
+          "customerPrice": 298000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -958,10 +1602,10 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261229_561108_6",
+      "broadcast_id": "CJ_20261229_563983_6",
       "start_time": "09:20",
-      "end_time": "10:25",
-      "program_name": "패션잡화 1부",
+      "end_time": "11:35",
+      "program_name": "수정샵VIP라운지",
       "broadcaster": null,
       "product_id": "2073732134",
       "product_name": "EKD 체크 실크 롱스카프",
@@ -969,20 +1613,22 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 598000,
-      "sale_price": 598000,
+      "normal_price": 298000,
+      "sale_price": 298000,
       "benefit_price": 598000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "무이자"
+      ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/134/2073732134L.jpg?timestamp=20261104172208",
       "product_url": "https://display.cjonstyle.com/p/item/2073732134",
       "raw": {
         "program": {
-          "pgmCd": "561108",
-          "pgmNm": "패션잡화 1부",
+          "pgmCd": "563983",
+          "pgmNm": "수정샵VIP라운지",
           "bdStrDtm": 1798503600000,
-          "bdEndDtm": 1798507500000,
+          "bdEndDtm": 1798511700000,
           "moreYn": "0"
         },
         "item": {
@@ -990,13 +1636,21 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 598000,
-          "benefitList": [],
+          "salePrice": 298000,
+          "benefitList": [
+            {
+              "amount": 12,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2073732134",
           "generalItemYn": "0",
           "itemNm": "EKD 체크 실크 롱스카프",
-          "customerPrice": 598000,
+          "customerPrice": 298000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -1012,10 +1666,10 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261229_561108_7",
+      "broadcast_id": "CJ_20261229_563983_7",
       "start_time": "09:20",
-      "end_time": "10:25",
-      "program_name": "패션잡화 1부",
+      "end_time": "11:35",
+      "program_name": "수정샵VIP라운지",
       "broadcaster": null,
       "product_id": "2089861755",
       "product_name": "파르코(PARCO) 그란데 숄더백",
@@ -1028,15 +1682,17 @@
       "benefit_price": 399000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "무이자"
+      ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/755/2089861755L.jpg?timestamp=20260722142609",
       "product_url": "https://display.cjonstyle.com/p/item/2089861755",
       "raw": {
         "program": {
-          "pgmCd": "561108",
-          "pgmNm": "패션잡화 1부",
+          "pgmCd": "563983",
+          "pgmNm": "수정샵VIP라운지",
           "bdStrDtm": 1798503600000,
-          "bdEndDtm": 1798507500000,
+          "bdEndDtm": 1798511700000,
           "moreYn": "0"
         },
         "item": {
@@ -1045,7 +1701,15 @@
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 399000,
-          "benefitList": [],
+          "benefitList": [
+            {
+              "amount": 12,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2089861755",
           "generalItemYn": "0",
@@ -1066,10 +1730,10 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261229_561108_8",
+      "broadcast_id": "CJ_20261229_563983_8",
       "start_time": "09:20",
-      "end_time": "10:25",
-      "program_name": "패션잡화 1부",
+      "end_time": "11:35",
+      "program_name": "수정샵VIP라운지",
       "broadcaster": null,
       "product_id": "2089863439",
       "product_name": "사코(SACCO) 미디움 버킷백",
@@ -1082,15 +1746,17 @@
       "benefit_price": 358000,
       "discount_rate": 0,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "무이자"
+      ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/439/2089863439L.jpg?timestamp=20260722142538",
       "product_url": "https://display.cjonstyle.com/p/item/2089863439",
       "raw": {
         "program": {
-          "pgmCd": "561108",
-          "pgmNm": "패션잡화 1부",
+          "pgmCd": "563983",
+          "pgmNm": "수정샵VIP라운지",
           "bdStrDtm": 1798503600000,
-          "bdEndDtm": 1798507500000,
+          "bdEndDtm": 1798511700000,
           "moreYn": "0"
         },
         "item": {
@@ -1099,7 +1765,15 @@
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 359000,
-          "benefitList": [],
+          "benefitList": [
+            {
+              "amount": 12,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2089863439",
           "generalItemYn": "0",
@@ -1120,10 +1794,10 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261229_561108_9",
+      "broadcast_id": "CJ_20261229_563983_9",
       "start_time": "09:20",
-      "end_time": "10:25",
-      "program_name": "패션잡화 1부",
+      "end_time": "11:35",
+      "program_name": "수정샵VIP라운지",
       "broadcaster": null,
       "product_id": "2098445370",
       "product_name": "워터컬러 실크 스퀘어 스카프 81213921",
@@ -1131,20 +1805,22 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 358000,
-      "sale_price": 358000,
+      "normal_price": 298000,
+      "sale_price": 298000,
       "benefit_price": 358000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "무이자"
+      ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/370/2098445370L.jpg?timestamp=20261118165228",
       "product_url": "https://display.cjonstyle.com/p/item/2098445370",
       "raw": {
         "program": {
-          "pgmCd": "561108",
-          "pgmNm": "패션잡화 1부",
+          "pgmCd": "563983",
+          "pgmNm": "수정샵VIP라운지",
           "bdStrDtm": 1798503600000,
-          "bdEndDtm": 1798507500000,
+          "bdEndDtm": 1798511700000,
           "moreYn": "0"
         },
         "item": {
@@ -1152,13 +1828,21 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 358000,
-          "benefitList": [],
+          "salePrice": 298000,
+          "benefitList": [
+            {
+              "amount": 12,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2098445370",
           "generalItemYn": "0",
           "itemNm": "워터컬러 실크 스퀘어 스카프 81213921",
-          "customerPrice": 358000,
+          "customerPrice": 298000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -3020,7 +3704,7 @@
           "itemNm": "[방송1/기본] EGF-FGF 토닝 세럼(33ml)*3통",
           "customerPrice": 540000,
           "chnCd": 30002002,
-          "limitYn": "0",
+          "limitYn": "1",
           "pgmOpenGrdCd": "01",
           "vodYn": "0",
           "contact2ndYn": false,
@@ -3084,7 +3768,7 @@
           "itemNm": "[방송2/1등] EGF-FGF 토닝 세럼(33ml)*6통+펩타이드 수분크림(50g)*2통+쇼핑백 1",
           "customerPrice": 1020000,
           "chnCd": 30002002,
-          "limitYn": "0",
+          "limitYn": "1",
           "pgmOpenGrdCd": "01",
           "vodYn": "0",
           "contact2ndYn": false,
@@ -3099,168 +3783,6 @@
     },
     {
       "broadcast_id": "CJ_20261229_561234_10",
-      "start_time": "19:35",
-      "end_time": "20:45",
-      "program_name": "화장품 1부",
-      "broadcaster": null,
-      "product_id": "2096214025",
-      "product_name": "펩타이드 아이크림 * 1통",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 131000,
-      "sale_price": 131000,
-      "benefit_price": 131000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/025/2096214025L.jpg?timestamp=20261019105357",
-      "product_url": "https://display.cjonstyle.com/p/item/2096214025",
-      "raw": {
-        "program": {
-          "pgmCd": "561234",
-          "pgmNm": "화장품 1부",
-          "bdStrDtm": 1798540500000,
-          "bdEndDtm": 1798544700000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 131000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2096214025",
-          "generalItemYn": "1",
-          "itemNm": "펩타이드 아이크림 * 1통",
-          "customerPrice": 131000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": true,
-          "hpSalePrice": 131000,
-          "itemTypeCd": "08010102",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/025/2096214025L.jpg?timestamp=20261019105357"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261229_561234_11",
-      "start_time": "19:35",
-      "end_time": "20:45",
-      "program_name": "화장품 1부",
-      "broadcaster": null,
-      "product_id": "2096214167",
-      "product_name": "아줄렌 시카 스페셜 베리어 수더 마스크 세럼 50ml",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 134000,
-      "sale_price": 134000,
-      "benefit_price": 134000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/167/2096214167L.jpg?timestamp=20261019105536",
-      "product_url": "https://display.cjonstyle.com/p/item/2096214167",
-      "raw": {
-        "program": {
-          "pgmCd": "561234",
-          "pgmNm": "화장품 1부",
-          "bdStrDtm": 1798540500000,
-          "bdEndDtm": 1798544700000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 134000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2096214167",
-          "generalItemYn": "1",
-          "itemNm": "아줄렌 시카 스페셜 베리어 수더 마스크 세럼 50ml",
-          "customerPrice": 134000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": true,
-          "hpSalePrice": 134000,
-          "itemTypeCd": "08010103",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/167/2096214167L.jpg?timestamp=20261019105536"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261229_561234_12",
-      "start_time": "19:35",
-      "end_time": "20:45",
-      "program_name": "화장품 1부",
-      "broadcaster": null,
-      "product_id": "2096214203",
-      "product_name": "수더마스크 크림*1통",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 168000,
-      "sale_price": 168000,
-      "benefit_price": 168000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/203/2096214203L.jpg?timestamp=20261019105647",
-      "product_url": "https://display.cjonstyle.com/p/item/2096214203",
-      "raw": {
-        "program": {
-          "pgmCd": "561234",
-          "pgmNm": "화장품 1부",
-          "bdStrDtm": 1798540500000,
-          "bdEndDtm": 1798544700000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 168000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2096214203",
-          "generalItemYn": "1",
-          "itemNm": "수더마스크 크림*1통",
-          "customerPrice": 168000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": true,
-          "hpSalePrice": 168000,
-          "itemTypeCd": "08010102",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/203/2096214203L.jpg?timestamp=20261019105647"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261229_561234_13",
       "start_time": "19:35",
       "end_time": "20:45",
       "program_name": "화장품 1부",
@@ -3314,7 +3836,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261229_561234_14",
+      "broadcast_id": "CJ_20261229_561234_11",
       "start_time": "19:35",
       "end_time": "20:45",
       "program_name": "화장품 1부",
@@ -3368,7 +3890,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261229_561234_15",
+      "broadcast_id": "CJ_20261229_561234_12",
       "start_time": "19:35",
       "end_time": "20:45",
       "program_name": "화장품 1부",
@@ -3422,7 +3944,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261229_561234_16",
+      "broadcast_id": "CJ_20261229_561234_13",
       "start_time": "19:35",
       "end_time": "20:45",
       "program_name": "화장품 1부",
@@ -3476,7 +3998,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261229_561234_17",
+      "broadcast_id": "CJ_20261229_561234_14",
       "start_time": "19:35",
       "end_time": "20:45",
       "program_name": "화장품 1부",
@@ -3530,7 +4052,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261229_561234_18",
+      "broadcast_id": "CJ_20261229_561234_15",
       "start_time": "19:35",
       "end_time": "20:45",
       "program_name": "화장품 1부",
@@ -3584,7 +4106,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261229_561234_19",
+      "broadcast_id": "CJ_20261229_561234_16",
       "start_time": "19:35",
       "end_time": "20:45",
       "program_name": "화장품 1부",
@@ -3634,6 +4156,168 @@
           "itemTypeCd": "08010104",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/450/2094681450L.jpg?timestamp=20261118111728"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261229_561234_17",
+      "start_time": "19:35",
+      "end_time": "20:45",
+      "program_name": "화장품 1부",
+      "broadcaster": null,
+      "product_id": "2094681613",
+      "product_name": "[단품] 리얼 5GF 미라클 리커버리 부스터 세럼(30ml) 1통",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 596000,
+      "sale_price": 596000,
+      "benefit_price": 596000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/613/2094681613L.jpg?timestamp=20261117180025",
+      "product_url": "https://display.cjonstyle.com/p/item/2094681613",
+      "raw": {
+        "program": {
+          "pgmCd": "561234",
+          "pgmNm": "화장품 1부",
+          "bdStrDtm": 1798540500000,
+          "bdEndDtm": 1798544700000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 596000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2094681613",
+          "generalItemYn": "1",
+          "itemNm": "[단품] 리얼 5GF 미라클 리커버리 부스터 세럼(30ml) 1통",
+          "customerPrice": 596000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 596000,
+          "itemTypeCd": "08010104",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/613/2094681613L.jpg?timestamp=20261117180025"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261229_561234_18",
+      "start_time": "19:35",
+      "end_time": "20:45",
+      "program_name": "화장품 1부",
+      "broadcaster": null,
+      "product_id": "2096213481",
+      "product_name": "리얼 3GF 볼륨 부스터세럼(30ml) 1통",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 764000,
+      "sale_price": 764000,
+      "benefit_price": 764000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/481/2096213481L.jpg?timestamp=20261019103857",
+      "product_url": "https://display.cjonstyle.com/p/item/2096213481",
+      "raw": {
+        "program": {
+          "pgmCd": "561234",
+          "pgmNm": "화장품 1부",
+          "bdStrDtm": 1798540500000,
+          "bdEndDtm": 1798544700000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 764000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2096213481",
+          "generalItemYn": "1",
+          "itemNm": "리얼 3GF 볼륨 부스터세럼(30ml) 1통",
+          "customerPrice": 764000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 764000,
+          "itemTypeCd": "08010104",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/481/2096213481L.jpg?timestamp=20261019103857"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261229_561234_19",
+      "start_time": "19:35",
+      "end_time": "20:45",
+      "program_name": "화장품 1부",
+      "broadcaster": null,
+      "product_id": "2096213512",
+      "product_name": "리얼 5GF 미라클 리커버리 부스터 세럼(30ml) 1통",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 596000,
+      "sale_price": 596000,
+      "benefit_price": 596000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/512/2096213512L.jpg?timestamp=20261019104004",
+      "product_url": "https://display.cjonstyle.com/p/item/2096213512",
+      "raw": {
+        "program": {
+          "pgmCd": "561234",
+          "pgmNm": "화장품 1부",
+          "bdStrDtm": 1798540500000,
+          "bdEndDtm": 1798544700000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 596000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2096213512",
+          "generalItemYn": "1",
+          "itemNm": "리얼 5GF 미라클 리커버리 부스터 세럼(30ml) 1통",
+          "customerPrice": 596000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 596000,
+          "itemTypeCd": "08010104",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/512/2096213512L.jpg?timestamp=20261019104004"
         }
       }
     },
@@ -3688,7 +4372,7 @@
           "itemNm": "[방송3/시크릿 매니아] 토닝 부스터 세럼(33ml) 1통+탄력 부스터 세럼(33ml) 1통+리커버리 부스터 세럼(33ml) 1통",
           "customerPrice": 820000,
           "chnCd": 30002002,
-          "limitYn": "0",
+          "limitYn": "1",
           "pgmOpenGrdCd": "01",
           "vodYn": "0",
           "contact2ndYn": false,
@@ -3698,168 +4382,6 @@
           "itemTypeCd": "08010103",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/332/2098760332L.jpg?timestamp=20261222183009"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261229_561234_20",
-      "start_time": "19:35",
-      "end_time": "20:45",
-      "program_name": "화장품 1부",
-      "broadcaster": null,
-      "product_id": "2094681613",
-      "product_name": "[단품] 리얼 5GF 미라클 리커버리 부스터 세럼(30ml) 1통",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 596000,
-      "sale_price": 596000,
-      "benefit_price": 596000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/613/2094681613L.jpg?timestamp=20261117180025",
-      "product_url": "https://display.cjonstyle.com/p/item/2094681613",
-      "raw": {
-        "program": {
-          "pgmCd": "561234",
-          "pgmNm": "화장품 1부",
-          "bdStrDtm": 1798540500000,
-          "bdEndDtm": 1798544700000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 596000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2094681613",
-          "generalItemYn": "1",
-          "itemNm": "[단품] 리얼 5GF 미라클 리커버리 부스터 세럼(30ml) 1통",
-          "customerPrice": 596000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": true,
-          "hpSalePrice": 596000,
-          "itemTypeCd": "08010104",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/613/2094681613L.jpg?timestamp=20261117180025"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261229_561234_21",
-      "start_time": "19:35",
-      "end_time": "20:45",
-      "program_name": "화장품 1부",
-      "broadcaster": null,
-      "product_id": "2096213481",
-      "product_name": "리얼 3GF 볼륨 부스터세럼(30ml) 1통",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 764000,
-      "sale_price": 764000,
-      "benefit_price": 764000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/481/2096213481L.jpg?timestamp=20261019103857",
-      "product_url": "https://display.cjonstyle.com/p/item/2096213481",
-      "raw": {
-        "program": {
-          "pgmCd": "561234",
-          "pgmNm": "화장품 1부",
-          "bdStrDtm": 1798540500000,
-          "bdEndDtm": 1798544700000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 764000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2096213481",
-          "generalItemYn": "1",
-          "itemNm": "리얼 3GF 볼륨 부스터세럼(30ml) 1통",
-          "customerPrice": 764000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": true,
-          "hpSalePrice": 764000,
-          "itemTypeCd": "08010104",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/481/2096213481L.jpg?timestamp=20261019103857"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261229_561234_22",
-      "start_time": "19:35",
-      "end_time": "20:45",
-      "program_name": "화장품 1부",
-      "broadcaster": null,
-      "product_id": "2096213512",
-      "product_name": "리얼 5GF 미라클 리커버리 부스터 세럼(30ml) 1통",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 596000,
-      "sale_price": 596000,
-      "benefit_price": 596000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/512/2096213512L.jpg?timestamp=20261019104004",
-      "product_url": "https://display.cjonstyle.com/p/item/2096213512",
-      "raw": {
-        "program": {
-          "pgmCd": "561234",
-          "pgmNm": "화장품 1부",
-          "bdStrDtm": 1798540500000,
-          "bdEndDtm": 1798544700000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 596000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2096213512",
-          "generalItemYn": "1",
-          "itemNm": "리얼 5GF 미라클 리커버리 부스터 세럼(30ml) 1통",
-          "customerPrice": 596000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": true,
-          "hpSalePrice": 596000,
-          "itemTypeCd": "08010104",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/512/2096213512L.jpg?timestamp=20261019104004"
         }
       }
     },
@@ -3918,6 +4440,60 @@
       }
     },
     {
+      "broadcast_id": "CJ_20261229_561234_3",
+      "start_time": "19:35",
+      "end_time": "20:45",
+      "program_name": "화장품 1부",
+      "broadcaster": null,
+      "product_id": "2102129918",
+      "product_name": "[방송3/단품] EGF-FGF 부스터 토닝 세럼(33ml)*1통",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 475000,
+      "sale_price": 475000,
+      "benefit_price": 475000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/918/2102129918L.jpg?timestamp=20261215182502",
+      "product_url": "https://display.cjonstyle.com/p/item/2102129918",
+      "raw": {
+        "program": {
+          "pgmCd": "561234",
+          "pgmNm": "화장품 1부",
+          "bdStrDtm": 1798540500000,
+          "bdEndDtm": 1798544700000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 475000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2102129918",
+          "generalItemYn": "1",
+          "itemNm": "[방송3/단품] EGF-FGF 부스터 토닝 세럼(33ml)*1통",
+          "customerPrice": 475000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 475000,
+          "itemTypeCd": "08010103",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/21/918/2102129918L.jpg?timestamp=20261215182502"
+        }
+      }
+    },
+    {
       "broadcast_id": "CJ_20261229_561234_4",
       "start_time": "19:35",
       "end_time": "20:45",
@@ -3968,6 +4544,60 @@
           "itemTypeCd": "08010104",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/296/2096305296L.jpg?timestamp=20261222183054"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261229_561234_4",
+      "start_time": "19:35",
+      "end_time": "20:45",
+      "program_name": "화장품 1부",
+      "broadcaster": null,
+      "product_id": "2096213615",
+      "product_name": "아줄렌 시카 스킨토너 1통",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 55000,
+      "sale_price": 55000,
+      "benefit_price": 55000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/615/2096213615L.jpg?timestamp=20261019104734",
+      "product_url": "https://display.cjonstyle.com/p/item/2096213615",
+      "raw": {
+        "program": {
+          "pgmCd": "561234",
+          "pgmNm": "화장품 1부",
+          "bdStrDtm": 1798540500000,
+          "bdEndDtm": 1798544700000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 55000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2096213615",
+          "generalItemYn": "1",
+          "itemNm": "아줄렌 시카 스킨토너 1통",
+          "customerPrice": 55000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 55000,
+          "itemTypeCd": "08010501",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/615/2096213615L.jpg?timestamp=20261019104734"
         }
       }
     },
@@ -4026,115 +4656,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261229_561234_6",
-      "start_time": "19:35",
-      "end_time": "20:45",
-      "program_name": "화장품 1부",
-      "broadcaster": null,
-      "product_id": "2102129918",
-      "product_name": "[방송3/단품] EGF-FGF 부스터 토닝 세럼(33ml)*1통",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 475000,
-      "sale_price": 475000,
-      "benefit_price": 475000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/918/2102129918L.jpg?timestamp=20261215182502",
-      "product_url": "https://display.cjonstyle.com/p/item/2102129918",
-      "raw": {
-        "program": {
-          "pgmCd": "561234",
-          "pgmNm": "화장품 1부",
-          "bdStrDtm": 1798540500000,
-          "bdEndDtm": 1798544700000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 475000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2102129918",
-          "generalItemYn": "1",
-          "itemNm": "[방송3/단품] EGF-FGF 부스터 토닝 세럼(33ml)*1통",
-          "customerPrice": 475000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": true,
-          "hpSalePrice": 475000,
-          "itemTypeCd": "08010103",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/21/918/2102129918L.jpg?timestamp=20261215182502"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261229_561234_7",
-      "start_time": "19:35",
-      "end_time": "20:45",
-      "program_name": "화장품 1부",
-      "broadcaster": null,
-      "product_id": "2096213615",
-      "product_name": "아줄렌 시카 스킨토너 1통",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 55000,
-      "sale_price": 55000,
-      "benefit_price": 55000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/615/2096213615L.jpg?timestamp=20261019104734",
-      "product_url": "https://display.cjonstyle.com/p/item/2096213615",
-      "raw": {
-        "program": {
-          "pgmCd": "561234",
-          "pgmNm": "화장품 1부",
-          "bdStrDtm": 1798540500000,
-          "bdEndDtm": 1798544700000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 55000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2096213615",
-          "generalItemYn": "1",
-          "itemNm": "아줄렌 시카 스킨토너 1통",
-          "customerPrice": 55000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": true,
-          "hpSalePrice": 55000,
-          "itemTypeCd": "08010501",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/615/2096213615L.jpg?timestamp=20261019104734"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261229_561234_8",
+      "broadcast_id": "CJ_20261229_561234_5",
       "start_time": "19:35",
       "end_time": "20:45",
       "program_name": "화장품 1부",
@@ -4188,7 +4710,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261229_561234_9",
+      "broadcast_id": "CJ_20261229_561234_6",
       "start_time": "19:35",
       "end_time": "20:45",
       "program_name": "화장품 1부",
@@ -4238,6 +4760,168 @@
           "itemTypeCd": "08010102",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/923/2096213923L.jpg?timestamp=20261019105215"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261229_561234_7",
+      "start_time": "19:35",
+      "end_time": "20:45",
+      "program_name": "화장품 1부",
+      "broadcaster": null,
+      "product_id": "2096214025",
+      "product_name": "펩타이드 아이크림 * 1통",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 131000,
+      "sale_price": 131000,
+      "benefit_price": 131000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/025/2096214025L.jpg?timestamp=20261019105357",
+      "product_url": "https://display.cjonstyle.com/p/item/2096214025",
+      "raw": {
+        "program": {
+          "pgmCd": "561234",
+          "pgmNm": "화장품 1부",
+          "bdStrDtm": 1798540500000,
+          "bdEndDtm": 1798544700000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 131000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2096214025",
+          "generalItemYn": "1",
+          "itemNm": "펩타이드 아이크림 * 1통",
+          "customerPrice": 131000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 131000,
+          "itemTypeCd": "08010102",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/025/2096214025L.jpg?timestamp=20261019105357"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261229_561234_8",
+      "start_time": "19:35",
+      "end_time": "20:45",
+      "program_name": "화장품 1부",
+      "broadcaster": null,
+      "product_id": "2096214167",
+      "product_name": "아줄렌 시카 스페셜 베리어 수더 마스크 세럼 50ml",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 134000,
+      "sale_price": 134000,
+      "benefit_price": 134000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/167/2096214167L.jpg?timestamp=20261019105536",
+      "product_url": "https://display.cjonstyle.com/p/item/2096214167",
+      "raw": {
+        "program": {
+          "pgmCd": "561234",
+          "pgmNm": "화장품 1부",
+          "bdStrDtm": 1798540500000,
+          "bdEndDtm": 1798544700000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 134000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2096214167",
+          "generalItemYn": "1",
+          "itemNm": "아줄렌 시카 스페셜 베리어 수더 마스크 세럼 50ml",
+          "customerPrice": 134000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 134000,
+          "itemTypeCd": "08010103",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/167/2096214167L.jpg?timestamp=20261019105536"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261229_561234_9",
+      "start_time": "19:35",
+      "end_time": "20:45",
+      "program_name": "화장품 1부",
+      "broadcaster": null,
+      "product_id": "2096214203",
+      "product_name": "수더마스크 크림*1통",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 168000,
+      "sale_price": 168000,
+      "benefit_price": 168000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/203/2096214203L.jpg?timestamp=20261019105647",
+      "product_url": "https://display.cjonstyle.com/p/item/2096214203",
+      "raw": {
+        "program": {
+          "pgmCd": "561234",
+          "pgmNm": "화장품 1부",
+          "bdStrDtm": 1798540500000,
+          "bdEndDtm": 1798544700000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 168000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2096214203",
+          "generalItemYn": "1",
+          "itemNm": "수더마스크 크림*1통",
+          "customerPrice": 168000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 168000,
+          "itemTypeCd": "08010102",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/203/2096214203L.jpg?timestamp=20261019105647"
         }
       }
     },
@@ -4376,7 +5060,9 @@
       "benefit_price": 279000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "무이자"
+      ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/151/2079004151L.jpg?timestamp=20260921133415",
       "product_url": "https://display.cjonstyle.com/p/item/2079004151",
       "raw": {
@@ -4385,7 +5071,7 @@
           "pgmNm": "화장품 2부",
           "bdStrDtm": 1798548300000,
           "bdEndDtm": 1798552500000,
-          "moreYn": "1"
+          "moreYn": "0"
         },
         "item": {
           "discountRate": 0,
@@ -4393,7 +5079,15 @@
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 279000,
-          "benefitList": [],
+          "benefitList": [
+            {
+              "amount": 10,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2079004151",
           "generalItemYn": "0",
@@ -4430,7 +5124,9 @@
       "benefit_price": 170000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "무이자"
+      ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/461/2079004461L.jpg?timestamp=20260204151737",
       "product_url": "https://display.cjonstyle.com/p/item/2079004461",
       "raw": {
@@ -4439,7 +5135,7 @@
           "pgmNm": "화장품 2부",
           "bdStrDtm": 1798548300000,
           "bdEndDtm": 1798552500000,
-          "moreYn": "1"
+          "moreYn": "0"
         },
         "item": {
           "discountRate": 0,
@@ -4447,10 +5143,18 @@
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 170000,
-          "benefitList": [],
+          "benefitList": [
+            {
+              "amount": 5,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2079004461",
-          "generalItemYn": "1",
+          "generalItemYn": "0",
           "itemNm": "A클래식 기초세트 (세럼+크림+아이크림) 1박스",
           "customerPrice": 170000,
           "chnCd": 30002002,
@@ -4543,13 +5247,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 1795500,
+      "normal_price": 1890000,
       "sale_price": 1890000,
-      "benefit_price": 1790000,
-      "discount_rate": 5,
+      "benefit_price": 1890000,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/298/2095672298L.jpg?timestamp=20261022111247",
@@ -4563,19 +5266,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 5,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 1890000,
           "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 5,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 12,
               "dcCls": "1",
@@ -4588,7 +5284,7 @@
           "itemCd": "2095672298",
           "generalItemYn": "0",
           "itemNm": "[MADE IN ITALY] 26FW 이태리 직수입 여성 캐시미어100 테일러드 코트",
-          "customerPrice": 1795500,
+          "customerPrice": 1890000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -4596,7 +5292,7 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": false,
-          "hpSalePrice": 1790000,
+          "hpSalePrice": 1890000,
           "itemTypeCd": "00010101",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/298/2095672298L.jpg?timestamp=20261022111247"
@@ -4615,13 +5311,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 1795500,
+      "normal_price": 1890000,
       "sale_price": 1890000,
       "benefit_price": 1790000,
       "discount_rate": 5,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/427/2095672427L.jpg?timestamp=20261022111418",
@@ -4635,19 +5330,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 5,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 1890000,
           "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 5,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 12,
               "dcCls": "1",
@@ -4660,7 +5348,7 @@
           "itemCd": "2095672427",
           "generalItemYn": "0",
           "itemNm": "[MADE IN ITALY] 26FW 이태리 직수입 남성 캐시미어 100 발마칸 코트",
-          "customerPrice": 1795500,
+          "customerPrice": 1890000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -4687,13 +5375,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 284050,
+      "normal_price": 299000,
       "sale_price": 299000,
       "benefit_price": 299000,
-      "discount_rate": 5,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/232/2093273232L.jpg?timestamp=20261015141615",
@@ -4707,19 +5394,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 5,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 299000,
           "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 5,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 10,
               "dcCls": "1",
@@ -4732,7 +5412,7 @@
           "itemCd": "2093273232",
           "generalItemYn": "0",
           "itemNm": "[최초가 299,000원] 26FW 캐시미어 울100 헤리티지 발마칸 코트",
-          "customerPrice": 284050,
+          "customerPrice": 299000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -4759,13 +5439,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 123410,
+      "normal_price": 129900,
       "sale_price": 129900,
-      "benefit_price": 109900,
-      "discount_rate": 5,
+      "benefit_price": 129900,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/650/2095672650L.jpg?timestamp=20261023172401",
@@ -4779,19 +5458,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 5,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 129900,
           "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 5,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 3,
               "dcCls": "1",
@@ -4804,7 +5476,7 @@
           "itemCd": "2095672650",
           "generalItemYn": "0",
           "itemNm": "[최초가 129,900원] 26FW 하이넥 캐시미어100 풀오버",
-          "customerPrice": 123410,
+          "customerPrice": 129900,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -4812,7 +5484,7 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": false,
-          "hpSalePrice": 109900,
+          "hpSalePrice": 129900,
           "itemTypeCd": "00010207",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/650/2095672650L.jpg?timestamp=20261023172401"
@@ -4831,13 +5503,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 94910,
+      "normal_price": 99900,
       "sale_price": 99900,
       "benefit_price": 99900,
-      "discount_rate": 5,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/315/2095466315L.jpg?timestamp=20261015140924",
@@ -4851,19 +5522,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 5,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 99900,
           "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 5,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 3,
               "dcCls": "1",
@@ -4876,7 +5540,7 @@
           "itemCd": "2095466315",
           "generalItemYn": "0",
           "itemNm": "[최초가 99,900원] 26FW 캐시미어 울100 터틀넥 풀오버",
-          "customerPrice": 94910,
+          "customerPrice": 99900,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -4908,9 +5572,7 @@
       "benefit_price": 79900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "무이자"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/661/2092650661L.jpg?timestamp=20260914115806",
       "product_url": "https://display.cjonstyle.com/p/item/2092650661",
       "raw": {
@@ -4927,15 +5589,7 @@
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 79900,
-          "benefitList": [
-            {
-              "amount": 3,
-              "dcCls": "1",
-              "rate": null,
-              "name": "무이자",
-              "type": "promotion"
-            }
-          ],
+          "benefitList": [],
           "nanumDelivTpCd": null,
           "itemCd": "2092650661",
           "generalItemYn": "0",
@@ -4967,13 +5621,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 143910,
+      "normal_price": 159900,
       "sale_price": 159900,
       "benefit_price": 179900,
-      "discount_rate": 10,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/000/2095673000L.jpg?timestamp=20261022111553",
@@ -4987,19 +5640,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 10,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 159900,
           "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 10,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 3,
               "dcCls": "1",
@@ -5012,7 +5658,7 @@
           "itemCd": "2095673000",
           "generalItemYn": "0",
           "itemNm": "[최초가 159,900원] 26FW 캐시미어100 숄 머플러",
-          "customerPrice": 143910,
+          "customerPrice": 159900,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -5039,14 +5685,12 @@
       "category": null,
       "is_representative": true,
       "is_consultation": false,
-      "normal_price": 440100,
+      "normal_price": 489000,
       "sale_price": 489000,
       "benefit_price": 489000,
-      "discount_rate": 10,
+      "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "쿠폰"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/382/2091807382L.jpg?timestamp=20261105154114",
       "product_url": "https://display.cjonstyle.com/p/item/2091807382",
       "raw": {
@@ -5058,25 +5702,17 @@
           "moreYn": "1"
         },
         "item": {
-          "discountRate": 10,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 489000,
-          "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 10,
-              "name": "쿠폰",
-              "type": "coupon"
-            }
-          ],
+          "benefitList": [],
           "nanumDelivTpCd": null,
           "itemCd": "2091807382",
           "generalItemYn": "0",
           "itemNm": "얼티마 럭스S 스프링 매트리스 (25cm/슈퍼싱글)ss",
-          "customerPrice": 440100,
+          "customerPrice": 489000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -5103,14 +5739,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 550710,
+      "normal_price": 611900,
       "sale_price": 611900,
       "benefit_price": 611900,
-      "discount_rate": 10,
+      "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "쿠폰"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/167/2091807167L.jpg?timestamp=20261105154144",
       "product_url": "https://display.cjonstyle.com/p/item/2091807167",
       "raw": {
@@ -5122,25 +5756,17 @@
           "moreYn": "1"
         },
         "item": {
-          "discountRate": 10,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 611900,
-          "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 10,
-              "name": "쿠폰",
-              "type": "coupon"
-            }
-          ],
+          "benefitList": [],
           "nanumDelivTpCd": null,
           "itemCd": "2091807167",
           "generalItemYn": "0",
           "itemNm": "얼티마 럭스S 스프링 매트리스 Q (25cm/퀸)",
-          "customerPrice": 550710,
+          "customerPrice": 611900,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -5589,7 +6215,7 @@
     }
   ],
   "adapter_version": "1.0.0",
-  "crawled_at": "2026-12-28T04:28:44.011+09:00",
-  "completeness": "preview",
-  "total_items": 94
+  "crawled_at": "2026-12-29T09:06:22.751+09:00",
+  "completeness": "partial",
+  "total_items": 103
 }

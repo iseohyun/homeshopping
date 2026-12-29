@@ -371,9 +371,7 @@
       "benefit_price": 79900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/100/86205100_wide.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86205100",
       "raw": {
@@ -383,9 +381,7 @@
         "goodsCode": "86205100",
         "title": "[꼼빠니아] 26FW FAUX 밍크퍼 하프코트 1종",
         "salePrice": 79900,
-        "benefitMatches": [
-          "5%적립"
-        ],
+        "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/100/86205100_wide.jpg"
       }
     },
@@ -2973,7 +2969,7 @@
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-28T04:28:32.671+09:00",
-  "completeness": "partial",
+  "crawled_at": "2026-12-29T09:06:10.166+09:00",
+  "completeness": "final",
   "total_items": 90
 }
