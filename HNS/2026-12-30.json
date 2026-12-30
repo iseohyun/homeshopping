@@ -3,7 +3,7 @@
   "channel_name": "홈앤쇼핑",
   "broadcast_date": "2026-12-30",
   "source_url": "https://www.hnsmall.com/display/tvschedule-list?categoryCode=60000059&areaCode=8005369&broadDay=20261230",
-  "total_broadcasts": 24,
+  "total_broadcasts": 25,
   "items": [
     {
       "broadcast_id": "HNS_20261230__5_0",
@@ -301,9 +301,7 @@
       "benefit_price": 279000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/406/88959406_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88959406",
       "raw": {
@@ -313,9 +311,7 @@
         "goodsCode": "88959406",
         "title": "[방송에서만] 바엘 파로쌀 광채 앰플 점보 완벽더블패키지(앰플 50mlX12병+광채크림 70mlX4+점보앰플 150mlX2)",
         "salePrice": 279000,
-        "benefitMatches": [
-          "5%적립"
-        ],
+        "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/406/88959406_g.jpg"
       }
     },
@@ -3845,6 +3841,41 @@
       }
     },
     {
+      "broadcast_id": "HNS_20261230_1935_19_2",
+      "start_time": "19:35",
+      "end_time": "20:45",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "67796125",
+      "product_name": "퓨레어 퍼퓸 탈취제 10개(라벤더4+화이트머스크4+무향2)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 69800,
+      "sale_price": 69800,
+      "benefit_price": 69800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/125/67796125_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=67796125",
+      "raw": {
+        "startTime": "19:35",
+        "endTime": "20:45",
+        "slotLabel": "퓨레어퍼퓸탈취제",
+        "goodsCode": "67796125",
+        "title": "퓨레어 퍼퓸 탈취제 10개(라벤더4+화이트머스크4+무향2)",
+        "salePrice": 69800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/125/67796125_g.jpg"
+      }
+    },
+    {
       "broadcast_id": "HNS_20261230_2045_20_0",
       "start_time": "20:45",
       "end_time": "21:45",
@@ -3946,7 +3977,38 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261230_2355_22_0",
+      "broadcast_id": "HNS_20261230_2255_22_0",
+      "start_time": "22:55",
+      "end_time": "23:55",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88452465",
+      "product_name": "[NO옵션+NO쇼핑]월드체인호텔 상해+우전 야경투어 4일 / 전일정 균일가",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": true,
+      "normal_price": null,
+      "sale_price": null,
+      "benefit_price": null,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/465/88452465_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88452465",
+      "raw": {
+        "startTime": "22:55",
+        "endTime": "23:55",
+        "slotLabel": "모두투어여행소개상해",
+        "goodsCode": "88452465",
+        "title": "[NO옵션+NO쇼핑]월드체인호텔 상해+우전 야경투어 4일 / 전일정 균일가",
+        "salePrice": null,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/465/88452465_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20261230_2355_23_0",
       "start_time": "23:55",
       "end_time": "01:00",
       "program_name": "",
@@ -3977,7 +4039,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20261230_2355_22_1",
+      "broadcast_id": "HNS_20261230_2355_23_1",
       "start_time": "23:55",
       "end_time": "01:00",
       "program_name": "",
@@ -4009,7 +4071,7 @@
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-30T06:46:31.290+09:00",
-  "completeness": "partial",
-  "total_items": 118
+  "crawled_at": "2026-12-31T06:05:50.283+09:00",
+  "completeness": "final",
+  "total_items": 120
 }

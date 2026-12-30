@@ -114,7 +114,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261230_563830_2",
+      "broadcast_id": "CJ_20261230_563830_1",
       "start_time": "01:00",
       "end_time": "02:00",
       "program_name": "Replay Best 2부",
@@ -174,7 +174,7 @@
       "program_name": "심야재방 베스트 1부",
       "broadcaster": null,
       "product_id": "2096844436",
-      "product_name": "파워 리프팅 마스크팩 8박스",
+      "product_name": "파워리프팅 마스크팩 8박스",
       "brand_name": null,
       "category": null,
       "is_representative": true,
@@ -184,9 +184,7 @@
       "benefit_price": 179000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "무이자"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/436/2096844436L.jpg?timestamp=20261229162045",
       "product_url": "https://display.cjonstyle.com/p/item/2096844436",
       "raw": {
@@ -203,19 +201,11 @@
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 179000,
-          "benefitList": [
-            {
-              "amount": 10,
-              "dcCls": "1",
-              "rate": null,
-              "name": "무이자",
-              "type": "promotion"
-            }
-          ],
+          "benefitList": [],
           "nanumDelivTpCd": null,
           "itemCd": "2096844436",
           "generalItemYn": "0",
-          "itemNm": "파워 리프팅 마스크팩 8박스",
+          "itemNm": "파워리프팅 마스크팩 8박스",
           "customerPrice": 179000,
           "chnCd": 30002002,
           "limitYn": "0",
@@ -248,9 +238,7 @@
       "benefit_price": 349000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "무이자"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/214/2102038214L.jpg?timestamp=20261229162355",
       "product_url": "https://display.cjonstyle.com/p/item/2102038214",
       "raw": {
@@ -267,15 +255,7 @@
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 329000,
-          "benefitList": [
-            {
-              "amount": 15,
-              "dcCls": "1",
-              "rate": null,
-              "name": "무이자",
-              "type": "promotion"
-            }
-          ],
+          "benefitList": [],
           "nanumDelivTpCd": null,
           "itemCd": "2102038214",
           "generalItemYn": "0",
@@ -629,8 +609,8 @@
       "is_consultation": false,
       "normal_price": 139000,
       "sale_price": 139000,
-      "benefit_price": 109000,
-      "discount_rate": 22,
+      "benefit_price": 139000,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
         "무이자"
@@ -672,7 +652,7 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": false,
-          "hpSalePrice": 109000,
+          "hpSalePrice": 139000,
           "itemTypeCd": "00010207",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/172/2091379172L.jpg?timestamp=20260909160103"
@@ -990,16 +970,14 @@
       "brand_name": null,
       "category": null,
       "is_representative": true,
-      "is_consultation": false,
-      "normal_price": 548000,
-      "sale_price": 548000,
-      "benefit_price": 548000,
+      "is_consultation": true,
+      "normal_price": null,
+      "sale_price": null,
+      "benefit_price": null,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "무이자"
-      ],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/949/2081410949L.jpg?timestamp=20261123154045",
+      "benefit_tags": [],
+      "thumbnail_url": "",
       "product_url": "https://display.cjonstyle.com/p/item/2081410949",
       "raw": {
         "program": {
@@ -1014,32 +992,24 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 548000,
-          "benefitList": [
-            {
-              "amount": 20,
-              "dcCls": "1",
-              "rate": null,
-              "name": "무이자",
-              "type": "promotion"
-            }
-          ],
+          "salePrice": null,
+          "benefitList": [],
           "nanumDelivTpCd": null,
           "itemCd": "2081410949",
           "generalItemYn": "0",
           "itemNm": "[2개월분 더] 프로 다이어트 유산균 9개월+BNR17플러스60포",
-          "customerPrice": 548000,
+          "customerPrice": null,
           "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
+          "limitYn": "0",
+          "pgmOpenGrdCd": "02",
           "vodYn": "0",
           "contact2ndYn": false,
           "soldOutYn": "0",
-          "onlyUnitYn": true,
-          "hpSalePrice": 548000,
+          "onlyUnitYn": null,
+          "hpSalePrice": null,
           "itemTypeCd": "06060605",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/949/2081410949L.jpg?timestamp=20261123154045"
+          "contact2ndTxtDispYn": null,
+          "itemImgUrl": null
         }
       }
     },
@@ -1212,7 +1182,7 @@
           "itemNm": "흥국 흥Good 든든한 간편종합보험",
           "customerPrice": 0,
           "chnCd": 30002002,
-          "limitYn": "1",
+          "limitYn": "0",
           "pgmOpenGrdCd": "01",
           "vodYn": "0",
           "contact2ndYn": true,
@@ -1339,8 +1309,8 @@
       "end_time": "10:25",
       "program_name": "패션의류 1부",
       "broadcaster": null,
-      "product_id": "2095675546",
-      "product_name": "[파격기획가]26FW FAUX밍크 페플럼 퍼자켓",
+      "product_id": "2090668028",
+      "product_name": "26FW 하이넥 버튼 베스트 3종",
       "brand_name": null,
       "category": null,
       "is_representative": false,
@@ -1353,8 +1323,8 @@
       "benefit_tags": [
         "무이자"
       ],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/546/2095675546L.jpg?timestamp=20261124164211",
-      "product_url": "https://display.cjonstyle.com/p/item/2095675546",
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/028/2090668028L.jpg?timestamp=20260803120840",
+      "product_url": "https://display.cjonstyle.com/p/item/2090668028",
       "raw": {
         "program": {
           "pgmCd": "561215",
@@ -1379,9 +1349,9 @@
             }
           ],
           "nanumDelivTpCd": null,
-          "itemCd": "2095675546",
+          "itemCd": "2090668028",
           "generalItemYn": "0",
-          "itemNm": "[파격기획가]26FW FAUX밍크 페플럼 퍼자켓",
+          "itemNm": "26FW 하이넥 버튼 베스트 3종",
           "customerPrice": 69900,
           "chnCd": 30002002,
           "limitYn": "1",
@@ -1391,9 +1361,9 @@
           "soldOutYn": "0",
           "onlyUnitYn": false,
           "hpSalePrice": 69900,
-          "itemTypeCd": "00010107",
+          "itemTypeCd": "00010207",
           "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/546/2095675546L.jpg?timestamp=20261124164211"
+          "itemImgUrl": "goods_images/20/028/2090668028L.jpg?timestamp=20260803120840"
         }
       }
     },
@@ -1511,6 +1481,60 @@
       "end_time": "10:25",
       "program_name": "패션의류 1부",
       "broadcaster": null,
+      "product_id": "2095726122",
+      "product_name": "[최초가69,900]26FW 브러쉬드 FAUX폭스퍼 베스트",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 39900,
+      "sale_price": 39900,
+      "benefit_price": 39900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/122/2095726122L.jpg?timestamp=20261016230814",
+      "product_url": "https://display.cjonstyle.com/p/item/2095726122",
+      "raw": {
+        "program": {
+          "pgmCd": "561215",
+          "pgmNm": "패션의류 1부",
+          "bdStrDtm": 1798586100000,
+          "bdEndDtm": 1798593900000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 39900,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2095726122",
+          "generalItemYn": "0",
+          "itemNm": "[최초가69,900]26FW 브러쉬드 FAUX폭스퍼 베스트",
+          "customerPrice": 39900,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 39900,
+          "itemTypeCd": "00010113",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/122/2095726122L.jpg?timestamp=20261016230814"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261230_561215_11",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류 1부",
+      "broadcaster": null,
       "product_id": "2091815623",
       "product_name": "[최초가89,900]26FW 마스터핏 기모 테일러드 데님 2종(딥차콜+크림)",
       "brand_name": null,
@@ -1566,60 +1590,6 @@
           "itemTypeCd": "00010302",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/623/2091815623L.jpg?timestamp=20260922165358"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261230_561215_11",
-      "start_time": "08:15",
-      "end_time": "10:25",
-      "program_name": "패션의류 1부",
-      "broadcaster": null,
-      "product_id": "2092554520",
-      "product_name": "[최초가 79,900] 26FW 패딩 기모 티어드스커트",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 59900,
-      "sale_price": 59900,
-      "benefit_price": 59900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/520/2092554520L.jpg?timestamp=20260923154537",
-      "product_url": "https://display.cjonstyle.com/p/item/2092554520",
-      "raw": {
-        "program": {
-          "pgmCd": "561215",
-          "pgmNm": "패션의류 1부",
-          "bdStrDtm": 1798586100000,
-          "bdEndDtm": 1798593900000,
-          "moreYn": "0"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 59900,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2092554520",
-          "generalItemYn": "0",
-          "itemNm": "[최초가 79,900] 26FW 패딩 기모 티어드스커트",
-          "customerPrice": 59900,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 0,
-          "itemTypeCd": "00010304",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/520/2092554520L.jpg?timestamp=20260923154537"
         }
       }
     },
@@ -1737,6 +1707,60 @@
       "end_time": "10:25",
       "program_name": "패션의류 1부",
       "broadcaster": null,
+      "product_id": "2092554520",
+      "product_name": "[최초가 79,900] 26FW 패딩 기모 티어드스커트",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 59900,
+      "sale_price": 59900,
+      "benefit_price": 59900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/520/2092554520L.jpg?timestamp=20260923154537",
+      "product_url": "https://display.cjonstyle.com/p/item/2092554520",
+      "raw": {
+        "program": {
+          "pgmCd": "561215",
+          "pgmNm": "패션의류 1부",
+          "bdStrDtm": 1798586100000,
+          "bdEndDtm": 1798593900000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 59900,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2092554520",
+          "generalItemYn": "0",
+          "itemNm": "[최초가 79,900] 26FW 패딩 기모 티어드스커트",
+          "customerPrice": 59900,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 0,
+          "itemTypeCd": "00010304",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/520/2092554520L.jpg?timestamp=20260923154537"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261230_561215_12",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류 1부",
+      "broadcaster": null,
       "product_id": "2092457033",
       "product_name": "26FW 실크100 숄 머플러",
       "brand_name": null,
@@ -1782,60 +1806,6 @@
           "itemTypeCd": "01010602",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/033/2092457033L.jpg?timestamp=20261001211523"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261230_561215_12",
-      "start_time": "08:15",
-      "end_time": "10:25",
-      "program_name": "패션의류 1부",
-      "broadcaster": null,
-      "product_id": "2093425900",
-      "product_name": "[최초가69,900원]26FW 텐션 기모팬츠 2종(차콜+크림)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 39900,
-      "sale_price": 39900,
-      "benefit_price": 79900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/900/2093425900L.jpg?timestamp=20261008110031",
-      "product_url": "https://display.cjonstyle.com/p/item/2093425900",
-      "raw": {
-        "program": {
-          "pgmCd": "561215",
-          "pgmNm": "패션의류 1부",
-          "bdStrDtm": 1798586100000,
-          "bdEndDtm": 1798593900000,
-          "moreYn": "0"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 39900,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2093425900",
-          "generalItemYn": "0",
-          "itemNm": "[최초가69,900원]26FW 텐션 기모팬츠 2종(차콜+크림)",
-          "customerPrice": 39900,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 79900,
-          "itemTypeCd": "00010301",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/900/2093425900L.jpg?timestamp=20261008110031"
         }
       }
     },
@@ -1953,6 +1923,60 @@
       "end_time": "10:25",
       "program_name": "패션의류 1부",
       "broadcaster": null,
+      "product_id": "2093425900",
+      "product_name": "[최초가69,900원]26FW 텐션 기모팬츠 2종(차콜+크림)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 39900,
+      "sale_price": 39900,
+      "benefit_price": 79900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/900/2093425900L.jpg?timestamp=20261008110031",
+      "product_url": "https://display.cjonstyle.com/p/item/2093425900",
+      "raw": {
+        "program": {
+          "pgmCd": "561215",
+          "pgmNm": "패션의류 1부",
+          "bdStrDtm": 1798586100000,
+          "bdEndDtm": 1798593900000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 39900,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2093425900",
+          "generalItemYn": "0",
+          "itemNm": "[최초가69,900원]26FW 텐션 기모팬츠 2종(차콜+크림)",
+          "customerPrice": 39900,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 79900,
+          "itemTypeCd": "00010301",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/900/2093425900L.jpg?timestamp=20261008110031"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261230_561215_15",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류 1부",
+      "broadcaster": null,
       "product_id": "2068518267",
       "product_name": "[최초가59,900]라쿤 블렌디드 바라클라바",
       "brand_name": null,
@@ -2002,7 +2026,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261230_561215_15",
+      "broadcast_id": "CJ_20261230_561215_16",
       "start_time": "08:15",
       "end_time": "10:25",
       "program_name": "패션의류 1부",
@@ -2015,7 +2039,7 @@
       "is_consultation": false,
       "normal_price": 59000,
       "sale_price": 59000,
-      "benefit_price": 79000,
+      "benefit_price": 59000,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [],
@@ -2048,7 +2072,7 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": false,
-          "hpSalePrice": 79000,
+          "hpSalePrice": 59000,
           "itemTypeCd": "00010107",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/318/2095754318L.jpg?timestamp=20261023153719"
@@ -2514,14 +2538,14 @@
       "program_name": "패션의류 1부",
       "broadcaster": null,
       "product_id": "2095743276",
-      "product_name": "[1만원인하]26FW 기모 벨벳트랙 커브드 데님 2종",
+      "product_name": "[최초가 89,900원]26FW 기모 벨벳트랙 커브드 데님 2종",
       "brand_name": null,
       "category": null,
       "is_representative": false,
       "is_consultation": false,
       "normal_price": 79900,
       "sale_price": 79900,
-      "benefit_price": 89900,
+      "benefit_price": 79900,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
@@ -2555,7 +2579,7 @@
           "nanumDelivTpCd": null,
           "itemCd": "2095743276",
           "generalItemYn": "0",
-          "itemNm": "[1만원인하]26FW 기모 벨벳트랙 커브드 데님 2종",
+          "itemNm": "[최초가 89,900원]26FW 기모 벨벳트랙 커브드 데님 2종",
           "customerPrice": 79900,
           "chnCd": 30002002,
           "limitYn": "1",
@@ -2564,7 +2588,7 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": false,
-          "hpSalePrice": 89900,
+          "hpSalePrice": 79900,
           "itemTypeCd": "00010302",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/276/2095743276L.jpg?timestamp=20261013152232"
@@ -2965,6 +2989,70 @@
       "end_time": "10:25",
       "program_name": "패션의류 1부",
       "broadcaster": null,
+      "product_id": "2095675546",
+      "product_name": "[파격기획가]26FW FAUX밍크 페플럼 퍼자켓",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 69900,
+      "sale_price": 69900,
+      "benefit_price": 69900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/546/2095675546L.jpg?timestamp=20261124164211",
+      "product_url": "https://display.cjonstyle.com/p/item/2095675546",
+      "raw": {
+        "program": {
+          "pgmCd": "561215",
+          "pgmNm": "패션의류 1부",
+          "bdStrDtm": 1798586100000,
+          "bdEndDtm": 1798593900000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 69900,
+          "benefitList": [
+            {
+              "amount": 3,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2095675546",
+          "generalItemYn": "0",
+          "itemNm": "[파격기획가]26FW FAUX밍크 페플럼 퍼자켓",
+          "customerPrice": 69900,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 69900,
+          "itemTypeCd": "00010107",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/546/2095675546L.jpg?timestamp=20261124164211"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261230_561215_9",
+      "start_time": "08:15",
+      "end_time": "10:25",
+      "program_name": "패션의류 1부",
+      "broadcaster": null,
       "product_id": "2097219537",
       "product_name": "[최초가299,000원]26FW 양모카라 유럽산 램스킨 구스다운",
       "brand_name": null,
@@ -3020,60 +3108,6 @@
           "itemTypeCd": "00010103",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/537/2097219537L.jpg?timestamp=20261123192054"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261230_561215_9",
-      "start_time": "08:15",
-      "end_time": "10:25",
-      "program_name": "패션의류 1부",
-      "broadcaster": null,
-      "product_id": "2095726122",
-      "product_name": "[최초가69,900]26FW 브러쉬드 FAUX폭스퍼 베스트",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 39900,
-      "sale_price": 39900,
-      "benefit_price": 39900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/122/2095726122L.jpg?timestamp=20261016230814",
-      "product_url": "https://display.cjonstyle.com/p/item/2095726122",
-      "raw": {
-        "program": {
-          "pgmCd": "561215",
-          "pgmNm": "패션의류 1부",
-          "bdStrDtm": 1798586100000,
-          "bdEndDtm": 1798593900000,
-          "moreYn": "0"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 39900,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2095726122",
-          "generalItemYn": "0",
-          "itemNm": "[최초가69,900]26FW 브러쉬드 FAUX폭스퍼 베스트",
-          "customerPrice": 39900,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 39900,
-          "itemTypeCd": "00010113",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/122/2095726122L.jpg?timestamp=20261016230814"
         }
       }
     },
@@ -3245,23 +3279,22 @@
       "end_time": "11:35",
       "program_name": "Weekly Best 3부",
       "broadcaster": null,
-      "product_id": "2092080547",
-      "product_name": "26FW 카멜 실크 블렌디드 핸드메이드 케이프",
+      "product_id": "2061774158",
+      "product_name": "[최초가 119,000원] 25FW 울블렌드 맥시 드레이프팬츠",
       "brand_name": null,
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 134100,
-      "sale_price": 149000,
-      "benefit_price": 149000,
-      "discount_rate": 10,
+      "normal_price": 119000,
+      "sale_price": 119000,
+      "benefit_price": 119000,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/547/2092080547L.jpg?timestamp=20260904141337",
-      "product_url": "https://display.cjonstyle.com/p/item/2092080547",
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/158/2061774158L.jpg?timestamp=20250912153305",
+      "product_url": "https://display.cjonstyle.com/p/item/2061774158",
       "raw": {
         "program": {
           "pgmCd": "562493",
@@ -3271,21 +3304,14 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 10,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 149000,
+          "salePrice": 119000,
           "benefitList": [
             {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 10,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
-            {
-              "amount": 6,
+              "amount": 3,
               "dcCls": "1",
               "rate": null,
               "name": "무이자",
@@ -3293,10 +3319,10 @@
             }
           ],
           "nanumDelivTpCd": null,
-          "itemCd": "2092080547",
+          "itemCd": "2061774158",
           "generalItemYn": "0",
-          "itemNm": "26FW 카멜 실크 블렌디드 핸드메이드 케이프",
-          "customerPrice": 134100,
+          "itemNm": "[최초가 119,000원] 25FW 울블렌드 맥시 드레이프팬츠",
+          "customerPrice": 119000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -3304,10 +3330,10 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": false,
-          "hpSalePrice": 149000,
-          "itemTypeCd": "00010110",
+          "hpSalePrice": 119000,
+          "itemTypeCd": "00010301",
           "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/547/2092080547L.jpg?timestamp=20260904141337"
+          "itemImgUrl": "goods_images/20/158/2061774158L.jpg?timestamp=20250912153305"
         }
       }
     },
@@ -3376,71 +3402,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261230_562493_12",
-      "start_time": "10:25",
-      "end_time": "11:35",
-      "program_name": "Weekly Best 3부",
-      "broadcaster": null,
-      "product_id": "2061774158",
-      "product_name": "[최초가 119,000원] 25FW 울블렌드 맥시 드레이프팬츠",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 119000,
-      "sale_price": 119000,
-      "benefit_price": 59900,
-      "discount_rate": 50,
-      "free_shipping": false,
-      "benefit_tags": [
-        "무이자"
-      ],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/158/2061774158L.jpg?timestamp=20250912153305",
-      "product_url": "https://display.cjonstyle.com/p/item/2061774158",
-      "raw": {
-        "program": {
-          "pgmCd": "562493",
-          "pgmNm": "Weekly Best 3부",
-          "bdStrDtm": 1798593900000,
-          "bdEndDtm": 1798598100000,
-          "moreYn": "0"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 119000,
-          "benefitList": [
-            {
-              "amount": 3,
-              "dcCls": "1",
-              "rate": null,
-              "name": "무이자",
-              "type": "promotion"
-            }
-          ],
-          "nanumDelivTpCd": null,
-          "itemCd": "2061774158",
-          "generalItemYn": "0",
-          "itemNm": "[최초가 119,000원] 25FW 울블렌드 맥시 드레이프팬츠",
-          "customerPrice": 119000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 59900,
-          "itemTypeCd": "00010301",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/158/2061774158L.jpg?timestamp=20250912153305"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261230_562493_13",
+      "broadcast_id": "CJ_20261230_562493_11",
       "start_time": "10:25",
       "end_time": "11:35",
       "program_name": "Weekly Best 3부",
@@ -3587,12 +3549,13 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 119000,
+      "normal_price": 107100,
       "sale_price": 119000,
       "benefit_price": 119000,
-      "discount_rate": null,
+      "discount_rate": 10,
       "free_shipping": false,
       "benefit_tags": [
+        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/460/2090682460L.jpg?timestamp=20260904165146",
@@ -3606,12 +3569,19 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 0,
+          "discountRate": 10,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 119000,
           "benefitList": [
+            {
+              "amount": 0,
+              "dcCls": "2",
+              "rate": 10,
+              "name": "쿠폰",
+              "type": "coupon"
+            },
             {
               "amount": 3,
               "dcCls": "1",
@@ -3624,7 +3594,7 @@
           "itemCd": "2090682460",
           "generalItemYn": "0",
           "itemNm": "26FW 웨더프로텍션 패딩 스커트팬츠",
-          "customerPrice": 119000,
+          "customerPrice": 107100,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -3704,7 +3674,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261230_562493_5",
+      "broadcast_id": "CJ_20261230_562493_4",
       "start_time": "10:25",
       "end_time": "11:35",
       "program_name": "Weekly Best 3부",
@@ -3717,8 +3687,8 @@
       "is_consultation": false,
       "normal_price": 99000,
       "sale_price": 99000,
-      "benefit_price": 49900,
-      "discount_rate": 50,
+      "benefit_price": 99000,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/695/2061622695L.jpg?timestamp=20250901105332",
@@ -3750,7 +3720,7 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": false,
-          "hpSalePrice": 49900,
+          "hpSalePrice": 99000,
           "itemTypeCd": "00010301",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/695/2061622695L.jpg?timestamp=20250901105332"
@@ -3758,7 +3728,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261230_562493_6",
+      "broadcast_id": "CJ_20261230_562493_5",
       "start_time": "10:25",
       "end_time": "11:35",
       "program_name": "Weekly Best 3부",
@@ -3830,7 +3800,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261230_562493_7",
+      "broadcast_id": "CJ_20261230_562493_6",
       "start_time": "10:25",
       "end_time": "11:35",
       "program_name": "Weekly Best 3부",
@@ -3841,12 +3811,14 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 79900,
+      "normal_price": 67920,
       "sale_price": 79900,
       "benefit_price": 79900,
-      "discount_rate": null,
+      "discount_rate": 15,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "쿠폰"
+      ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/796/2089690796L.jpg?timestamp=20260831163028",
       "product_url": "https://display.cjonstyle.com/p/item/2089690796",
       "raw": {
@@ -3858,17 +3830,25 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 0,
+          "discountRate": 15,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 79900,
-          "benefitList": [],
+          "benefitList": [
+            {
+              "amount": 0,
+              "dcCls": "2",
+              "rate": 15,
+              "name": "쿠폰",
+              "type": "coupon"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2089690796",
           "generalItemYn": "0",
           "itemNm": "26FW 메리노울 블렌드 레이어드 셋업 2종",
-          "customerPrice": 79900,
+          "customerPrice": 67920,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -3884,7 +3864,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261230_562493_8",
+      "broadcast_id": "CJ_20261230_562493_7",
       "start_time": "10:25",
       "end_time": "11:35",
       "program_name": "Weekly Best 3부",
@@ -3938,7 +3918,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261230_562493_9",
+      "broadcast_id": "CJ_20261230_562493_8",
       "start_time": "10:25",
       "end_time": "11:35",
       "program_name": "Weekly Best 3부",
@@ -3949,13 +3929,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 127200,
+      "normal_price": 159000,
       "sale_price": 159000,
       "benefit_price": 159000,
-      "discount_rate": 20,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/106/2090032106L.jpg?timestamp=20260819100151",
@@ -3969,19 +3948,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 20,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 159000,
           "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 20,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 3,
               "dcCls": "1",
@@ -3994,7 +3966,7 @@
           "itemCd": "2090032106",
           "generalItemYn": "0",
           "itemNm": "26FW 타임리스 램스킨 셔링로퍼",
-          "customerPrice": 127200,
+          "customerPrice": 159000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -4006,6 +3978,78 @@
           "itemTypeCd": "01010202",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/106/2090032106L.jpg?timestamp=20260819100151"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261230_562493_9",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "Weekly Best 3부",
+      "broadcaster": null,
+      "product_id": "2092080547",
+      "product_name": "26FW 카멜 실크 블렌디드 핸드메이드 케이프",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 134100,
+      "sale_price": 149000,
+      "benefit_price": 149000,
+      "discount_rate": 10,
+      "free_shipping": false,
+      "benefit_tags": [
+        "쿠폰",
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/547/2092080547L.jpg?timestamp=20260904141337",
+      "product_url": "https://display.cjonstyle.com/p/item/2092080547",
+      "raw": {
+        "program": {
+          "pgmCd": "562493",
+          "pgmNm": "Weekly Best 3부",
+          "bdStrDtm": 1798593900000,
+          "bdEndDtm": 1798598100000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 10,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 149000,
+          "benefitList": [
+            {
+              "amount": 0,
+              "dcCls": "2",
+              "rate": 10,
+              "name": "쿠폰",
+              "type": "coupon"
+            },
+            {
+              "amount": 6,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2092080547",
+          "generalItemYn": "0",
+          "itemNm": "26FW 카멜 실크 블렌디드 핸드메이드 케이프",
+          "customerPrice": 134100,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 149000,
+          "itemTypeCd": "00010110",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/547/2092080547L.jpg?timestamp=20260904141337"
         }
       }
     },
@@ -4026,9 +4070,7 @@
       "benefit_price": 798000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "무이자"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/246/2088949246L.jpg?timestamp=20261223164342",
       "product_url": "https://display.cjonstyle.com/p/item/2088949246",
       "raw": {
@@ -4045,15 +4087,7 @@
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 798000,
-          "benefitList": [
-            {
-              "amount": 24,
-              "dcCls": "1",
-              "rate": null,
-              "name": "무이자",
-              "type": "promotion"
-            }
-          ],
+          "benefitList": [],
           "nanumDelivTpCd": null,
           "itemCd": "2088949246",
           "generalItemYn": "0",
@@ -4080,7 +4114,7 @@
       "program_name": "화장품 1부",
       "broadcaster": null,
       "product_id": "2069733310",
-      "product_name": "[150병 패키지] 모이스춰라이징 앰플 프랑스 공식수입원 정품+기프트백1개",
+      "product_name": "[150병 패키지] 모이스춰라이징 앰플 프랑스 공식수입원 정품",
       "brand_name": null,
       "category": null,
       "is_representative": false,
@@ -4090,10 +4124,8 @@
       "benefit_price": 385000,
       "discount_rate": 3,
       "free_shipping": false,
-      "benefit_tags": [
-        "무이자"
-      ],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/310/2069733310L.jpg?timestamp=20261221161009",
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/310/2069733310L.jpg?timestamp=20261230103823",
       "product_url": "https://display.cjonstyle.com/p/item/2069733310",
       "raw": {
         "program": {
@@ -4109,19 +4141,11 @@
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 398000,
-          "benefitList": [
-            {
-              "amount": 6,
-              "dcCls": "1",
-              "rate": null,
-              "name": "무이자",
-              "type": "promotion"
-            }
-          ],
+          "benefitList": [],
           "nanumDelivTpCd": null,
           "itemCd": "2069733310",
           "generalItemYn": "0",
-          "itemNm": "[150병 패키지] 모이스춰라이징 앰플 프랑스 공식수입원 정품+기프트백1개",
+          "itemNm": "[150병 패키지] 모이스춰라이징 앰플 프랑스 공식수입원 정품",
           "customerPrice": 398000,
           "chnCd": 30002002,
           "limitYn": "1",
@@ -4133,7 +4157,7 @@
           "hpSalePrice": 385000,
           "itemTypeCd": "08090103",
           "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/310/2069733310L.jpg?timestamp=20261221161009"
+          "itemImgUrl": "goods_images/20/310/2069733310L.jpg?timestamp=20261230103823"
         }
       }
     },
@@ -4154,9 +4178,7 @@
       "benefit_price": 218000,
       "discount_rate": 12,
       "free_shipping": false,
-      "benefit_tags": [
-        "무이자"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/565/2023842565L.jpg?timestamp=20261221160946",
       "product_url": "https://display.cjonstyle.com/p/item/2023842565",
       "raw": {
@@ -4173,15 +4195,7 @@
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 248000,
-          "benefitList": [
-            {
-              "amount": 3,
-              "dcCls": "1",
-              "rate": null,
-              "name": "무이자",
-              "type": "promotion"
-            }
-          ],
+          "benefitList": [],
           "nanumDelivTpCd": null,
           "itemCd": "2023842565",
           "generalItemYn": "0",
@@ -4670,7 +4684,7 @@
       "program_name": "패션의류 2부",
       "broadcaster": null,
       "product_id": "2074049979",
-      "product_name": "[BENETTON] 정품 웨더기어 패딩부츠",
+      "product_name": "최초가 109,000원 [공식정품] 웨더기어 패딩부츠",
       "brand_name": null,
       "category": null,
       "is_representative": true,
@@ -4711,7 +4725,7 @@
           "nanumDelivTpCd": null,
           "itemCd": "2074049979",
           "generalItemYn": "0",
-          "itemNm": "[BENETTON] 정품 웨더기어 패딩부츠",
+          "itemNm": "최초가 109,000원 [공식정품] 웨더기어 패딩부츠",
           "customerPrice": 59000,
           "chnCd": 30002002,
           "limitYn": "1",
@@ -4803,10 +4817,10 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 139000,
-      "sale_price": 139000,
+      "normal_price": 69900,
+      "sale_price": 69900,
       "benefit_price": 89900,
-      "discount_rate": 35,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
         "무이자"
@@ -4826,7 +4840,7 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 139000,
+          "salePrice": 69900,
           "benefitList": [
             {
               "amount": 3,
@@ -4840,7 +4854,7 @@
           "itemCd": "2076966642",
           "generalItemYn": "0",
           "itemNm": "[최초가 139,000원] 26SS 도도새 아플리케 플라워 골지 가디건",
-          "customerPrice": 139000,
+          "customerPrice": 69900,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -5559,7 +5573,7 @@
       "is_consultation": false,
       "normal_price": 199000,
       "sale_price": 199000,
-      "benefit_price": 99900,
+      "benefit_price": 99000,
       "discount_rate": 50,
       "free_shipping": false,
       "benefit_tags": [
@@ -5602,7 +5616,7 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": false,
-          "hpSalePrice": 99900,
+          "hpSalePrice": 99000,
           "itemTypeCd": "00010206",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/863/2076499863L.jpg?timestamp=20260212090505"
@@ -5739,10 +5753,10 @@
       "category": null,
       "is_representative": true,
       "is_consultation": false,
-      "normal_price": 369000,
+      "normal_price": 339000,
       "sale_price": 369000,
       "benefit_price": 369000,
-      "discount_rate": null,
+      "discount_rate": 8,
       "free_shipping": false,
       "benefit_tags": [
         "무이자"
@@ -5758,7 +5772,7 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 0,
+          "discountRate": 8,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
@@ -5776,7 +5790,7 @@
           "itemCd": "2102352141",
           "generalItemYn": "0",
           "itemNm": "면역LF300 6박스+3박스 총 36주분",
-          "customerPrice": 369000,
+          "customerPrice": 339000,
           "chnCd": 30002002,
           "limitYn": "0",
           "pgmOpenGrdCd": "01",
@@ -5934,7 +5948,7 @@
       "program_name": "정호영의 호호일품",
       "broadcaster": "정호영",
       "product_id": "2103096823",
-      "product_name": "(방송중 소스 1통더) 의 블랙타이거새우 300g x 5팩 + 소스 1병",
+      "product_name": "(방송중 소스 1통더) 정호영 셰프의 블랙타이거새우 300g x 5팩 + 소스 1병",
       "brand_name": null,
       "category": null,
       "is_representative": false,
@@ -5948,7 +5962,7 @@
         "쇼플",
         "무이자"
       ],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/823/2103096823L.jpg?timestamp=20261224094730",
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/823/2103096823L.jpg?timestamp=20261230180145",
       "product_url": "https://display.cjonstyle.com/p/item/2103096823",
       "raw": {
         "program": {
@@ -5983,7 +5997,7 @@
           "nanumDelivTpCd": null,
           "itemCd": "2103096823",
           "generalItemYn": "0",
-          "itemNm": "(방송중 소스 1통더) 의 블랙타이거새우 300g x 5팩 + 소스 1병",
+          "itemNm": "(방송중 소스 1통더) 정호영 셰프의 블랙타이거새우 300g x 5팩 + 소스 1병",
           "customerPrice": 68900,
           "chnCd": 30002002,
           "limitYn": "0",
@@ -5995,7 +6009,7 @@
           "hpSalePrice": 69900,
           "itemTypeCd": "06020103",
           "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/21/823/2103096823L.jpg?timestamp=20261224094730"
+          "itemImgUrl": "goods_images/21/823/2103096823L.jpg?timestamp=20261230180145"
         }
       }
     },
@@ -6016,9 +6030,7 @@
       "benefit_price": 798000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "무이자"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/246/2088949246L.jpg?timestamp=20261223164342",
       "product_url": "https://display.cjonstyle.com/p/item/2088949246",
       "raw": {
@@ -6035,15 +6047,7 @@
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 798000,
-          "benefitList": [
-            {
-              "amount": 24,
-              "dcCls": "1",
-              "rate": null,
-              "name": "무이자",
-              "type": "promotion"
-            }
-          ],
+          "benefitList": [],
           "nanumDelivTpCd": null,
           "itemCd": "2088949246",
           "generalItemYn": "0",
@@ -6070,7 +6074,7 @@
       "program_name": "화장품 2부",
       "broadcaster": null,
       "product_id": "2069733310",
-      "product_name": "[150병 패키지] 모이스춰라이징 앰플 프랑스 공식수입원 정품+기프트백1개",
+      "product_name": "[150병 패키지] 모이스춰라이징 앰플 프랑스 공식수입원 정품",
       "brand_name": null,
       "category": null,
       "is_representative": false,
@@ -6080,10 +6084,8 @@
       "benefit_price": 385000,
       "discount_rate": 3,
       "free_shipping": false,
-      "benefit_tags": [
-        "무이자"
-      ],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/310/2069733310L.jpg?timestamp=20261221161009",
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/310/2069733310L.jpg?timestamp=20261230103823",
       "product_url": "https://display.cjonstyle.com/p/item/2069733310",
       "raw": {
         "program": {
@@ -6099,19 +6101,11 @@
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 398000,
-          "benefitList": [
-            {
-              "amount": 6,
-              "dcCls": "1",
-              "rate": null,
-              "name": "무이자",
-              "type": "promotion"
-            }
-          ],
+          "benefitList": [],
           "nanumDelivTpCd": null,
           "itemCd": "2069733310",
           "generalItemYn": "0",
-          "itemNm": "[150병 패키지] 모이스춰라이징 앰플 프랑스 공식수입원 정품+기프트백1개",
+          "itemNm": "[150병 패키지] 모이스춰라이징 앰플 프랑스 공식수입원 정품",
           "customerPrice": 398000,
           "chnCd": 30002002,
           "limitYn": "1",
@@ -6123,7 +6117,7 @@
           "hpSalePrice": 385000,
           "itemTypeCd": "08090103",
           "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/310/2069733310L.jpg?timestamp=20261221161009"
+          "itemImgUrl": "goods_images/20/310/2069733310L.jpg?timestamp=20261230103823"
         }
       }
     },
@@ -6144,9 +6138,7 @@
       "benefit_price": 218000,
       "discount_rate": 12,
       "free_shipping": false,
-      "benefit_tags": [
-        "무이자"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/565/2023842565L.jpg?timestamp=20261221160946",
       "product_url": "https://display.cjonstyle.com/p/item/2023842565",
       "raw": {
@@ -6163,15 +6155,7 @@
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 248000,
-          "benefitList": [
-            {
-              "amount": 3,
-              "dcCls": "1",
-              "rate": null,
-              "name": "무이자",
-              "type": "promotion"
-            }
-          ],
+          "benefitList": [],
           "nanumDelivTpCd": null,
           "itemCd": "2023842565",
           "generalItemYn": "0",
@@ -6408,6 +6392,70 @@
       }
     },
     {
+      "broadcast_id": "CJ_20261230_562904_0",
+      "start_time": "20:45",
+      "end_time": "22:55",
+      "program_name": "최화정쇼",
+      "broadcaster": "최화정",
+      "product_id": "2102974471",
+      "product_name": "[최화정쇼PICK] 단백질쉐이크 대용량 2통(초코1+콘플1) + 쉐이크 8팩(오곡4+초코2+콘플2) + 전용보틀",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 89900,
+      "sale_price": 89900,
+      "benefit_price": 89900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/471/2102974471L.jpg?timestamp=20261230145007",
+      "product_url": "https://display.cjonstyle.com/p/item/2102974471",
+      "raw": {
+        "program": {
+          "pgmCd": "562904",
+          "pgmNm": "최화정쇼",
+          "bdStrDtm": 1798631100000,
+          "bdEndDtm": 1798638900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 89900,
+          "benefitList": [
+            {
+              "amount": 6,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2102974471",
+          "generalItemYn": "0",
+          "itemNm": "[최화정쇼PICK] 단백질쉐이크 대용량 2통(초코1+콘플1) + 쉐이크 8팩(오곡4+초코2+콘플2) + 전용보틀",
+          "customerPrice": 89900,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 89900,
+          "itemTypeCd": "06070701",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/21/471/2102974471L.jpg?timestamp=20261230145007"
+        }
+      }
+    },
+    {
       "broadcast_id": "CJ_20261230_562904_1",
       "start_time": "20:45",
       "end_time": "22:55",
@@ -6472,169 +6520,61 @@
       }
     },
     {
+      "broadcast_id": "CJ_20261230_562904_1",
+      "start_time": "20:45",
+      "end_time": "22:55",
+      "program_name": "최화정쇼",
+      "broadcaster": "최화정",
+      "product_id": "2103062662",
+      "product_name": "흑도라지청 2병",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 119000,
+      "sale_price": 119000,
+      "benefit_price": 119000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/662/2103062662L.jpg?timestamp=20261223133716",
+      "product_url": "https://display.cjonstyle.com/p/item/2103062662",
+      "raw": {
+        "program": {
+          "pgmCd": "562904",
+          "pgmNm": "최화정쇼",
+          "bdStrDtm": 1798631100000,
+          "bdEndDtm": 1798638900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 119000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2103062662",
+          "generalItemYn": "0",
+          "itemNm": "흑도라지청 2병",
+          "customerPrice": 119000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 119000,
+          "itemTypeCd": "06071101",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/21/662/2103062662L.jpg?timestamp=20261223133716"
+        }
+      }
+    },
+    {
       "broadcast_id": "CJ_20261230_562904_10",
-      "start_time": "20:45",
-      "end_time": "22:55",
-      "program_name": "최화정쇼",
-      "broadcaster": "최화정",
-      "product_id": "2072255780",
-      "product_name": "크런틴 크런치볼 단백질쉐이크 오곡놀라 1Box (5개)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 29500,
-      "sale_price": 29500,
-      "benefit_price": 35000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/780/2072255780L.jpg?timestamp=20260804111225",
-      "product_url": "https://display.cjonstyle.com/p/item/2072255780",
-      "raw": {
-        "program": {
-          "pgmCd": "562904",
-          "pgmNm": "최화정쇼",
-          "bdStrDtm": 1798631100000,
-          "bdEndDtm": 1798638900000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 29500,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2072255780",
-          "generalItemYn": "1",
-          "itemNm": "크런틴 크런치볼 단백질쉐이크 오곡놀라 1Box (5개)",
-          "customerPrice": 29500,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 35000,
-          "itemTypeCd": "06070701",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/780/2072255780L.jpg?timestamp=20260804111225"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261230_562904_11",
-      "start_time": "20:45",
-      "end_time": "22:55",
-      "program_name": "최화정쇼",
-      "broadcaster": "최화정",
-      "product_id": "2090700037",
-      "product_name": "크런틴 크런치볼 단백질쉐이크 블루베리요거팝 1Box (5개)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 29500,
-      "sale_price": 29500,
-      "benefit_price": 29500,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/037/2090700037L.jpg?timestamp=20260803224806",
-      "product_url": "https://display.cjonstyle.com/p/item/2090700037",
-      "raw": {
-        "program": {
-          "pgmCd": "562904",
-          "pgmNm": "최화정쇼",
-          "bdStrDtm": 1798631100000,
-          "bdEndDtm": 1798638900000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 29500,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2090700037",
-          "generalItemYn": "1",
-          "itemNm": "크런틴 크런치볼 단백질쉐이크 블루베리요거팝 1Box (5개)",
-          "customerPrice": 29500,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 29500,
-          "itemTypeCd": "06070701",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/20/037/2090700037L.jpg?timestamp=20260803224806"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261230_562904_12",
-      "start_time": "20:45",
-      "end_time": "22:55",
-      "program_name": "최화정쇼",
-      "broadcaster": "최화정",
-      "product_id": "2102978602",
-      "product_name": "크런치볼 단백질쉐이크 쿠키키밀크크 1Box (5개)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 29500,
-      "sale_price": 29500,
-      "benefit_price": 29500,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/602/2102978602L.jpg?timestamp=20261223140751",
-      "product_url": "https://display.cjonstyle.com/p/item/2102978602",
-      "raw": {
-        "program": {
-          "pgmCd": "562904",
-          "pgmNm": "최화정쇼",
-          "bdStrDtm": 1798631100000,
-          "bdEndDtm": 1798638900000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 29500,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2102978602",
-          "generalItemYn": "1",
-          "itemNm": "크런치볼 단백질쉐이크 쿠키키밀크크 1Box (5개)",
-          "customerPrice": 29500,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 29500,
-          "itemTypeCd": "06070701",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/21/602/2102978602L.jpg?timestamp=20261223140751"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261230_562904_13",
       "start_time": "20:45",
       "end_time": "22:55",
       "program_name": "최화정쇼",
@@ -6688,7 +6628,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261230_562904_14",
+      "broadcast_id": "CJ_20261230_562904_11",
       "start_time": "20:45",
       "end_time": "22:55",
       "program_name": "최화정쇼",
@@ -6742,7 +6682,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261230_562904_15",
+      "broadcast_id": "CJ_20261230_562904_12",
       "start_time": "20:45",
       "end_time": "22:55",
       "program_name": "최화정쇼",
@@ -6796,7 +6736,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261230_562904_16",
+      "broadcast_id": "CJ_20261230_562904_13",
       "start_time": "20:45",
       "end_time": "22:55",
       "program_name": "최화정쇼",
@@ -6850,7 +6790,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261230_562904_17",
+      "broadcast_id": "CJ_20261230_562904_14",
       "start_time": "20:45",
       "end_time": "22:55",
       "program_name": "최화정쇼",
@@ -6904,7 +6844,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261230_562904_18",
+      "broadcast_id": "CJ_20261230_562904_15",
       "start_time": "20:45",
       "end_time": "22:55",
       "program_name": "최화정쇼",
@@ -6958,7 +6898,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261230_562904_19",
+      "broadcast_id": "CJ_20261230_562904_16",
       "start_time": "20:45",
       "end_time": "22:55",
       "program_name": "최화정쇼",
@@ -7008,6 +6948,168 @@
           "itemTypeCd": "06050901",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/448/2090735448L.jpg?timestamp=20261222211826"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261230_562904_17",
+      "start_time": "20:45",
+      "end_time": "22:55",
+      "program_name": "최화정쇼",
+      "broadcaster": "최화정",
+      "product_id": "2102978102",
+      "product_name": "프사삭 5mm 통감자칩 핫치폴레 1Box(4개입)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 17600,
+      "sale_price": 17600,
+      "benefit_price": 17600,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/102/2102978102L.jpg?timestamp=20261222211703",
+      "product_url": "https://display.cjonstyle.com/p/item/2102978102",
+      "raw": {
+        "program": {
+          "pgmCd": "562904",
+          "pgmNm": "최화정쇼",
+          "bdStrDtm": 1798631100000,
+          "bdEndDtm": 1798638900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 17600,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2102978102",
+          "generalItemYn": "1",
+          "itemNm": "프사삭 5mm 통감자칩 핫치폴레 1Box(4개입)",
+          "customerPrice": 17600,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 17600,
+          "itemTypeCd": "06050901",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/21/102/2102978102L.jpg?timestamp=20261222211703"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261230_562904_18",
+      "start_time": "20:45",
+      "end_time": "22:55",
+      "program_name": "최화정쇼",
+      "broadcaster": "최화정",
+      "product_id": "2102978389",
+      "product_name": "프사삭 5mm 통감자칩 5종 세트 (20개입)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 88000,
+      "sale_price": 88000,
+      "benefit_price": 88000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/389/2102978389L.jpg?timestamp=20261223141420",
+      "product_url": "https://display.cjonstyle.com/p/item/2102978389",
+      "raw": {
+        "program": {
+          "pgmCd": "562904",
+          "pgmNm": "최화정쇼",
+          "bdStrDtm": 1798631100000,
+          "bdEndDtm": 1798638900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 88000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2102978389",
+          "generalItemYn": "1",
+          "itemNm": "프사삭 5mm 통감자칩 5종 세트 (20개입)",
+          "customerPrice": 88000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 88000,
+          "itemTypeCd": "06050901",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/21/389/2102978389L.jpg?timestamp=20261223141420"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261230_562904_19",
+      "start_time": "20:45",
+      "end_time": "22:55",
+      "program_name": "최화정쇼",
+      "broadcaster": "최화정",
+      "product_id": "2103062013",
+      "product_name": "흑도라지청 1병",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 69000,
+      "sale_price": 69000,
+      "benefit_price": 69000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/013/2103062013L.jpg?timestamp=20261223133426",
+      "product_url": "https://display.cjonstyle.com/p/item/2103062013",
+      "raw": {
+        "program": {
+          "pgmCd": "562904",
+          "pgmNm": "최화정쇼",
+          "bdStrDtm": 1798631100000,
+          "bdEndDtm": 1798638900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 69000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2103062013",
+          "generalItemYn": "1",
+          "itemNm": "흑도라지청 1병",
+          "customerPrice": 69000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 69000,
+          "itemTypeCd": "06071101",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/21/013/2103062013L.jpg?timestamp=20261223133426"
         }
       }
     },
@@ -7066,25 +7168,25 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261230_562904_20",
+      "broadcast_id": "CJ_20261230_562904_2",
       "start_time": "20:45",
       "end_time": "22:55",
       "program_name": "최화정쇼",
       "broadcaster": "최화정",
-      "product_id": "2102978102",
-      "product_name": "프사삭 5mm 통감자칩 핫치폴레 1Box(4개입)",
+      "product_id": "2102973551",
+      "product_name": "단백질쉐이크 버라이어티팩 6종 2set + NEW허니고구맛탕 1팩 (총 13팩)",
       "brand_name": null,
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 17600,
-      "sale_price": 17600,
-      "benefit_price": 17600,
+      "normal_price": 58900,
+      "sale_price": 58900,
+      "benefit_price": 58900,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/102/2102978102L.jpg?timestamp=20261222211703",
-      "product_url": "https://display.cjonstyle.com/p/item/2102978102",
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/551/2102973551L.jpg?timestamp=20261225023032",
+      "product_url": "https://display.cjonstyle.com/p/item/2102973551",
       "raw": {
         "program": {
           "pgmCd": "562904",
@@ -7098,13 +7200,13 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 17600,
+          "salePrice": 58900,
           "benefitList": [],
           "nanumDelivTpCd": null,
-          "itemCd": "2102978102",
+          "itemCd": "2102973551",
           "generalItemYn": "1",
-          "itemNm": "프사삭 5mm 통감자칩 핫치폴레 1Box(4개입)",
-          "customerPrice": 17600,
+          "itemNm": "단백질쉐이크 버라이어티팩 6종 2set + NEW허니고구맛탕 1팩 (총 13팩)",
+          "customerPrice": 58900,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -7112,10 +7214,64 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": false,
-          "hpSalePrice": 17600,
-          "itemTypeCd": "06050901",
+          "hpSalePrice": 58900,
+          "itemTypeCd": "06070701",
           "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/21/102/2102978102L.jpg?timestamp=20261222211703"
+          "itemImgUrl": "goods_images/21/551/2102973551L.jpg?timestamp=20261225023032"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261230_562904_20",
+      "start_time": "20:45",
+      "end_time": "22:55",
+      "program_name": "최화정쇼",
+      "broadcaster": "최화정",
+      "product_id": "2092477436",
+      "product_name": "최화정크림, 프랑스 유기농 오트크림 5통",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 179000,
+      "sale_price": 179000,
+      "benefit_price": 179000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/436/2092477436L.jpg?timestamp=20260831154641",
+      "product_url": "https://display.cjonstyle.com/p/item/2092477436",
+      "raw": {
+        "program": {
+          "pgmCd": "562904",
+          "pgmNm": "최화정쇼",
+          "bdStrDtm": 1798631100000,
+          "bdEndDtm": 1798638900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 179000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2092477436",
+          "generalItemYn": "1",
+          "itemNm": "최화정크림, 프랑스 유기농 오트크림 5통",
+          "customerPrice": 179000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 179000,
+          "itemTypeCd": "08090104",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/436/2092477436L.jpg?timestamp=20260831154641"
         }
       }
     },
@@ -7125,20 +7281,20 @@
       "end_time": "22:55",
       "program_name": "최화정쇼",
       "broadcaster": "최화정",
-      "product_id": "2102978389",
-      "product_name": "프사삭 5mm 통감자칩 5종 세트 (20개입)",
+      "product_id": "2098306614",
+      "product_name": "[결탄력관리/최화정세럼] 이모르뗄 엘릭서 세럼 30ml 1통",
       "brand_name": null,
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 88000,
-      "sale_price": 88000,
-      "benefit_price": 88000,
+      "normal_price": 98000,
+      "sale_price": 98000,
+      "benefit_price": 98000,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/389/2102978389L.jpg?timestamp=20261223141420",
-      "product_url": "https://display.cjonstyle.com/p/item/2102978389",
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/614/2098306614L.jpg?timestamp=20261116171518",
+      "product_url": "https://display.cjonstyle.com/p/item/2098306614",
       "raw": {
         "program": {
           "pgmCd": "562904",
@@ -7152,24 +7308,24 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 88000,
+          "salePrice": 98000,
           "benefitList": [],
           "nanumDelivTpCd": null,
-          "itemCd": "2102978389",
+          "itemCd": "2098306614",
           "generalItemYn": "1",
-          "itemNm": "프사삭 5mm 통감자칩 5종 세트 (20개입)",
-          "customerPrice": 88000,
+          "itemNm": "[결탄력관리/최화정세럼] 이모르뗄 엘릭서 세럼 30ml 1통",
+          "customerPrice": 98000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
           "vodYn": "0",
           "contact2ndYn": false,
           "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 88000,
-          "itemTypeCd": "06050901",
+          "onlyUnitYn": true,
+          "hpSalePrice": 98000,
+          "itemTypeCd": "08090101",
           "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/21/389/2102978389L.jpg?timestamp=20261223141420"
+          "itemImgUrl": "goods_images/20/614/2098306614L.jpg?timestamp=20261116171518"
         }
       }
     },
@@ -7228,25 +7384,79 @@
       }
     },
     {
+      "broadcast_id": "CJ_20261230_562904_22",
+      "start_time": "20:45",
+      "end_time": "22:55",
+      "program_name": "최화정쇼",
+      "broadcaster": "최화정",
+      "product_id": "2098307086",
+      "product_name": "[프랑스직수입/최화정세럼] 이모르뗄 엘릭서 세럼 6병",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 338000,
+      "sale_price": 338000,
+      "benefit_price": 338000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/086/2098307086L.jpg?timestamp=20261116173012",
+      "product_url": "https://display.cjonstyle.com/p/item/2098307086",
+      "raw": {
+        "program": {
+          "pgmCd": "562904",
+          "pgmNm": "최화정쇼",
+          "bdStrDtm": 1798631100000,
+          "bdEndDtm": 1798638900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 338000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2098307086",
+          "generalItemYn": "1",
+          "itemNm": "[프랑스직수입/최화정세럼] 이모르뗄 엘릭서 세럼 6병",
+          "customerPrice": 338000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 338000,
+          "itemTypeCd": "08090103",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/086/2098307086L.jpg?timestamp=20261116173012"
+        }
+      }
+    },
+    {
       "broadcast_id": "CJ_20261230_562904_23",
       "start_time": "20:45",
       "end_time": "22:55",
       "program_name": "최화정쇼",
       "broadcaster": "최화정",
-      "product_id": "2103062013",
-      "product_name": "흑도라지청 1병",
+      "product_id": "2093848368",
+      "product_name": "[에스테틱 자생탄력크림] 100% 프랑스 직수입 에스테틱 크림, 오트스킨리뉴잉크림 4+1통",
       "brand_name": null,
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 69000,
-      "sale_price": 69000,
-      "benefit_price": 69000,
+      "normal_price": 179000,
+      "sale_price": 179000,
+      "benefit_price": 179000,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/013/2103062013L.jpg?timestamp=20261223133426",
-      "product_url": "https://display.cjonstyle.com/p/item/2103062013",
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/368/2093848368L.jpg?timestamp=20261023230225",
+      "product_url": "https://display.cjonstyle.com/p/item/2093848368",
       "raw": {
         "program": {
           "pgmCd": "562904",
@@ -7260,13 +7470,13 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 69000,
+          "salePrice": 179000,
           "benefitList": [],
           "nanumDelivTpCd": null,
-          "itemCd": "2103062013",
+          "itemCd": "2093848368",
           "generalItemYn": "1",
-          "itemNm": "흑도라지청 1병",
-          "customerPrice": 69000,
+          "itemNm": "[에스테틱 자생탄력크림] 100% 프랑스 직수입 에스테틱 크림, 오트스킨리뉴잉크림 4+1통",
+          "customerPrice": 179000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -7274,187 +7484,285 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": true,
-          "hpSalePrice": 69000,
-          "itemTypeCd": "06071101",
+          "hpSalePrice": 179000,
+          "itemTypeCd": "08090104",
           "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/21/013/2103062013L.jpg?timestamp=20261223133426"
+          "itemImgUrl": "goods_images/20/368/2093848368L.jpg?timestamp=20261023230225"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261230_562904_24",
+      "start_time": "20:45",
+      "end_time": "22:55",
+      "program_name": "최화정쇼",
+      "broadcaster": "최화정",
+      "product_id": "2097387714",
+      "product_name": "[자생탄력] 오트 스킨 리뉴잉 크림 JAR 8통 + TUBE 2통",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 358000,
+      "sale_price": 358000,
+      "benefit_price": 358000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/714/2097387714L.jpg?timestamp=20261104192156",
+      "product_url": "https://display.cjonstyle.com/p/item/2097387714",
+      "raw": {
+        "program": {
+          "pgmCd": "562904",
+          "pgmNm": "최화정쇼",
+          "bdStrDtm": 1798631100000,
+          "bdEndDtm": 1798638900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 358000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2097387714",
+          "generalItemYn": "1",
+          "itemNm": "[자생탄력] 오트 스킨 리뉴잉 크림 JAR 8통 + TUBE 2통",
+          "customerPrice": 358000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 358000,
+          "itemTypeCd": "08090104",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/714/2097387714L.jpg?timestamp=20261104192156"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261230_562904_25",
+      "start_time": "20:45",
+      "end_time": "22:55",
+      "program_name": "최화정쇼",
+      "broadcaster": "최화정",
+      "product_id": "2091328514",
+      "product_name": "[최화정크림] 프랑스 속살크림, 오트 스킨 리뉴잉 크림 2통",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 125500,
+      "sale_price": 125500,
+      "benefit_price": 125500,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/514/2091328514L.jpg?timestamp=20260819135734",
+      "product_url": "https://display.cjonstyle.com/p/item/2091328514",
+      "raw": {
+        "program": {
+          "pgmCd": "562904",
+          "pgmNm": "최화정쇼",
+          "bdStrDtm": 1798631100000,
+          "bdEndDtm": 1798638900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 125500,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2091328514",
+          "generalItemYn": "1",
+          "itemNm": "[최화정크림] 프랑스 속살크림, 오트 스킨 리뉴잉 크림 2통",
+          "customerPrice": 125500,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 125500,
+          "itemTypeCd": "08090104",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/514/2091328514L.jpg?timestamp=20260819135734"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261230_562904_26",
+      "start_time": "20:45",
+      "end_time": "22:55",
+      "program_name": "최화정쇼",
+      "broadcaster": "최화정",
+      "product_id": "2091049106",
+      "product_name": "오트 스킨 리뉴잉 크림 50ml",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 72000,
+      "sale_price": 72000,
+      "benefit_price": 72000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/106/2091049106L.jpg?timestamp=20260814173759",
+      "product_url": "https://display.cjonstyle.com/p/item/2091049106",
+      "raw": {
+        "program": {
+          "pgmCd": "562904",
+          "pgmNm": "최화정쇼",
+          "bdStrDtm": 1798631100000,
+          "bdEndDtm": 1798638900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 72000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2091049106",
+          "generalItemYn": "1",
+          "itemNm": "오트 스킨 리뉴잉 크림 50ml",
+          "customerPrice": 72000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 72000,
+          "itemTypeCd": "08090104",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/106/2091049106L.jpg?timestamp=20260814173759"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261230_562904_27",
+      "start_time": "20:45",
+      "end_time": "22:55",
+      "program_name": "최화정쇼",
+      "broadcaster": "최화정",
+      "product_id": "2091151055",
+      "product_name": "[최화정크림] 프랑스 유기농, 오트 스킨 리뉴잉 크림",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 72000,
+      "sale_price": 72000,
+      "benefit_price": 72000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/055/2091151055L.jpg?timestamp=20260814171427",
+      "product_url": "https://display.cjonstyle.com/p/item/2091151055",
+      "raw": {
+        "program": {
+          "pgmCd": "562904",
+          "pgmNm": "최화정쇼",
+          "bdStrDtm": 1798631100000,
+          "bdEndDtm": 1798638900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 72000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2091151055",
+          "generalItemYn": "1",
+          "itemNm": "[최화정크림] 프랑스 유기농, 오트 스킨 리뉴잉 크림",
+          "customerPrice": 72000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 72000,
+          "itemTypeCd": "08090104",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/055/2091151055L.jpg?timestamp=20260814171427"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261230_562904_28",
+      "start_time": "20:45",
+      "end_time": "22:55",
+      "program_name": "최화정쇼",
+      "broadcaster": "최화정",
+      "product_id": "2093939939",
+      "product_name": "[프랑스 직수입 에스테틱 크림]오트 스킨 리뉴잉 크림 JAR 50ml 2통",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 125500,
+      "sale_price": 125500,
+      "benefit_price": 125500,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/939/2093939939L.jpg?timestamp=20260917165004",
+      "product_url": "https://display.cjonstyle.com/p/item/2093939939",
+      "raw": {
+        "program": {
+          "pgmCd": "562904",
+          "pgmNm": "최화정쇼",
+          "bdStrDtm": 1798631100000,
+          "bdEndDtm": 1798638900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 125500,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2093939939",
+          "generalItemYn": "1",
+          "itemNm": "[프랑스 직수입 에스테틱 크림]오트 스킨 리뉴잉 크림 JAR 50ml 2통",
+          "customerPrice": 125500,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 125500,
+          "itemTypeCd": "08090104",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/939/2093939939L.jpg?timestamp=20260917165004"
         }
       }
     },
     {
       "broadcast_id": "CJ_20261230_562904_3",
-      "start_time": "20:45",
-      "end_time": "22:55",
-      "program_name": "최화정쇼",
-      "broadcaster": "최화정",
-      "product_id": "2102974471",
-      "product_name": "[최화정쇼PICK] 단백질쉐이크 대용량 2통(초코1+콘플1) + 쉐이크 8팩(오곡4+초코2+콘플2) + 전용보틀",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 89900,
-      "sale_price": 89900,
-      "benefit_price": 89900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [
-        "무이자"
-      ],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/471/2102974471L.jpg?timestamp=20261225023056",
-      "product_url": "https://display.cjonstyle.com/p/item/2102974471",
-      "raw": {
-        "program": {
-          "pgmCd": "562904",
-          "pgmNm": "최화정쇼",
-          "bdStrDtm": 1798631100000,
-          "bdEndDtm": 1798638900000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 89900,
-          "benefitList": [
-            {
-              "amount": 6,
-              "dcCls": "1",
-              "rate": null,
-              "name": "무이자",
-              "type": "promotion"
-            }
-          ],
-          "nanumDelivTpCd": null,
-          "itemCd": "2102974471",
-          "generalItemYn": "0",
-          "itemNm": "[최화정쇼PICK] 단백질쉐이크 대용량 2통(초코1+콘플1) + 쉐이크 8팩(오곡4+초코2+콘플2) + 전용보틀",
-          "customerPrice": 89900,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 89900,
-          "itemTypeCd": "06070701",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/21/471/2102974471L.jpg?timestamp=20261225023056"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261230_562904_4",
-      "start_time": "20:45",
-      "end_time": "22:55",
-      "program_name": "최화정쇼",
-      "broadcaster": "최화정",
-      "product_id": "2103062662",
-      "product_name": "흑도라지청 2병",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 119000,
-      "sale_price": 119000,
-      "benefit_price": 119000,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/662/2103062662L.jpg?timestamp=20261223133716",
-      "product_url": "https://display.cjonstyle.com/p/item/2103062662",
-      "raw": {
-        "program": {
-          "pgmCd": "562904",
-          "pgmNm": "최화정쇼",
-          "bdStrDtm": 1798631100000,
-          "bdEndDtm": 1798638900000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 119000,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2103062662",
-          "generalItemYn": "0",
-          "itemNm": "흑도라지청 2병",
-          "customerPrice": 119000,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": true,
-          "hpSalePrice": 119000,
-          "itemTypeCd": "06071101",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/21/662/2103062662L.jpg?timestamp=20261223133716"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261230_562904_5",
-      "start_time": "20:45",
-      "end_time": "22:55",
-      "program_name": "최화정쇼",
-      "broadcaster": "최화정",
-      "product_id": "2102973551",
-      "product_name": "단백질쉐이크 버라이어티팩 6종 2set + NEW허니고구맛탕 1팩 (총 13팩)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 58900,
-      "sale_price": 58900,
-      "benefit_price": 58900,
-      "discount_rate": null,
-      "free_shipping": false,
-      "benefit_tags": [],
-      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/551/2102973551L.jpg?timestamp=20261225023032",
-      "product_url": "https://display.cjonstyle.com/p/item/2102973551",
-      "raw": {
-        "program": {
-          "pgmCd": "562904",
-          "pgmNm": "최화정쇼",
-          "bdStrDtm": 1798631100000,
-          "bdEndDtm": 1798638900000,
-          "moreYn": "1"
-        },
-        "item": {
-          "discountRate": 0,
-          "brandName": null,
-          "harmGrd": null,
-          "marketPrice": null,
-          "salePrice": 58900,
-          "benefitList": [],
-          "nanumDelivTpCd": null,
-          "itemCd": "2102973551",
-          "generalItemYn": "1",
-          "itemNm": "단백질쉐이크 버라이어티팩 6종 2set + NEW허니고구맛탕 1팩 (총 13팩)",
-          "customerPrice": 58900,
-          "chnCd": 30002002,
-          "limitYn": "1",
-          "pgmOpenGrdCd": "01",
-          "vodYn": "0",
-          "contact2ndYn": false,
-          "soldOutYn": "0",
-          "onlyUnitYn": false,
-          "hpSalePrice": 58900,
-          "itemTypeCd": "06070701",
-          "contact2ndTxtDispYn": "Y",
-          "itemImgUrl": "goods_images/21/551/2102973551L.jpg?timestamp=20261225023032"
-        }
-      }
-    },
-    {
-      "broadcast_id": "CJ_20261230_562904_6",
       "start_time": "20:45",
       "end_time": "22:55",
       "program_name": "최화정쇼",
@@ -7508,7 +7816,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261230_562904_7",
+      "broadcast_id": "CJ_20261230_562904_4",
       "start_time": "20:45",
       "end_time": "22:55",
       "program_name": "최화정쇼",
@@ -7562,7 +7870,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261230_562904_8",
+      "broadcast_id": "CJ_20261230_562904_5",
       "start_time": "20:45",
       "end_time": "22:55",
       "program_name": "최화정쇼",
@@ -7616,7 +7924,7 @@
       }
     },
     {
-      "broadcast_id": "CJ_20261230_562904_9",
+      "broadcast_id": "CJ_20261230_562904_6",
       "start_time": "20:45",
       "end_time": "22:55",
       "program_name": "최화정쇼",
@@ -7666,6 +7974,168 @@
           "itemTypeCd": "06070701",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/942/2072255942L.jpg?timestamp=20260804111238"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261230_562904_7",
+      "start_time": "20:45",
+      "end_time": "22:55",
+      "program_name": "최화정쇼",
+      "broadcaster": "최화정",
+      "product_id": "2072255780",
+      "product_name": "크런틴 크런치볼 단백질쉐이크 오곡놀라 1Box (5개)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 29500,
+      "sale_price": 29500,
+      "benefit_price": 35000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/780/2072255780L.jpg?timestamp=20260804111225",
+      "product_url": "https://display.cjonstyle.com/p/item/2072255780",
+      "raw": {
+        "program": {
+          "pgmCd": "562904",
+          "pgmNm": "최화정쇼",
+          "bdStrDtm": 1798631100000,
+          "bdEndDtm": 1798638900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 29500,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2072255780",
+          "generalItemYn": "1",
+          "itemNm": "크런틴 크런치볼 단백질쉐이크 오곡놀라 1Box (5개)",
+          "customerPrice": 29500,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 35000,
+          "itemTypeCd": "06070701",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/780/2072255780L.jpg?timestamp=20260804111225"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261230_562904_8",
+      "start_time": "20:45",
+      "end_time": "22:55",
+      "program_name": "최화정쇼",
+      "broadcaster": "최화정",
+      "product_id": "2090700037",
+      "product_name": "크런틴 크런치볼 단백질쉐이크 블루베리요거팝 1Box (5개)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 29500,
+      "sale_price": 29500,
+      "benefit_price": 29500,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/037/2090700037L.jpg?timestamp=20260803224806",
+      "product_url": "https://display.cjonstyle.com/p/item/2090700037",
+      "raw": {
+        "program": {
+          "pgmCd": "562904",
+          "pgmNm": "최화정쇼",
+          "bdStrDtm": 1798631100000,
+          "bdEndDtm": 1798638900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 29500,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2090700037",
+          "generalItemYn": "1",
+          "itemNm": "크런틴 크런치볼 단백질쉐이크 블루베리요거팝 1Box (5개)",
+          "customerPrice": 29500,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 29500,
+          "itemTypeCd": "06070701",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/20/037/2090700037L.jpg?timestamp=20260803224806"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261230_562904_9",
+      "start_time": "20:45",
+      "end_time": "22:55",
+      "program_name": "최화정쇼",
+      "broadcaster": "최화정",
+      "product_id": "2102978602",
+      "product_name": "크런치볼 단백질쉐이크 쿠키키밀크크 1Box (5개)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 29500,
+      "sale_price": 29500,
+      "benefit_price": 29500,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/602/2102978602L.jpg?timestamp=20261223140751",
+      "product_url": "https://display.cjonstyle.com/p/item/2102978602",
+      "raw": {
+        "program": {
+          "pgmCd": "562904",
+          "pgmNm": "최화정쇼",
+          "bdStrDtm": 1798631100000,
+          "bdEndDtm": 1798638900000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 29500,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2102978602",
+          "generalItemYn": "1",
+          "itemNm": "크런치볼 단백질쉐이크 쿠키키밀크크 1Box (5개)",
+          "customerPrice": 29500,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 29500,
+          "itemTypeCd": "06070701",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/21/602/2102978602L.jpg?timestamp=20261223140751"
         }
       }
     },
@@ -7747,7 +8217,7 @@
       "is_consultation": false,
       "normal_price": 89000,
       "sale_price": 89000,
-      "benefit_price": 109000,
+      "benefit_price": 89000,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
@@ -7790,7 +8260,7 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": false,
-          "hpSalePrice": 109000,
+          "hpSalePrice": 89000,
           "itemTypeCd": "00020205",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/278/2093203278L.jpg?timestamp=20261218184318"
@@ -9073,11 +9543,75 @@
       "end_time": "01:00",
       "program_name": "건강식품 5부",
       "broadcaster": null,
+      "product_id": "2100617121",
+      "product_name": "[방송에서만 50%세일]장용성 파비플로라 다이어트 24박스",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 298000,
+      "sale_price": 298000,
+      "benefit_price": 298000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/121/2100617121L.jpg?timestamp=20261204083436",
+      "product_url": "https://display.cjonstyle.com/p/item/2100617121",
+      "raw": {
+        "program": {
+          "pgmCd": "563165",
+          "pgmNm": "건강식품 5부",
+          "bdStrDtm": 1798642500000,
+          "bdEndDtm": 1798646400000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 298000,
+          "benefitList": [
+            {
+              "amount": 15,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2100617121",
+          "generalItemYn": "0",
+          "itemNm": "[방송에서만 50%세일]장용성 파비플로라 다이어트 24박스",
+          "customerPrice": 298000,
+          "chnCd": 30002002,
+          "limitYn": "0",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 298000,
+          "itemTypeCd": "06061612",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/21/121/2100617121L.jpg?timestamp=20261204083436"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261230_563165_1",
+      "start_time": "23:55",
+      "end_time": "01:00",
+      "program_name": "건강식품 5부",
+      "broadcaster": null,
       "product_id": "2048189608",
       "product_name": "장용성 파비플로라 PRO 1박스",
       "brand_name": null,
       "category": null,
-      "is_representative": true,
+      "is_representative": false,
       "is_consultation": false,
       "normal_price": 49000,
       "sale_price": 49000,
@@ -9123,7 +9657,7 @@
     }
   ],
   "adapter_version": "1.0.0",
-  "crawled_at": "2026-12-30T06:46:17.917+09:00",
-  "completeness": "partial",
-  "total_items": 156
+  "crawled_at": "2026-12-31T06:05:29.875+09:00",
+  "completeness": "final",
+  "total_items": 167
 }

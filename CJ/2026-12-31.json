@@ -3,8 +3,62 @@
   "channel_name": "CJ온스타일",
   "broadcast_date": "2026-12-31",
   "source_url": "https://display.cjonstyle.com/c/rest/tv/tvSchedule?bdDt=20261231&isMobile=false&broadType=live&isEmployee=false",
-  "total_broadcasts": 21,
+  "total_broadcasts": 23,
   "items": [
+    {
+      "broadcast_id": "CJ_20261231_562430_0",
+      "start_time": "01:00",
+      "end_time": "01:30",
+      "program_name": "1촌1명품/1사1명품",
+      "broadcaster": null,
+      "product_id": "2102248931",
+      "product_name": "파스타 밀키트.",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 34900,
+      "sale_price": 34900,
+      "benefit_price": 34900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/931/2102248931L.jpg?timestamp=20261216170650",
+      "product_url": "https://display.cjonstyle.com/p/item/2102248931",
+      "raw": {
+        "program": {
+          "pgmCd": "562430",
+          "pgmNm": "1촌1명품/1사1명품",
+          "bdStrDtm": 1798646400000,
+          "bdEndDtm": 1798648200000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 34900,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2102248931",
+          "generalItemYn": "0",
+          "itemNm": "파스타 밀키트.",
+          "customerPrice": 34900,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": false,
+          "hpSalePrice": 0,
+          "itemTypeCd": "06050106",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/21/931/2102248931L.jpg?timestamp=20261216170650"
+        }
+      }
+    },
     {
       "broadcast_id": "CJ_20261231_563595_0",
       "start_time": "01:30",
@@ -637,14 +691,12 @@
       "category": null,
       "is_representative": true,
       "is_consultation": false,
-      "normal_price": 259100,
+      "normal_price": 329000,
       "sale_price": 329000,
       "benefit_price": 329000,
-      "discount_rate": 21,
+      "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "쿠폰"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/682/2065129682L.jpg?timestamp=20261127171934",
       "product_url": "https://display.cjonstyle.com/p/item/2065129682",
       "raw": {
@@ -656,25 +708,17 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 21,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 329000,
-          "benefitList": [
-            {
-              "amount": 69900,
-              "dcCls": "1",
-              "rate": 0,
-              "name": "쿠폰",
-              "type": "coupon"
-            }
-          ],
+          "benefitList": [],
           "nanumDelivTpCd": null,
           "itemCd": "2065129682",
           "generalItemYn": "0",
           "itemNm": "[최초가329,000] 이태리직수입 하프문 시그니처 숄더백",
-          "customerPrice": 259100,
+          "customerPrice": 329000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -755,14 +799,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 69000,
+      "normal_price": 99000,
       "sale_price": 99000,
       "benefit_price": 99000,
-      "discount_rate": 30,
+      "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "쿠폰"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/232/2070460232L.jpg?timestamp=20260907143547",
       "product_url": "https://display.cjonstyle.com/p/item/2070460232",
       "raw": {
@@ -774,25 +816,17 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 30,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 99000,
-          "benefitList": [
-            {
-              "amount": 30000,
-              "dcCls": "1",
-              "rate": 0,
-              "name": "쿠폰",
-              "type": "coupon"
-            }
-          ],
+          "benefitList": [],
           "nanumDelivTpCd": null,
           "itemCd": "2070460232",
           "generalItemYn": "0",
           "itemNm": "[최초가99,000] 이태리 레더 스터드 벨트",
-          "customerPrice": 69000,
+          "customerPrice": 99000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -1053,13 +1087,12 @@
       "category": null,
       "is_representative": true,
       "is_consultation": false,
-      "normal_price": 151200,
+      "normal_price": 189000,
       "sale_price": 189000,
       "benefit_price": 189000,
-      "discount_rate": 20,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/936/2091086936L.jpg?timestamp=20260814161524",
@@ -1073,19 +1106,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 20,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 189000,
           "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 20,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 5,
               "dcCls": "1",
@@ -1098,7 +1124,7 @@
           "itemCd": "2091086936",
           "generalItemYn": "0",
           "itemNm": "26FW 캐시미어100 카시오페아 비딩 자수 가디건 1종",
-          "customerPrice": 151200,
+          "customerPrice": 189000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -1528,7 +1554,9 @@
       "benefit_price": 244000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "무이자"
+      ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/958/2102941958L.jpg?timestamp=20261222121212",
       "product_url": "https://display.cjonstyle.com/p/item/2102941958",
       "raw": {
@@ -1545,7 +1573,15 @@
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 244000,
-          "benefitList": [],
+          "benefitList": [
+            {
+              "amount": 6,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
           "nanumDelivTpCd": null,
           "itemCd": "2102941958",
           "generalItemYn": "0",
@@ -1641,12 +1677,13 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 699000,
+      "normal_price": 489300,
       "sale_price": 699000,
       "benefit_price": 598000,
-      "discount_rate": 14,
+      "discount_rate": 30,
       "free_shipping": false,
       "benefit_tags": [
+        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/277/2067436277L.jpg?timestamp=20250903101000",
@@ -1660,12 +1697,19 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 0,
+          "discountRate": 30,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 699000,
           "benefitList": [
+            {
+              "amount": 0,
+              "dcCls": "2",
+              "rate": 30,
+              "name": "쿠폰",
+              "type": "coupon"
+            },
             {
               "amount": 10,
               "dcCls": "1",
@@ -1678,7 +1722,7 @@
           "itemCd": "2067436277",
           "generalItemYn": "0",
           "itemNm": "[장면역유산균] 듀얼스틱 프로+프리 200억 10박스",
-          "customerPrice": 699000,
+          "customerPrice": 489300,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -1744,7 +1788,7 @@
           "itemNm": "스마일 링클패치 8박스+마사지 롤러+체험분 10패치",
           "customerPrice": 58900,
           "chnCd": 30002002,
-          "limitYn": "0",
+          "limitYn": "1",
           "pgmOpenGrdCd": "01",
           "vodYn": "0",
           "contact2ndYn": false,
@@ -2187,9 +2231,9 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 129000,
-      "sale_price": 129000,
-      "benefit_price": 129000,
+      "normal_price": 109000,
+      "sale_price": 109000,
+      "benefit_price": 109000,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
@@ -2210,7 +2254,7 @@
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
-          "salePrice": 129000,
+          "salePrice": 109000,
           "benefitList": [
             {
               "amount": 4,
@@ -2224,7 +2268,7 @@
           "itemCd": "2095816173",
           "generalItemYn": "0",
           "itemNm": "[최초가159,000]26FW 울캐시 블렌디드 패딩 코트",
-          "customerPrice": 129000,
+          "customerPrice": 109000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -2232,7 +2276,7 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": false,
-          "hpSalePrice": 129000,
+          "hpSalePrice": 109000,
           "itemTypeCd": "00010101",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/173/2095816173L.jpg?timestamp=20261104140822"
@@ -2379,13 +2423,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 74250,
+      "normal_price": 99000,
       "sale_price": 99000,
-      "benefit_price": 129000,
-      "discount_rate": 25,
+      "benefit_price": 99000,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/222/2093843222L.jpg?timestamp=20260921093627",
@@ -2399,19 +2442,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 25,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 99000,
           "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 25,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 3,
               "dcCls": "1",
@@ -2424,7 +2460,7 @@
           "itemCd": "2093843222",
           "generalItemYn": "0",
           "itemNm": "[최초가 99,000원] 26FW 모헤어 울 블렌디드 핸드컷팅 베스트",
-          "customerPrice": 74250,
+          "customerPrice": 99000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -2432,7 +2468,7 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": false,
-          "hpSalePrice": 129000,
+          "hpSalePrice": 99000,
           "itemTypeCd": "00010207",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/222/2093843222L.jpg?timestamp=20260921093627"
@@ -2451,13 +2487,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 197100,
+      "normal_price": 219000,
       "sale_price": 219000,
       "benefit_price": 219000,
-      "discount_rate": 10,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/521/2093848521L.jpg?timestamp=20261008204449",
@@ -2471,19 +2506,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 10,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 219000,
           "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 10,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 10,
               "dcCls": "1",
@@ -2496,7 +2524,7 @@
           "itemCd": "2093848521",
           "generalItemYn": "0",
           "itemNm": "[최초가 219,000원] 26FW 알파카 블렌디드 하프코트",
-          "customerPrice": 197100,
+          "customerPrice": 219000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -2523,13 +2551,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 118150,
+      "normal_price": 139000,
       "sale_price": 139000,
       "benefit_price": 139000,
-      "discount_rate": 15,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/484/2095063484L.jpg?timestamp=20261014145803",
@@ -2543,19 +2570,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 15,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 139000,
           "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 15,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 3,
               "dcCls": "1",
@@ -2568,7 +2588,7 @@
           "itemCd": "2095063484",
           "generalItemYn": "0",
           "itemNm": "[최초가 139,000원] X플러쉬미어 26FW 메리노 엑스트라 파인 울100 홀가먼트 니트 팬츠",
-          "customerPrice": 118150,
+          "customerPrice": 139000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -2595,13 +2615,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 107100,
+      "normal_price": 119000,
       "sale_price": 119000,
       "benefit_price": 119000,
-      "discount_rate": 10,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/379/2094258379L.jpg?timestamp=20261007183232",
@@ -2615,19 +2634,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 10,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 119000,
           "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 10,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 3,
               "dcCls": "1",
@@ -2640,7 +2652,7 @@
           "itemCd": "2094258379",
           "generalItemYn": "0",
           "itemNm": "[최초가 119,000원] 26FW 라쿤 블렌디드 하프슬리브 원피스",
-          "customerPrice": 107100,
+          "customerPrice": 119000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -2669,8 +2681,8 @@
       "is_consultation": false,
       "normal_price": 139000,
       "sale_price": 139000,
-      "benefit_price": 109000,
-      "discount_rate": 22,
+      "benefit_price": 139000,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
         "무이자"
@@ -2712,7 +2724,7 @@
           "contact2ndYn": false,
           "soldOutYn": "0",
           "onlyUnitYn": false,
-          "hpSalePrice": 109000,
+          "hpSalePrice": 139000,
           "itemTypeCd": "00010207",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/20/172/2091379172L.jpg?timestamp=20260909160103"
@@ -2731,13 +2743,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 132050,
+      "normal_price": 139000,
       "sale_price": 139000,
       "benefit_price": 139000,
-      "discount_rate": 5,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/846/2095446846L.jpg?timestamp=20261008153219",
@@ -2751,19 +2762,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 5,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 139000,
           "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 5,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 3,
               "dcCls": "1",
@@ -2776,7 +2780,7 @@
           "itemCd": "2095446846",
           "generalItemYn": "0",
           "itemNm": "26FW 야크 울 블렌디드 부클 머플러",
-          "customerPrice": 132050,
+          "customerPrice": 139000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -2867,13 +2871,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 143650,
+      "normal_price": 169000,
       "sale_price": 169000,
       "benefit_price": 169000,
-      "discount_rate": 15,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/365/2093849365L.jpg?timestamp=20260929150014",
@@ -2887,19 +2890,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 15,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 169000,
           "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 15,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 5,
               "dcCls": "1",
@@ -2912,7 +2908,7 @@
           "itemCd": "2093849365",
           "generalItemYn": "0",
           "itemNm": "X오복하우스 26FW 캐시미어울100 드레이프 와이드팬츠 1종",
-          "customerPrice": 143650,
+          "customerPrice": 169000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -3111,13 +3107,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 126650,
+      "normal_price": 149000,
       "sale_price": 149000,
       "benefit_price": 149000,
-      "discount_rate": 15,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/020/2095334020L.jpg?timestamp=20261016170519",
@@ -3131,19 +3126,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 15,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 149000,
           "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 15,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 5,
               "dcCls": "1",
@@ -3156,7 +3144,7 @@
           "itemCd": "2095334020",
           "generalItemYn": "0",
           "itemNm": "26FW 캐시미어 100 버튼업 하이넥 풀오버 1종",
-          "customerPrice": 126650,
+          "customerPrice": 149000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -3247,13 +3235,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 104300,
+      "normal_price": 149000,
       "sale_price": 149000,
       "benefit_price": 149000,
-      "discount_rate": 30,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/734/2091238734L.jpg?timestamp=20260824115425",
@@ -3267,19 +3254,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 30,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 149000,
           "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 30,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 3,
               "dcCls": "1",
@@ -3292,7 +3272,7 @@
           "itemCd": "2091238734",
           "generalItemYn": "0",
           "itemNm": "캐시미어울 스트라이프 와이드팬츠 1종",
-          "customerPrice": 104300,
+          "customerPrice": 149000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -3319,13 +3299,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 92650,
+      "normal_price": 109000,
       "sale_price": 109000,
       "benefit_price": 109000,
-      "discount_rate": 15,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/112/2095334112L.jpg?timestamp=20261016173332",
@@ -3339,19 +3318,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 15,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 109000,
           "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 15,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 3,
               "dcCls": "1",
@@ -3364,7 +3336,7 @@
           "itemCd": "2095334112",
           "generalItemYn": "0",
           "itemNm": "26FW 캐시미어 100 레이스 위빙 머플러 1종",
-          "customerPrice": 92650,
+          "customerPrice": 109000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -3652,6 +3624,70 @@
       }
     },
     {
+      "broadcast_id": "CJ_20261231_561191_0",
+      "start_time": "10:25",
+      "end_time": "11:35",
+      "program_name": "건강식품 2부",
+      "broadcaster": null,
+      "product_id": "2103686388",
+      "product_name": "[방송에서만] 이시형 박사의 인생 마그네슘 영양제 9+6박스+올리브캡슐 3박스",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 388000,
+      "sale_price": 388000,
+      "benefit_price": 388000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/388/2103686388L.jpg?timestamp=20261229132106",
+      "product_url": "https://display.cjonstyle.com/p/item/2103686388",
+      "raw": {
+        "program": {
+          "pgmCd": "561191",
+          "pgmNm": "건강식품 2부",
+          "bdStrDtm": 1798680300000,
+          "bdEndDtm": 1798684500000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 388000,
+          "benefitList": [
+            {
+              "amount": 15,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2103686388",
+          "generalItemYn": "0",
+          "itemNm": "[방송에서만] 이시형 박사의 인생 마그네슘 영양제 9+6박스+올리브캡슐 3박스",
+          "customerPrice": 388000,
+          "chnCd": 30002002,
+          "limitYn": "0",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 388000,
+          "itemTypeCd": "06060201",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/21/388/2103686388L.jpg?timestamp=20261229132106"
+        }
+      }
+    },
+    {
       "broadcast_id": "CJ_20261231_561192_0",
       "start_time": "11:35",
       "end_time": "12:35",
@@ -3889,12 +3925,13 @@
       "category": null,
       "is_representative": true,
       "is_consultation": false,
-      "normal_price": 99900,
+      "normal_price": 74930,
       "sale_price": 99900,
       "benefit_price": 99900,
-      "discount_rate": null,
+      "discount_rate": 25,
       "free_shipping": false,
       "benefit_tags": [
+        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/484/2082784484L.jpg?timestamp=20260820110036",
@@ -3908,12 +3945,19 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 0,
+          "discountRate": 25,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 99900,
           "benefitList": [
+            {
+              "amount": 0,
+              "dcCls": "2",
+              "rate": 25,
+              "name": "쿠폰",
+              "type": "coupon"
+            },
             {
               "amount": 3,
               "dcCls": "1",
@@ -3926,7 +3970,7 @@
           "itemCd": "2082784484",
           "generalItemYn": "0",
           "itemNm": "모달 심리스 브라팬티 4세트",
-          "customerPrice": 99900,
+          "customerPrice": 74930,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -7569,11 +7613,75 @@
       "end_time": "16:30",
       "program_name": "건강식품 5부",
       "broadcaster": null,
+      "product_id": "2100617121",
+      "product_name": "[방송에서만 50%세일]장용성 파비플로라 다이어트 24박스",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 298000,
+      "sale_price": 298000,
+      "benefit_price": 298000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "무이자"
+      ],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/121/2100617121L.jpg?timestamp=20261204083436",
+      "product_url": "https://display.cjonstyle.com/p/item/2100617121",
+      "raw": {
+        "program": {
+          "pgmCd": "563165",
+          "pgmNm": "건강식품 5부",
+          "bdStrDtm": 1798698600000,
+          "bdEndDtm": 1798702200000,
+          "moreYn": "0"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 298000,
+          "benefitList": [
+            {
+              "amount": 15,
+              "dcCls": "1",
+              "rate": null,
+              "name": "무이자",
+              "type": "promotion"
+            }
+          ],
+          "nanumDelivTpCd": null,
+          "itemCd": "2100617121",
+          "generalItemYn": "0",
+          "itemNm": "[방송에서만 50%세일]장용성 파비플로라 다이어트 24박스",
+          "customerPrice": 298000,
+          "chnCd": 30002002,
+          "limitYn": "0",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 298000,
+          "itemTypeCd": "06061612",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/21/121/2100617121L.jpg?timestamp=20261204083436"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261231_563165_1",
+      "start_time": "15:30",
+      "end_time": "16:30",
+      "program_name": "건강식품 5부",
+      "broadcaster": null,
       "product_id": "2048189608",
       "product_name": "장용성 파비플로라 PRO 1박스",
       "brand_name": null,
       "category": null,
-      "is_representative": true,
+      "is_representative": false,
       "is_consultation": false,
       "normal_price": 49000,
       "sale_price": 49000,
@@ -7773,7 +7881,7 @@
           "pgmNm": "주방가전 1부",
           "bdStrDtm": 1798705800000,
           "bdEndDtm": 1798709400000,
-          "moreYn": "0"
+          "moreYn": "1"
         },
         "item": {
           "discountRate": 5,
@@ -7806,6 +7914,60 @@
           "itemTypeCd": "03040510",
           "contact2ndTxtDispYn": "Y",
           "itemImgUrl": "goods_images/21/003/2102037003L.jpg?timestamp=20261228151014"
+        }
+      }
+    },
+    {
+      "broadcast_id": "CJ_20261231_561144_1",
+      "start_time": "17:30",
+      "end_time": "18:30",
+      "program_name": "주방가전 1부",
+      "broadcaster": null,
+      "product_id": "2103044017",
+      "product_name": "에어돔 에어프라이어 2.2L 유리바스켓 2개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 60000,
+      "sale_price": 60000,
+      "benefit_price": 60000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/21/017/2103044017L.jpg?timestamp=20261223091336",
+      "product_url": "https://display.cjonstyle.com/p/item/2103044017",
+      "raw": {
+        "program": {
+          "pgmCd": "561144",
+          "pgmNm": "주방가전 1부",
+          "bdStrDtm": 1798705800000,
+          "bdEndDtm": 1798709400000,
+          "moreYn": "1"
+        },
+        "item": {
+          "discountRate": 0,
+          "brandName": null,
+          "harmGrd": null,
+          "marketPrice": null,
+          "salePrice": 60000,
+          "benefitList": [],
+          "nanumDelivTpCd": null,
+          "itemCd": "2103044017",
+          "generalItemYn": "1",
+          "itemNm": "에어돔 에어프라이어 2.2L 유리바스켓 2개",
+          "customerPrice": 60000,
+          "chnCd": 30002002,
+          "limitYn": "1",
+          "pgmOpenGrdCd": "01",
+          "vodYn": "0",
+          "contact2ndYn": false,
+          "soldOutYn": "0",
+          "onlyUnitYn": true,
+          "hpSalePrice": 60000,
+          "itemTypeCd": "03040510",
+          "contact2ndTxtDispYn": "Y",
+          "itemImgUrl": "goods_images/21/017/2103044017L.jpg?timestamp=20261223091336"
         }
       }
     },
@@ -8141,13 +8303,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 1225500,
+      "normal_price": 1290000,
       "sale_price": 1290000,
       "benefit_price": 1290000,
-      "discount_rate": 5,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/984/2098770984L.jpg?timestamp=20261214094356",
@@ -8161,19 +8322,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 5,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 1290000,
           "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 5,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 12,
               "dcCls": "1",
@@ -8186,7 +8340,7 @@
           "itemCd": "2098770984",
           "generalItemYn": "0",
           "itemNm": "26FW 시어링 무스탕 카라 자켓",
-          "customerPrice": 1225500,
+          "customerPrice": 1290000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -8213,13 +8367,12 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 1510500,
+      "normal_price": 1590000,
       "sale_price": 1590000,
       "benefit_price": 1590000,
-      "discount_rate": 5,
+      "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
-        "쿠폰",
         "무이자"
       ],
       "thumbnail_url": "https://thumb.cjonstyle.net/goods_images/20/243/2098770243L.jpg?timestamp=20261125155623",
@@ -8233,19 +8386,12 @@
           "moreYn": "0"
         },
         "item": {
-          "discountRate": 5,
+          "discountRate": 0,
           "brandName": null,
           "harmGrd": null,
           "marketPrice": null,
           "salePrice": 1590000,
           "benefitList": [
-            {
-              "amount": 0,
-              "dcCls": "2",
-              "rate": 5,
-              "name": "쿠폰",
-              "type": "coupon"
-            },
             {
               "amount": 12,
               "dcCls": "1",
@@ -8258,7 +8404,7 @@
           "itemCd": "2098770243",
           "generalItemYn": "0",
           "itemNm": "26FW 시그니처 더블 하프 무스탕",
-          "customerPrice": 1510500,
+          "customerPrice": 1590000,
           "chnCd": 30002002,
           "limitYn": "1",
           "pgmOpenGrdCd": "01",
@@ -8721,7 +8867,7 @@
     }
   ],
   "adapter_version": "1.0.0",
-  "crawled_at": "2026-12-30T06:46:41.203+09:00",
-  "completeness": "preview",
-  "total_items": 147
+  "crawled_at": "2026-12-31T06:06:06.283+09:00",
+  "completeness": "partial",
+  "total_items": 151
 }
