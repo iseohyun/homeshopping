@@ -11,11 +11,120 @@
       "end_time": "02:00",
       "program_name": "N_히트상품앵콜방송 1부",
       "broadcaster": null,
+      "product_id": "36389255",
+      "product_name": "리타방앗간 우리쌀 가래떡 3종 세트 80개",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 38900,
+      "sale_price": 38900,
+      "benefit_price": 38900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "구매 후 3천원 적립",
+        "무료배송"
+      ],
+      "thumbnail_url": "https://product-image.prod-nsmall.com/itemimg/5/255/36389255_Q.jpg",
+      "product_url": "https://m.nsmall.com/product/36389255",
+      "raw": {
+        "endDtm": "20270101020000",
+        "goodsCd": 36389255,
+        "liveCd": "C",
+        "pgmCd": "1139925",
+        "startDtm": "20270101012000",
+        "pgmNm": "N_히트상품앵콜방송 1부",
+        "brdctOrd": "1",
+        "goods": {
+          "sysDate": "2027-01-01 06:14:33",
+          "accptPathCd": "500",
+          "busChnId": "TV",
+          "deviceChnId": "INT",
+          "goodsCd": 36389255,
+          "vndrCd": 1004694,
+          "saleYn": "Y",
+          "styleMngYn": "N",
+          "brandCd": 853702,
+          "dlvrWayCd1": "10",
+          "dlvrWayCd2": "10",
+          "ctrPositCd": "H01",
+          "outgoLocId": 5,
+          "saleWayCd": "20",
+          "orderPrgrsTypeCd": "100",
+          "instGoodsYn": "N",
+          "adltGoodsYn": "N",
+          "brdctLimitGoodsYn": "N",
+          "brdctStartPreOrderPossMi": 0,
+          "brdctEndPostOrderPossMi": 0,
+          "brdctDateLimitYn": "N",
+          "dispTypeCd": "10",
+          "apprStatCd": "20",
+          "itnEpsuYn": "Y",
+          "cnnlCd": "TV",
+          "saleStat": "ON",
+          "stockQty": 267,
+          "productNm": "리타방앗간 우리쌀 가래떡 3종 세트 80개",
+          "headCopy": "구매 후 3천원 적립",
+          "brdctContractYn": "Y",
+          "salePrice": 38900,
+          "dcPrice": 38900,
+          "dcRate": 0,
+          "applyPrice": 38900,
+          "cstTypeCd": "10",
+          "costBase": 26063,
+          "minSalePrice": -1,
+          "optionMinPrice": 0,
+          "acamtVal": 0,
+          "iefrInstmMnmnt": 0,
+          "lspDcApplyYn": "N",
+          "lspVal": 0,
+          "goodsType": "product",
+          "headCopyInfo": {
+            "goodsCd": 36389255,
+            "hdcpNm": "구매 후 3천원 적립"
+          },
+          "brdctInfo": {
+            "pgmCd": 1139925,
+            "brdctDate": "20261231",
+            "formStartDttm": "2027-01-01 01:20:00",
+            "formEndDttm": "2027-01-01 02:00:00",
+            "liveCd": "C"
+          },
+          "labelInfo": {
+            "labelList": [
+              {
+                "classNm": "tv",
+                "labelCd": "TV",
+                "text": "TV쇼핑"
+              },
+              {
+                "classNm": "free",
+                "labelCd": "FREE",
+                "text": "무료배송"
+              }
+            ]
+          },
+          "chkSaleYn": "Y",
+          "pgmCd": "1139925",
+          "brdctDate": "20261231",
+          "formStartDttm": "2027-01-01 01:20:00",
+          "formEndDttm": "2027-01-01 02:00:00",
+          "liveCd": "C"
+        }
+      }
+    },
+    {
+      "broadcast_id": "NS_20261231_1139925_R1",
+      "start_time": "01:20",
+      "end_time": "02:00",
+      "program_name": "N_히트상품앵콜방송 1부",
+      "broadcaster": null,
       "product_id": "36126210",
       "product_name": "한만두 199세트/총 10봉",
       "brand_name": null,
       "category": null,
-      "is_representative": true,
+      "is_representative": false,
       "is_consultation": false,
       "normal_price": 19900,
       "sale_price": 19900,
@@ -26,18 +135,18 @@
         "구매 후 3천원 적립",
         "무료배송"
       ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/itemimg/0/210/36126210_Q.jpg",
+      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36126210_F.jpg",
       "product_url": "https://m.nsmall.com/product/36126210",
       "raw": {
-        "endDtm": "20270101020000",
         "goodsCd": 36126210,
-        "liveCd": "B",
+        "imageUrl": "http://product-image.prod-nsmall.com/new/36126210_F.jpg",
+        "orderYn": "Y",
         "pgmCd": "1139925",
-        "startDtm": "20270101012000",
-        "pgmNm": "N_히트상품앵콜방송 1부",
-        "brdctOrd": "1",
+        "relGbn": "subProd",
+        "broadProdYn": "Y",
+        "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -63,7 +172,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 4999,
+          "stockQty": 4394,
           "productNm": "한만두 199세트/총 10봉",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -89,7 +198,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2027-01-01 01:20:00",
             "formEndDttm": "2027-01-01 02:00:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -110,7 +219,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2027-01-01 01:20:00",
           "formEndDttm": "2027-01-01 02:00:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -145,7 +254,7 @@
         "pgmNm": "N_히트상품앵콜방송 2부",
         "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -171,7 +280,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 490,
+          "stockQty": 484,
           "productNm": "26FW 샤론느 올데이 네모 안심팬티 4종",
           "brdctContractYn": "Y",
           "salePrice": 69900,
@@ -251,7 +360,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -277,7 +386,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 494,
+          "stockQty": 489,
           "productNm": "26FW 샤론느 올데이 안심팬티 4종",
           "brdctContractYn": "Y",
           "salePrice": 69900,
@@ -357,7 +466,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -463,7 +572,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -570,7 +679,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -596,7 +705,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 854,
+          "stockQty": 856,
           "productNm": "(26년 햇) 열매나무 못난이 햇 부사사과 3kg+3kg+3kg (총 9kg)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -679,7 +788,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -788,7 +897,7 @@
         "pgmNm": "N_히트상품앵콜방송 3부",
         "brdctOrd": "1",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -897,7 +1006,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -1006,7 +1115,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -1115,7 +1224,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -1224,7 +1333,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -1333,7 +1442,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -1442,7 +1551,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -1551,7 +1660,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -1577,7 +1686,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 277,
+          "stockQty": 274,
           "productNm": "대성농협 국내산 햇 생 알땅콩 500gX4봉",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -1660,7 +1769,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -1769,7 +1878,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -1795,7 +1904,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 889,
+          "stockQty": 894,
           "productNm": "(방송에서만 1팩 더!)토니오의 한우 투쁠 스테이크 150gX8팩",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -1878,7 +1987,7 @@
         "pgmNm": "N_히트상품앵콜방송",
         "brdctOrd": "1",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -1904,7 +2013,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 5686,
+          "stockQty": 5688,
           "productNm": "키리아 아바 KF94 새부리형 컬러 마스크 100장/대형",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -1987,7 +2096,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -2013,7 +2122,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 5851,
+          "stockQty": 5853,
           "productNm": "키리아 아바 KF94 새부리형 컬러 마스크 100장/중형",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -2096,7 +2205,7 @@
         "pgmNm": "N_히트상품앵콜방송 4부",
         "brdctOrd": "1",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -2122,7 +2231,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 681,
+          "stockQty": 682,
           "productNm": "난각번호 1번 무항생제 유정란 대란 40구",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -2204,7 +2313,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -2230,7 +2339,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 2203,
+          "stockQty": 2257,
           "productNm": "(방송에서만 3팩 더)빅마마 이혜정의 아주 맛있는 도가니탕 800gX13팩",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -2292,8 +2401,8 @@
       "end_time": "06:20",
       "program_name": "잡곡",
       "broadcaster": null,
-      "product_id": "36384038",
-      "product_name": "충북 제천 찰수수 400gX7팩",
+      "product_id": "36383997",
+      "product_name": "강원도 횡성 햇 팥 1.5kg(500gX3팩)",
       "brand_name": null,
       "category": null,
       "is_representative": true,
@@ -2307,128 +2416,18 @@
         "구매 후 3천원 적립",
         "무료배송"
       ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/itemimg/8/038/36384038_Q.jpg",
-      "product_url": "https://m.nsmall.com/product/36384038",
+      "thumbnail_url": "https://product-image.prod-nsmall.com/itemimg/7/997/36383997_Q.jpg",
+      "product_url": "https://m.nsmall.com/product/36383997",
       "raw": {
         "endDtm": "20261231062000",
-        "goodsCd": 36384038,
-        "liveCd": "A",
+        "goodsCd": 36383997,
+        "liveCd": "C",
         "pgmCd": "1140327",
         "startDtm": "20261231052000",
         "pgmNm": "잡곡",
-        "brdctOrd": "1",
-        "emrBrdctOrd": "1",
+        "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
-          "accptPathCd": "500",
-          "busChnId": "TV",
-          "deviceChnId": "INT",
-          "goodsCd": 36384038,
-          "vndrCd": 1006002,
-          "saleYn": "Y",
-          "styleMngYn": "N",
-          "brandCd": 897125,
-          "dlvrWayCd1": "10",
-          "dlvrWayCd2": "10",
-          "ctrPositCd": "H01",
-          "outgoLocId": 7,
-          "saleWayCd": "20",
-          "orderPrgrsTypeCd": "100",
-          "instGoodsYn": "N",
-          "adltGoodsYn": "N",
-          "brdctLimitGoodsYn": "Y",
-          "brdctStartPreOrderPossMi": 30,
-          "brdctEndPostOrderPossMi": 30,
-          "brdctDateLimitYn": "N",
-          "dispTypeCd": "10",
-          "apprStatCd": "20",
-          "itnEpsuYn": "Y",
-          "cnnlCd": "TV",
-          "saleStat": "ON",
-          "stockQty": 448,
-          "productNm": "충북 제천 찰수수 400gX7팩",
-          "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "Y",
-          "salePrice": 29900,
-          "dcPrice": 29900,
-          "dcRate": 0,
-          "applyPrice": 29900,
-          "cstTypeCd": "10",
-          "costBase": 19435,
-          "minSalePrice": -1,
-          "optionMinPrice": 0,
-          "acamtVal": 0,
-          "iefrInstmMnmnt": 0,
-          "lspDcApplyYn": "N",
-          "lspVal": 0,
-          "goodsType": "product",
-          "headCopyInfo": {
-            "goodsCd": 36384038,
-            "hdcpNm": "구매 후 3천원 적립"
-          },
-          "brdctInfo": {
-            "pgmCd": 1140327,
-            "brdctDate": "20261231",
-            "formStartDttm": "2026-12-31 05:20:00",
-            "formEndDttm": "2026-12-31 06:20:00",
-            "liveCd": "A"
-          },
-          "labelInfo": {
-            "labelList": [
-              {
-                "classNm": "tv",
-                "labelCd": "TV",
-                "text": "TV쇼핑"
-              },
-              {
-                "classNm": "free",
-                "labelCd": "FREE",
-                "text": "무료배송"
-              }
-            ]
-          },
-          "chkSaleYn": "Y",
-          "pgmCd": "1140327",
-          "brdctDate": "20261231",
-          "formStartDttm": "2026-12-31 05:20:00",
-          "formEndDttm": "2026-12-31 06:20:00",
-          "liveCd": "A"
-        }
-      }
-    },
-    {
-      "broadcast_id": "NS_20261231_1140327_R1",
-      "start_time": "05:20",
-      "end_time": "06:20",
-      "program_name": "잡곡",
-      "broadcaster": null,
-      "product_id": "36383997",
-      "product_name": "강원도 횡성 햇 팥 1.5kg(500gX3팩)",
-      "brand_name": null,
-      "category": null,
-      "is_representative": false,
-      "is_consultation": false,
-      "normal_price": 29900,
-      "sale_price": 29900,
-      "benefit_price": 29900,
-      "discount_rate": null,
-      "free_shipping": true,
-      "benefit_tags": [
-        "구매 후 3천원 적립",
-        "무료배송"
-      ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36383997_F.jpg",
-      "product_url": "https://m.nsmall.com/product/36383997",
-      "raw": {
-        "goodsCd": 36383997,
-        "imageUrl": "http://product-image.prod-nsmall.com/new/36383997_F.jpg",
-        "orderYn": "Y",
-        "pgmCd": "1140327",
-        "relGbn": "subProd",
-        "broadProdYn": "Y",
-        "brdctPrgrsYn": "Y",
-        "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -2454,7 +2453,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 679,
+          "stockQty": 149,
           "productNm": "강원도 횡성 햇 팥 1.5kg(500gX3팩)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -2480,7 +2479,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 05:20:00",
             "formEndDttm": "2026-12-31 06:20:00",
-            "liveCd": "A"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -2501,7 +2500,116 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 05:20:00",
           "formEndDttm": "2026-12-31 06:20:00",
-          "liveCd": "A"
+          "liveCd": "C"
+        }
+      }
+    },
+    {
+      "broadcast_id": "NS_20261231_1140327_R1",
+      "start_time": "05:20",
+      "end_time": "06:20",
+      "program_name": "잡곡",
+      "broadcaster": null,
+      "product_id": "36384038",
+      "product_name": "충북 제천 찰수수 400gX7팩",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 29900,
+      "sale_price": 29900,
+      "benefit_price": 29900,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "구매 후 3천원 적립",
+        "무료배송"
+      ],
+      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36384038_F.jpg",
+      "product_url": "https://m.nsmall.com/product/36384038",
+      "raw": {
+        "goodsCd": 36384038,
+        "imageUrl": "http://product-image.prod-nsmall.com/new/36384038_F.jpg",
+        "orderYn": "T_UN",
+        "pgmCd": "1140327",
+        "relGbn": "subProd",
+        "broadProdYn": "Y",
+        "brdctPrgrsYn": "Y",
+        "goods": {
+          "sysDate": "2027-01-01 06:14:33",
+          "accptPathCd": "500",
+          "busChnId": "TV",
+          "deviceChnId": "INT",
+          "goodsCd": 36384038,
+          "vndrCd": 1006002,
+          "saleYn": "Y",
+          "styleMngYn": "N",
+          "brandCd": 897125,
+          "dlvrWayCd1": "10",
+          "dlvrWayCd2": "10",
+          "ctrPositCd": "H01",
+          "outgoLocId": 7,
+          "saleWayCd": "20",
+          "orderPrgrsTypeCd": "100",
+          "instGoodsYn": "N",
+          "adltGoodsYn": "N",
+          "brdctLimitGoodsYn": "Y",
+          "brdctStartPreOrderPossMi": 30,
+          "brdctEndPostOrderPossMi": 30,
+          "brdctDateLimitYn": "N",
+          "dispTypeCd": "10",
+          "apprStatCd": "20",
+          "itnEpsuYn": "Y",
+          "cnnlCd": "TV",
+          "saleStat": "ON",
+          "stockQty": 163,
+          "productNm": "충북 제천 찰수수 400gX7팩",
+          "headCopy": "구매 후 3천원 적립",
+          "brdctContractYn": "N",
+          "salePrice": 29900,
+          "dcPrice": 29900,
+          "dcRate": 0,
+          "applyPrice": 29900,
+          "cstTypeCd": "10",
+          "costBase": 19435,
+          "minSalePrice": -1,
+          "optionMinPrice": 0,
+          "acamtVal": 0,
+          "iefrInstmMnmnt": 0,
+          "lspDcApplyYn": "N",
+          "lspVal": 0,
+          "goodsType": "product",
+          "headCopyInfo": {
+            "goodsCd": 36384038,
+            "hdcpNm": "구매 후 3천원 적립"
+          },
+          "brdctInfo": {
+            "pgmCd": 1140327,
+            "brdctDate": "20261231",
+            "formStartDttm": "2026-12-31 05:20:00",
+            "formEndDttm": "2026-12-31 06:20:00",
+            "liveCd": "C"
+          },
+          "labelInfo": {
+            "labelList": [
+              {
+                "classNm": "tv",
+                "labelCd": "TV",
+                "text": "TV쇼핑"
+              },
+              {
+                "classNm": "free",
+                "labelCd": "FREE",
+                "text": "무료배송"
+              }
+            ]
+          },
+          "chkSaleYn": "Y",
+          "pgmCd": "1140327",
+          "brdctDate": "20261231",
+          "formStartDttm": "2026-12-31 05:20:00",
+          "formEndDttm": "2026-12-31 06:20:00",
+          "liveCd": "C"
         }
       }
     },
@@ -2531,13 +2639,13 @@
       "raw": {
         "goodsCd": 36381567,
         "imageUrl": "http://product-image.prod-nsmall.com/new/36381567_F.jpg",
-        "orderYn": "T_EN",
+        "orderYn": "T_UN",
         "pgmCd": "1140327",
         "relGbn": "subProd",
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -2563,10 +2671,10 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 619,
+          "stockQty": 153,
           "productNm": "제주 한림 특등급 찰기장 400gX4팩",
           "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "Y",
+          "brdctContractYn": "N",
           "salePrice": 29900,
           "dcPrice": 29900,
           "dcRate": 0,
@@ -2589,7 +2697,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 05:20:00",
             "formEndDttm": "2026-12-31 06:20:00",
-            "liveCd": "A"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -2610,7 +2718,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 05:20:00",
           "formEndDttm": "2026-12-31 06:20:00",
-          "liveCd": "A"
+          "liveCd": "C"
         }
       }
     },
@@ -2620,125 +2728,11 @@
       "end_time": "07:20",
       "program_name": "이시형마그네슘",
       "broadcaster": null,
-      "product_id": "36394615",
-      "product_name": "이시형 박사의 인생 마그네슘 영양제 9+6박스/총 15박스+올리브오일 3박스",
-      "brand_name": null,
-      "category": null,
-      "is_representative": true,
-      "is_consultation": false,
-      "normal_price": 388000,
-      "sale_price": 388000,
-      "benefit_price": 388000,
-      "discount_rate": null,
-      "free_shipping": true,
-      "benefit_tags": [
-        "구매 후 3천원 적립",
-        "무료배송"
-      ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/itemimg/5/615/36394615_Q.jpg",
-      "product_url": "https://m.nsmall.com/product/36394615",
-      "raw": {
-        "endDtm": "20261231072000",
-        "goodsCd": 36394615,
-        "liveCd": "B",
-        "pgmCd": "1139585",
-        "startDtm": "20261231062000",
-        "pgmNm": "이시형마그네슘",
-        "brdctOrd": "1",
-        "goods": {
-          "sysDate": "2026-12-31 06:05:28",
-          "accptPathCd": "500",
-          "busChnId": "TV",
-          "deviceChnId": "INT",
-          "goodsCd": 36394615,
-          "vndrCd": 1006484,
-          "saleYn": "Y",
-          "styleMngYn": "N",
-          "brandCd": 889122,
-          "dlvrWayCd1": "10",
-          "dlvrWayCd2": "10",
-          "ctrPositCd": "H01",
-          "outgoLocId": 3,
-          "saleWayCd": "20",
-          "orderPrgrsTypeCd": "100",
-          "instGoodsYn": "N",
-          "adltGoodsYn": "N",
-          "brdctLimitGoodsYn": "Y",
-          "brdctStartPreOrderPossMi": 30,
-          "brdctEndPostOrderPossMi": 30,
-          "brdctDateLimitYn": "N",
-          "dispTypeCd": "10",
-          "apprStatCd": "20",
-          "itnEpsuYn": "Y",
-          "cnnlCd": "TV",
-          "saleStat": "ON",
-          "stockQty": 969,
-          "productNm": "이시형 박사의 인생 마그네슘 영양제 9+6박스/총 15박스+올리브오일 3박스",
-          "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "Y",
-          "salePrice": 388000,
-          "dcPrice": 388000,
-          "dcRate": 0,
-          "applyPrice": 388000,
-          "cstTypeCd": "10",
-          "costBase": 217279,
-          "minSalePrice": -1,
-          "optionMinPrice": 0,
-          "acamtVal": 0,
-          "iefrInstmMnmnt": 0,
-          "lspDcApplyYn": "N",
-          "lspVal": 0,
-          "goodsType": "product",
-          "headCopyInfo": {
-            "goodsCd": 36394615,
-            "hdcpNm": "구매 후 3천원 적립"
-          },
-          "brdctInfo": {
-            "pgmCd": 1139585,
-            "brdctDate": "20261231",
-            "formStartDttm": "2026-12-31 06:20:00",
-            "formEndDttm": "2026-12-31 07:20:00",
-            "liveCd": "B"
-          },
-          "labelInfo": {
-            "labelList": [
-              {
-                "classNm": "tv",
-                "labelCd": "TV",
-                "text": "TV쇼핑"
-              },
-              {
-                "classNm": "text",
-                "labelCd": "CARD",
-                "text": "카드5%"
-              },
-              {
-                "classNm": "free",
-                "labelCd": "FREE",
-                "text": "무료배송"
-              }
-            ]
-          },
-          "chkSaleYn": "Y",
-          "pgmCd": "1139585",
-          "brdctDate": "20261231",
-          "formStartDttm": "2026-12-31 06:20:00",
-          "formEndDttm": "2026-12-31 07:20:00",
-          "liveCd": "B"
-        }
-      }
-    },
-    {
-      "broadcast_id": "NS_20261231_1139585_R1",
-      "start_time": "06:20",
-      "end_time": "07:20",
-      "program_name": "이시형마그네슘",
-      "broadcaster": null,
       "product_id": "35965509",
       "product_name": "이시형 박사의 인생 마그네슘 영양제 1박스",
       "brand_name": null,
       "category": null,
-      "is_representative": false,
+      "is_representative": true,
       "is_consultation": false,
       "normal_price": 52000,
       "sale_price": 52000,
@@ -2749,18 +2743,18 @@
         "구매 후 3천원 적립",
         "무료배송"
       ],
-      "thumbnail_url": "https://product-image.prod-nsmall.com/new/35965509_F.jpg",
+      "thumbnail_url": "https://product-image.prod-nsmall.com/itemimg/9/509/35965509_Q.jpg",
       "product_url": "https://m.nsmall.com/product/35965509",
       "raw": {
+        "endDtm": "20261231072000",
         "goodsCd": 35965509,
-        "imageUrl": "http://product-image.prod-nsmall.com/new/35965509_F.jpg",
-        "orderYn": "Y",
+        "liveCd": "C",
         "pgmCd": "1139585",
-        "relGbn": "subProd",
-        "broadProdYn": "Y",
-        "brdctPrgrsYn": "N",
+        "startDtm": "20261231062000",
+        "pgmNm": "이시형마그네슘",
+        "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -2786,7 +2780,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 142,
+          "stockQty": 139,
           "productNm": "이시형 박사의 인생 마그네슘 영양제 1박스",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -2812,7 +2806,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 06:20:00",
             "formEndDttm": "2026-12-31 07:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -2820,6 +2814,11 @@
                 "classNm": "tv",
                 "labelCd": "TV",
                 "text": "TV쇼핑"
+              },
+              {
+                "classNm": "text",
+                "labelCd": "CARD",
+                "text": "카드5%"
               },
               {
                 "classNm": "free",
@@ -2833,12 +2832,12 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 06:20:00",
           "formEndDttm": "2026-12-31 07:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
     {
-      "broadcast_id": "NS_20261231_1139585_R2",
+      "broadcast_id": "NS_20261231_1139585_R1",
       "start_time": "06:20",
       "end_time": "07:20",
       "program_name": "이시형마그네슘",
@@ -2869,7 +2868,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -2895,7 +2894,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 326,
+          "stockQty": 321,
           "productNm": "이시형 박사의 인생 마그네슘 영양제 6박스",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -2921,7 +2920,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 06:20:00",
             "formEndDttm": "2026-12-31 07:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -2929,6 +2928,11 @@
                 "classNm": "tv",
                 "labelCd": "TV",
                 "text": "TV쇼핑"
+              },
+              {
+                "classNm": "text",
+                "labelCd": "CARD",
+                "text": "카드5%"
               },
               {
                 "classNm": "free",
@@ -2942,12 +2946,12 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 06:20:00",
           "formEndDttm": "2026-12-31 07:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
     {
-      "broadcast_id": "NS_20261231_1139585_R3",
+      "broadcast_id": "NS_20261231_1139585_R2",
       "start_time": "06:20",
       "end_time": "07:20",
       "program_name": "이시형마그네슘",
@@ -2978,7 +2982,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -3004,7 +3008,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 31,
+          "stockQty": 28,
           "productNm": "이시형 박사의 인생 마그네슘 영양제 9박스",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -3030,7 +3034,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 06:20:00",
             "formEndDttm": "2026-12-31 07:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -3038,6 +3042,11 @@
                 "classNm": "tv",
                 "labelCd": "TV",
                 "text": "TV쇼핑"
+              },
+              {
+                "classNm": "text",
+                "labelCd": "CARD",
+                "text": "카드5%"
               },
               {
                 "classNm": "free",
@@ -3051,7 +3060,121 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 06:20:00",
           "formEndDttm": "2026-12-31 07:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
+        }
+      }
+    },
+    {
+      "broadcast_id": "NS_20261231_1139585_R3",
+      "start_time": "06:20",
+      "end_time": "07:20",
+      "program_name": "이시형마그네슘",
+      "broadcaster": null,
+      "product_id": "36394615",
+      "product_name": "이시형 박사의 인생 마그네슘 영양제 9+6박스/총 15박스+올리브오일 3박스",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 388000,
+      "sale_price": 388000,
+      "benefit_price": 388000,
+      "discount_rate": null,
+      "free_shipping": true,
+      "benefit_tags": [
+        "구매 후 3천원 적립",
+        "무료배송"
+      ],
+      "thumbnail_url": "https://product-image.prod-nsmall.com/new/36394615_F.jpg",
+      "product_url": "https://m.nsmall.com/product/36394615",
+      "raw": {
+        "goodsCd": 36394615,
+        "imageUrl": "http://product-image.prod-nsmall.com/new/36394615_F.jpg",
+        "orderYn": "T_UN",
+        "pgmCd": "1139585",
+        "relGbn": "subProd",
+        "broadProdYn": "Y",
+        "brdctPrgrsYn": "Y",
+        "goods": {
+          "sysDate": "2027-01-01 06:14:33",
+          "accptPathCd": "500",
+          "busChnId": "TV",
+          "deviceChnId": "INT",
+          "goodsCd": 36394615,
+          "vndrCd": 1006484,
+          "saleYn": "Y",
+          "styleMngYn": "N",
+          "brandCd": 889122,
+          "dlvrWayCd1": "10",
+          "dlvrWayCd2": "10",
+          "ctrPositCd": "H01",
+          "outgoLocId": 3,
+          "saleWayCd": "20",
+          "orderPrgrsTypeCd": "100",
+          "instGoodsYn": "N",
+          "adltGoodsYn": "N",
+          "brdctLimitGoodsYn": "Y",
+          "brdctStartPreOrderPossMi": 30,
+          "brdctEndPostOrderPossMi": 30,
+          "brdctDateLimitYn": "N",
+          "dispTypeCd": "10",
+          "apprStatCd": "20",
+          "itnEpsuYn": "Y",
+          "cnnlCd": "TV",
+          "saleStat": "ON",
+          "stockQty": 341,
+          "productNm": "이시형 박사의 인생 마그네슘 영양제 9+6박스/총 15박스+올리브오일 3박스",
+          "headCopy": "구매 후 3천원 적립",
+          "brdctContractYn": "N",
+          "salePrice": 388000,
+          "dcPrice": 388000,
+          "dcRate": 0,
+          "applyPrice": 388000,
+          "cstTypeCd": "10",
+          "costBase": 217279,
+          "minSalePrice": -1,
+          "optionMinPrice": 0,
+          "acamtVal": 0,
+          "iefrInstmMnmnt": 0,
+          "lspDcApplyYn": "N",
+          "lspVal": 0,
+          "goodsType": "product",
+          "headCopyInfo": {
+            "goodsCd": 36394615,
+            "hdcpNm": "구매 후 3천원 적립"
+          },
+          "brdctInfo": {
+            "pgmCd": 1139585,
+            "brdctDate": "20261231",
+            "formStartDttm": "2026-12-31 06:20:00",
+            "formEndDttm": "2026-12-31 07:20:00",
+            "liveCd": "C"
+          },
+          "labelInfo": {
+            "labelList": [
+              {
+                "classNm": "tv",
+                "labelCd": "TV",
+                "text": "TV쇼핑"
+              },
+              {
+                "classNm": "text",
+                "labelCd": "CARD",
+                "text": "카드5%"
+              },
+              {
+                "classNm": "free",
+                "labelCd": "FREE",
+                "text": "무료배송"
+              }
+            ]
+          },
+          "chkSaleYn": "Y",
+          "pgmCd": "1139585",
+          "brdctDate": "20261231",
+          "formStartDttm": "2026-12-31 06:20:00",
+          "formEndDttm": "2026-12-31 07:20:00",
+          "liveCd": "C"
         }
       }
     },
@@ -3081,13 +3204,13 @@
       "raw": {
         "endDtm": "20261231082000",
         "goodsCd": 35803115,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1130508",
         "startDtm": "20261231072000",
         "pgmNm": "비에날씬프로",
         "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -3113,7 +3236,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 1000,
+          "stockQty": 34,
           "productNm": "미국직수입 다이어트 유산균 BNR17 비에날씬프로 6박스/6개월분",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -3139,7 +3262,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -3160,7 +3283,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -3196,7 +3319,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -3222,7 +3345,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 1000,
+          "stockQty": 66,
           "productNm": "미국직수입 다이어트 유산균 BNR17 비에날씬프로 3박스/3개월분",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -3248,7 +3371,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -3269,7 +3392,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -3305,7 +3428,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -3357,7 +3480,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -3378,7 +3501,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -3414,7 +3537,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -3466,7 +3589,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -3487,7 +3610,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -3523,7 +3646,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -3575,7 +3698,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -3596,7 +3719,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -3632,7 +3755,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -3684,7 +3807,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -3705,7 +3828,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -3741,7 +3864,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -3767,7 +3890,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 994,
+          "stockQty": 993,
           "productNm": "갱년기 여성 유산균 다이어트 비에날 퀸 6박스/6개월분",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -3793,7 +3916,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -3814,7 +3937,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -3850,7 +3973,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -3876,7 +3999,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 961,
+          "stockQty": 960,
           "productNm": "갱년기 여성 유산균 다이어트 비에날 퀸 3박스/3개월분",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -3902,7 +4025,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -3923,7 +4046,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -3959,7 +4082,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -4011,7 +4134,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -4032,7 +4155,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -4068,7 +4191,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -4094,7 +4217,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 980,
+          "stockQty": 977,
           "productNm": "미국직수입 다이어트 유산균 BNR17 비에날씬프로 9박스/9개월분",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -4120,7 +4243,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -4141,7 +4264,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -4177,7 +4300,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -4229,7 +4352,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -4250,7 +4373,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -4286,7 +4409,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -4338,7 +4461,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -4359,7 +4482,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -4395,7 +4518,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -4447,7 +4570,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -4468,7 +4591,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -4504,7 +4627,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -4556,7 +4679,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -4577,7 +4700,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -4613,7 +4736,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -4665,7 +4788,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -4686,7 +4809,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -4722,7 +4845,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -4774,7 +4897,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -4795,7 +4918,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -4831,7 +4954,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -4857,7 +4980,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 832,
+          "stockQty": 830,
           "productNm": "관절엔 아나파랙틴 6박스/6개월+아나파랙틴 패치 2박스",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -4883,7 +5006,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -4904,7 +5027,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -4940,7 +5063,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -4966,7 +5089,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 269,
+          "stockQty": 268,
           "productNm": "관절엔 아나파랙틴 3박스/3개월+아나파랙틴 패치 1박스",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -4992,7 +5115,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -5013,7 +5136,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -5049,7 +5172,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -5075,7 +5198,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 1000,
+          "stockQty": 149,
           "productNm": "(최다 12개월분)BNR17 다이어트 유산균 9개월분+BNR17플러스 90포",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -5101,7 +5224,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -5116,11 +5239,6 @@
                 "text": "쿠폰5%"
               },
               {
-                "classNm": "text",
-                "labelCd": "CARD",
-                "text": "카드5%"
-              },
-              {
                 "classNm": "free",
                 "labelCd": "FREE",
                 "text": "무료배송"
@@ -5132,7 +5250,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -5168,7 +5286,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -5222,7 +5340,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -5243,7 +5361,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -5279,7 +5397,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -5331,7 +5449,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -5352,7 +5470,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -5388,7 +5506,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -5440,7 +5558,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -5461,7 +5579,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -5497,7 +5615,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -5549,7 +5667,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -5570,7 +5688,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -5606,7 +5724,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -5658,7 +5776,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -5679,7 +5797,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -5715,7 +5833,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -5767,7 +5885,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -5788,7 +5906,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -5824,7 +5942,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -5876,7 +5994,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -5897,7 +6015,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -5933,7 +6051,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -5985,7 +6103,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 07:20:00",
             "formEndDttm": "2026-12-31 08:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -6006,7 +6124,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 07:20:00",
           "formEndDttm": "2026-12-31 08:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -6036,13 +6154,13 @@
       "raw": {
         "endDtm": "20261231092000",
         "goodsCd": 36110107,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1135231",
         "startDtm": "20261231082000",
         "pgmNm": "램프쿡누름팬",
         "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -6094,7 +6212,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 08:20:00",
             "formEndDttm": "2026-12-31 09:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -6115,7 +6233,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 08:20:00",
           "formEndDttm": "2026-12-31 09:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -6133,8 +6251,8 @@
       "is_consultation": false,
       "normal_price": 69000,
       "sale_price": 69000,
-      "benefit_price": 64000,
-      "discount_rate": 7,
+      "benefit_price": 59000,
+      "discount_rate": 14,
       "free_shipping": true,
       "benefit_tags": [
         "구매 후 3천원 적립",
@@ -6151,7 +6269,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -6177,13 +6295,13 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 3000,
+          "stockQty": 1126,
           "productNm": "램프쿡 압력 누름팬 편수형(SC-1010)+압력누름판 거치대",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
           "salePrice": 69000,
-          "dcPrice": 64000,
-          "dcRate": 7,
+          "dcPrice": 59000,
+          "dcRate": 14,
           "applyPrice": 69000,
           "cstTypeCd": "10",
           "costBase": 51749,
@@ -6203,7 +6321,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 08:20:00",
             "formEndDttm": "2026-12-31 09:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -6211,6 +6329,11 @@
                 "classNm": "tv",
                 "labelCd": "TV",
                 "text": "TV쇼핑"
+              },
+              {
+                "classNm": "text",
+                "labelCd": "COUPON",
+                "text": "쿠폰"
               },
               {
                 "classNm": "free",
@@ -6224,7 +6347,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 08:20:00",
           "formEndDttm": "2026-12-31 09:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -6254,13 +6377,13 @@
       "raw": {
         "endDtm": "20261231102000",
         "goodsCd": 36318407,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1140199",
         "startDtm": "20261231092000",
         "pgmNm": "오한진마그네슘",
         "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -6287,7 +6410,7 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "로지나",
-          "stockQty": 484,
+          "stockQty": 482,
           "productNm": "오한진의 백세 마그네슘 영양제 6박스/84병",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -6313,7 +6436,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 09:20:00",
             "formEndDttm": "2026-12-31 10:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -6334,7 +6457,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 09:20:00",
           "formEndDttm": "2026-12-31 10:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -6370,7 +6493,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -6397,7 +6520,7 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "로지나",
-          "stockQty": 482,
+          "stockQty": 479,
           "productNm": "오한진의 백세 마그네슘 영양제 1박스/14병",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -6423,7 +6546,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 09:20:00",
             "formEndDttm": "2026-12-31 10:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -6444,7 +6567,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 09:20:00",
           "formEndDttm": "2026-12-31 10:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -6480,7 +6603,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -6533,7 +6656,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 09:20:00",
             "formEndDttm": "2026-12-31 10:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -6554,7 +6677,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 09:20:00",
           "formEndDttm": "2026-12-31 10:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -6590,7 +6713,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -6617,7 +6740,7 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "로지나",
-          "stockQty": 682,
+          "stockQty": 263,
           "productNm": "오한진의 백세 마그네슘 영양제 9박스/126병+스틱 6박스/84포",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -6643,7 +6766,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 09:20:00",
             "formEndDttm": "2026-12-31 10:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -6651,11 +6774,6 @@
                 "classNm": "tv",
                 "labelCd": "TV",
                 "text": "TV쇼핑"
-              },
-              {
-                "classNm": "text",
-                "labelCd": "CARD",
-                "text": "카드5%"
               },
               {
                 "classNm": "free",
@@ -6669,7 +6787,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 09:20:00",
           "formEndDttm": "2026-12-31 10:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -6699,13 +6817,13 @@
       "raw": {
         "endDtm": "20261231112500",
         "goodsCd": 36254114,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1136057",
         "startDtm": "20261231102000",
         "pgmNm": "이경제통녹용사슴진액",
         "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -6732,7 +6850,7 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "이경제",
-          "stockQty": 500,
+          "stockQty": 9,
           "productNm": "시즌8 이경제 더힘찬 통녹용 사슴진액 4박스/4개월분",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -6758,7 +6876,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 10:20:00",
             "formEndDttm": "2026-12-31 11:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -6779,7 +6897,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 10:20:00",
           "formEndDttm": "2026-12-31 11:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -6815,7 +6933,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -6842,7 +6960,7 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "이경제",
-          "stockQty": 500,
+          "stockQty": 79,
           "productNm": "시즌8 이경제 더힘찬 통녹용 사슴진액 8박스/8개월분",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -6868,7 +6986,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 10:20:00",
             "formEndDttm": "2026-12-31 11:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -6894,7 +7012,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 10:20:00",
           "formEndDttm": "2026-12-31 11:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -6924,13 +7042,13 @@
       "raw": {
         "endDtm": "20261231122500",
         "goodsCd": 36393170,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1139418",
         "startDtm": "20261231112500",
         "pgmNm": "am저압냄비",
         "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -6956,7 +7074,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 299,
+          "stockQty": 298,
           "productNm": "am통3중 스테인리스 IH 저압냄비 세트(4L+6L+스테인리스 찜판)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -6982,7 +7100,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 11:25:00",
             "formEndDttm": "2026-12-31 12:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -7003,7 +7121,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 11:25:00",
           "formEndDttm": "2026-12-31 12:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -7039,7 +7157,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -7091,7 +7209,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 11:25:00",
             "formEndDttm": "2026-12-31 12:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -7112,7 +7230,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 11:25:00",
           "formEndDttm": "2026-12-31 12:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -7148,7 +7266,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -7174,7 +7292,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 300,
+          "stockQty": 297,
           "productNm": "am통3중 스테인리스 IH 저압냄비 6리터",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -7200,7 +7318,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 11:25:00",
             "formEndDttm": "2026-12-31 12:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -7221,7 +7339,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 11:25:00",
           "formEndDttm": "2026-12-31 12:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -7257,7 +7375,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -7283,7 +7401,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 109,
+          "stockQty": 108,
           "productNm": "마이어 와이드 생선그릴(GF-008)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -7309,7 +7427,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 11:25:00",
             "formEndDttm": "2026-12-31 12:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -7330,7 +7448,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 11:25:00",
           "formEndDttm": "2026-12-31 12:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -7366,7 +7484,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -7392,7 +7510,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 445,
+          "stockQty": 444,
           "productNm": "안방그릴 MAX(AB1201MF)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -7418,7 +7536,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 11:25:00",
             "formEndDttm": "2026-12-31 12:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -7439,7 +7557,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 11:25:00",
           "formEndDttm": "2026-12-31 12:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -7475,7 +7593,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -7501,7 +7619,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 1173,
+          "stockQty": 427,
           "productNm": "am통3중 스테인리스 IH 저압냄비 세트(4L+6L+스테인리스 찜판)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -7527,7 +7645,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 11:25:00",
             "formEndDttm": "2026-12-31 12:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -7548,7 +7666,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 11:25:00",
           "formEndDttm": "2026-12-31 12:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -7578,13 +7696,13 @@
       "raw": {
         "endDtm": "20261231132500",
         "goodsCd": 36384064,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1140374",
         "startDtm": "20261231122500",
         "pgmNm": "라디에스컬크림",
         "brdctOrd": "3",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -7610,7 +7728,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 97,
+          "stockQty": 96,
           "productNm": "라디에스 퍼펙트 컬 앤 볼륨 헤어 에센스 크림100ml",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -7636,7 +7754,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 12:25:00",
             "formEndDttm": "2026-12-31 13:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -7657,7 +7775,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 12:25:00",
           "formEndDttm": "2026-12-31 13:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -7693,7 +7811,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -7720,7 +7838,7 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "키라니아",
-          "stockQty": 19996,
+          "stockQty": 19995,
           "productNm": "키라니아 프레스티지엑스퍼트 염색제 20매",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -7746,7 +7864,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 12:25:00",
             "formEndDttm": "2026-12-31 13:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -7772,7 +7890,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 12:25:00",
           "formEndDttm": "2026-12-31 13:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -7808,7 +7926,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -7861,7 +7979,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 12:25:00",
             "formEndDttm": "2026-12-31 13:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -7887,7 +8005,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 12:25:00",
           "formEndDttm": "2026-12-31 13:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -7923,7 +8041,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -7976,7 +8094,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 12:25:00",
             "formEndDttm": "2026-12-31 13:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -8002,7 +8120,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 12:25:00",
           "formEndDttm": "2026-12-31 13:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -8038,7 +8156,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -8065,7 +8183,7 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "키라니아",
-          "stockQty": 29998,
+          "stockQty": 29997,
           "productNm": "키라니아 보타니컬 샴푸 1,000mlX2",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -8091,7 +8209,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 12:25:00",
             "formEndDttm": "2026-12-31 13:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -8117,7 +8235,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 12:25:00",
           "formEndDttm": "2026-12-31 13:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -8153,7 +8271,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -8206,7 +8324,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 12:25:00",
             "formEndDttm": "2026-12-31 13:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -8232,7 +8350,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 12:25:00",
           "formEndDttm": "2026-12-31 13:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -8268,7 +8386,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -8321,7 +8439,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 12:25:00",
             "formEndDttm": "2026-12-31 13:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -8347,7 +8465,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 12:25:00",
           "formEndDttm": "2026-12-31 13:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -8383,7 +8501,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -8436,7 +8554,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 12:25:00",
             "formEndDttm": "2026-12-31 13:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -8462,7 +8580,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 12:25:00",
           "formEndDttm": "2026-12-31 13:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -8498,7 +8616,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -8524,7 +8642,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 1000,
+          "stockQty": 42,
           "productNm": "라디에스 퍼펙트 컬 앤 볼륨 헤어 에센스 크림100mlX5",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -8550,7 +8668,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 12:25:00",
             "formEndDttm": "2026-12-31 13:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -8571,7 +8689,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 12:25:00",
           "formEndDttm": "2026-12-31 13:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -8607,7 +8725,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -8633,7 +8751,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 1000,
+          "stockQty": 15,
           "productNm": "(완벅더블패키지)라디에스 퍼펙트 컬 앤 볼륨 헤어 에센스 크림100mlX10",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -8659,7 +8777,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 12:25:00",
             "formEndDttm": "2026-12-31 13:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -8680,7 +8798,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 12:25:00",
           "formEndDttm": "2026-12-31 13:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -8709,13 +8827,13 @@
       "raw": {
         "endDtm": "20261231134500",
         "goodsCd": 36351506,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1121968",
         "startDtm": "20261231132500",
         "pgmNm": "보험",
         "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -8765,7 +8883,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 13:25:00",
             "formEndDttm": "2026-12-31 13:45:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -8786,7 +8904,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 13:25:00",
           "formEndDttm": "2026-12-31 13:45:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -8815,13 +8933,13 @@
       "raw": {
         "endDtm": "20261231140500",
         "goodsCd": 36351506,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1121997",
         "startDtm": "20261231134500",
         "pgmNm": "보험 2부",
         "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -8871,7 +8989,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 13:45:00",
             "formEndDttm": "2026-12-31 14:05:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -8892,7 +9010,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 13:45:00",
           "formEndDttm": "2026-12-31 14:05:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -8921,13 +9039,13 @@
       "raw": {
         "endDtm": "20261231142500",
         "goodsCd": 36351506,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1122557",
         "startDtm": "20261231140500",
         "pgmNm": "보험 3부",
         "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -8977,7 +9095,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:05:00",
             "formEndDttm": "2026-12-31 14:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -8998,7 +9116,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:05:00",
           "formEndDttm": "2026-12-31 14:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -9028,13 +9146,13 @@
       "raw": {
         "endDtm": "20261231152500",
         "goodsCd": 36367439,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1121678",
         "startDtm": "20261231142500",
         "pgmNm": "명품잡화",
         "brdctOrd": "10",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -9061,7 +9179,7 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "엠포리오 아르마니",
-          "stockQty": 568,
+          "stockQty": 567,
           "productNm": "아르마니 제니 여성가죽시계",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -9087,7 +9205,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -9108,7 +9226,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -9144,7 +9262,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -9197,7 +9315,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -9218,7 +9336,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -9254,7 +9372,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -9280,7 +9398,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 9,
+          "stockQty": 155,
           "productNm": "페라가모 안경테(SF2595LB)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -9306,7 +9424,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -9327,7 +9445,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -9363,7 +9481,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -9390,7 +9508,7 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "버버리",
-          "stockQty": 698,
+          "stockQty": 697,
           "productNm": "버버리 선글라스(BE4432U)+노우즈패드",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -9416,7 +9534,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -9437,7 +9555,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -9473,7 +9591,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -9525,7 +9643,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -9546,7 +9664,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -9582,7 +9700,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -9635,7 +9753,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -9656,7 +9774,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -9692,7 +9810,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -9719,7 +9837,7 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "구찌",
-          "stockQty": 590,
+          "stockQty": 6,
           "productNm": "구찌 GG 자카드 울 실크 투톤 스카프",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -9745,7 +9863,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -9760,11 +9878,6 @@
                 "text": "쿠폰7%"
               },
               {
-                "classNm": "text",
-                "labelCd": "CARD",
-                "text": "카드5%"
-              },
-              {
                 "classNm": "free",
                 "labelCd": "FREE",
                 "text": "무료배송"
@@ -9776,7 +9889,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -9812,7 +9925,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -9839,7 +9952,7 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "구찌",
-          "stockQty": 215,
+          "stockQty": 3,
           "productNm": "구찌 웹 GG라나 울 머플러",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -9865,7 +9978,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -9880,11 +9993,6 @@
                 "text": "쿠폰7%"
               },
               {
-                "classNm": "text",
-                "labelCd": "CARD",
-                "text": "카드5%"
-              },
-              {
                 "classNm": "free",
                 "labelCd": "FREE",
                 "text": "무료배송"
@@ -9896,7 +10004,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -9932,7 +10040,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -9959,7 +10067,7 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "엠포리오 아르마니",
-          "stockQty": 370,
+          "stockQty": 3,
           "productNm": "아르마니 제니 여성가죽시계",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -9985,7 +10093,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -10000,11 +10108,6 @@
                 "text": "쿠폰7%"
               },
               {
-                "classNm": "text",
-                "labelCd": "CARD",
-                "text": "카드5%"
-              },
-              {
                 "classNm": "free",
                 "labelCd": "FREE",
                 "text": "무료배송"
@@ -10016,7 +10119,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -10052,7 +10155,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -10079,7 +10182,7 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "엠포리오 아르마니",
-          "stockQty": 232,
+          "stockQty": 2,
           "productNm": "아르마니 제니 여성메탈시계",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -10105,7 +10208,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -10120,11 +10223,6 @@
                 "text": "쿠폰7%"
               },
               {
-                "classNm": "text",
-                "labelCd": "CARD",
-                "text": "카드5%"
-              },
-              {
                 "classNm": "free",
                 "labelCd": "FREE",
                 "text": "무료배송"
@@ -10136,7 +10234,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -10172,7 +10270,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -10198,7 +10296,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 69,
+          "stockQty": 1,
           "productNm": "페라가모 티타늄 안경테(SF2558A)+렌즈클리너",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -10224,7 +10322,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -10239,11 +10337,6 @@
                 "text": "쿠폰7%"
               },
               {
-                "classNm": "text",
-                "labelCd": "CARD",
-                "text": "카드5%"
-              },
-              {
                 "classNm": "free",
                 "labelCd": "FREE",
                 "text": "무료배송"
@@ -10255,7 +10348,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -10291,7 +10384,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -10317,7 +10410,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 227,
+          "stockQty": 3,
           "productNm": "페라가모 반무테 안경테(SF2595LB)+렌즈클리너",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -10343,7 +10436,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -10358,11 +10451,6 @@
                 "text": "쿠폰7%"
               },
               {
-                "classNm": "text",
-                "labelCd": "CARD",
-                "text": "카드5%"
-              },
-              {
                 "classNm": "free",
                 "labelCd": "FREE",
                 "text": "무료배송"
@@ -10374,7 +10462,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -10410,7 +10498,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -10463,7 +10551,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -10484,7 +10572,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -10520,7 +10608,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -10546,7 +10634,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 107,
+          "stockQty": 1,
           "productNm": "페라가모 스퀘어 안경테 (SF2910)+노우즈패드",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -10572,7 +10660,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -10587,11 +10675,6 @@
                 "text": "쿠폰7%"
               },
               {
-                "classNm": "text",
-                "labelCd": "CARD",
-                "text": "카드5%"
-              },
-              {
                 "classNm": "free",
                 "labelCd": "FREE",
                 "text": "무료배송"
@@ -10603,7 +10686,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -10639,7 +10722,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -10665,7 +10748,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 507,
+          "stockQty": 1,
           "productNm": "페라가모 선글라스(SF600S)+노우즈패드",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -10691,7 +10774,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -10706,11 +10789,6 @@
                 "text": "쿠폰7%"
               },
               {
-                "classNm": "text",
-                "labelCd": "CARD",
-                "text": "카드5%"
-              },
-              {
                 "classNm": "free",
                 "labelCd": "FREE",
                 "text": "무료배송"
@@ -10722,7 +10800,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -10758,7 +10836,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -10784,7 +10862,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 1017,
+          "stockQty": 2,
           "productNm": "페라가모 선글라스(SF668S)+노우즈 패드",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -10810,7 +10888,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -10825,11 +10903,6 @@
                 "text": "쿠폰7%"
               },
               {
-                "classNm": "text",
-                "labelCd": "CARD",
-                "text": "카드5%"
-              },
-              {
                 "classNm": "free",
                 "labelCd": "FREE",
                 "text": "무료배송"
@@ -10841,7 +10914,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -10877,7 +10950,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -10904,7 +10977,7 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "구찌",
-          "stockQty": 299,
+          "stockQty": 296,
           "productNm": "구찌 GG 자카드 울 실크 투톤 스카프",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -10930,7 +11003,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -10951,7 +11024,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -10987,7 +11060,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -11013,7 +11086,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 71,
+          "stockQty": 69,
           "productNm": "페라가모 선글라스(SF600S)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -11039,7 +11112,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -11060,7 +11133,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -11096,7 +11169,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -11123,7 +11196,7 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "에스까다",
-          "stockQty": 73,
+          "stockQty": 72,
           "productNm": "에스까다 안경테(VESA45F)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -11149,7 +11222,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -11170,7 +11243,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -11206,7 +11279,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -11232,7 +11305,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 84,
+          "stockQty": 82,
           "productNm": "페라가모 티타늄 안경테(SF2558A)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -11258,7 +11331,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -11279,7 +11352,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -11315,7 +11388,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -11341,7 +11414,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 361,
+          "stockQty": 360,
           "productNm": "페라가모 선글라스(SF744SLA)+노우즈패드",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -11367,7 +11440,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -11388,7 +11461,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -11424,7 +11497,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -11476,7 +11549,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -11497,7 +11570,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -11533,7 +11606,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -11585,7 +11658,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 14:25:00",
             "formEndDttm": "2026-12-31 15:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -11606,7 +11679,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 14:25:00",
           "formEndDttm": "2026-12-31 15:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -11636,13 +11709,13 @@
       "raw": {
         "endDtm": "20261231162500",
         "goodsCd": 36370326,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1125680",
         "startDtm": "20261231152500",
         "pgmNm": "안동제비원메주",
         "brdctOrd": "1",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -11668,7 +11741,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 1600,
+          "stockQty": 143,
           "productNm": "최명희명인 안동제비원 전통 메주 세트(누름독 22L+메주 4.7kg+씨간장 100ml+천일염 2.5kg+고추+대추X3+숯+생수2LX6)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -11694,7 +11767,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 15:25:00",
             "formEndDttm": "2026-12-31 16:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -11715,7 +11788,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 15:25:00",
           "formEndDttm": "2026-12-31 16:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -11751,7 +11824,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -11777,7 +11850,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 1600,
+          "stockQty": 168,
           "productNm": "최명희명인 안동제비원 전통 메주 세트(메주 4.7kg+씨간장 100ml+천일염 2.5kg+고추+대추X3+숯+생수2LX6)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -11803,7 +11876,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 15:25:00",
             "formEndDttm": "2026-12-31 16:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -11824,7 +11897,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 15:25:00",
           "formEndDttm": "2026-12-31 16:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -11860,7 +11933,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -11886,7 +11959,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 700,
+          "stockQty": 697,
           "productNm": "안동제비원 전통된장 1kg",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -11912,7 +11985,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 15:25:00",
             "formEndDttm": "2026-12-31 16:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -11938,7 +12011,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 15:25:00",
           "formEndDttm": "2026-12-31 16:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -11974,7 +12047,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -12026,7 +12099,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 15:25:00",
             "formEndDttm": "2026-12-31 16:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -12052,7 +12125,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 15:25:00",
           "formEndDttm": "2026-12-31 16:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -12088,7 +12161,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -12140,7 +12213,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 15:25:00",
             "formEndDttm": "2026-12-31 16:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -12166,7 +12239,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 15:25:00",
           "formEndDttm": "2026-12-31 16:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -12202,7 +12275,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -12228,7 +12301,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 988,
+          "stockQty": 987,
           "productNm": "안동제비원 전통 장세트(전통된장 1kg+찹쌀고추장 500g+전통간장 500ml)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -12254,7 +12327,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 15:25:00",
             "formEndDttm": "2026-12-31 16:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -12280,7 +12353,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 15:25:00",
           "formEndDttm": "2026-12-31 16:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -12316,7 +12389,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -12368,7 +12441,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 15:25:00",
             "formEndDttm": "2026-12-31 16:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -12394,7 +12467,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 15:25:00",
           "formEndDttm": "2026-12-31 16:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -12424,13 +12497,13 @@
       "raw": {
         "endDtm": "20261231172500",
         "goodsCd": 36289514,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1138359",
         "startDtm": "20261231162500",
         "pgmNm": "골드파로효소",
         "brdctOrd": "4",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -12482,7 +12555,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 16:25:00",
             "formEndDttm": "2026-12-31 17:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -12503,7 +12576,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 16:25:00",
           "formEndDttm": "2026-12-31 17:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -12539,7 +12612,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -12565,7 +12638,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 9956,
+          "stockQty": 9955,
           "productNm": "골드 카무트®브랜드밀효소G 3박스",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -12591,7 +12664,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 16:25:00",
             "formEndDttm": "2026-12-31 17:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -12617,7 +12690,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 16:25:00",
           "formEndDttm": "2026-12-31 17:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -12653,7 +12726,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -12679,7 +12752,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 800,
+          "stockQty": 169,
           "productNm": "(방송에서만 50%세일)골드파로효소 캡슐레이션 10박스+파로 저당 견과류바 4박스(총 40개)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -12705,7 +12778,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 16:25:00",
             "formEndDttm": "2026-12-31 17:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -12713,11 +12786,6 @@
                 "classNm": "tv",
                 "labelCd": "TV",
                 "text": "TV쇼핑"
-              },
-              {
-                "classNm": "text",
-                "labelCd": "CARD",
-                "text": "카드5%"
               },
               {
                 "classNm": "free",
@@ -12731,7 +12799,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 16:25:00",
           "formEndDttm": "2026-12-31 17:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -12767,7 +12835,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -12793,7 +12861,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 9899,
+          "stockQty": 9896,
           "productNm": "골드 카무트®브랜드밀효소G 5박스",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -12819,7 +12887,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 16:25:00",
             "formEndDttm": "2026-12-31 17:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -12845,7 +12913,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 16:25:00",
           "formEndDttm": "2026-12-31 17:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -12881,7 +12949,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -12933,7 +13001,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 16:25:00",
             "formEndDttm": "2026-12-31 17:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -12954,7 +13022,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 16:25:00",
           "formEndDttm": "2026-12-31 17:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -12990,7 +13058,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -13042,7 +13110,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 16:25:00",
             "formEndDttm": "2026-12-31 17:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -13063,7 +13131,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 16:25:00",
           "formEndDttm": "2026-12-31 17:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -13099,7 +13167,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -13151,7 +13219,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 16:25:00",
             "formEndDttm": "2026-12-31 17:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -13177,7 +13245,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 16:25:00",
           "formEndDttm": "2026-12-31 17:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -13213,7 +13281,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -13239,7 +13307,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 9659,
+          "stockQty": 9652,
           "productNm": "파로 저당씬칩 60gX5봉",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -13265,7 +13333,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 16:25:00",
             "formEndDttm": "2026-12-31 17:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -13291,7 +13359,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 16:25:00",
           "formEndDttm": "2026-12-31 17:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -13327,7 +13395,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -13379,7 +13447,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 16:25:00",
             "formEndDttm": "2026-12-31 17:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -13400,7 +13468,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 16:25:00",
           "formEndDttm": "2026-12-31 17:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -13436,7 +13504,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -13488,7 +13556,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 16:25:00",
             "formEndDttm": "2026-12-31 17:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -13509,7 +13577,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 16:25:00",
           "formEndDttm": "2026-12-31 17:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -13545,7 +13613,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -13597,7 +13665,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 16:25:00",
             "formEndDttm": "2026-12-31 17:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -13618,7 +13686,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 16:25:00",
           "formEndDttm": "2026-12-31 17:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -13648,13 +13716,13 @@
       "raw": {
         "endDtm": "20261231182500",
         "goodsCd": 36396187,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1137170",
         "startDtm": "20261231172500",
         "pgmNm": "세번구운곱창김",
         "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -13681,10 +13749,10 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "미정의",
-          "stockQty": 60,
+          "stockQty": 25,
           "productNm": "지주식 곱창돌김 100매(10매X10봉)",
           "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "N",
+          "brdctContractYn": "Y",
           "salePrice": 44900,
           "dcPrice": 44900,
           "dcRate": 0,
@@ -13707,7 +13775,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 17:25:00",
             "formEndDttm": "2026-12-31 18:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -13728,7 +13796,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 17:25:00",
           "formEndDttm": "2026-12-31 18:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -13764,7 +13832,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -13791,7 +13859,7 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "미정의",
-          "stockQty": 2500,
+          "stockQty": 934,
           "productNm": "지주식 곱창돌김 200매(10매X20봉)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -13817,7 +13885,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 17:25:00",
             "formEndDttm": "2026-12-31 18:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -13838,7 +13906,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 17:25:00",
           "formEndDttm": "2026-12-31 18:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -13868,13 +13936,13 @@
       "raw": {
         "endDtm": "20261231192500",
         "goodsCd": 36396195,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1140457",
         "startDtm": "20261231182500",
         "pgmNm": "박달대게",
         "brdctOrd": "1",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -13901,10 +13969,10 @@
           "cnnlCd": "TV",
           "saleStat": "ON",
           "brandNm": "미정의",
-          "stockQty": 1419,
+          "stockQty": 300,
           "productNm": "러시아 자숙 왕특대 박달대게 2미 (자숙 후 1.6kg)",
           "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "N",
+          "brdctContractYn": "Y",
           "salePrice": 129000,
           "dcPrice": 129000,
           "dcRate": 0,
@@ -13927,7 +13995,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 18:25:00",
             "formEndDttm": "2026-12-31 19:25:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -13948,7 +14016,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 18:25:00",
           "formEndDttm": "2026-12-31 19:25:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -13978,13 +14046,13 @@
       "raw": {
         "endDtm": "20261231203000",
         "goodsCd": 35965509,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1139887",
         "startDtm": "20261231192500",
         "pgmNm": "이시형마그네슘 2부",
         "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -14010,7 +14078,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 142,
+          "stockQty": 139,
           "productNm": "이시형 박사의 인생 마그네슘 영양제 1박스",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -14036,7 +14104,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 19:25:00",
             "formEndDttm": "2026-12-31 20:30:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -14044,6 +14112,11 @@
                 "classNm": "tv",
                 "labelCd": "TV",
                 "text": "TV쇼핑"
+              },
+              {
+                "classNm": "text",
+                "labelCd": "CARD",
+                "text": "카드5%"
               },
               {
                 "classNm": "free",
@@ -14057,7 +14130,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 19:25:00",
           "formEndDttm": "2026-12-31 20:30:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -14093,7 +14166,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -14119,7 +14192,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 326,
+          "stockQty": 321,
           "productNm": "이시형 박사의 인생 마그네슘 영양제 6박스",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -14145,7 +14218,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 19:25:00",
             "formEndDttm": "2026-12-31 20:30:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -14153,6 +14226,11 @@
                 "classNm": "tv",
                 "labelCd": "TV",
                 "text": "TV쇼핑"
+              },
+              {
+                "classNm": "text",
+                "labelCd": "CARD",
+                "text": "카드5%"
               },
               {
                 "classNm": "free",
@@ -14166,7 +14244,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 19:25:00",
           "formEndDttm": "2026-12-31 20:30:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -14202,7 +14280,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -14228,7 +14306,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 31,
+          "stockQty": 28,
           "productNm": "이시형 박사의 인생 마그네슘 영양제 9박스",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -14254,7 +14332,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 19:25:00",
             "formEndDttm": "2026-12-31 20:30:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -14262,6 +14340,11 @@
                 "classNm": "tv",
                 "labelCd": "TV",
                 "text": "TV쇼핑"
+              },
+              {
+                "classNm": "text",
+                "labelCd": "CARD",
+                "text": "카드5%"
               },
               {
                 "classNm": "free",
@@ -14275,7 +14358,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 19:25:00",
           "formEndDttm": "2026-12-31 20:30:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -14311,7 +14394,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -14337,10 +14420,10 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 969,
+          "stockQty": 341,
           "productNm": "이시형 박사의 인생 마그네슘 영양제 9+6박스/총 15박스+올리브오일 3박스",
           "headCopy": "구매 후 3천원 적립",
-          "brdctContractYn": "Y",
+          "brdctContractYn": "N",
           "salePrice": 388000,
           "dcPrice": 388000,
           "dcRate": 0,
@@ -14363,7 +14446,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 19:25:00",
             "formEndDttm": "2026-12-31 20:30:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -14389,7 +14472,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 19:25:00",
           "formEndDttm": "2026-12-31 20:30:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -14419,13 +14502,13 @@
       "raw": {
         "endDtm": "20261231214000",
         "goodsCd": 35965509,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1140269",
         "startDtm": "20261231203000",
         "pgmNm": "이시형마그네슘 3부",
         "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -14451,7 +14534,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 142,
+          "stockQty": 139,
           "productNm": "이시형 박사의 인생 마그네슘 영양제 1박스",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -14477,7 +14560,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 20:30:00",
             "formEndDttm": "2026-12-31 21:40:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -14485,6 +14568,11 @@
                 "classNm": "tv",
                 "labelCd": "TV",
                 "text": "TV쇼핑"
+              },
+              {
+                "classNm": "text",
+                "labelCd": "CARD",
+                "text": "카드5%"
               },
               {
                 "classNm": "free",
@@ -14498,7 +14586,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 20:30:00",
           "formEndDttm": "2026-12-31 21:40:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -14534,7 +14622,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -14560,7 +14648,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 326,
+          "stockQty": 321,
           "productNm": "이시형 박사의 인생 마그네슘 영양제 6박스",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -14586,7 +14674,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 20:30:00",
             "formEndDttm": "2026-12-31 21:40:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -14594,6 +14682,11 @@
                 "classNm": "tv",
                 "labelCd": "TV",
                 "text": "TV쇼핑"
+              },
+              {
+                "classNm": "text",
+                "labelCd": "CARD",
+                "text": "카드5%"
               },
               {
                 "classNm": "free",
@@ -14607,7 +14700,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 20:30:00",
           "formEndDttm": "2026-12-31 21:40:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -14643,7 +14736,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "N",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -14669,7 +14762,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 31,
+          "stockQty": 28,
           "productNm": "이시형 박사의 인생 마그네슘 영양제 9박스",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -14695,7 +14788,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 20:30:00",
             "formEndDttm": "2026-12-31 21:40:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -14703,6 +14796,11 @@
                 "classNm": "tv",
                 "labelCd": "TV",
                 "text": "TV쇼핑"
+              },
+              {
+                "classNm": "text",
+                "labelCd": "CARD",
+                "text": "카드5%"
               },
               {
                 "classNm": "free",
@@ -14716,7 +14814,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 20:30:00",
           "formEndDttm": "2026-12-31 21:40:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -14752,7 +14850,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -14778,7 +14876,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 770,
+          "stockQty": 452,
           "productNm": "이시형 박사의 인생 마그네슘 영양제 9+6박스(총 15박스)+올리브오일 3박스",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -14804,7 +14902,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 20:30:00",
             "formEndDttm": "2026-12-31 21:40:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -14830,7 +14928,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 20:30:00",
           "formEndDttm": "2026-12-31 21:40:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -14860,13 +14958,13 @@
       "raw": {
         "endDtm": "20261231225000",
         "goodsCd": 36396285,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1126807",
         "startDtm": "20261231214000",
         "pgmNm": "손질통오징어",
         "brdctOrd": "1",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -14892,7 +14990,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 6380,
+          "stockQty": 185,
           "productNm": "수산천하 더 커진 국내산 손질 통오징어 14미",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -14918,7 +15016,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 21:40:00",
             "formEndDttm": "2026-12-31 22:50:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -14939,7 +15037,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 21:40:00",
           "formEndDttm": "2026-12-31 22:50:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -14969,13 +15067,13 @@
       "raw": {
         "endDtm": "20261231235500",
         "goodsCd": 36381330,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1138137",
         "startDtm": "20261231225000",
         "pgmNm": "세번구운감태김",
         "brdctOrd": "2",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -15001,7 +15099,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 70,
+          "stockQty": 12,
           "productNm": "세번 구운 감태김 100매(10매X10봉)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "Y",
@@ -15027,7 +15125,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 22:50:00",
             "formEndDttm": "2026-12-31 23:55:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -15048,7 +15146,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 22:50:00",
           "formEndDttm": "2026-12-31 23:55:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -15084,7 +15182,7 @@
         "broadProdYn": "Y",
         "brdctPrgrsYn": "Y",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -15110,7 +15208,7 @@
           "itnEpsuYn": "Y",
           "cnnlCd": "TV",
           "saleStat": "ON",
-          "stockQty": 2500,
+          "stockQty": 496,
           "productNm": "세번 구운 감태김 200매(10매X20봉)",
           "headCopy": "구매 후 3천원 적립",
           "brdctContractYn": "N",
@@ -15136,7 +15234,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 22:50:00",
             "formEndDttm": "2026-12-31 23:55:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -15157,7 +15255,7 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 22:50:00",
           "formEndDttm": "2026-12-31 23:55:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     },
@@ -15186,13 +15284,13 @@
       "raw": {
         "endDtm": "20270101012000",
         "goodsCd": 36393490,
-        "liveCd": "B",
+        "liveCd": "C",
         "pgmCd": "1121944",
         "startDtm": "20261231235500",
         "pgmNm": "여행상품",
         "brdctOrd": "1",
         "goods": {
-          "sysDate": "2026-12-31 06:05:28",
+          "sysDate": "2027-01-01 06:14:33",
           "accptPathCd": "500",
           "busChnId": "TV",
           "deviceChnId": "INT",
@@ -15242,7 +15340,7 @@
             "brdctDate": "20261231",
             "formStartDttm": "2026-12-31 23:55:00",
             "formEndDttm": "2027-01-01 01:20:00",
-            "liveCd": "B"
+            "liveCd": "C"
           },
           "labelInfo": {
             "labelList": [
@@ -15263,13 +15361,13 @@
           "brdctDate": "20261231",
           "formStartDttm": "2026-12-31 23:55:00",
           "formEndDttm": "2027-01-01 01:20:00",
-          "liveCd": "B"
+          "liveCd": "C"
         }
       }
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-31T06:06:19.447+09:00",
-  "completeness": "partial",
-  "total_items": 138
+  "crawled_at": "2027-01-01T06:14:33.947+09:00",
+  "completeness": "final",
+  "total_items": 139
 }

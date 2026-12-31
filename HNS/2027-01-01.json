@@ -3,8 +3,113 @@
   "channel_name": "홈앤쇼핑",
   "broadcast_date": "2027-01-01",
   "source_url": "https://www.hnsmall.com/display/tvschedule-list?categoryCode=60000059&areaCode=8005369&broadDay=20270101",
-  "total_broadcasts": 22,
+  "total_broadcasts": 24,
   "items": [
+    {
+      "broadcast_id": "HNS_20270101__5_0",
+      "start_time": "",
+      "end_time": "",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86521096",
+      "product_name": "[조이너스]26FW 레이스 니트풀오버 2종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/096/86521096_wide.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86521096",
+      "raw": {
+        "startTime": "",
+        "endTime": "",
+        "slotLabel": "조이너스(니트류FW(레이스)+베스트/조끼FW+머플러)",
+        "goodsCode": "86521096",
+        "title": "[조이너스]26FW 레이스 니트풀오버 2종",
+        "salePrice": 49900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/096/86521096_wide.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270101__5_1",
+      "start_time": "",
+      "end_time": "",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86523893",
+      "product_name": "[조이너스]26FW 니트 베스트 2종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/893/86523893_g.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86523893",
+      "raw": {
+        "startTime": "",
+        "endTime": "",
+        "slotLabel": "조이너스(니트류FW(레이스)+베스트/조끼FW+머플러)",
+        "goodsCode": "86523893",
+        "title": "[조이너스]26FW 니트 베스트 2종",
+        "salePrice": 49900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/893/86523893_g.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270101__5_2",
+      "start_time": "",
+      "end_time": "",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88553533",
+      "product_name": "[조이너스]26FW 로장주 클랙식 빅숄 머플러 3종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/533/88553533_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88553533",
+      "raw": {
+        "startTime": "",
+        "endTime": "",
+        "slotLabel": "조이너스(니트류FW(레이스)+베스트/조끼FW+머플러)",
+        "goodsCode": "88553533",
+        "title": "[조이너스]26FW 로장주 클랙식 빅숄 머플러 3종",
+        "salePrice": 49900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/533/88553533_g.jpg"
+      }
+    },
     {
       "broadcast_id": "HNS_20270101_0100_0_0",
       "start_time": "01:00",
@@ -53,7 +158,9 @@
       "benefit_price": 77000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/168/85340168_wide.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85340168",
       "raw": {
@@ -63,7 +170,9 @@
         "goodsCode": "85340168",
         "title": "[꼼빠니아] 26FW 컬러블록 골지니트 풀오버 3종",
         "salePrice": 77000,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/168/85340168_wide.jpg"
       }
     },
@@ -414,7 +523,9 @@
       "benefit_price": 69800,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/555/88013555_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88013555",
       "raw": {
@@ -424,7 +535,9 @@
         "goodsCode": "88013555",
         "title": "[에코에] 노르딕 퍼 패딩 부츠",
         "salePrice": 69800,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/555/88013555_g.jpg"
       }
     },
@@ -550,7 +663,9 @@
       "benefit_price": 129000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/852/86776852_wide.png",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86776852",
       "raw": {
@@ -560,7 +675,9 @@
         "goodsCode": "86776852",
         "title": "[H.LABEL] 26FW 아일랜드산 컬링 양모 100 하프코트+머플러 (총 2종)",
         "salePrice": 129000,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/852/86776852_wide.png"
       }
     },
@@ -756,7 +873,9 @@
       "benefit_price": 29900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/771/87439771_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=87439771",
       "raw": {
@@ -766,7 +885,9 @@
         "goodsCode": "87439771",
         "title": "[쌀친구] 제주100% 찰기장쌀 400g x 4팩(총 1.6kg)",
         "salePrice": 29900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/771/87439771_g.jpg"
       }
     },
@@ -1102,7 +1223,9 @@
       "benefit_price": 43900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/050/25774050_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=25774050",
       "raw": {
@@ -1112,7 +1235,9 @@
         "goodsCode": "25774050",
         "title": "[고래사어묵] 고래바 6종 세트(18개)",
         "salePrice": 43900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/050/25774050_g.jpg"
       }
     },
@@ -1133,7 +1258,9 @@
       "benefit_price": 40900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/149/24979149_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=24979149",
       "raw": {
@@ -1143,7 +1270,9 @@
         "goodsCode": "24979149",
         "title": "[고래사] 어묵면 짬뽕 8팩",
         "salePrice": 40900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/149/24979149_g.jpg"
       }
     },
@@ -1164,7 +1293,9 @@
       "benefit_price": 40900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/148/24979148_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=24979148",
       "raw": {
@@ -1174,7 +1305,9 @@
         "goodsCode": "24979148",
         "title": "[고래사] 어묵면 어볶이 8팩",
         "salePrice": 40900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/148/24979148_g.jpg"
       }
     },
@@ -1195,7 +1328,9 @@
       "benefit_price": 40900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/147/24979147_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=24979147",
       "raw": {
@@ -1205,7 +1340,9 @@
         "goodsCode": "24979147",
         "title": "[고래사] 어묵면 우동 8팩",
         "salePrice": 40900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/147/24979147_g.jpg"
       }
     },
@@ -1420,7 +1557,42 @@
       }
     },
     {
-      "broadcast_id": "HNS_20270101_2245_20_0",
+      "broadcast_id": "HNS_20270101_2140_20_0",
+      "start_time": "21:40",
+      "end_time": "22:45",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "81568319",
+      "product_name": "[1++ 한우] 이재훈셰프 스테이크 7+1팩(팩당 150g)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 70900,
+      "sale_price": 70900,
+      "benefit_price": 70900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/319/81568319_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=81568319",
+      "raw": {
+        "startTime": "21:40",
+        "endTime": "22:45",
+        "slotLabel": "이재훈스테이크",
+        "goodsCode": "81568319",
+        "title": "[1++ 한우] 이재훈셰프 스테이크 7+1팩(팩당 150g)",
+        "salePrice": 70900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/319/81568319_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270101_2245_21_0",
       "start_time": "22:45",
       "end_time": "23:50",
       "program_name": "",
@@ -1455,7 +1627,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20270101_2245_20_1",
+      "broadcast_id": "HNS_20270101_2245_21_1",
       "start_time": "22:45",
       "end_time": "23:50",
       "program_name": "",
@@ -1471,7 +1643,9 @@
       "benefit_price": 29900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/064/86213064_g.png",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86213064",
       "raw": {
@@ -1481,12 +1655,14 @@
         "goodsCode": "86213064",
         "title": "[26년햇부사][중대과]산들앤 달코미 세척사과 1 box( 총 3kg)",
         "salePrice": 29900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/064/86213064_g.png"
       }
     },
     {
-      "broadcast_id": "HNS_20270101_2245_20_10",
+      "broadcast_id": "HNS_20270101_2245_21_10",
       "start_time": "22:45",
       "end_time": "23:50",
       "program_name": "",
@@ -1502,7 +1678,9 @@
       "benefit_price": 31900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/330/86144330_g.png",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86144330",
       "raw": {
@@ -1512,12 +1690,14 @@
         "goodsCode": "86144330",
         "title": "[26년햇사과][특대과] 산들앤 달코미 세척사과 3kg x 1박스(총 3kg)",
         "salePrice": 31900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/330/86144330_g.png"
       }
     },
     {
-      "broadcast_id": "HNS_20270101_2245_20_11",
+      "broadcast_id": "HNS_20270101_2245_21_11",
       "start_time": "22:45",
       "end_time": "23:50",
       "program_name": "",
@@ -1533,7 +1713,9 @@
       "benefit_price": 62900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/151/86506151_g.png",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86506151",
       "raw": {
@@ -1543,12 +1725,14 @@
         "goodsCode": "86506151",
         "title": "[26년햇사과][스테비아,특대과] 산들앤 스테비아 세척사과 2 box(총 6kg)",
         "salePrice": 62900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/151/86506151_g.png"
       }
     },
     {
-      "broadcast_id": "HNS_20270101_2245_20_12",
+      "broadcast_id": "HNS_20270101_2245_21_12",
       "start_time": "22:45",
       "end_time": "23:50",
       "program_name": "",
@@ -1564,7 +1748,9 @@
       "benefit_price": 33900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/194/86506194_g.png",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86506194",
       "raw": {
@@ -1574,12 +1760,14 @@
         "goodsCode": "86506194",
         "title": "[26년햇사과][스테비아,특대과] 산들앤 스테비아 세척사과 1 box(총 3kg)",
         "salePrice": 33900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/194/86506194_g.png"
       }
     },
     {
-      "broadcast_id": "HNS_20270101_2245_20_13",
+      "broadcast_id": "HNS_20270101_2245_21_13",
       "start_time": "22:45",
       "end_time": "23:50",
       "program_name": "",
@@ -1595,7 +1783,9 @@
       "benefit_price": 59900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/209/86506209_g.png",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86506209",
       "raw": {
@@ -1605,12 +1795,14 @@
         "goodsCode": "86506209",
         "title": "[26년햇사과][스테비아,대과] 산들앤 스테비아 세척사과 2 box(총 6kg)",
         "salePrice": 59900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/209/86506209_g.png"
       }
     },
     {
-      "broadcast_id": "HNS_20270101_2245_20_14",
+      "broadcast_id": "HNS_20270101_2245_21_14",
       "start_time": "22:45",
       "end_time": "23:50",
       "program_name": "",
@@ -1626,7 +1818,9 @@
       "benefit_price": 31900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/234/86506234_g.png",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86506234",
       "raw": {
@@ -1636,12 +1830,14 @@
         "goodsCode": "86506234",
         "title": "[26년햇사과][스테비아,대과] 산들앤 스테비아 세척사과 1 box(총 3kg)",
         "salePrice": 31900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/234/86506234_g.png"
       }
     },
     {
-      "broadcast_id": "HNS_20270101_2245_20_15",
+      "broadcast_id": "HNS_20270101_2245_21_15",
       "start_time": "22:45",
       "end_time": "23:50",
       "program_name": "",
@@ -1657,7 +1853,9 @@
       "benefit_price": 49900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/276/86506276_g.png",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86506276",
       "raw": {
@@ -1667,12 +1865,14 @@
         "goodsCode": "86506276",
         "title": "[26년햇사과][스테비아,소과] 산들앤 스테비아 세척사과 2 box(총 6kg)",
         "salePrice": 49900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/276/86506276_g.png"
       }
     },
     {
-      "broadcast_id": "HNS_20270101_2245_20_16",
+      "broadcast_id": "HNS_20270101_2245_21_16",
       "start_time": "22:45",
       "end_time": "23:50",
       "program_name": "",
@@ -1688,7 +1888,9 @@
       "benefit_price": 27900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/289/86506289_g.png",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86506289",
       "raw": {
@@ -1698,12 +1900,14 @@
         "goodsCode": "86506289",
         "title": "[26년햇사과][스테비아,소과] 산들앤 스테비아 세척사과 1 box(총 3kg)",
         "salePrice": 27900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/289/86506289_g.png"
       }
     },
     {
-      "broadcast_id": "HNS_20270101_2245_20_17",
+      "broadcast_id": "HNS_20270101_2245_21_17",
       "start_time": "22:45",
       "end_time": "23:50",
       "program_name": "",
@@ -1719,7 +1923,9 @@
       "benefit_price": 54900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/371/86506371_g.png",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86506371",
       "raw": {
@@ -1729,12 +1935,14 @@
         "goodsCode": "86506371",
         "title": "[26년햇사과][스테비아,중대과] 산들앤 스테비아 세척사과 2 box(총 6kg)",
         "salePrice": 54900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/371/86506371_g.png"
       }
     },
     {
-      "broadcast_id": "HNS_20270101_2245_20_18",
+      "broadcast_id": "HNS_20270101_2245_21_18",
       "start_time": "22:45",
       "end_time": "23:50",
       "program_name": "",
@@ -1750,7 +1958,9 @@
       "benefit_price": 29900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/397/86506397_g.png",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86506397",
       "raw": {
@@ -1760,12 +1970,14 @@
         "goodsCode": "86506397",
         "title": "[26년햇사과][스테비아,중대과] 산들앤 스테비아 세척사과 1 box(총 3kg)",
         "salePrice": 29900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/397/86506397_g.png"
       }
     },
     {
-      "broadcast_id": "HNS_20270101_2245_20_2",
+      "broadcast_id": "HNS_20270101_2245_21_2",
       "start_time": "22:45",
       "end_time": "23:50",
       "program_name": "",
@@ -1781,7 +1993,9 @@
       "benefit_price": 49900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/176/86212176_g.png",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86212176",
       "raw": {
@@ -1791,12 +2005,14 @@
         "goodsCode": "86212176",
         "title": "[26년햇부사][중대과] 산들앤 달코미 세척사과 3kg x 2박스(총 6kg)",
         "salePrice": 49900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/176/86212176_g.png"
       }
     },
     {
-      "broadcast_id": "HNS_20270101_2245_20_3",
+      "broadcast_id": "HNS_20270101_2245_21_3",
       "start_time": "22:45",
       "end_time": "23:50",
       "program_name": "",
@@ -1812,7 +2028,9 @@
       "benefit_price": 25900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/000/86145000_g.png",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86145000",
       "raw": {
@@ -1822,12 +2040,14 @@
         "goodsCode": "86145000",
         "title": "[26년햇사과][소과] 산들앤 달코미 세척사과 1 box (총 3kg)",
         "salePrice": 25900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/000/86145000_g.png"
       }
     },
     {
-      "broadcast_id": "HNS_20270101_2245_20_4",
+      "broadcast_id": "HNS_20270101_2245_21_4",
       "start_time": "22:45",
       "end_time": "23:50",
       "program_name": "",
@@ -1843,7 +2063,9 @@
       "benefit_price": 46900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/996/86144996_g.png",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86144996",
       "raw": {
@@ -1853,12 +2075,14 @@
         "goodsCode": "86144996",
         "title": "[26년햇사과][소과] 산들앤 달코미 세척사과 3kg x 2박스(총 6kg)",
         "salePrice": 46900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/996/86144996_g.png"
       }
     },
     {
-      "broadcast_id": "HNS_20270101_2245_20_5",
+      "broadcast_id": "HNS_20270101_2245_21_5",
       "start_time": "22:45",
       "end_time": "23:50",
       "program_name": "",
@@ -1874,7 +2098,9 @@
       "benefit_price": 29900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/993/86144993_g.png",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86144993",
       "raw": {
@@ -1884,12 +2110,14 @@
         "goodsCode": "86144993",
         "title": "[26년햇사과][중대과]산들앤 달코미 세척사과 1 box( 총 3kg)",
         "salePrice": 29900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/993/86144993_g.png"
       }
     },
     {
-      "broadcast_id": "HNS_20270101_2245_20_6",
+      "broadcast_id": "HNS_20270101_2245_21_6",
       "start_time": "22:45",
       "end_time": "23:50",
       "program_name": "",
@@ -1905,7 +2133,9 @@
       "benefit_price": 54900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/990/86144990_g.png",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86144990",
       "raw": {
@@ -1915,12 +2145,14 @@
         "goodsCode": "86144990",
         "title": "[26년햇사과][중대과] 산들앤 달코미 세척사과 3kg x 2박스(총 6kg)",
         "salePrice": 54900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/990/86144990_g.png"
       }
     },
     {
-      "broadcast_id": "HNS_20270101_2245_20_7",
+      "broadcast_id": "HNS_20270101_2245_21_7",
       "start_time": "22:45",
       "end_time": "23:50",
       "program_name": "",
@@ -1936,7 +2168,9 @@
       "benefit_price": 29900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/374/86144374_g.png",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86144374",
       "raw": {
@@ -1946,12 +2180,14 @@
         "goodsCode": "86144374",
         "title": "[26년햇사과][대과]산들앤 달코미 세척사과 1 box(총 3kg)",
         "salePrice": 29900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/374/86144374_g.png"
       }
     },
     {
-      "broadcast_id": "HNS_20270101_2245_20_8",
+      "broadcast_id": "HNS_20270101_2245_21_8",
       "start_time": "22:45",
       "end_time": "23:50",
       "program_name": "",
@@ -1967,7 +2203,9 @@
       "benefit_price": 54900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/360/86144360_g.png",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86144360",
       "raw": {
@@ -1977,12 +2215,14 @@
         "goodsCode": "86144360",
         "title": "[26년햇사과][대과] 산들앤 달코미 세척사과 3kg x 2박스(총 6kg)",
         "salePrice": 54900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/360/86144360_g.png"
       }
     },
     {
-      "broadcast_id": "HNS_20270101_2245_20_9",
+      "broadcast_id": "HNS_20270101_2245_21_9",
       "start_time": "22:45",
       "end_time": "23:50",
       "program_name": "",
@@ -1998,7 +2238,9 @@
       "benefit_price": 59900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/310/86144310_g.png",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86144310",
       "raw": {
@@ -2008,7 +2250,9 @@
         "goodsCode": "86144310",
         "title": "[26년햇사과][특대과]산들앤 달코미 세척사과 3kg x 2박스(총 6kg)",
         "salePrice": 59900,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/310/86144310_g.png"
       }
     },
@@ -2042,10 +2286,80 @@
         "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/114/87291114_wide.jpg"
       }
+    },
+    {
+      "broadcast_id": "HNS_20270101_2350_22_0",
+      "start_time": "23:50",
+      "end_time": "01:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89400932",
+      "product_name": "[넛세린/NEW] 슈퍼 넛 너리싱 밤 인텐스 매니아구성 (너리싱밤110mlx4개+밤 50ml1개)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/932/89400932_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89400932",
+      "raw": {
+        "startTime": "23:50",
+        "endTime": "01:00",
+        "slotLabel": "넛세린너리싱밤",
+        "goodsCode": "89400932",
+        "title": "[넛세린/NEW] 슈퍼 넛 너리싱 밤 인텐스 매니아구성 (너리싱밤110mlx4개+밤 50ml1개)",
+        "salePrice": 89000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/932/89400932_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270101_2350_22_1",
+      "start_time": "23:50",
+      "end_time": "01:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89400934",
+      "product_name": "[넛세린/기본] 슈퍼 넛 너리싱 밤 인텐스 특대용량 2개 기본구성 (110mlx2개)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 79000,
+      "sale_price": 79000,
+      "benefit_price": 79000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/934/89400934_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89400934",
+      "raw": {
+        "startTime": "23:50",
+        "endTime": "01:00",
+        "slotLabel": "넛세린너리싱밤",
+        "goodsCode": "89400934",
+        "title": "[넛세린/기본] 슈퍼 넛 너리싱 밤 인텐스 특대용량 2개 기본구성 (110mlx2개)",
+        "salePrice": 79000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/934/89400934_g.jpg"
+      }
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-31T06:07:00.775+09:00",
-  "completeness": "preview",
-  "total_items": 62
+  "crawled_at": "2027-01-01T06:15:24.105+09:00",
+  "completeness": "partial",
+  "total_items": 68
 }

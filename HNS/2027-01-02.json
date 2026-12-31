@@ -3,10 +3,480 @@
   "channel_name": "홈앤쇼핑",
   "broadcast_date": "2027-01-02",
   "source_url": "https://www.hnsmall.com/display/tvschedule-list?categoryCode=60000059&areaCode=8005369&broadDay=20270102",
-  "total_broadcasts": 4,
+  "total_broadcasts": 24,
   "items": [
     {
-      "broadcast_id": "HNS_20270102_0510_0_0",
+      "broadcast_id": "HNS_20270102_0100_0_0",
+      "start_time": "01:00",
+      "end_time": "02:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89443624",
+      "product_name": "[락앤락] 바로한끼 유리밥용기 풀세트(유리밥용기 12개(핑크4/아이보리4/그린4) + 밥용기찜판 3개 + 1000ml 간편조리찜기 1개 + 찜판 1개)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 59800,
+      "sale_price": 59800,
+      "benefit_price": 59800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/624/89443624_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89443624",
+      "raw": {
+        "startTime": "01:00",
+        "endTime": "02:00",
+        "slotLabel": "락앤락바로한끼보관용기",
+        "goodsCode": "89443624",
+        "title": "[락앤락] 바로한끼 유리밥용기 풀세트(유리밥용기 12개(핑크4/아이보리4/그린4) + 밥용기찜판 3개 + 1000ml 간편조리찜기 1개 + 찜판 1개)",
+        "salePrice": 59800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/624/89443624_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_0100_0_1",
+      "start_time": "01:00",
+      "end_time": "02:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89446013",
+      "product_name": "[락앤락] 바로한끼 유리밥용기 6종(핑크2/아이보리2/그린2)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 39800,
+      "sale_price": 39800,
+      "benefit_price": 39800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/013/89446013_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89446013",
+      "raw": {
+        "startTime": "01:00",
+        "endTime": "02:00",
+        "slotLabel": "락앤락바로한끼보관용기",
+        "goodsCode": "89446013",
+        "title": "[락앤락] 바로한끼 유리밥용기 6종(핑크2/아이보리2/그린2)",
+        "salePrice": 39800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/013/89446013_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_0100_0_2",
+      "start_time": "01:00",
+      "end_time": "02:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "83790120",
+      "product_name": "락앤락 바로한끼 내열유리 찜기+실리콘채반+실리콘뚜껑",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 29000,
+      "sale_price": 29000,
+      "benefit_price": 29000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/120/83790120_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=83790120",
+      "raw": {
+        "startTime": "01:00",
+        "endTime": "02:00",
+        "slotLabel": "락앤락바로한끼보관용기",
+        "goodsCode": "83790120",
+        "title": "락앤락 바로한끼 내열유리 찜기+실리콘채반+실리콘뚜껑",
+        "salePrice": 29000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/120/83790120_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_0200_1_0",
+      "start_time": "02:00",
+      "end_time": "02:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "64099048",
+      "product_name": "[NFC 착즙] 보넬드 아이엠 당근 12병 (1L X 12병)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 198000,
+      "sale_price": 198000,
+      "benefit_price": 198000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/048/64099048_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=64099048",
+      "raw": {
+        "startTime": "02:00",
+        "endTime": "02:30",
+        "slotLabel": "보넬드당근주스",
+        "goodsCode": "64099048",
+        "title": "[NFC 착즙] 보넬드 아이엠 당근 12병 (1L X 12병)",
+        "salePrice": 198000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/048/64099048_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_0200_1_1",
+      "start_time": "02:00",
+      "end_time": "02:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "64507519",
+      "product_name": "[NFC 착즙] 보넬드 아이엠 당근주스 1병 (1L )",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 19000,
+      "sale_price": 19000,
+      "benefit_price": 19000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/519/64507519_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=64507519",
+      "raw": {
+        "startTime": "02:00",
+        "endTime": "02:30",
+        "slotLabel": "보넬드당근주스",
+        "goodsCode": "64507519",
+        "title": "[NFC 착즙] 보넬드 아이엠 당근주스 1병 (1L )",
+        "salePrice": 19000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/519/64507519_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_0230_2_0",
+      "start_time": "02:30",
+      "end_time": "03:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89366837",
+      "product_name": "(도미솔/총10kg) 사랑채포기김치 5kg+대파천수무김치 2kg+곶감노랭이겉절이 2kg+파김치 1kg",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 59900,
+      "sale_price": 59900,
+      "benefit_price": 59900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/837/89366837_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89366837",
+      "raw": {
+        "startTime": "02:30",
+        "endTime": "03:20",
+        "slotLabel": "도미솔김치",
+        "goodsCode": "89366837",
+        "title": "(도미솔/총10kg) 사랑채포기김치 5kg+대파천수무김치 2kg+곶감노랭이겉절이 2kg+파김치 1kg",
+        "salePrice": 59900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/837/89366837_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_0230_2_1",
+      "start_time": "02:30",
+      "end_time": "03:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89366842",
+      "product_name": "(도미솔/총10kg) 사랑채포기김치",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 59900,
+      "sale_price": 59900,
+      "benefit_price": 59900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/842/89366842_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89366842",
+      "raw": {
+        "startTime": "02:30",
+        "endTime": "03:20",
+        "slotLabel": "도미솔김치",
+        "goodsCode": "89366842",
+        "title": "(도미솔/총10kg) 사랑채포기김치",
+        "salePrice": 59900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/842/89366842_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_0320_3_0",
+      "start_time": "03:20",
+      "end_time": "04:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "84250329",
+      "product_name": "[홈앤단독/초특가 100매]글로리본 앰플 마스크팩 100매 (NMN콜라겐 60매+PDRN시카진정 40매)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/329/84250329_wide.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=84250329",
+      "raw": {
+        "startTime": "03:20",
+        "endTime": "04:00",
+        "slotLabel": "글로리본마스크팩",
+        "goodsCode": "84250329",
+        "title": "[홈앤단독/초특가 100매]글로리본 앰플 마스크팩 100매 (NMN콜라겐 60매+PDRN시카진정 40매)",
+        "salePrice": 49900,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/329/84250329_wide.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_0400_4_0",
+      "start_time": "04:00",
+      "end_time": "05:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85229407",
+      "product_name": "[에버홈] 분쇄 믹서기 글라스텐 PRO(유리 믹서기+스텐 분쇄기)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 139000,
+      "sale_price": 139000,
+      "benefit_price": 139000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/407/85229407_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85229407",
+      "raw": {
+        "startTime": "04:00",
+        "endTime": "05:10",
+        "slotLabel": "에버홈글라스텐믹서기",
+        "goodsCode": "85229407",
+        "title": "[에버홈] 분쇄 믹서기 글라스텐 PRO(유리 믹서기+스텐 분쇄기)",
+        "salePrice": 139000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/407/85229407_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_0400_4_1",
+      "start_time": "04:00",
+      "end_time": "05:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "85968526",
+      "product_name": "[에버홈] 분쇄 믹서기 글라스텐 PRO(유리 믹서기+스텐 분쇄기)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 179000,
+      "sale_price": 179000,
+      "benefit_price": 179000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/526/85968526_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85968526",
+      "raw": {
+        "startTime": "04:00",
+        "endTime": "05:10",
+        "slotLabel": "에버홈글라스텐믹서기",
+        "goodsCode": "85968526",
+        "title": "[에버홈] 분쇄 믹서기 글라스텐 PRO(유리 믹서기+스텐 분쇄기)",
+        "salePrice": 179000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/526/85968526_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_0400_4_2",
+      "start_time": "04:00",
+      "end_time": "05:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "82698561",
+      "product_name": "[에버홈] 진공 스팀 다리미 PRO",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 199000,
+      "sale_price": 199000,
+      "benefit_price": 199000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/561/82698561_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=82698561",
+      "raw": {
+        "startTime": "04:00",
+        "endTime": "05:10",
+        "slotLabel": "에버홈글라스텐믹서기",
+        "goodsCode": "82698561",
+        "title": "[에버홈] 진공 스팀 다리미 PRO",
+        "salePrice": 199000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/561/82698561_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_0400_4_3",
+      "start_time": "04:00",
+      "end_time": "05:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "72380675",
+      "product_name": "[에버홈] 생선구이기 프리미엄(EV-FG5000)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 179000,
+      "sale_price": 179000,
+      "benefit_price": 179000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/675/72380675_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=72380675",
+      "raw": {
+        "startTime": "04:00",
+        "endTime": "05:10",
+        "slotLabel": "에버홈글라스텐믹서기",
+        "goodsCode": "72380675",
+        "title": "[에버홈] 생선구이기 프리미엄(EV-FG5000)",
+        "salePrice": 179000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/675/72380675_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_0400_4_4",
+      "start_time": "04:00",
+      "end_time": "05:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "61486662",
+      "product_name": "[에버홈]오연수의 에버홈 무선 믹서기",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 99800,
+      "sale_price": 99800,
+      "benefit_price": 99800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/662/61486662_g.gif",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=61486662",
+      "raw": {
+        "startTime": "04:00",
+        "endTime": "05:10",
+        "slotLabel": "에버홈글라스텐믹서기",
+        "goodsCode": "61486662",
+        "title": "[에버홈]오연수의 에버홈 무선 믹서기",
+        "salePrice": 99800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/662/61486662_g.gif"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_0400_4_5",
+      "start_time": "04:00",
+      "end_time": "05:10",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "55611629",
+      "product_name": "[에버홈]오연수의 에버홈 올스텐 찜기 EV-EC7000",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 79800,
+      "sale_price": 79800,
+      "benefit_price": 79800,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/629/55611629_g.gif",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=55611629",
+      "raw": {
+        "startTime": "04:00",
+        "endTime": "05:10",
+        "slotLabel": "에버홈글라스텐믹서기",
+        "goodsCode": "55611629",
+        "title": "[에버홈]오연수의 에버홈 올스텐 찜기 EV-EC7000",
+        "salePrice": 79800,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/629/55611629_g.gif"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_0510_5_0",
       "start_time": "05:10",
       "end_time": "06:00",
       "program_name": "",
@@ -22,9 +492,7 @@
       "benefit_price": 79900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/708/85906708_wide.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85906708",
       "raw": {
@@ -34,14 +502,12 @@
         "goodsCode": "85906708",
         "title": "[오직방송에서만] 볼륨업 정운팡팡 새치 빈모 커버 헤어틴트 VIP (헤드틴트 6 + 두피앰플 2통)",
         "salePrice": 79900,
-        "benefitMatches": [
-          "5%적립"
-        ],
+        "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/708/85906708_wide.jpg"
       }
     },
     {
-      "broadcast_id": "HNS_20270102_0510_0_1",
+      "broadcast_id": "HNS_20270102_0510_5_1",
       "start_time": "05:10",
       "end_time": "06:00",
       "program_name": "",
@@ -57,9 +523,7 @@
       "benefit_price": 59900,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [
-        "5%적립"
-      ],
+      "benefit_tags": [],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/711/85906711_g.jpg",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=85906711",
       "raw": {
@@ -69,14 +533,12 @@
         "goodsCode": "85906711",
         "title": "[팡팡바이정운] 볼륨업 정운팡팡 새치 빈모 커버 헤어틴트 기본 (헤어틴트 3+ 두피앰플 1통)",
         "salePrice": 59900,
-        "benefitMatches": [
-          "5%적립"
-        ],
+        "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/711/85906711_g.jpg"
       }
     },
     {
-      "broadcast_id": "HNS_20270102_0600_1_0",
+      "broadcast_id": "HNS_20270102_0600_6_0",
       "start_time": "06:00",
       "end_time": "07:15",
       "program_name": "",
@@ -111,7 +573,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20270102_0600_1_1",
+      "broadcast_id": "HNS_20270102_0600_6_1",
       "start_time": "06:00",
       "end_time": "07:15",
       "program_name": "",
@@ -122,9 +584,9 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 184000,
-      "sale_price": 184000,
-      "benefit_price": 184000,
+      "normal_price": 198000,
+      "sale_price": 198000,
+      "benefit_price": 198000,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
@@ -138,7 +600,7 @@
         "slotLabel": "메디칼드림목어깨마사지기",
         "goodsCode": "87419987",
         "title": "메디칼드림 휴대용 롤링 안마매트(K71)",
-        "salePrice": 184000,
+        "salePrice": 198000,
         "benefitMatches": [
           "5%적립"
         ],
@@ -146,7 +608,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20270102_0600_1_2",
+      "broadcast_id": "HNS_20270102_0600_6_2",
       "start_time": "06:00",
       "end_time": "07:15",
       "program_name": "",
@@ -157,9 +619,9 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 37800,
-      "sale_price": 37800,
-      "benefit_price": 37800,
+      "normal_price": 39800,
+      "sale_price": 39800,
+      "benefit_price": 39800,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
@@ -173,7 +635,7 @@
         "slotLabel": "메디칼드림목어깨마사지기",
         "goodsCode": "87427968",
         "title": "메디칼드림 더블 AB 슬라이더 복근 운동기",
-        "salePrice": 37800,
+        "salePrice": 39800,
         "benefitMatches": [
           "5%적립"
         ],
@@ -181,7 +643,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20270102_0600_1_3",
+      "broadcast_id": "HNS_20270102_0600_6_3",
       "start_time": "06:00",
       "end_time": "07:15",
       "program_name": "",
@@ -192,9 +654,9 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 278000,
-      "sale_price": 278000,
-      "benefit_price": 278000,
+      "normal_price": 298000,
+      "sale_price": 298000,
+      "benefit_price": 298000,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
@@ -208,7 +670,7 @@
         "slotLabel": "메디칼드림목어깨마사지기",
         "goodsCode": "87431783",
         "title": "메디칼드림 프리미엄 에어 스트레칭 안마매트(K88)",
-        "salePrice": 278000,
+        "salePrice": 298000,
         "benefitMatches": [
           "5%적립"
         ],
@@ -216,7 +678,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20270102_0600_1_4",
+      "broadcast_id": "HNS_20270102_0600_6_4",
       "start_time": "06:00",
       "end_time": "07:15",
       "program_name": "",
@@ -227,9 +689,9 @@
       "category": null,
       "is_representative": false,
       "is_consultation": false,
-      "normal_price": 368000,
-      "sale_price": 368000,
-      "benefit_price": 368000,
+      "normal_price": 398000,
+      "sale_price": 398000,
+      "benefit_price": 398000,
       "discount_rate": null,
       "free_shipping": false,
       "benefit_tags": [
@@ -243,7 +705,7 @@
         "slotLabel": "메디칼드림목어깨마사지기",
         "goodsCode": "87431889",
         "title": "메디칼드림 시즌2 스트레칭 온열 안마매트(K188)",
-        "salePrice": 368000,
+        "salePrice": 398000,
         "benefitMatches": [
           "5%적립"
         ],
@@ -251,7 +713,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20270102_0600_1_5",
+      "broadcast_id": "HNS_20270102_0600_6_5",
       "start_time": "06:00",
       "end_time": "07:15",
       "program_name": "",
@@ -267,7 +729,9 @@
       "benefit_price": 129000,
       "discount_rate": null,
       "free_shipping": false,
-      "benefit_tags": [],
+      "benefit_tags": [
+        "5%적립"
+      ],
       "thumbnail_url": "https://image.hnsmall.com/images/goods/139/88125139_g.png",
       "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88125139",
       "raw": {
@@ -277,12 +741,84 @@
         "goodsCode": "88125139",
         "title": "[메디칼드림] 3D 경추 목어깨 마사지기 V2(K55)",
         "salePrice": 129000,
-        "benefitMatches": [],
+        "benefitMatches": [
+          "5%적립"
+        ],
         "imgSrc": "//image.hnsmall.com/images/goods/139/88125139_g.png"
       }
     },
     {
-      "broadcast_id": "HNS_20270102_0820_2_0",
+      "broadcast_id": "HNS_20270102_0715_7_0",
+      "start_time": "07:15",
+      "end_time": "08:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89314560",
+      "product_name": "[주름패치]소온하루 멜팅 도트 링클 패치 완벽더블 정승혜패키지((미간패치) 2박스 + (팔자/눈가) 4박스 + (이마) 1박스 총 477피스)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 129000,
+      "sale_price": 129000,
+      "benefit_price": 129000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/560/89314560_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89314560",
+      "raw": {
+        "startTime": "07:15",
+        "endTime": "08:20",
+        "slotLabel": "소온하루주름패치",
+        "goodsCode": "89314560",
+        "title": "[주름패치]소온하루 멜팅 도트 링클 패치 완벽더블 정승혜패키지((미간패치) 2박스 + (팔자/눈가) 4박스 + (이마) 1박스 총 477피스)",
+        "salePrice": 129000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/560/89314560_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_0715_7_1",
+      "start_time": "07:15",
+      "end_time": "08:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89314561",
+      "product_name": "[주름패치]소온하루 멜팅 도트 링클 패치 기본 패키지 ((미간패치) 1박스 X (팔자/눈가) 2박스 총 216피스)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/561/89314561_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89314561",
+      "raw": {
+        "startTime": "07:15",
+        "endTime": "08:20",
+        "slotLabel": "소온하루주름패치",
+        "goodsCode": "89314561",
+        "title": "[주름패치]소온하루 멜팅 도트 링클 패치 기본 패키지 ((미간패치) 1박스 X (팔자/눈가) 2박스 총 216피스)",
+        "salePrice": 89000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/561/89314561_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_0820_8_0",
       "start_time": "08:20",
       "end_time": "09:20",
       "program_name": "",
@@ -317,7 +853,7 @@
       }
     },
     {
-      "broadcast_id": "HNS_20270102_0820_2_1",
+      "broadcast_id": "HNS_20270102_0820_8_1",
       "start_time": "08:20",
       "end_time": "09:20",
       "program_name": "",
@@ -352,6 +888,807 @@
       }
     },
     {
+      "broadcast_id": "HNS_20270102_0920_9_0",
+      "start_time": "09:20",
+      "end_time": "10:20",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88325981",
+      "product_name": "[단독][50%세일][그레인온]골드 파로효소 캡슐레이션 13박스+골드카무트효소 1박스+카무트효소G 선물세트",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 225000,
+      "sale_price": 225000,
+      "benefit_price": 225000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/981/88325981_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88325981",
+      "raw": {
+        "startTime": "09:20",
+        "endTime": "10:20",
+        "slotLabel": "그레인온캡슐레이션파로효소",
+        "goodsCode": "88325981",
+        "title": "[단독][50%세일][그레인온]골드 파로효소 캡슐레이션 13박스+골드카무트효소 1박스+카무트효소G 선물세트",
+        "salePrice": 225000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/981/88325981_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1020_10_0",
+      "start_time": "10:20",
+      "end_time": "11:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89369002",
+      "product_name": "[우노카테네] 24K 빅볼륨 클로버 목걸이(선택1번 목걸이 구매시 24K 하트 열쇠 목걸이)(전고객 24K 골드볼 펜던트 목걸이+24K 포나인 양2EA+랩다이아 나비 주얼리 세트)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 890000,
+      "sale_price": 890000,
+      "benefit_price": 890000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/002/89369002_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89369002",
+      "raw": {
+        "startTime": "10:20",
+        "endTime": "11:25",
+        "slotLabel": "우노까테네순금컬렉션",
+        "goodsCode": "89369002",
+        "title": "[우노카테네] 24K 빅볼륨 클로버 목걸이(선택1번 목걸이 구매시 24K 하트 열쇠 목걸이)(전고객 24K 골드볼 펜던트 목걸이+24K 포나인 양2EA+랩다이아 나비 주얼리 세트)",
+        "salePrice": 890000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/002/89369002_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1020_10_1",
+      "start_time": "10:20",
+      "end_time": "11:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89369018",
+      "product_name": "[우노카테네] 24K 순금 웨이브 쌍지 (선택2번 반지 구매시 24K 클로버 반지+랩다이아 웨이브 반지+스톤 웨이브 쌍지)(전고객 24K 골드볼 펜던트 목걸이+24K 포나인 양2EA+랩다이아 나비 주얼리 세트)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 899000,
+      "sale_price": 899000,
+      "benefit_price": 899000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/018/89369018_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89369018",
+      "raw": {
+        "startTime": "10:20",
+        "endTime": "11:25",
+        "slotLabel": "우노까테네순금컬렉션",
+        "goodsCode": "89369018",
+        "title": "[우노카테네] 24K 순금 웨이브 쌍지 (선택2번 반지 구매시 24K 클로버 반지+랩다이아 웨이브 반지+스톤 웨이브 쌍지)(전고객 24K 골드볼 펜던트 목걸이+24K 포나인 양2EA+랩다이아 나비 주얼리 세트)",
+        "salePrice": 899000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/018/89369018_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1020_10_2",
+      "start_time": "10:20",
+      "end_time": "11:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89369032",
+      "product_name": "[우노카테네] 24K 순금 리본 귀걸이+목걸이 세트(전고객 24K 골드볼 펜던트 목걸이+24K 포나인 양2EA+랩다이아 나비 주얼리 세트)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 990000,
+      "sale_price": 990000,
+      "benefit_price": 990000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/032/89369032_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89369032",
+      "raw": {
+        "startTime": "10:20",
+        "endTime": "11:25",
+        "slotLabel": "우노까테네순금컬렉션",
+        "goodsCode": "89369032",
+        "title": "[우노카테네] 24K 순금 리본 귀걸이+목걸이 세트(전고객 24K 골드볼 펜던트 목걸이+24K 포나인 양2EA+랩다이아 나비 주얼리 세트)",
+        "salePrice": 990000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/032/89369032_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1020_10_3",
+      "start_time": "10:20",
+      "end_time": "11:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89369044",
+      "product_name": "[우노카테네] 99.99 복두꺼비 오브제 1EA (오브제 구매시 99.99 아기 복두꺼비 2EA+99.99 아기 복돼지 1EA)(전고객 24K 골드볼 펜던트 목걸이+24K 포나인 양2EA+랩다이아 나비 주얼리 세트)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 1290000,
+      "sale_price": 1290000,
+      "benefit_price": 1290000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/044/89369044_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89369044",
+      "raw": {
+        "startTime": "10:20",
+        "endTime": "11:25",
+        "slotLabel": "우노까테네순금컬렉션",
+        "goodsCode": "89369044",
+        "title": "[우노카테네] 99.99 복두꺼비 오브제 1EA (오브제 구매시 99.99 아기 복두꺼비 2EA+99.99 아기 복돼지 1EA)(전고객 24K 골드볼 펜던트 목걸이+24K 포나인 양2EA+랩다이아 나비 주얼리 세트)",
+        "salePrice": 1290000,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/044/89369044_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1020_10_4",
+      "start_time": "10:20",
+      "end_time": "11:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89369055",
+      "product_name": "[우노카테네] 24K 컷팅 마퀴즈 클립 팔찌(전고객 24K 골드볼 펜던트 목걸이+24K 포나인 양2EA+랩다이아 나비 주얼리 세트)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 2360000,
+      "sale_price": 2360000,
+      "benefit_price": 2360000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/055/89369055_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89369055",
+      "raw": {
+        "startTime": "10:20",
+        "endTime": "11:25",
+        "slotLabel": "우노까테네순금컬렉션",
+        "goodsCode": "89369055",
+        "title": "[우노카테네] 24K 컷팅 마퀴즈 클립 팔찌(전고객 24K 골드볼 펜던트 목걸이+24K 포나인 양2EA+랩다이아 나비 주얼리 세트)",
+        "salePrice": 2360000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/055/89369055_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1020_10_5",
+      "start_time": "10:20",
+      "end_time": "11:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89369068",
+      "product_name": "[우노카테네] 24K 컷팅 마퀴즈 클립 목걸이(전고객 24K 골드볼 펜던트 목걸이+24K 포나인 양2EA+랩다이아 나비 주얼리 세트)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 4860000,
+      "sale_price": 4860000,
+      "benefit_price": 4860000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/068/89369068_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89369068",
+      "raw": {
+        "startTime": "10:20",
+        "endTime": "11:25",
+        "slotLabel": "우노까테네순금컬렉션",
+        "goodsCode": "89369068",
+        "title": "[우노카테네] 24K 컷팅 마퀴즈 클립 목걸이(전고객 24K 골드볼 펜던트 목걸이+24K 포나인 양2EA+랩다이아 나비 주얼리 세트)",
+        "salePrice": 4860000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/068/89369068_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1020_10_6",
+      "start_time": "10:20",
+      "end_time": "11:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89369083",
+      "product_name": "[우노카테네] 24K 골드볼 비휴 팔찌(블랙, 레드 중 택1)(전고객 24K 골드볼 펜던트 목걸이+24K 포나인 양2EA+랩다이아 나비 주얼리 세트)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 599000,
+      "sale_price": 599000,
+      "benefit_price": 599000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/083/89369083_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89369083",
+      "raw": {
+        "startTime": "10:20",
+        "endTime": "11:25",
+        "slotLabel": "우노까테네순금컬렉션",
+        "goodsCode": "89369083",
+        "title": "[우노카테네] 24K 골드볼 비휴 팔찌(블랙, 레드 중 택1)(전고객 24K 골드볼 펜던트 목걸이+24K 포나인 양2EA+랩다이아 나비 주얼리 세트)",
+        "salePrice": 599000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/083/89369083_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1020_10_7",
+      "start_time": "10:20",
+      "end_time": "11:25",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89369084",
+      "product_name": "[우노카테네] 24K 와이드 컷팅반지(선택8번 반지 구매시 하프스톤 쌍지)(전고객 24K 골드볼 펜던트 목걸이+24K 포나인 양2EA+랩다이아 나비 주얼리 세트)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 890000,
+      "sale_price": 890000,
+      "benefit_price": 890000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/084/89369084_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89369084",
+      "raw": {
+        "startTime": "10:20",
+        "endTime": "11:25",
+        "slotLabel": "우노까테네순금컬렉션",
+        "goodsCode": "89369084",
+        "title": "[우노카테네] 24K 와이드 컷팅반지(선택8번 반지 구매시 하프스톤 쌍지)(전고객 24K 골드볼 펜던트 목걸이+24K 포나인 양2EA+랩다이아 나비 주얼리 세트)",
+        "salePrice": 890000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/084/89369084_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1125_11_0",
+      "start_time": "11:25",
+      "end_time": "12:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89321884",
+      "product_name": "[제니하우스] 살롱코드 오리진 골드에디션 (방송에서만 염모제 10개 + 무선LED고데기 랜덤 1종)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 89900,
+      "sale_price": 89900,
+      "benefit_price": 89900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/884/89321884_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89321884",
+      "raw": {
+        "startTime": "11:25",
+        "endTime": "12:40",
+        "slotLabel": "제니하우스염색용품",
+        "goodsCode": "89321884",
+        "title": "[제니하우스] 살롱코드 오리진 골드에디션 (방송에서만 염모제 10개 + 무선LED고데기 랜덤 1종)",
+        "salePrice": 89900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/884/89321884_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1240_12_0",
+      "start_time": "12:40",
+      "end_time": "13:50",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86524397",
+      "product_name": "[인디고랩] 윈터 웜기모 릴렉스핏 여성 데님 팬츠 3종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 66000,
+      "sale_price": 66000,
+      "benefit_price": 66000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/397/86524397_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86524397",
+      "raw": {
+        "startTime": "12:40",
+        "endTime": "13:50",
+        "slotLabel": "인디고랩데님팬츠FW",
+        "goodsCode": "86524397",
+        "title": "[인디고랩] 윈터 웜기모 릴렉스핏 여성 데님 팬츠 3종",
+        "salePrice": 66000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/397/86524397_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1240_12_1",
+      "start_time": "12:40",
+      "end_time": "13:50",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "86524414",
+      "product_name": "[인디고랩] 윈터 웜기모 릴렉스핏 남성 데님 팬츠 3종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 66000,
+      "sale_price": 66000,
+      "benefit_price": 66000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/414/86524414_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=86524414",
+      "raw": {
+        "startTime": "12:40",
+        "endTime": "13:50",
+        "slotLabel": "인디고랩데님팬츠FW",
+        "goodsCode": "86524414",
+        "title": "[인디고랩] 윈터 웜기모 릴렉스핏 남성 데님 팬츠 3종",
+        "salePrice": 66000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/414/86524414_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1350_13_0",
+      "start_time": "13:50",
+      "end_time": "14:55",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89291311",
+      "product_name": "[최대용량/견미리팩트] 티니올 크리미 팩트 시즌2 헤리티지 에디션 최대용량패키지(본품3+리필4)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 89900,
+      "sale_price": 89900,
+      "benefit_price": 89900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/311/89291311_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89291311",
+      "raw": {
+        "startTime": "13:50",
+        "endTime": "14:55",
+        "slotLabel": "티니올파운데이션",
+        "goodsCode": "89291311",
+        "title": "[최대용량/견미리팩트] 티니올 크리미 팩트 시즌2 헤리티지 에디션 최대용량패키지(본품3+리필4)",
+        "salePrice": 89900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/311/89291311_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1350_13_1",
+      "start_time": "13:50",
+      "end_time": "14:55",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89366114",
+      "product_name": "[더블패키지/한정수량] 티니올 크리미 팩트 시즌2 헤리티지 에디션 더블패키지(본품6+리필8)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 155000,
+      "sale_price": 155000,
+      "benefit_price": 155000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/114/89366114_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89366114",
+      "raw": {
+        "startTime": "13:50",
+        "endTime": "14:55",
+        "slotLabel": "티니올파운데이션",
+        "goodsCode": "89366114",
+        "title": "[더블패키지/한정수량] 티니올 크리미 팩트 시즌2 헤리티지 에디션 더블패키지(본품6+리필8)",
+        "salePrice": 155000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/114/89366114_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1350_13_2",
+      "start_time": "13:50",
+      "end_time": "14:55",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88368005",
+      "product_name": "[최신상/견미리팩트] 티니올 크리미 팩트 시즌2 헤리티지 에디션 (본품1+리필2)(오렌지엠버)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/005/88368005_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88368005",
+      "raw": {
+        "startTime": "13:50",
+        "endTime": "14:55",
+        "slotLabel": "티니올파운데이션",
+        "goodsCode": "88368005",
+        "title": "[최신상/견미리팩트] 티니올 크리미 팩트 시즌2 헤리티지 에디션 (본품1+리필2)(오렌지엠버)",
+        "salePrice": 49900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/005/88368005_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1350_13_3",
+      "start_time": "13:50",
+      "end_time": "14:55",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88367776",
+      "product_name": "[최신상/견미리팩트] 티니올 크리미 팩트 시즌2 헤리티지 에디션 (본품2+리필2)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89900,
+      "sale_price": 89900,
+      "benefit_price": 89900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/776/88367776_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88367776",
+      "raw": {
+        "startTime": "13:50",
+        "endTime": "14:55",
+        "slotLabel": "티니올파운데이션",
+        "goodsCode": "88367776",
+        "title": "[최신상/견미리팩트] 티니올 크리미 팩트 시즌2 헤리티지 에디션 (본품2+리필2)",
+        "salePrice": 89900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/776/88367776_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1350_13_4",
+      "start_time": "13:50",
+      "end_time": "14:55",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89099811",
+      "product_name": "[최신상/견미리팩트] 티니올 크리미 팩트 시즌2 헤리티지 에디션 (본품1+리필2)(오렌지엠버)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 49900,
+      "sale_price": 49900,
+      "benefit_price": 49900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/811/89099811_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89099811",
+      "raw": {
+        "startTime": "13:50",
+        "endTime": "14:55",
+        "slotLabel": "티니올파운데이션",
+        "goodsCode": "89099811",
+        "title": "[최신상/견미리팩트] 티니올 크리미 팩트 시즌2 헤리티지 에디션 (본품1+리필2)(오렌지엠버)",
+        "salePrice": 49900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/811/89099811_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1350_13_5",
+      "start_time": "13:50",
+      "end_time": "14:55",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89099795",
+      "product_name": "[최신상/견미리팩트] 티니올 크리미 팩트 시즌2 헤리티지 에디션 (본품1+리필1)(민트제이드)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 45900,
+      "sale_price": 45900,
+      "benefit_price": 45900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/795/89099795_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89099795",
+      "raw": {
+        "startTime": "13:50",
+        "endTime": "14:55",
+        "slotLabel": "티니올파운데이션",
+        "goodsCode": "89099795",
+        "title": "[최신상/견미리팩트] 티니올 크리미 팩트 시즌2 헤리티지 에디션 (본품1+리필1)(민트제이드)",
+        "salePrice": 45900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/795/89099795_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1350_13_6",
+      "start_time": "13:50",
+      "end_time": "14:55",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89099791",
+      "product_name": "[최신상/견미리팩트] 티니올 크리미 팩트 시즌2 헤리티지 에디션 (본품1+리필1)(오렌지엠버)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 45900,
+      "sale_price": 45900,
+      "benefit_price": 45900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/791/89099791_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89099791",
+      "raw": {
+        "startTime": "13:50",
+        "endTime": "14:55",
+        "slotLabel": "티니올파운데이션",
+        "goodsCode": "89099791",
+        "title": "[최신상/견미리팩트] 티니올 크리미 팩트 시즌2 헤리티지 에디션 (본품1+리필1)(오렌지엠버)",
+        "salePrice": 45900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/791/89099791_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1350_13_7",
+      "start_time": "13:50",
+      "end_time": "14:55",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89099766",
+      "product_name": "[최신상/견미리팩트] 티니올 크리미 팩트 시즌2 헤리티지 에디션 (본품2+리필2)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89900,
+      "sale_price": 89900,
+      "benefit_price": 89900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/766/89099766_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89099766",
+      "raw": {
+        "startTime": "13:50",
+        "endTime": "14:55",
+        "slotLabel": "티니올파운데이션",
+        "goodsCode": "89099766",
+        "title": "[최신상/견미리팩트] 티니올 크리미 팩트 시즌2 헤리티지 에디션 (본품2+리필2)",
+        "salePrice": 89900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/766/89099766_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1350_13_8",
+      "start_time": "13:50",
+      "end_time": "14:55",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88368078",
+      "product_name": "[최신상/견미리팩트] 티니올 크리미 팩트 시즌2 헤리티지 에디션 본품 1개(케이스 랜덤발송)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 42000,
+      "sale_price": 42000,
+      "benefit_price": 42000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/078/88368078_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88368078",
+      "raw": {
+        "startTime": "13:50",
+        "endTime": "14:55",
+        "slotLabel": "티니올파운데이션",
+        "goodsCode": "88368078",
+        "title": "[최신상/견미리팩트] 티니올 크리미 팩트 시즌2 헤리티지 에디션 본품 1개(케이스 랜덤발송)",
+        "salePrice": 42000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/078/88368078_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1350_13_9",
+      "start_time": "13:50",
+      "end_time": "14:55",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88367888",
+      "product_name": "[최신상/견미리팩트] 티니올 크리미 팩트 시즌2 헤리티지 에디션 (본품1+리필1)(민트제이드)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 45900,
+      "sale_price": 45900,
+      "benefit_price": 45900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/888/88367888_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88367888",
+      "raw": {
+        "startTime": "13:50",
+        "endTime": "14:55",
+        "slotLabel": "티니올파운데이션",
+        "goodsCode": "88367888",
+        "title": "[최신상/견미리팩트] 티니올 크리미 팩트 시즌2 헤리티지 에디션 (본품1+리필1)(민트제이드)",
+        "salePrice": 45900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/888/88367888_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1455_14_0",
+      "start_time": "14:55",
+      "end_time": "15:50",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89253928",
+      "product_name": "아이넥스 클린엣지 로얄 슬라이드 확장형 식기건조대(확장형본체+물받이+조리도구포켓+수저통+텀블러/도마걸이)+(다용도스텐보드,폴딩건조대)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 129000,
+      "sale_price": 129000,
+      "benefit_price": 129000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/928/89253928_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89253928",
+      "raw": {
+        "startTime": "14:55",
+        "endTime": "15:50",
+        "slotLabel": "아이넥스식기건조대",
+        "goodsCode": "89253928",
+        "title": "아이넥스 클린엣지 로얄 슬라이드 확장형 식기건조대(확장형본체+물받이+조리도구포켓+수저통+텀블러/도마걸이)+(다용도스텐보드,폴딩건조대)",
+        "salePrice": 129000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/928/89253928_wide.jpg"
+      }
+    },
+    {
       "broadcast_id": "HNS_20270102_1455_3_0",
       "start_time": "14:55",
       "end_time": "15:50",
@@ -381,9 +1718,566 @@
         "benefitMatches": [],
         "imgSrc": "//image.hnsmall.com/images/goods/572/84539572_wide.jpg"
       }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1455_14_1",
+      "start_time": "14:55",
+      "end_time": "15:50",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "82386877",
+      "product_name": "아이넥스 클린엣지 로얄 슬라이드 확장형 식기건조대(본체+조리도구포켓+수저통+텀블러/도마걸이)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 139000,
+      "sale_price": 139000,
+      "benefit_price": 139000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/877/82386877_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=82386877",
+      "raw": {
+        "startTime": "14:55",
+        "endTime": "15:50",
+        "slotLabel": "아이넥스식기건조대",
+        "goodsCode": "82386877",
+        "title": "아이넥스 클린엣지 로얄 슬라이드 확장형 식기건조대(본체+조리도구포켓+수저통+텀블러/도마걸이)",
+        "salePrice": 139000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/877/82386877_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1455_14_2",
+      "start_time": "14:55",
+      "end_time": "15:50",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "35556158",
+      "product_name": "아이넥스 키치니크 기둥형 싱크랙 식기건조대(선반2개+자동배수형물받이+행주걸이)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 99000,
+      "sale_price": 99000,
+      "benefit_price": 99000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/158/35556158_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=35556158",
+      "raw": {
+        "startTime": "14:55",
+        "endTime": "15:50",
+        "slotLabel": "아이넥스식기건조대",
+        "goodsCode": "35556158",
+        "title": "아이넥스 키치니크 기둥형 싱크랙 식기건조대(선반2개+자동배수형물받이+행주걸이)",
+        "salePrice": 99000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/158/35556158_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1455_14_3",
+      "start_time": "14:55",
+      "end_time": "15:50",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "21498197",
+      "product_name": "[아이넥스] 솔리드 2단 식기건조대 세트",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 82400,
+      "sale_price": 82400,
+      "benefit_price": 82400,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/197/21498197_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=21498197",
+      "raw": {
+        "startTime": "14:55",
+        "endTime": "15:50",
+        "slotLabel": "아이넥스식기건조대",
+        "goodsCode": "21498197",
+        "title": "[아이넥스] 솔리드 2단 식기건조대 세트",
+        "salePrice": 82400,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/197/21498197_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1455_14_4",
+      "start_time": "14:55",
+      "end_time": "15:50",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "21501365",
+      "product_name": "[아이넥스] 모노 식기건조대",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 39100,
+      "sale_price": 39100,
+      "benefit_price": 39100,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/365/21501365_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=21501365",
+      "raw": {
+        "startTime": "14:55",
+        "endTime": "15:50",
+        "slotLabel": "아이넥스식기건조대",
+        "goodsCode": "21501365",
+        "title": "[아이넥스] 모노 식기건조대",
+        "salePrice": 39100,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/365/21501365_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1550_15_0",
+      "start_time": "15:50",
+      "end_time": "16:45",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89292090",
+      "product_name": "[쿠쿠/10인용] 블랙스톤 전기압력밥솥 풀스텐 CRP-R1095FGW/FGB",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 308000,
+      "sale_price": 308000,
+      "benefit_price": 308000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/090/89292090_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89292090",
+      "raw": {
+        "startTime": "15:50",
+        "endTime": "16:45",
+        "slotLabel": "쿠쿠전기압력밥솥",
+        "goodsCode": "89292090",
+        "title": "[쿠쿠/10인용] 블랙스톤 전기압력밥솥 풀스텐 CRP-R1095FGW/FGB",
+        "salePrice": 308000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/090/89292090_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1550_15_1",
+      "start_time": "15:50",
+      "end_time": "16:45",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89292522",
+      "product_name": "[쿠쿠/6인용] 블랙스톤 전기압력밥솥 풀스텐 CRP-R0695FGW/FGB",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 288000,
+      "sale_price": 288000,
+      "benefit_price": 288000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/522/89292522_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89292522",
+      "raw": {
+        "startTime": "15:50",
+        "endTime": "16:45",
+        "slotLabel": "쿠쿠전기압력밥솥",
+        "goodsCode": "89292522",
+        "title": "[쿠쿠/6인용] 블랙스톤 전기압력밥솥 풀스텐 CRP-R0695FGW/FGB",
+        "salePrice": 288000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/522/89292522_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1645_16_0",
+      "start_time": "16:45",
+      "end_time": "17:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89369087",
+      "product_name": "[Calvin Klein] 캘빈클라인 드로즈 홀리데이 에디션 (25차)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 139900,
+      "sale_price": 139900,
+      "benefit_price": 139900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/087/89369087_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89369087",
+      "raw": {
+        "startTime": "16:45",
+        "endTime": "17:40",
+        "slotLabel": "CK드로즈",
+        "goodsCode": "89369087",
+        "title": "[Calvin Klein] 캘빈클라인 드로즈 홀리데이 에디션 (25차)",
+        "salePrice": 139900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/087/89369087_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1740_17_0",
+      "start_time": "17:40",
+      "end_time": "18:40",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "81568341",
+      "product_name": "[1++ 한우] 이재훈셰프 구이세트 8팩(팩당 150g)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 70900,
+      "sale_price": 70900,
+      "benefit_price": 70900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/341/81568341_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=81568341",
+      "raw": {
+        "startTime": "17:40",
+        "endTime": "18:40",
+        "slotLabel": "이재훈한우구이세트",
+        "goodsCode": "81568341",
+        "title": "[1++ 한우] 이재훈셰프 구이세트 8팩(팩당 150g)",
+        "salePrice": 70900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/341/81568341_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1840_18_0",
+      "start_time": "18:40",
+      "end_time": "19:30",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89293387",
+      "product_name": "[NO팁/NO옵션/5성급] 여기어때 다낭 호이안 5일 vs 나트랑 달랏 5일",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": true,
+      "normal_price": null,
+      "sale_price": null,
+      "benefit_price": null,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/387/89293387_wide.png",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89293387",
+      "raw": {
+        "startTime": "18:40",
+        "endTime": "19:30",
+        "slotLabel": "여기어때여행소개베트남",
+        "goodsCode": "89293387",
+        "title": "[NO팁/NO옵션/5성급] 여기어때 다낭 호이안 5일 vs 나트랑 달랏 5일",
+        "salePrice": null,
+        "benefitMatches": [],
+        "imgSrc": "//image.hnsmall.com/images/goods/387/89293387_wide.png"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_1930_19_0",
+      "start_time": "19:30",
+      "end_time": "20:30",
+      "program_name": "",
+      "broadcaster": "박수홍",
+      "product_id": "89194422",
+      "product_name": "[NEW]박수홍 뼈없는 특 갈비탕 900g x 10봉(총20인분)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 70900,
+      "sale_price": 70900,
+      "benefit_price": 70900,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/422/89194422_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89194422",
+      "raw": {
+        "startTime": "19:30",
+        "endTime": "20:30",
+        "slotLabel": "박수홍뼈없는갈비탕",
+        "goodsCode": "89194422",
+        "title": "[NEW]박수홍 뼈없는 특 갈비탕 900g x 10봉(총20인분)",
+        "salePrice": 70900,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/422/89194422_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_2030_20_0",
+      "start_time": "20:30",
+      "end_time": "21:35",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89291610",
+      "product_name": "[방송에서만] 최신상 AHC 프라임 엑스퍼트 풀기초 3세트 (+리얼골드3종)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 109000,
+      "sale_price": 109000,
+      "benefit_price": 109000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/610/89291610_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89291610",
+      "raw": {
+        "startTime": "20:30",
+        "endTime": "21:35",
+        "slotLabel": "Ahc기초세트",
+        "goodsCode": "89291610",
+        "title": "[방송에서만] 최신상 AHC 프라임 엑스퍼트 풀기초 3세트 (+리얼골드3종)",
+        "salePrice": 109000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/610/89291610_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_2135_21_0",
+      "start_time": "21:35",
+      "end_time": "22:50",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88192422",
+      "product_name": "[홈앤단독] 더앤스킨 하이드로겔 입꼬리패치 하관집중 풀패키지(입꼬리패치 30회분+턱선패치10회분)(총70매)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 109000,
+      "sale_price": 109000,
+      "benefit_price": 109000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/422/88192422_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88192422",
+      "raw": {
+        "startTime": "21:35",
+        "endTime": "22:50",
+        "slotLabel": "더앤스킨패치",
+        "goodsCode": "88192422",
+        "title": "[홈앤단독] 더앤스킨 하이드로겔 입꼬리패치 하관집중 풀패키지(입꼬리패치 30회분+턱선패치10회분)(총70매)",
+        "salePrice": 109000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/422/88192422_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_2135_21_1",
+      "start_time": "21:35",
+      "end_time": "22:50",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "88192432",
+      "product_name": "[홈앤단독] 더앤스킨 하이드로겔 입꼬리패치 입문패키지(입꼬리패치 30회분)(총60매)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 99000,
+      "sale_price": 99000,
+      "benefit_price": 99000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/432/88192432_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=88192432",
+      "raw": {
+        "startTime": "21:35",
+        "endTime": "22:50",
+        "slotLabel": "더앤스킨패치",
+        "goodsCode": "88192432",
+        "title": "[홈앤단독] 더앤스킨 하이드로겔 입꼬리패치 입문패키지(입꼬리패치 30회분)(총60매)",
+        "salePrice": 99000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/432/88192432_g.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_2250_22_0",
+      "start_time": "22:50",
+      "end_time": "23:50",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89434339",
+      "product_name": "[방송에서만][데미안(DEMIAN)] 26WINTER 리얼 풀스킨 폭스퍼 FAUX 스웨이드 덕 다운 점퍼 1종",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 199000,
+      "sale_price": 199000,
+      "benefit_price": 199000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/339/89434339_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89434339",
+      "raw": {
+        "startTime": "22:50",
+        "endTime": "23:50",
+        "slotLabel": "데미안다운점퍼FW(스웨이드)",
+        "goodsCode": "89434339",
+        "title": "[방송에서만][데미안(DEMIAN)] 26WINTER 리얼 풀스킨 폭스퍼 FAUX 스웨이드 덕 다운 점퍼 1종",
+        "salePrice": 199000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/339/89434339_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_2350_23_0",
+      "start_time": "23:50",
+      "end_time": "01:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89314563",
+      "product_name": "[주름패치]소온하루 멜팅 도트 링클 패치 완벽더블 정승혜패키지((미간패치) 2박스 + (팔자/눈가) 4박스 + (이마) 1박스 총 477피스)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": true,
+      "is_consultation": false,
+      "normal_price": 129000,
+      "sale_price": 129000,
+      "benefit_price": 129000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/563/89314563_wide.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89314563",
+      "raw": {
+        "startTime": "23:50",
+        "endTime": "01:00",
+        "slotLabel": "소온하루주름패치",
+        "goodsCode": "89314563",
+        "title": "[주름패치]소온하루 멜팅 도트 링클 패치 완벽더블 정승혜패키지((미간패치) 2박스 + (팔자/눈가) 4박스 + (이마) 1박스 총 477피스)",
+        "salePrice": 129000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/563/89314563_wide.jpg"
+      }
+    },
+    {
+      "broadcast_id": "HNS_20270102_2350_23_1",
+      "start_time": "23:50",
+      "end_time": "01:00",
+      "program_name": "",
+      "broadcaster": null,
+      "product_id": "89314564",
+      "product_name": "[주름패치]소온하루 멜팅 도트 링클 패치 기본 패키지 ((미간패치) 1박스 X (팔자/눈가) 2박스 총 216피스)",
+      "brand_name": null,
+      "category": null,
+      "is_representative": false,
+      "is_consultation": false,
+      "normal_price": 89000,
+      "sale_price": 89000,
+      "benefit_price": 89000,
+      "discount_rate": null,
+      "free_shipping": false,
+      "benefit_tags": [
+        "5%적립"
+      ],
+      "thumbnail_url": "https://image.hnsmall.com/images/goods/564/89314564_g.jpg",
+      "product_url": "https://www.hnsmall.com/display/goods.do?goods_code=89314564",
+      "raw": {
+        "startTime": "23:50",
+        "endTime": "01:00",
+        "slotLabel": "소온하루주름패치",
+        "goodsCode": "89314564",
+        "title": "[주름패치]소온하루 멜팅 도트 링클 패치 기본 패키지 ((미간패치) 1박스 X (팔자/눈가) 2박스 총 216피스)",
+        "salePrice": 89000,
+        "benefitMatches": [
+          "5%적립"
+        ],
+        "imgSrc": "//image.hnsmall.com/images/goods/564/89314564_g.jpg"
+      }
     }
   ],
   "adapter_version": "1.1.0",
-  "crawled_at": "2026-12-19T06:22:52.101+09:00",
-  "total_items": 11
+  "crawled_at": "2027-01-01T06:16:04.321+09:00",
+  "completeness": "preview",
+  "total_items": 66
 }
